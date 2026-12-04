@@ -4,6 +4,15 @@ This repository is dedicated to the **matching decompilation** of *Yo-kai Watch 
 
 ---
 
+## 🧠 Memoria Operativa del Proyecto (`memory.md`)
+
+- **`memory.md`** es la memoria de estado del proyecto: progreso actual, tandas completadas, entorno, convenciones técnicas, stubs restantes y próximos pasos.
+- **Al iniciar o reanudar una sesión**, la IA debe leer `memory.md` antes de elegir la siguiente función.
+- **Al terminar cada tanda de matching**, la IA debe actualizar `memory.md` con las funciones nuevas, bytes, archivos tocados, decisiones técnicas y estado de verificación.
+- `memory.md` **no sustituye** a `config/functions.csv` ni a `README.md`: el manifiesto es la fuente canónica de progreso y `README.md` se regenera con `make progress`. `memory.md` es el contexto operativo persistente.
+
+---
+
 ## ⚠️ Política de Uso de IA y Metodología "Split & Replace" (CRÍTICO)
 
 ### 🤖 Rol de la IA y del Desarrollador
@@ -101,7 +110,7 @@ Cuando el desarrollador solicite una sesión guiada para comprender a fondo la a
    - Una vez validada la implementación (por el desarrollador o por la IA), la IA la consolida en `src/<layer>/<subsystem>/<symbol>.c` incorporando la explicación a los comentarios Doxygen.
    - Se valida inmediatamente con `make check` asegurando 100% byte-exact matching sin regresiones.
 5. **Reanudación de Sesión:**
-   - Al iniciar o reanudar una conversación/sesión, la IA debe leer `.current_task` y `live.json` para identificar la función en curso y orientar al desarrollador exactamente en el punto donde se quedó.
+   - Al iniciar o reanudar una conversación/sesión, la IA debe leer `memory.md`, `.current_task` y `live.json` para identificar el estado, la función en curso y orientar al desarrollador exactamente en el punto donde se quedó.
 
 ---
 

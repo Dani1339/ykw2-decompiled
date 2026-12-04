@@ -23,6 +23,17 @@ bool32 func_00137F28(DspPair_00137F28 *obj, void *param1, void *param2); /* 0x00
 u32  func_00137F40(DspBuffer_00137F40 *obj);                            /* 0x00137F40 */
 bool32 func_0013810C(DspPair_00137F28 *obj, void *param1, void *param2); /* 0x0013810C */
 
+/* Sound-driver leaf helpers (decompiled retail symbols). */
+void func_00138344(void);                       /* 0x00138344 */
+void func_00136958(void);                       /* 0x00136958 */
+void func_00136920(void);                       /* 0x00136920 */
+s32  func_00137E20(void);                       /* 0x00137E20 */
+s32  func_00136FC4(u32 a, u32 b, u32 c, u32 d); /* 0x00136FC4 */
+u32  func_00137DD0(void);                       /* 0x00137DD0 */
+void func_00136594(void *lock);                 /* 0x00136594 */
+void func_00137A1C(void *out);                  /* 0x00137A1C */
+void func_00137A7C(void *obj);                  /* 0x00137A7C */
+
 #ifdef __cplusplus
 }
 #endif

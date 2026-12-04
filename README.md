@@ -44,14 +44,14 @@ Progress is split into categories so that extracted assembly stubs are never cou
 
 | Category | Count | Meaning |
 | :--- | :---: | :--- |
-| **Decompiled C/C++ (Functions)** | **268** / 18,225 (1.47%) | Functions implemented in C/C++ and verified byte-exact |
-| **Total Binary Code Covered** | **12,232 B** / 6,238,892 B (0.1961%) | C/C++ compiled bytes vs total executable `.text` (0.1581% of `7,737,344 B` binary) |
-| **Assembly Stubs (`.s` extracted)** | **234** / 18,225 (1.28%) | Split stubs for building & progressive replacement (53,456 B / 0.8568%) |
-| **Build Coverage (C/C++ + ASM Stubs)** | **502** / 18,225 (2.75%) | Combined C/C++ & assembly matching `code.raw.bin` (65,688 B / 1.0529%) |
-| **Layer 1: Nintendo CTR-SDK (`src/ctr/`)** | **226** C matched + **232** stubs | CRT startup, `svc`, `nn::os`, `nn::y2r`, `nn::nex`, `nn::dsp` |
-| **Layer 2: Level-5 Engine (`src/engine/`)** | **12** C matched + **2** stubs | `lfw` base classes, `lfwCLoop`, `lxp`, `gds` |
-| **Layer 3: Yo-kai Watch 2 Game (`src/game/`)** | **30** C matched + **0** stubs | `ywCLoop*` state machines, battle, RPG entities |
-| **Cataloged in Manifest** | **505** / 18,225 | Functions actively tracked across `src/` and `scratches/` |
+| **Decompiled C/C++ (Functions)** | **7999** / 18,225 (43.89%) | Functions implemented in C/C++ and verified byte-exact |
+| **Total Binary Code Covered** | **546,682 B** / 6,238,892 B (8.7625%) | C/C++ compiled bytes vs total executable `.text` (7.0655% of `7,737,344 B` binary) |
+| **Assembly Stubs (`.s` extracted)** | **1** / 18,225 (0.01%) | Split stubs for building & progressive replacement (36 B / 0.0006%) |
+| **Build Coverage (C/C++ + ASM Stubs)** | **8000** / 18,225 (43.90%) | Combined C/C++ & assembly matching `code.raw.bin` (546,718 B / 8.7631%) |
+| **Layer 1: Nintendo CTR-SDK (`src/ctr/`)** | **1793** C matched + **1** stubs | CRT startup, `svc`, `nn::os`, `nn::y2r`, `nn::nex`, `nn::dsp` |
+| **Layer 2: Level-5 Engine (`src/engine/`)** | **3121** C matched + **0** stubs | `lfw` base classes, `lfwCLoop`, `lxp`, `gds` |
+| **Layer 3: Yo-kai Watch 2 Game (`src/game/`)** | **3085** C matched + **0** stubs | `ywCLoop*` state machines, battle, RPG entities |
+| **Cataloged in Manifest** | **8000** / 18,225 | Functions actively tracked across `src/` and `scratches/` |
 | **Executable Size (`.text`)** | 6,238,892 B | Exact code segment size from NCCH ExHeader (EU `00040000001B2900`) |
 | **Full Binary Image (`code.raw.bin`)** | 7,737,344 B | Decompressed CXI `.code` image (`.text` + `.rodata` + `.data`) |
 | **Architecture** | ARM11 MPCore (ARMv6K) | 32-bit Little Endian, VMA `0x00100000` |

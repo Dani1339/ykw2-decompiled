@@ -2,6 +2,7 @@
 *.3ds
 *.cia
 *.cxi
+*.cci
 *.bin
 *.raw
 .code
