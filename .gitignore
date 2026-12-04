@@ -1,0 +1,36 @@
+# Ignore copyrighted ROMs and commercial binaries
+*.3ds
+*.cia
+*.cxi
+*.bin
+*.raw
+.code
+*.code
+code
+extracted/
+other_code_binaries/
+build/
+*.o
+*.elf
+
+# Disassembled assembly stubs extracted locally from ROM
+asm/
+!asm/.gitkeep
+
+# Track expected target object slices for objdiff / decomp.dev
+!expected/*.o
+expected/undecompiled.o
+
+# Local reverse-engineering notes and scratchpads
+notes/
+*.local.md
+.current_task
+live.json
+live.txt
+# Local proprietary compilers & emulators
+tools/armcc/
+tools/*.zip
+tools/wibo
+tools/objdiff-cli
+__pycache__/
+*.pyc
