@@ -406,7 +406,7 @@ void func_0015BE68(u32 a, u32 b, u32 c); /* 0x0015BE68 */
 void func_00561C1C(GameByteArray00561C1C *self, u32 index, u8 value); /* 0x00561C1C */
 void func_00451924(u32 *self); /* 0x00451924 */
 void func_0042366C(GameNode0042366C *self, u32 *src); /* 0x0042366C */
-void func_0017ADAC(u32 **self, u32 *src); /* 0x0017ADAC */
+void func_0017ADAC(u32 **self, u32 **src); /* 0x0017ADAC */
 void func_003C27CC(GameByte003C27CC *self); /* 0x003C27CC */
 void func_003E09A0(GameByte003E09A0 *self); /* 0x003E09A0 */
 u32 func_003E0854(GameFlags003E0854 *self); /* 0x003E0854 */

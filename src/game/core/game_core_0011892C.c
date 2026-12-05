@@ -38,7 +38,7 @@ void func_00147234(GameNode00147234 *self, u16 value)
  * @param self Object base.
  * @param src Source pointer.
  */
-void func_0017ADAC(u32 **self, u32 *src)
+void func_0017ADAC(u32 **self, u32 **src)
 {
     *src = *self;
     *self = (u32 *)src;
