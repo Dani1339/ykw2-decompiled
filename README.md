@@ -4,11 +4,6 @@ A work-in-progress matching decompilation of *Yo-kai Watch 2: Psychic Specters* 
 
 The goal is clean, readable C/C++ source code that recompiles to a binary byte-for-byte identical to the original retail game (`code.raw.bin`).
 
-
-[![Overview](https://decomp.dev/ChaconMoon/yw2-decompiled)](https://decomp.dev/ChaconMoon/yw2-decompiled)
-
-Part of the [**#DecompilandoEn358Dias**](https://github.com/ChaconMoon/Decompilation-in-358-2) learning challenge.
-
 ---
 
 ## Disclaimer
@@ -18,19 +13,6 @@ This repository does **NOT** contain the game ROM, any copyrighted game assets, 
 This project is a **matching decompilation only**. It does not produce a standalone or playable game build, nor does it distribute proprietary code.
 
 All trademarks, characters, game assets, and the original game binary are property of Level-5 Inc. and Nintendo.
-
----
-
-## AI Transparency Policy
-
-This project is part of the [**#DecompilandoEn358Dias**](https://github.com/ChaconMoon/Decompilation-in-358-2) learning journey.
-
-In the interest of full transparency and academic honesty:
-- **AI-Assisted and Co-Authored Code & Documentation:** AI (Gemini / Antigravity / OpenCode) is used actively as a technical assistant, helping navigate ARM11 disassembly, explore compiler heuristics (`armcc` RVCT 4.0 b821), draft and implement C/C++ code, extract modular assembly stubs, and draft technical documentation.
-- **Educational Laboratory:** The primary goal is mastering reverse engineering, ARM assembly idioms, and Nintendo 3DS system architecture. Carlos leads the architectural direction, semantics, naming, and verification, but does not claim sole handcrafted authorship over AI-assisted code or documentation.
-- **No False Claims:** We make no false pretenses of this codebase being purely written by hand. Clear distinction between what is verified and what is AI-assisted is foundational to this repository.
-
-For Carlos' full personal statement, see the [**Transparency in AI Usage**](https://github.com/ChaconMoon/Decompilation-in-358-2/blob/master/docs/AI-use-policy.MD) declaration in the main repository.
 
 ---
 
@@ -83,12 +65,6 @@ The codebase is organized into **three distinct architectural layers**:
 3. **Layer 3 — Yo-kai Watch 2 Game Logic (`src/game/`, `include/game/`)**
    - Game-specific state machines (`ywCLoopMain`, `ywCLoopRPG`, `ywCLoopBattle`, menus), Yo-kai entities (`C$obj_yokai`), battle mechanics, and UI.
 
-### 🔄 The "Split & Replace" Methodology
-Inspired by modern decompilation workflows (such as [Yokimitsuro/khdays-decomp](https://github.com/Yokimitsuro/khdays-decomp) and Splat):
-1. **Extraction into Modular Assembly (`.s`):** Non-decompiled routines are extracted into isolated `.s` files, ensuring 100% byte-exact matching and full buildability from day one.
-2. **Progressive C/C++ Replacement:** Functions are iteratively decompiled into pure C/C++ (`.c` / `.cpp`), replacing their corresponding `.s` files one by one.
-3. **Zero Regressions:** Every commit and change is strictly verified with `make check`. Assembly stubs are kept separate from genuine C decompilation in all progress metrics.
-
 ---
 
 ## Repository Layout
@@ -113,41 +89,6 @@ Inspired by modern decompilation workflows (such as [Yokimitsuro/khdays-decomp](
 
 ---
 
-## Building & Verification
-
-### 1. Extracting Reference Binaries
-Place your legally obtained retail ROM (`.3ds`, `.cxi` or `.cia`) inside the project root:
-
-```bash
-python3 tools/extract_rom.py --rom 00040000001B2900_v00.3ds
-```
-
-This extracts and decompresses the executable to `extracted/code.raw.bin` (SHA-256: `b536dfce0a7138f2d5691532604d782b1ea3e20731120cc662baee118c370547`).
-
-### 2. Compiling & Matching
-
-```bash
-make check            # Compiles and byte-compares candidate functions and stubs
-make progress         # Audits progress metrics and synchronizes README.md
-make report           # Generates reference objects and build/report.json via objdiff-cli
-make classes          # Synchronizes config/classes_identified.csv from binary RTTI
-```
-
-Status indicators reported by `make check`:
-- `>>> MATCH (C) <<<`: Real decompiled C/C++ function compiling byte-for-byte identical to the retail binary.
-- `>>> ASM STUB <<<`: Modular assembly stub (`.s`) verified bit-for-bit to guarantee zero regressions during "Split & Replace".
-- `>>> MATCH (COMMUNITY ACCEPTED) <<<`: Equivalent C implementation with acceptable compiler register allocation difference.
-- `>>> REGRESSION / MISMATCH <<<`: Indicates a divergence against `extracted/code.raw.bin` that blocks matching.
-
-### 3. Disassembling for decomp.me
-
-```bash
-make dump FUNC=0x0010B6E4                        # Raw assembly with relative offsets
-python3 tools/dump_asm.py 0x0010B6E4 280 --plain # Instruction-only output ready for decomp.me
-```
-
----
-
 ## Credits & External References
 
 - **Level-5 Inc.**: Developers of *Yo-kai Watch 2*.
@@ -156,4 +97,4 @@ python3 tools/dump_asm.py 0x0010B6E4 280 --plain # Instruction-only output ready
 - **Yokimitsuro ([khdays-decomp](https://github.com/Yokimitsuro/khdays-decomp))**: Decompilation guidance, repository design, and the progress reporting methodology that inspired this structure.
 - **Jack Price-Burns ([Decomp Academy](https://decomp-academy.dev/))**: Interactive matching decompilation foundations.
 - **[pyctr](https://github.com/ihaveamac/pyctr)**: 3DS container parsing and LZSS decompression tooling.
-- **[decomp.dev](https://decomp.dev/)**: The community driving modern video game matching decompilation.# ykw2-decompiled
+- **[yw2-decompiled](https://github.com/ChaconMoon/yw2-decompiled)**: Original repo used to develop my own decompilation.
