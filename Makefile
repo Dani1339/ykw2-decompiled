@@ -4,6 +4,7 @@
 
 PYTHON   := python3
 TOOLS    := tools
+TOP      ?= 100
 EXTRACT  := $(PYTHON) $(TOOLS)/extract_rom.py
 PROGRESS := $(PYTHON) $(TOOLS)/audit_progress.py
 CLASSES  := $(PYTHON) $(TOOLS)/extract_classes.py
@@ -28,7 +29,7 @@ OBJS     := $(patsubst src/%.c, build/src/%.o, $(C_SRCS)) \
             $(patsubst src/%.cpp, build/src/%.o, $(CPP_SRCS)) \
             $(patsubst src/%.s, build/src/%.o, $(S_SRCS))
 
-.PHONY: all build extract progress classes check inject dump rea report info clean distclean live hooks
+.PHONY: all build extract progress classes check verify annotate inject dump rea report info clean distclean live hooks fallbacks overlaps
 
 all: build
 
@@ -53,6 +54,8 @@ info:
 	@echo "============================================================"
 	@echo "Available targets:"
 	@echo "  make check      - Compile and verify byte-matching of implemented functions"
+	@echo "  make verify     - Run make check plus the catalog overlap audit"
+	@echo "  make annotate   - Add mnemonic hints to the largest raw streams (TOP=100)"
 	@echo "  make hooks      - Install Git pre-commit & pre-push hooks (CI & README checks)"
 	@echo "  make inject     - Build 'build/code.bin' and install to Azahar emulator mods"
 	@echo "  make dump       - Dump clean assembly for decomp.me (e.g. make dump FUNC=0x0010B6D8)"
@@ -80,6 +83,12 @@ progress:
 	@$(PROGRESS) --update-readme
 	@$(LIVE)
 
+fallbacks:
+	@$(PYTHON) $(TOOLS)/generate_gcc_fallbacks.py
+
+overlaps:
+	@$(PYTHON) $(TOOLS)/audit_catalog_overlaps.py
+
 live:
 	@$(LIVE)
 
@@ -88,6 +97,12 @@ classes:
 
 check: $(OBJS)
 	@$(CHECK)
+
+verify: check
+	@$(PYTHON) $(TOOLS)/audit_catalog_overlaps.py
+
+annotate:
+	@$(PYTHON) $(TOOLS)/annotate_raw_streams.py --top $(TOP)
 
 inject: $(OBJS)
 	@$(INJECT)
@@ -116,11 +131,49 @@ rea:
 build/src/game/loops/func_0010C870.o: CFLAGS += -ffixed-r3 -ffixed-r2
 build/src/game/loops/func_0010C8A0.o: CFLAGS += -ffixed-r3 -ffixed-r2
 build/src/game/loops/func_0010CA68.o: CFLAGS += -ffixed-r3 -ffixed-r2
+build/src/game/loops/func_0011037C.o: CFLAGS += -ffixed-r3 -ffixed-r2
 build/src/ctr/nn/math/math_ARMv6Asm.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
 build/src/ctr/nn/math/math_MTX.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
 build/src/ctr/nn/math/math_util.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
 build/src/ctr/nn/y2r/y2r_Leaf.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
 build/src/ctr/nn/snd/snd_Leaf.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/game/loops/func_00110564.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/game/loops/func_001105E4.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/engine/engine_catalog_Expanded%.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/engine/lfw/lfw_Expanded.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/engine/lfw/lfw_Remaining.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/ctr/ctr_catalog_Expanded%.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/game/game_catalog_Expanded%.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/ctr/nn/os/os_Remaining.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/ctr/nn/os/os_Leaf.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/ctr/nn/snd/snd_Remaining.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/ctr/nn/snd/snd_Leaf.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/ctr/nn/dsp/dsp_Remaining.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/ctr/svc/svc_Remaining.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/ctr/nn/y2r/y2r_init.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/ctr/nn/nex/nex_Remaining.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/ctr/crt/crt_Remaining.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/game/loops/func_001103B8.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/game/loops/func_00110178.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/game/loops/func_0010FED0.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/game/loops/func_0010D248.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/game/loops/func_00110BB0.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+
+# Generated GCC-only fallbacks for ARMCC-specific functions.
+build/src/ctr/nn/applet/applet.o: src/ctr/nn/applet/applet_gcc_fallback.inc
+build/src/ctr/nn/dsp/CTR_Api.o: src/ctr/nn/dsp/CTR_Api_gcc_fallback.inc
+build/src/ctr/nn/dsp/dsp_DSP.o: src/ctr/nn/dsp/dsp_DSP_gcc_fallback.inc
+build/src/ctr/nn/ndm/ndm_Api.o: src/ctr/nn/ndm/ndm_Api_gcc_fallback.inc
+build/src/ctr/nn/nex/NexElement.o: src/ctr/nn/nex/NexElement_gcc_fallback.inc
+build/src/ctr/nn/nex/StationConnectionInfo.o: src/ctr/nn/nex/StationConnectionInfo_gcc_fallback.inc
+build/src/ctr/nn/nex/qResult.o: src/ctr/nn/nex/qResult_gcc_fallback.inc
+build/src/ctr/nn/os/os_Api.o: src/ctr/nn/os/os_Api_gcc_fallback.inc
+build/src/ctr/nn/snd/snd_Dspsnd.o: src/ctr/nn/snd/snd_Dspsnd_gcc_fallback.inc
+build/src/ctr/nn/y2r/detail_Api.o: src/ctr/nn/y2r/detail_Api_gcc_fallback.inc
+build/src/ctr/nn/y2r/y2r_Y2r.o: src/ctr/nn/y2r/y2r_Y2r_gcc_fallback.inc
+build/src/engine/lfw/lfwCLoop.o: src/engine/lfw/lfwCLoop_gcc_fallback.inc
+build/src/game/loops/func_0010C880.o: src/game/loops/func_0010C880_gcc_fallback.inc
+build/src/game/loops/func_0011054C.o: src/game/loops/func_0011054C_gcc_fallback.inc
 
 WIBO     := tools/wibo
 ARMCC    := $(WIBO) tools/armcc/4.0/b821/bin/armcc.exe

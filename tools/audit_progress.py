@@ -78,6 +78,33 @@ def categorize_function(func):
     return "game"
 
 
+def interval_union_size(functions):
+    """Return the number of unique bytes covered by function ranges.
+
+    Catalog entries can overlap (ARMCC split sections, aliases, analyzer
+    boundaries). Coverage must count each byte once, not once per function.
+    """
+    intervals = sorted(
+        (int(f["address"], 16), int(f["address"], 16) + int(f["size"]))
+        for f in functions
+        if int(f["size"]) > 0
+    )
+    total = 0
+    current_start = None
+    current_end = None
+    for start, end in intervals:
+        if current_start is None:
+            current_start, current_end = start, end
+        elif start > current_end:
+            total += current_end - current_start
+            current_start, current_end = start, end
+        elif end > current_end:
+            current_end = end
+    if current_start is not None:
+        total += current_end - current_start
+    return total
+
+
 def calculate_metrics(functions):
     src_dir = PROJECT_ROOT / "src"
     asm_stems = {sf.stem for sf in src_dir.rglob("*.s")}
@@ -104,8 +131,12 @@ def calculate_metrics(functions):
 
     c_matched_count = len(c_matched)
     asm_count = len(asm_stubs)
-    c_matched_bytes = sum(f["size"] for f in c_matched)
-    asm_bytes = sum(f["size"] for f in asm_stubs)
+    c_sum_bytes = sum(f["size"] for f in c_matched)
+    asm_sum_bytes = sum(f["size"] for f in asm_stubs)
+    c_matched_bytes = interval_union_size(c_matched)
+    asm_bytes = interval_union_size(asm_stubs)
+    total_union_bytes = interval_union_size(c_matched + asm_stubs)
+    overlap_bytes = c_sum_bytes + asm_sum_bytes - total_union_bytes
     staged_count = len(functions)
 
     c_func_percent = (c_matched_count / ESTIMATED_TOTAL_FUNCTIONS) * 100.0
@@ -116,8 +147,12 @@ def calculate_metrics(functions):
     return {
         "c_matched_count": c_matched_count,
         "asm_count": asm_count,
+        "c_sum_bytes": c_sum_bytes,
+        "asm_sum_bytes": asm_sum_bytes,
         "c_matched_bytes": c_matched_bytes,
         "asm_bytes": asm_bytes,
+        "tot_bytes": total_union_bytes,
+        "overlap_bytes": overlap_bytes,
         "staged_count": staged_count,
         "c_func_percent": c_func_percent,
         "asm_func_percent": asm_func_percent,
@@ -146,7 +181,8 @@ def format_progress_table(metrics):
 
     c_bin_percent = (cmb / TOTAL_BINARY_BYTES) * 100.0
     asm_bin_percent = (amb / TOTAL_BINARY_BYTES) * 100.0
-    tot_bytes = cmb + amb
+    tot_bytes = metrics.get("tot_bytes", cmb + amb)
+    overlap_bytes = metrics.get("overlap_bytes", 0)
     tot_count = cmc + amc
     tot_func_percent = (tot_count / ESTIMATED_TOTAL_FUNCTIONS) * 100.0
     tot_text_percent = (tot_bytes / TOTAL_CODE_BYTES) * 100.0
@@ -159,9 +195,10 @@ def format_progress_table(metrics):
         "| Category | Count | Meaning |",
         "| :--- | :---: | :--- |",
         f"| **Decompiled C/C++ (Functions)** | **{cmc}** / {ESTIMATED_TOTAL_FUNCTIONS:,} ({cfp:.2f}%) | Functions implemented in C/C++ and verified byte-exact |",
-        f"| **Total Binary Code Covered** | **{cmb:,} B** / {TOTAL_CODE_BYTES:,} B ({cbp:.4f}%) | C/C++ compiled bytes vs total executable `.text` ({c_bin_percent:.4f}% of `{TOTAL_BINARY_BYTES:,} B` binary) |",
+        f"| **Total Binary Code Covered** | **{cmb:,} B** / {TOTAL_CODE_BYTES:,} B ({cbp:.4f}%) | Unique C/C++ bytes vs total executable `.text` ({c_bin_percent:.4f}% of `{TOTAL_BINARY_BYTES:,} B` binary) |",
         f"| **Assembly Stubs (`.s` extracted)** | **{amc}** / {ESTIMATED_TOTAL_FUNCTIONS:,} ({afp:.2f}%) | Split stubs for building & progressive replacement ({amb:,} B / {abp:.4f}%) |",
-        f"| **Build Coverage (C/C++ + ASM Stubs)** | **{tot_count}** / {ESTIMATED_TOTAL_FUNCTIONS:,} ({tot_func_percent:.2f}%) | Combined C/C++ & assembly matching `code.raw.bin` ({tot_bytes:,} B / {tot_text_percent:.4f}%) |",
+        f"| **Build Coverage (C/C++ + ASM Stubs)** | **{tot_count}** / {ESTIMATED_TOTAL_FUNCTIONS:,} ({tot_func_percent:.2f}%) | Combined unique C/C++ & assembly bytes matching `code.raw.bin` ({tot_bytes:,} B / {tot_text_percent:.4f}%) |",
+        f"| **Overlapping catalog bytes (deduplicated)** | **{overlap_bytes:,} B** | Shared by overlapping ranges; counted once in coverage |",
         f"| **Layer 1: Nintendo CTR-SDK (`src/ctr/`)** | **{len(c_layer['ctr'])}** C matched + **{len(asm_layer['ctr'])}** stubs | CRT startup, `svc`, `nn::os`, `nn::y2r`, `nn::nex`, `nn::dsp` |",
         f"| **Layer 2: Level-5 Engine (`src/engine/`)** | **{len(c_layer['engine'])}** C matched + **{len(asm_layer['engine'])}** stubs | `lfw` base classes, `lfwCLoop`, `lxp`, `gds` |",
         f"| **Layer 3: Yo-kai Watch 2 Game (`src/game/`)** | **{len(c_layer['game'])}** C matched + **{len(asm_layer['game'])}** stubs | `ywCLoop*` state machines, battle, RPG entities |",
@@ -169,7 +206,10 @@ def format_progress_table(metrics):
         "| **Executable Size (`.text`)** | 6,238,892 B | Exact code segment size from NCCH ExHeader (EU `00040000001B2900`) |",
         "| **Full Binary Image (`code.raw.bin`)** | 7,737,344 B | Decompressed CXI `.code` image (`.text` + `.rodata` + `.data`) |",
         "| **Architecture** | ARM11 MPCore (ARMv6K) | 32-bit Little Endian, VMA `0x00100000` |",
-        "| **Compiler** | ARMCC / RVCT 4.0 b821 | CTR-SDK 1.2.7 (`1.2.7.f-NINTENDO-CTR-SDK-v1`) |"
+        "| **Compiler** | ARMCC / RVCT 4.0 b821 | CTR-SDK 1.2.7 (`1.2.7.f-NINTENDO-CTR-SDK-v1`) |",
+        "",
+        f"> **Byte accounting:** coverage uses the union of function ranges; "
+        f"**{overlap_bytes:,} B** of overlapping catalog entries are counted once."
     ]
     return "\n".join(lines)
 
@@ -410,7 +450,7 @@ def main():
     functions = load_manifest(MANIFEST_CSV)
     metrics = calculate_metrics(functions)
 
-    tot_bytes = metrics["c_matched_bytes"] + metrics["asm_bytes"]
+    tot_bytes = metrics["tot_bytes"]
     tot_count = metrics["c_matched_count"] + metrics["asm_count"]
     c_bin_pct = (metrics["c_matched_bytes"] / TOTAL_BINARY_BYTES) * 100.0
     tot_text_pct = (tot_bytes / TOTAL_CODE_BYTES) * 100.0

@@ -11,11 +11,13 @@ namespace nex
      * @param other Source qResult.
      * @return Reference to this instance.
      */
+#ifdef __ARMCC_VERSION
     qResult &qResult::operator=(const qResult &other)
     {
         m_data = other.m_data;
         return *this;
     }
+#endif /* __ARMCC_VERSION */
 
     /**
      * @brief qResult::qResult (default constructor)
@@ -32,10 +34,12 @@ namespace nex
      * Copies status data from an existing qResult instance.
      * @param other Source qResult to copy.
      */
+#ifdef __ARMCC_VERSION
     qResult::qResult(const qResult &other)
     {
         m_data = other.m_data;
     }
+#endif /* __ARMCC_VERSION */
 
     /**
      * @brief qResult::getValue
@@ -44,9 +48,15 @@ namespace nex
      * and the low 32-bit word.
      * @return 64-bit integer combining high and low result fields.
      */
+#ifdef __ARMCC_VERSION
     u64 qResult::getValue() const
     {
         return ((u64)m_data.unk_02 << 32) | m_data.unk_01;
     }
+#endif /* __ARMCC_VERSION */
 }
 }
+
+#ifndef __ARMCC_VERSION
+#include "qResult_gcc_fallback.inc"
+#endif /* __ARMCC_VERSION */

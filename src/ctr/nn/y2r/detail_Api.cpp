@@ -24,6 +24,7 @@ extern void func_0011FDAC(Y2rContext *ctx);
  *
  * @return Returns 1 on successful deallocation of both buffers
  */
+#ifdef __ARMCC_VERSION
 s32 func_00113700(void)
 {
     if (unk_00814F28[1] != 0)
@@ -38,17 +39,20 @@ s32 func_00113700(void)
     }
     return 1;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief func_001137C0
  * @address 0x001137C0
  * Helper invoking func_00136154(&unk_0086A0A4)
  */
+#ifdef __ARMCC_VERSION
 s32 func_001137C0(void)
 {
     func_00136154(&unk_0086A0A4);
     return 1;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief func_001138D0
@@ -58,11 +62,13 @@ s32 func_001137C0(void)
  *
  * @param arg0 Device or driver context instance pointer
  */
+#ifdef __ARMCC_VERSION
 void func_001138D0(void *arg0)
 {
     u32 err = func_0011F51C(arg0);
     func_00125BF0(arg0, unk_0086A420, 1078, err);
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief func_00113F00
@@ -94,19 +100,27 @@ void func_00113F4C(void)
  * @address 0x00113F58
  * Y2R global bit 3 flag getter via literal pool (0x008661EC)
  */
+#ifdef __ARMCC_VERSION
 u32 func_00113F58(void)
 {
     return (unk_008661EC.flag >> 3) & 1;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief func_00113F70
  * @address 0x00113F70
  * Y2R global float field getter via literal pool (0x00815090)
  */
+#ifdef __ARMCC_VERSION
 f32 func_00113F70(void)
 {
     return unk_00815090.value;
 }
+#endif /* __ARMCC_VERSION */
 
 } /* extern "C" */
+
+#ifndef __ARMCC_VERSION
+#include "detail_Api_gcc_fallback.inc"
+#endif /* __ARMCC_VERSION */

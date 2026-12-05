@@ -11,12 +11,14 @@ namespace nex
      * @param other Source NexElement.
      * @return Reference to this instance.
      */
+#ifdef __ARMCC_VERSION
     NexElement &NexElement::operator=(const NexElement &other)
     {
         unk_01 = other.unk_01;
         unk_02 = other.unk_02;
         return *this;
     }
+#endif /* __ARMCC_VERSION */
 
     /**
      * @brief NexElement::NexElement (parameterized constructor)
@@ -36,11 +38,13 @@ namespace nex
      * @address 0x00340D08
      * Zero-initializes all payload fields of the NexElement.
      */
+#ifdef __ARMCC_VERSION
     NexElement::NexElement()
     {
         unk_01 = 0;
         unk_02 = 0;
     }
+#endif /* __ARMCC_VERSION */
 
     /**
      * @brief NexElement::~NexElement (destructor)
@@ -57,10 +61,16 @@ namespace nex
      * Copies all payload fields from another NexElement instance.
      * @param other Source NexElement to copy.
      */
+#ifdef __ARMCC_VERSION
     NexElement::NexElement(const NexElement &other)
     {
         unk_01 = other.unk_01;
         unk_02 = other.unk_02;
     }
+#endif /* __ARMCC_VERSION */
 }
 }
+
+#ifndef __ARMCC_VERSION
+#include "NexElement_gcc_fallback.inc"
+#endif /* __ARMCC_VERSION */

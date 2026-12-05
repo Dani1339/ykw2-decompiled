@@ -47,8 +47,7 @@ __asm__(
     "    ldr r1, [r1, #4]\n"
     "    str r1, [r0, #4]\n"
     "    bx lr\n"
-    ".size func_00104D28, . - func_00104D28\n"
-    ".word 0x006F4000\n");
+    ".size func_00104D28, . - func_00104D28\n");
 
 /**
  * @brief Fill a word range with a constant value.
@@ -96,8 +95,7 @@ __asm__(
     "    str r1, [r0, #16]\n"
     "    str r2, [r0]\n"
     "    bx lr\n"
-    ".size func_00128368, . - func_00128368\n"
-    ".word 0x007F9D9C\n");
+    ".size func_00128368, . - func_00128368\n");
 
 /**
  * @brief Zero-initialize a 12-byte stack scratch area and call a helper.
@@ -133,14 +131,13 @@ __asm__(
     "    ldr r4, [pc, #24]\n"
     "    ldrb r0, [r4]\n"
     "    cmp r0, #0\n"
-    "    beq 1f\n"
+    "    beq .L_func_001275E4_00127604\n"
     "    bl func_00136958\n"
     "    mov r0, #0\n"
     "    strb r0, [r4]\n"
-    "1:\n"
+    ".L_func_001275E4_00127604:\n"
     "    pop {r4, pc}\n"
-    ".size func_001275E4, . - func_001275E4\n"
-    ".word 0x00815DF4\n");
+    ".size func_001275E4, . - func_001275E4\n");
 
 /**
  * @brief One-shot OS flag initialization.
@@ -156,15 +153,14 @@ __asm__(
     "    ldr r4, [pc, #28]\n"
     "    ldrb r0, [r4]\n"
     "    cmp r0, #0\n"
-    "    bne 1f\n"
+    "    bne .L_func_0012760C_00127630\n"
     "    bl func_00136920\n"
     "    bl func_00146B0C\n"
     "    mov r0, #1\n"
     "    strb r0, [r4]\n"
-    "1:\n"
+    ".L_func_0012760C_00127630:\n"
     "    pop {r4, pc}\n"
-    ".size func_0012760C, . - func_0012760C\n"
-    ".word 0x00815DF4\n");
+    ".size func_0012760C, . - func_0012760C\n");
 
 /**
  * @brief Read a 64-bit OS tick value into the caller's r0/r1.
@@ -208,9 +204,7 @@ __asm__(
     "    bl func_00300AE4\n"
     "    mov r0, r4\n"
     "    pop {r4, pc}\n"
-    ".size func_001280C0, . - func_001280C0\n"
-    ".word 0x007F9D44\n"
-    ".word 0x00000408\n");
+    ".size func_001280C0, . - func_001280C0\n");
 
 /**
  * @brief OS helper wrapper with a PC-relative string argument.
@@ -249,7 +243,7 @@ __asm__(
     "    ldr r4, [pc, #44]\n"
     "    ldr r0, [r4]\n"
     "    cmp r0, #0\n"
-    "    bne 1f\n"
+    "    bne .L_func_001063B8_001063EC\n"
     "    mov r0, #0\n"
     "    str r0, [sp]\n"
     "    mov r0, sp\n"
@@ -258,10 +252,9 @@ __asm__(
     "    cmp r0, #0\n"
     "    ldrge r0, [sp]\n"
     "    strge r0, [r4]\n"
-    "1:\n"
+    ".L_func_001063B8_001063EC:\n"
     "    pop {r3, r4, r5, pc}\n"
-    ".size func_001063B8, . - func_001063B8\n"
-    ".word 0x00815DF0\n");
+    ".size func_001063B8, . - func_001063B8\n");
 
 /**
  * @brief Handle duplication plus svc 0x3A/0x23 helper.
@@ -293,8 +286,7 @@ __asm__(
     "    ldr r0, [sp]\n"
     "    add sp, sp, #20\n"
     "    pop {pc}\n"
-    ".size func_00106404, . - func_00106404\n"
-    ".word 0x007065BC\n");
+    ".size func_00106404, . - func_00106404\n");
 
 /**
  * @brief Write the 0x00010002 TLS slot and issue svc 0x32.
@@ -319,9 +311,7 @@ __asm__(
     "    cmp r1, #0\n"
     "    ldrge r0, [r4, #4]\n"
     "    pop {r4, pc}\n"
-    ".size func_00106724, . - func_00106724\n"
-    ".word 0x00010002\n"
-    ".word 0x00815DF8\n");
+    ".size func_00106724, . - func_00106724\n");
 
 /**
  * @brief Write the 0x00550040 TLS byte slot and issue svc 0x32.
@@ -346,9 +336,7 @@ __asm__(
     "    cmp r1, #0\n"
     "    ldrge r0, [r4, #4]\n"
     "    pop {r3, r4, r5, pc}\n"
-    ".size func_00106900, . - func_00106900\n"
-    ".word 0x00550040\n"
-    ".word 0x00815C9C\n");
+    ".size func_00106900, . - func_00106900\n");
 
 /**
  * @brief Try-lock helper using the result object at 0x00814E20.
@@ -366,14 +354,11 @@ __asm__(
     "    cmp r0, #0\n"
     "    ldreq r0, [pc, #20]\n"
     "    moveq r1, pc\n"
-    "    bleq func_00127C6C\n"
+    "    bleq 0x127c6c\n"
     "    ldr r0, [pc, #12]\n"
     "    ldr r0, [r0, #4]\n"
     "    pop {r4, pc}\n"
-    ".size func_0012746C, . - func_0012746C\n"
-    ".word 0x00814E20\n"
-    ".word 0xE0A046DB\n"
-    ".word 0x00814E1C\n");
+    ".size func_0012746C, . - func_0012746C\n");
 
 /**
  * @brief Read an OS configuration byte and check the result object.
@@ -395,12 +380,10 @@ __asm__(
     "    bl func_00127BB8\n"
     "    mov r1, pc\n"
     "    lsrs r2, r0, #31\n"
-    "    blne func_00127C6C\n"
+    "    blne 0x127c6c\n"
     "    ldrb r0, [sp]\n"
     "    pop {r3, pc}\n"
-    ".size func_00127958, . - func_00127958\n"
-    ".word 0x00708D70\n"
-    ".word 0x000A0002\n");
+    ".size func_00127958, . - func_00127958\n");
 
 /**
  * @brief Copy a 24-byte OS configuration block.
@@ -441,7 +424,7 @@ __asm__(
     "    subne r2, r2, #32\n"
     "    cmp r2, #1\n"
     "    cmnne r2, #7\n"
-    "    beq 1f\n"
+    "    beq .L_func_00127C24_00127C60\n"
     "    ldr r2, [pc, #32]\n"
     "    ldr ip, [pc, #32]\n"
     "    mov r3, #0\n"
@@ -450,12 +433,10 @@ __asm__(
     "    strb r3, [r2]\n"
     "    strd r0, [r2, #4]\n"
     "    mov r0, r2\n"
-    "    b func_00127C9C\n"
-    "1:\n"
+    "    b 0x127c9c\n"
+    ".L_func_00127C24_00127C60:\n"
     "    bx lr\n"
-    ".size func_00127C24, . - func_00127C24\n"
-    ".word 0x0086D970\n"
-    ".word 0x0000D798\n");
+    ".size func_00127C24, . - func_00127C24\n");
 
 /**
  * @brief Result object setter with explicit code.
@@ -476,10 +457,8 @@ __asm__(
     "    strb r3, [r0]\n"
     "    str r1, [r0, #8]\n"
     "    str r2, [r0, #4]\n"
-    "    b func_00127C9C\n"
-    ".size func_00127C6C, . - func_00127C6C\n"
-    ".word 0x0086D970\n"
-    ".word 0x0000D798\n");
+    "    b 0x127c9c\n"
+    ".size func_00127C6C, . - func_00127C6C\n");
 
 /**
  * @brief Initialize an OS object with a value pair and a 0xFF/0xFF tail.
@@ -523,16 +502,15 @@ __asm__(
     "    mov r1, #0\n"
     "    movne r4, #0\n"
     "    strb r1, [r0]\n"
-    "    beq 1f\n"
+    "    beq .L_func_001284AC_001284DC\n"
     "    mov r0, #3\n"
     "    bl func_001285F8\n"
     "    mov r0, r4\n"
     "    pop {r4, lr}\n"
-    "    b func_00128F70\n"
-    "1:\n"
+    "    b 0x128f70\n"
+    ".L_func_001284AC_001284DC:\n"
     "    pop {r4, pc}\n"
-    ".size func_001284AC, . - func_001284AC\n"
-    ".word 0x00815CA0\n");
+    ".size func_001284AC, . - func_001284AC\n");
 
 /**
  * @brief Write a TLS descriptor and issue svc 0x32 (0x00010082).
@@ -553,7 +531,7 @@ __asm__(
     "    ldr r3, [pc, #52]\n"
     "    str r3, [r4, #128]!\n"
     "    add ip, r4, #4\n"
-    "    stmia ip, {r1, r2}\n"
+    "    stm ip, {r1, r2}\n"
     "    mov r2, #12\n"
     "    str r0, [r4, #16]\n"
     "    ldr r0, [pc, #32]\n"
@@ -565,9 +543,7 @@ __asm__(
     "    cmp r1, #0\n"
     "    ldrge r0, [r4, #4]\n"
     "    pop {r4, pc}\n"
-    ".size func_00127BB8, . - func_00127BB8\n"
-    ".word 0x00010082\n"
-    ".word 0x00815D38\n");
+    ".size func_00127BB8, . - func_00127BB8\n");
 
 /**
  * @brief Query a system value through two 8-byte descriptors.
@@ -595,15 +571,13 @@ __asm__(
     "    add r1, sp, #8\n"
     "    mov r2, #6\n"
     "    mov r0, r4\n"
-    ".word 0xFBFF606B\n" /* blx 0x001001A6 */
+    "    blx 0x1001a6\n"
     "    cmp r0, #0\n"
     "    add sp, sp, #16\n"
     "    ldreq r0, [pc, #8]\n"
     "    movne r0, #0\n"
     "    pop {r4, pc}\n"
-    ".size func_00127FB8, . - func_00127FB8\n"
-    ".word 0x1FF81060\n"
-    ".word 0xC9606FEF\n");
+    ".size func_00127FB8, . - func_00127FB8\n");
 
 /**
  * @brief OS/application initialization sequence.
@@ -620,26 +594,25 @@ __asm__(
     "    bl func_001389BC\n"
     "    cmp r0, #0\n"
     "    ldreq r0, [pc, #60]\n"
-    "    beq 2f\n"
+    "    beq .L_func_00128424_00128470\n"
     "    bl func_0016C994\n"
     "    bl func_00138A30\n"
     "    mov r5, r0\n"
     "    lsrs r0, r0, #31\n"
-    "    bne 3f\n"
+    "    bne .L_func_00128424_0012846C\n"
     "    bl func_00148918\n"
     "    cmp r0, #0\n"
-    "    beq 3f\n"
+    "    beq .L_func_00128424_0012846C\n"
     "    mov r4, #1\n"
     "    bl func_00174390\n"
     "    mov r1, r4\n"
     "    add r0, r0, #48\n"
     "    bl func_001389F4\n"
-    "3:\n"
+    ".L_func_00128424_0012846C:\n"
     "    mov r0, r5\n"
-    "2:\n"
+    ".L_func_00128424_00128470:\n"
     "    pop {r4, r5, r6, pc}\n"
-    ".size func_00128424, . - func_00128424\n"
-    ".word 0x00202BF8\n");
+    ".size func_00128424, . - func_00128424\n");
 
 /**
  * @brief Allocate and initialize a 4 KB-aligned OS block.
@@ -658,10 +631,10 @@ __asm__(
     "    ldr r0, [pc, #76]\n"
     "    ldrb r0, [r0]\n"
     "    cmp r0, #0\n"
-    "    beq 1f\n"
+    "    beq .L_func_001274B8_00127510\n"
     "    ldr r0, [r4, #8]\n"
     "    cmp r0, #0\n"
-    "    bne 1f\n"
+    "    bne .L_func_001274B8_00127510\n"
     "    add r0, r1, #3840\n"
     "    add r0, r0, #255\n"
     "    mov r1, r4\n"
@@ -672,15 +645,12 @@ __asm__(
     "    bl func_00116EC4\n"
     "    cmp r0, #0\n"
     "    ldreq r0, [pc, #20]\n"
-    "    bleq func_0015A9D4\n"
+    "    bleq 0x15a9d4\n"
     "    mov r0, #0\n"
     "    strb r0, [r4, #16]\n"
-    "1:\n"
+    ".L_func_001274B8_00127510:\n"
     "    pop {r4, pc}\n"
-    ".size func_001274B8, . - func_001274B8\n"
-    ".word 0x00814E64\n"
-    ".word 0x00865F8C\n"
-    ".word 0xD8601837\n");
+    ".size func_001274B8, . - func_001274B8\n");
 
 /**
  * @brief Validate and initialize an OS stream/handle object.
@@ -738,7 +708,7 @@ __asm__(
     "    bl func_001389BC\n"
     "    cmp r0, #0\n"
     "    ldreq r0, [pc, #76]\n"
-    "    beq 1f\n"
+    "    beq .L_func_001283BC_00128418\n"
     "    ldr r0, [pc, #72]\n"
     "    ldr r4, [r0]\n"
     "    bl func_0016C994\n"
@@ -747,22 +717,20 @@ __asm__(
     "    bl func_001488AC\n"
     "    mov r5, r0\n"
     "    lsrs r0, r0, #31\n"
-    "    bne 2f\n"
+    "    bne .L_func_001283BC_00128414\n"
     "    bl func_00148918\n"
     "    cmp r0, #0\n"
-    "    beq 2f\n"
+    "    beq .L_func_001283BC_00128414\n"
     "    mov r4, #0\n"
     "    bl func_00174390\n"
     "    mov r1, r4\n"
     "    add r0, r0, #48\n"
     "    bl func_001389F4\n"
-    "2:\n"
+    ".L_func_001283BC_00128414:\n"
     "    mov r0, r5\n"
-    "1:\n"
+    ".L_func_001283BC_00128418:\n"
     "    pop {r4, r5, r6, pc}\n"
-    ".size func_001283BC, . - func_001283BC\n"
-    ".word 0x00202BF8\n"
-    ".word 0x00708DD0\n");
+    ".size func_001283BC, . - func_001283BC\n");
 
 /**
  * @brief Lazy initialization of the OS memory-manager descriptor.
@@ -778,38 +746,32 @@ __asm__(
     "    ldr r4, [pc, #92]\n"
     "    ldr r0, [r4]\n"
     "    cmp r0, #0\n"
-    "    bne 1f\n"
+    "    bne .L_func_00127B38_00127B8C\n"
     "    ldr r0, [pc, #80]\n"
     "    ldr r1, [r0, #4]\n"
     "    ldr r0, [pc, #76]\n"
     "    bl func_00137158\n"
     "    ands r1, r0, #-2147483648\n"
-    "    bmi 2f\n"
+    "    bmi .L_func_00127B38_00127B80\n"
     "    ldr r0, [pc, #60]\n"
     "    ldr r1, [pc, #60]\n"
     "    ldr r0, [r0]\n"
     "    str r0, [r1]\n"
     "    ldr r1, [pc, #52]\n"
     "    str r0, [r1]\n"
-    "    b 1f\n"
-    "2:\n"
+    "    b .L_func_00127B38_00127B8C\n"
+    ".L_func_00127B38_00127B80:\n"
     "    ldr r1, [pc, #44]\n"
     "    cmp r0, r1\n"
-    "    beq 3f\n"
-    "1:\n"
+    "    beq .L_func_00127B38_00127B9C\n"
+    ".L_func_00127B38_00127B8C:\n"
     "    ldr r0, [r4]\n"
     "    add r0, r0, #1\n"
     "    str r0, [r4]\n"
     "    mov r0, #0\n"
-    "3:\n"
+    ".L_func_00127B38_00127B9C:\n"
     "    pop {r4, pc}\n"
-    ".size func_00127B38, . - func_00127B38\n"
-    ".word 0x0081C4BC\n"
-    ".word 0x0070D2BC\n"
-    ".word 0x00829A84\n"
-    ".word 0x00829A88\n"
-    ".word 0x00815D38\n"
-    ".word 0xD92103FB\n");
+    ".size func_00127B38, . - func_00127B38\n");
 
 /**
  * @brief Configure an OS thread/event descriptor and update its counter.
@@ -867,7 +829,7 @@ __asm__(
     "    subcs r1, r3, r2\n"
     "    cmpcs r1, #20\n"
     "    movcc r0, #0\n"
-    "    bcc 1f\n"
+    "    bcc .L_func_00127E1C_00127EA4\n"
     "    ldr r1, [pc, #88]\n"
     "    mov r4, r0\n"
     "    add r5, r0, #36\n"
@@ -884,18 +846,16 @@ __asm__(
     "    strh r3, [r1]\n"
     "    sub r0, r0, #16\n"
     "    strh r2, [r1, #2]\n"
-    "    stmia lr, {r0, r2}\n"
+    "    stm lr, {r0, r2}\n"
     "    mov r0, r4\n"
     "    add r4, r5, #4\n"
     "    str r2, [r1, #12]\n"
     "    str r1, [r5]\n"
-    "    stmia r4, {r1, r2}\n"
+    "    stm r4, {r1, r2}\n"
     "    str r2, [r5, #12]\n"
-    "1:\n"
+    ".L_func_00127E1C_00127EA4:\n"
     "    pop {r3, r4, r5, pc}\n"
-    ".size func_00127E1C, . - func_00127E1C\n"
-    ".word 0x45585048\n"
-    ".word 0x00004652\n");
+    ".size func_00127E1C, . - func_00127E1C\n");
 
 /**
  * @brief Lazy initialization of the OS resource-manager singleton.
@@ -914,7 +874,7 @@ __asm__(
     "    ldr r5, [pc, #104]\n"
     "    ldr r0, [r5]\n"
     "    cmp r0, #0\n"
-    "    bne 1f\n"
+    "    bne .L_func_00127F2C_00127F88\n"
     "    bl func_00138354\n"
     "    ldr r0, [pc, #88]\n"
     "    bl func_002FEEBC\n"
@@ -924,13 +884,13 @@ __asm__(
     "    mov r3, #0\n"
     "    bl func_00138478\n"
     "    lsrs r1, r0, #31\n"
-    "    beq 1f\n"
+    "    beq .L_func_00127F2C_00127F88\n"
     "    mov r5, r0\n"
     "    mov r0, r4\n"
     "    bl func_00172938\n"
     "    mov r0, r5\n"
     "    pop {r4, r5, r6, pc}\n"
-    "1:\n"
+    ".L_func_00127F2C_00127F88:\n"
     "    ldr r0, [r5]\n"
     "    add r0, r0, #1\n"
     "    str r0, [r5]\n"
@@ -939,11 +899,7 @@ __asm__(
     "    bl func_00172938\n"
     "    mov r0, r5\n"
     "    pop {r4, r5, r6, pc}\n"
-    ".size func_00127F2C, . - func_00127F2C\n"
-    ".word 0x0086DA14\n"
-    ".word 0x00815DD0\n"
-    ".word 0x00708DD4\n"
-    ".word 0x0082876C\n");
+    ".size func_00127F2C, . - func_00127F2C\n");
 
 /**
  * @brief Close/cleanup an OS handle or return error 12 if null.

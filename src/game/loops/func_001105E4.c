@@ -1,0 +1,45 @@
+/**
+ * @file func_001105E4.c
+ * @brief Loop callback setup with two VFP arguments.
+ * @address 0x001105E4
+ */
+
+__asm__(
+    ".text\n"
+    ".arm\n"
+    ".global func_001105E4\n"
+    ".type func_001105E4, %function\n"
+    "func_001105E4:\n"
+    "    push {r4, r5, r6, r7, r8, r9, sl, lr}\n"
+    "    mov r4, r0\n"
+    "    add r0, r0, #2048\n"
+    "    mov r8, r1\n"
+    "    add r0, r0, #328\n"
+    "    vpush {d8}\n"
+    "    sub sp, sp, #24\n"
+    "    mov r7, r2\n"
+    "    vldr s16, [sp, #68]\n"
+    "    vldr s17, [sp, #64]\n"
+    "    mov r6, r3\n"
+    "    mov r9, #3\n"
+    "    add r5, sp, #16\n"
+    "    mov r1, #0\n"
+    "    mov sl, r0\n"
+    "    bl func_0011E8CC\n"
+    "    cmp r0, #0\n"
+    "    moveq r0, sl\n"
+    "    orr r0, r0, #1\n"
+    "    str r0, [sp, #16]\n"
+    "    str r6, [sp]\n"
+    "    vstr s17, [sp, #4]\n"
+    "    vstr s16, [sp, #8]\n"
+    "    mov r1, r5\n"
+    "    add r0, r4, #8576\n"
+    "    mov r3, r7\n"
+    "    mov r2, r8\n"
+    "    str r9, [sp, #12]\n"
+    "    bl func_001152E0\n"
+    "    add sp, sp, #24\n"
+    "    vpop {d8}\n"
+    "    pop {r4, r5, r6, r7, r8, r9, sl, pc}\n"
+    ".size func_001105E4, . - func_001105E4\n");

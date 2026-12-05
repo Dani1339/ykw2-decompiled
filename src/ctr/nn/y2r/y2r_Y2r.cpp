@@ -20,6 +20,7 @@ extern void func_002FDAC4(u32 arg0, void *outPtr);
  *
  * @param dev Pointer to the Y2R device context holding channel state
  */
+#ifdef __ARMCC_VERSION
 void func_00112AA8(Y2rDevice *dev)
 {
     dev->state.field_524 = 0;
@@ -45,6 +46,7 @@ void func_00112AA8(Y2rDevice *dev)
     dev->state.flag_572 = 0;
     dev->state.flag_573 = 0;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief func_00112D8C
@@ -62,23 +64,27 @@ void *func_00112D8C(void *self)
  * @address 0x00112E60
  * Y2R struct offset 8648 u16 reader
  */
+#ifdef __ARMCC_VERSION
 u16 func_00112E60(const Y2rObject *y2rObject)
 {
     const Y2rSubContext *sub = &y2rObject->sub;
     __nop();
     return sub->flag;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief func_00112EC8
  * @address 0x00112EC8
  * Y2R mutex lock/unlock sequence on unk_00867CF8
  */
+#ifdef __ARMCC_VERSION
 void func_00112EC8(void)
 {
     func_0012F804(&unk_00867CF8);
     func_00155E8C(&unk_00867CF8);
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief func_00112EE4
@@ -87,10 +93,16 @@ void func_00112EC8(void)
  *
  * @param arg0 Configuration or query parameter passed in r0
  */
+#ifdef __ARMCC_VERSION
 void func_00112EE4(u32 arg0)
 {
     u32 stackVar;
     func_002FDAC4(arg0, &stackVar);
 }
+#endif /* __ARMCC_VERSION */
 
 } /* extern "C" */
+
+#ifndef __ARMCC_VERSION
+#include "y2r_Y2r_gcc_fallback.inc"
+#endif /* __ARMCC_VERSION */

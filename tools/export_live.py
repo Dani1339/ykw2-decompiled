@@ -51,6 +51,29 @@ def load_manifest():
     return functions
 
 
+def interval_union_size(functions):
+    """Return unique bytes covered by function ranges (overlaps counted once)."""
+    intervals = sorted(
+        (int(f["address"], 16), int(f["address"], 16) + int(f["size"]))
+        for f in functions
+        if int(f["size"]) > 0
+    )
+    total = 0
+    current_start = None
+    current_end = None
+    for start, end in intervals:
+        if current_start is None:
+            current_start, current_end = start, end
+        elif start > current_end:
+            total += current_end - current_start
+            current_start, current_end = start, end
+        elif end > current_end:
+            current_end = end
+    if current_start is not None:
+        total += current_end - current_start
+    return total
+
+
 def detect_active_symbol(functions, override_symbol=None):
     if override_symbol:
         return override_symbol
@@ -110,7 +133,9 @@ def compute_status(functions, symbol_name=None, custom_task=None):
             layer_counts["game"] += 1
 
     matched_count = len(c_matched)
-    matched_bytes = sum(f["size"] for f in c_matched)
+    matched_sum_bytes = sum(f["size"] for f in c_matched)
+    matched_bytes = interval_union_size(c_matched)
+    overlap_bytes = matched_sum_bytes - matched_bytes
     pct_funcs = (matched_count / ESTIMATED_TOTAL_FUNCTIONS) * 100.0
     pct_bytes = (matched_bytes / TOTAL_CODE_BYTES) * 100.0
 
@@ -170,6 +195,7 @@ def compute_status(functions, symbol_name=None, custom_task=None):
             "code_bytes_matched": matched_bytes,
             "code_bytes_total": TOTAL_CODE_BYTES,
             "code_bytes_percent": round(pct_bytes, 4),
+            "code_bytes_overlap_deduplicated": overlap_bytes,
             "layers": layer_counts
         },
         "stream_label": stream_text,

@@ -22,6 +22,7 @@ extern "C" {
  * @param[in] size    Number of bytes to write.
  * @return nn::Result result code (0 on success).
  */
+#ifdef __ARMCC_VERSION
 s32 func_001385EC(const u32 *pHandle, const void *buffer, u32 size)
 {
     u32 *cmdbuf;
@@ -47,6 +48,7 @@ s32 func_001385EC(const u32 *pHandle, const void *buffer, u32 size)
 
     return res;
 }
+#endif /* __ARMCC_VERSION */
 
 #pragma push
 #pragma Otime
@@ -59,6 +61,7 @@ s32 func_001385EC(const u32 *pHandle, const void *buffer, u32 size)
  * @param[out] pOutSemaphore Output pointer where the retrieved semaphore byte is written.
  * @return nn::Result result code (0 on success).
  */
+#ifdef __ARMCC_VERSION
 s32 func_0013862C(const u32 *pHandle, u8 *pOutSemaphore)
 {
     u32 *cmdbuf;
@@ -79,6 +82,7 @@ s32 func_0013862C(const u32 *pHandle, u8 *pOutSemaphore)
 
     return res;
 }
+#endif /* __ARMCC_VERSION */
 #pragma pop
 
 /**
@@ -89,6 +93,7 @@ s32 func_0013862C(const u32 *pHandle, u8 *pOutSemaphore)
  * @param[in] pHandle Pointer to the active DSP service session handle.
  * @return nn::Result result code (0 on success).
  */
+#ifdef __ARMCC_VERSION
 s32 func_00138660(const u32 *pHandle)
 {
     u32 *cmdbuf;
@@ -108,6 +113,7 @@ s32 func_00138660(const u32 *pHandle)
 
     return res;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Sends a synchronous IPC request to convert process address from DSP DRAM (Instance 1).
@@ -120,6 +126,7 @@ s32 func_00138660(const u32 *pHandle)
  * @param[in] flag    Translation control flag byte.
  * @return nn::Result result code (0 on success).
  */
+#ifdef __ARMCC_VERSION
 s32 func_00138688(const u32 *pHandle, const void *buffer, u32 size, u8 flag)
 {
     u32 *cmdbuf;
@@ -150,6 +157,7 @@ s32 func_00138688(const u32 *pHandle, const void *buffer, u32 size, u8 flag)
 
     return res;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Sends a synchronous IPC request to write multi-byte registers to SPI2 (Instance 2).
@@ -161,6 +169,7 @@ s32 func_00138688(const u32 *pHandle, const void *buffer, u32 size, u8 flag)
  * @param[in] size    Number of bytes to write.
  * @return nn::Result result code (0 on success).
  */
+#ifdef __ARMCC_VERSION
 s32 func_001387E4(const u32 *pHandle, const void *buffer, u32 size)
 {
     u32 *cmdbuf;
@@ -186,6 +195,7 @@ s32 func_001387E4(const u32 *pHandle, const void *buffer, u32 size)
 
     return res;
 }
+#endif /* __ARMCC_VERSION */
 
 #pragma push
 #pragma Otime
@@ -198,6 +208,7 @@ s32 func_001387E4(const u32 *pHandle, const void *buffer, u32 size)
  * @param[out] pOutSemaphore Output pointer where the retrieved semaphore byte is written.
  * @return nn::Result result code (0 on success).
  */
+#ifdef __ARMCC_VERSION
 s32 func_00138824(const u32 *pHandle, u8 *pOutSemaphore)
 {
     u32 *cmdbuf;
@@ -218,6 +229,7 @@ s32 func_00138824(const u32 *pHandle, u8 *pOutSemaphore)
 
     return res;
 }
+#endif /* __ARMCC_VERSION */
 #pragma pop
 
 /**
@@ -228,6 +240,7 @@ s32 func_00138824(const u32 *pHandle, u8 *pOutSemaphore)
  * @param[in] pHandle Pointer to the active DSP service session handle.
  * @return nn::Result result code (0 on success).
  */
+#ifdef __ARMCC_VERSION
 s32 func_00138858(const u32 *pHandle)
 {
     u32 *cmdbuf;
@@ -247,6 +260,7 @@ s32 func_00138858(const u32 *pHandle)
 
     return res;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Sends a synchronous IPC request to convert process address from DSP DRAM (Instance 2).
@@ -259,6 +273,7 @@ s32 func_00138858(const u32 *pHandle)
  * @param[in] flag    Translation control flag byte.
  * @return nn::Result result code (0 on success).
  */
+#ifdef __ARMCC_VERSION
 s32 func_00138880(const u32 *pHandle, const void *buffer, u32 size, u8 flag)
 {
     u32 *cmdbuf;
@@ -289,6 +304,7 @@ s32 func_00138880(const u32 *pHandle, const void *buffer, u32 size, u8 flag)
 
     return res;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Sends a synchronous IPC request to the DSP service (command 0x00170000 - SetSemaphoreMask).
@@ -298,6 +314,7 @@ s32 func_00138880(const u32 *pHandle, const void *buffer, u32 size, u8 flag)
  * @param[in] pHandle Pointer to the active DSP service session handle.
  * @return nn::Result result code (0 on success).
  */
+#ifdef __ARMCC_VERSION
 s32 func_00138A30(const u32 *pHandle)
 {
     u32 *cmdbuf;
@@ -317,6 +334,7 @@ s32 func_00138A30(const u32 *pHandle)
 
     return res;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Sends a synchronous IPC request to the DSP service (command 0x001A0000 - SetIirFilterI2S1).
@@ -326,6 +344,7 @@ s32 func_00138A30(const u32 *pHandle)
  * @param[in] pHandle Pointer to the active DSP service session handle.
  * @return nn::Result result code (0 on success).
  */
+#ifdef __ARMCC_VERSION
 s32 func_00138A58(const u32 *pHandle)
 {
     u32 *cmdbuf;
@@ -345,5 +364,10 @@ s32 func_00138A58(const u32 *pHandle)
 
     return res;
 }
+#endif /* __ARMCC_VERSION */
 
 } // extern "C"
+
+#ifndef __ARMCC_VERSION
+#include "dsp_DSP_gcc_fallback.inc"
+#endif /* __ARMCC_VERSION */

@@ -114,6 +114,29 @@ def find_source_files():
     return file_map
 
 
+def interval_union_size(functions):
+    """Return unique bytes covered by function ranges (overlaps counted once)."""
+    intervals = sorted(
+        (int(f["address"]), int(f["address"]) + int(f["size"]))
+        for f in functions
+        if int(f["size"]) > 0
+    )
+    total = 0
+    current_start = None
+    current_end = None
+    for start, end in intervals:
+        if current_start is None:
+            current_start, current_end = start, end
+        elif start > current_end:
+            total += current_end - current_start
+            current_start, current_end = start, end
+        elif end > current_end:
+            current_end = end
+    if current_start is not None:
+        total += current_end - current_start
+    return total
+
+
 def build_measures_dict(total_code, matched_code, total_data, matched_data, total_fns, matched_fns, total_units, complete_units):
     matched_code_pct = (matched_code / total_code * 100.0) if total_code > 0 else 0.0
     matched_data_pct = (matched_data / total_data * 100.0) if total_data > 0 else (100.0 if total_data == 0 else 0.0)
@@ -565,7 +588,7 @@ def main():
 
     # Calculate global metrics
     matched_funcs_list = [f for f in all_funcs if f["status"] in matched_statuses]
-    total_code_matched = sum(f["size"] for f in matched_funcs_list)
+    total_code_matched = interval_union_size(matched_funcs_list)
     total_matched_functions_count = len(matched_funcs_list)
 
     # Layer breakdowns
@@ -612,13 +635,15 @@ def main():
     report_units.append(data_unit)
 
     # Calculate total code accounted across grouped units
-    total_grouped_code = sum(sum(f["size"] for f in fns) for fns in units_map.values())
+    total_grouped_code = interval_union_size(all_funcs)
     unmapped_code_slack = max(0, TOTAL_CODE_BYTES - total_grouped_code)
 
     # 2. Add each pre-grouped C++ / C compilation unit
     for unit_path, fns in sorted(units_map.items()):
-        unit_code = sum(f["size"] for f in fns)
-        unit_matched_code = sum(f["size"] for f in fns if f["status"] in matched_statuses)
+        unit_code = interval_union_size(fns)
+        unit_matched_code = interval_union_size(
+            [f for f in fns if f["status"] in matched_statuses]
+        )
         unit_fns_count = len(fns)
         unit_matched_fns = len([f for f in fns if f["status"] in matched_statuses])
 
@@ -686,6 +711,14 @@ def main():
             }
         }
         report_units.append(unit_obj)
+
+    # Recompute byte coverage per layer from the global union so cross-unit
+    # overlaps are not double-counted.
+    for layer in layer_stats:
+        layer_funcs = [f for f in all_funcs if f["layer"] == layer]
+        layer_matched = [f for f in matched_funcs_list if f["layer"] == layer]
+        layer_stats[layer]["code"] = interval_union_size(layer_funcs)
+        layer_stats[layer]["matched_code"] = interval_union_size(layer_matched)
 
     total_units_count = len(report_units)
     complete_units_count = sum(1 for u in report_units if u["measures"]["complete_units"] > 0)

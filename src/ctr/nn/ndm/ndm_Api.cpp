@@ -32,6 +32,7 @@ void *func_00127EEC(void)
  * @address 0x001280A8
  * nn::ndm bounds-checked struct array element indexer (stride 8, offset +0x0C)
  */
+#ifdef __ARMCC_VERSION
 NdmElement8 *func_001280A8(NdmContainer *ctx, u32 index)
 {
     if (ctx->count <= index)
@@ -40,5 +41,10 @@ NdmElement8 *func_001280A8(NdmContainer *ctx, u32 index)
     }
     return &ctx->items[index];
 }
+#endif /* __ARMCC_VERSION */
 
 } /* extern "C" */
+
+#ifndef __ARMCC_VERSION
+#include "ndm_Api_gcc_fallback.inc"
+#endif /* __ARMCC_VERSION */

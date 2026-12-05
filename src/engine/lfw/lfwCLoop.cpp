@@ -20,6 +20,7 @@ extern "C" {
  *
  * @param[out] state Pointer to the LfwState_0010B888 structure to reset.
  */
+#ifdef __ARMCC_VERSION
 void func_0010B888(LfwState_0010B888 *state)
 {
     state->field_00 = -1;
@@ -32,6 +33,7 @@ void func_0010B888(LfwState_0010B888 *state)
     state->field_58 = 0;
     state->field_5C = 0;
 }
+#endif /* __ARMCC_VERSION */
 
 #ifdef __ARMCC_VERSION
 #pragma pop
@@ -44,10 +46,12 @@ void func_0010B888(LfwState_0010B888 *state)
  *
  * @param[in] ptr Pointer/value to store into the global slot
  */
+#ifdef __ARMCC_VERSION
 void func_0010BBB8(void *ptr)
 {
     unk_00815DA8 = ptr;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief func_0010C598
@@ -57,10 +61,12 @@ void func_0010BBB8(void *ptr)
  *
  * @return u32 The applet attribute bitfield
  */
+#ifdef __ARMCC_VERSION
 u32 func_0010C598(void)
 {
     return g_AppletState_00814E00.attribute;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief func_0010C5C8
@@ -70,10 +76,12 @@ u32 func_0010C598(void)
  *
  * @param[in] attribute The new applet attribute bitfield value
  */
+#ifdef __ARMCC_VERSION
 void func_0010C5C8(u32 attribute)
 {
     g_AppletState_00814E00.attribute = attribute;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief func_0010C6A4
@@ -83,9 +91,15 @@ void func_0010C5C8(u32 attribute)
  *
  * @param[in] val The new 32-bit value to store
  */
+#ifdef __ARMCC_VERSION
 void func_0010C6A4(u32 val)
 {
     g_AppletState_00814E00.unk_14 = val;
 }
+#endif /* __ARMCC_VERSION */
 
 } /* extern "C" */
+
+#ifndef __ARMCC_VERSION
+#include "lfwCLoop_gcc_fallback.inc"
+#endif /* __ARMCC_VERSION */

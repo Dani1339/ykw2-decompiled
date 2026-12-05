@@ -12,20 +12,24 @@ extern "C" {
  * @address 0x00104D18
  * nn::os startup global 8-bit flag setter (0x00814E54)
  */
+#ifdef __ARMCC_VERSION
 void func_00104D18(u8 flag)
 {
     g_flag_00814E54 = flag;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief func_001063F4
  * @address 0x001063F4
  * CTR OS SystemConfig block field reader (0x1FF80000 + 0x40)
  */
+#ifdef __ARMCC_VERSION
 u32 func_001063F4(void)
 {
     return ((volatile u32 *)0x1FF80000)[0x10];
 }
+#endif /* __ARMCC_VERSION */
 
 #ifdef __ARMCC_VERSION
 #pragma push
@@ -37,20 +41,24 @@ u32 func_001063F4(void)
  * @address 0x00106504
  * nn::os application heap memory region initialization (0x0E000000, 32 MB)
  */
+#ifdef __ARMCC_VERSION
 void func_00106504(void)
 {
     func_00112EF4(&unk_0086FC60, 0x0E000000, 0x02000000);
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief func_00106518
  * @address 0x00106518
  * nn::os heap memory region initialization (0x10000000, 64 MB)
  */
+#ifdef __ARMCC_VERSION
 void func_00106518(void)
 {
     func_00112EF4(&unk_0086FC48, 0x10000000, 0x04000000);
 }
+#endif /* __ARMCC_VERSION */
 
 #ifdef __ARMCC_VERSION
 #pragma pop
@@ -63,22 +71,26 @@ void func_00106518(void)
  * coprocessor CP15 (c13, c0, 3 / TPIDRURO) and caches it into the global TLS
  * management structure at offset +0x04 (address 0x00815DE0 + 4).
  */
+#ifdef __ARMCC_VERSION
 void func_0010655C(void)
 {
     void *tls;
     CTR_GET_TLS(tls);
     *((void **)((char *)&g_tls_00815DE0 + 4)) = tls;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief func_0010678C
  * @address 0x0010678C
  * nn::os startup global signed byte reader via literal pool (0x00814E00)
  */
+#ifdef __ARMCC_VERSION
 s8 func_0010678C(void)
 {
     return g_flag_00814E00;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief func_00127520
@@ -105,9 +117,15 @@ void *func_001275D8(void)
  * @address 0x0012788C
  * nn::os global flag setter via literal pool (0x00828EEC)
  */
+#ifdef __ARMCC_VERSION
 void func_0012788C(u8 val)
 {
     unk_00828EEC = val;
 }
+#endif /* __ARMCC_VERSION */
 
 } /* extern "C" */
+
+#ifndef __ARMCC_VERSION
+#include "os_Api_gcc_fallback.inc"
+#endif /* __ARMCC_VERSION */

@@ -24,12 +24,14 @@ extern "C" {
  */
 #pragma push
 #pragma Otime
+#ifdef __ARMCC_VERSION
 void func_00136780(const u32 *pSlot, u32 value)
 {
     u32 *tls;
     CTR_GET_TLS(tls);
     tls[*pSlot] = value;
 }
+#endif /* __ARMCC_VERSION */
 #pragma pop
 
 /**
@@ -39,10 +41,12 @@ void func_00136780(const u32 *pSlot, u32 value)
  *
  * @return 32-bit state word.
  */
+#ifdef __ARMCC_VERSION
 u32 func_00137054(void)
 {
     return unk_00815DFC;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Closes a DSP handle and resets its stored pointer to invalid.
@@ -52,6 +56,7 @@ u32 func_00137054(void)
  * @param[in,out] pHandle Pointer to the handle variable to close and reset.
  * @return Result code of the svcCloseHandle call.
  */
+#ifdef __ARMCC_VERSION
 u32 func_00137114(u32 *pHandle)
 {
     u32 res;
@@ -74,6 +79,7 @@ u32 func_00137114(u32 *pHandle)
 
     return res;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Conditional handle close and state flag reset on unk_00828EAD.
@@ -84,6 +90,7 @@ u32 func_00137114(u32 *pHandle)
  */
 #pragma push
 #pragma Otime
+#ifdef __ARMCC_VERSION
 void func_001384AC(u32 *pHandle)
 {
     if (unk_00828EAD != 0)
@@ -99,6 +106,7 @@ void func_001384AC(u32 *pHandle)
         unk_00828EAD = 0;
     }
 }
+#endif /* __ARMCC_VERSION */
 #pragma pop
 
 /**
@@ -108,6 +116,7 @@ void func_001384AC(u32 *pHandle)
  *
  * @param[in,out] pHandle Pointer to the handle to update.
  */
+#ifdef __ARMCC_VERSION
 void func_00138590(u32 *pHandle)
 {
     u32 localHandle = 0;
@@ -124,6 +133,7 @@ void func_00138590(u32 *pHandle)
     }
     *pHandle = localHandle;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Status check and conditional error handler call to func_001371D4.
@@ -132,6 +142,7 @@ void func_00138590(u32 *pHandle)
  */
 #pragma push
 #pragma Otime
+#ifdef __ARMCC_VERSION
 void func_001385D0(void)
 {
     u32 res = func_001480C0() >> 31;
@@ -140,6 +151,7 @@ void func_001385D0(void)
         func_001371D4();
     }
 }
+#endif /* __ARMCC_VERSION */
 #pragma pop
 
 /**
@@ -150,6 +162,7 @@ void func_001385D0(void)
  * @param[in] str Input string or byte buffer pointer.
  * @return TRUE (1) if pointer is non-NULL and *str != 0, FALSE (0) otherwise.
  */
+#ifdef __ARMCC_VERSION
 bool32 func_001386D4(const char *str)
 {
     bool32 ret = TRUE;
@@ -161,6 +174,7 @@ bool32 func_001386D4(const char *str)
 
     return ret;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Checks if a string starts with the DSP firmware prefix "FGONLYT".
@@ -170,6 +184,7 @@ bool32 func_001386D4(const char *str)
  * @param[in] str Input string pointer.
  * @return TRUE (1) if str begins with "FGONLYT", FALSE (0) otherwise.
  */
+#ifdef __ARMCC_VERSION
 bool32 func_001386EC(const char *str)
 {
     bool32 match = 0;
@@ -182,6 +197,7 @@ bool32 func_001386EC(const char *str)
 
     return match;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Bounded string length (strnlen).
@@ -192,6 +208,7 @@ bool32 func_001386EC(const char *str)
  * @param[in] max_len Maximum length to scan.
  * @return Length of string up to max_len.
  */
+#ifdef __ARMCC_VERSION
 u32 func_001388CC(const char *str, u32 max_len)
 {
     u32 i = 0;
@@ -207,6 +224,7 @@ u32 func_001388CC(const char *str, u32 max_len)
 
     return i;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Reads the 8-bit signed value stored at unk_00815DAC.
@@ -215,10 +233,12 @@ u32 func_001388CC(const char *str, u32 max_len)
  *
  * @return Signed 8-bit state value.
  */
+#ifdef __ARMCC_VERSION
 s8 func_001389BC(void)
 {
     return unk_00815DAC;
 }
+#endif /* __ARMCC_VERSION */
 
 #else /* CTR_API_PASS_B1049 */
 
@@ -260,10 +280,12 @@ u32 func_001389CC(void)
  *
  * @return Signed 8-bit state value.
  */
+#ifdef __ARMCC_VERSION
 s8 func_00138A80(void)
 {
     return unk_00815CA0;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Reads the 32-bit word at offset 0x10 from g_AppletState_00814E00.
@@ -272,10 +294,12 @@ s8 func_00138A80(void)
  *
  * @return 32-bit word value.
  */
+#ifdef __ARMCC_VERSION
 u32 func_00138A90(void)
 {
     return nn::applet::detail::g_AppletState_00814E00.unk_10;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Invokes func_001365E4 passing &unk_00815C78.
@@ -310,3 +334,7 @@ void func_00138B58(void)
 #endif /* !CTR_API_PASS_B1049 */
 
 } // extern "C"
+
+#ifndef __ARMCC_VERSION
+#include "CTR_Api_gcc_fallback.inc"
+#endif /* __ARMCC_VERSION */

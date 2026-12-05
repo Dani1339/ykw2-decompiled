@@ -36,11 +36,13 @@ void thunk_FUN_0013457c(void *arg0)
  *
  * @param[out] header Pointer to the DSP header structure to initialize.
  */
+#ifdef __ARMCC_VERSION
 void func_00136318(DspHeader_00136318 *header)
 {
     header->magic = 0xE7E3FFFF;
     header->status = 0;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Destroys and cleans up a DSP object's child interface.
@@ -50,6 +52,7 @@ void func_00136318(DspHeader_00136318 *header)
  * @param[in,out] self Pointer to the DspObject_00136318 instance.
  * @return DspObject_00136318* Pointer to the same instance (self).
  */
+#ifdef __ARMCC_VERSION
 DspObject_00136318* func_00136330(DspObject_00136318 *self)
 {
     uintptr_t *pChild = &self->child;
@@ -68,6 +71,7 @@ DspObject_00136318* func_00136330(DspObject_00136318 *self)
 
     return self;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Sets up stack structure and calls func_00146570.
@@ -79,11 +83,13 @@ DspObject_00136318* func_00136330(DspObject_00136318 *self)
 #pragma push
 #pragma O2
 #pragma Otime
+#ifdef __ARMCC_VERSION
 void func_0013636C(void *arg0)
 {
     u32 temp = func_0012746C();
     func_00146570(&temp, arg0);
 }
+#endif /* __ARMCC_VERSION */
 #pragma pop
 
 /**
@@ -95,6 +101,7 @@ void func_0013636C(void *arg0)
  */
 #pragma push
 #pragma O1
+#ifdef __ARMCC_VERSION
 void func_00136420(DspInterface_00136420 *obj)
 {
     if (obj == NULL)
@@ -103,6 +110,7 @@ void func_00136420(DspInterface_00136420 *obj)
     }
     obj->vtable[12](obj);
 }
+#endif /* __ARMCC_VERSION */
 #pragma pop
 
 /**
@@ -116,6 +124,7 @@ void func_00136420(DspInterface_00136420 *obj)
 #pragma push
 #pragma O2
 #pragma Otime
+#ifdef __ARMCC_VERSION
 DspChannel_00136804 *func_00136804(DspChannel_00136804 *obj)
 {
     u32 index = obj->index;
@@ -130,6 +139,7 @@ DspChannel_00136804 *func_00136804(DspChannel_00136804 *obj)
     }
     return obj;
 }
+#endif /* __ARMCC_VERSION */
 #pragma pop
 
 /**
@@ -139,11 +149,13 @@ DspChannel_00136804 *func_00136804(DspChannel_00136804 *obj)
  *
  * @param[in,out] obj Pointer to DspComponent_001375DC.
  */
+#ifdef __ARMCC_VERSION
 void func_001375DC(DspComponent_001375DC *obj)
 {
     func_0013769C(&obj->sub_18);
     obj->count_54 -= 1;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Exchanges channel sub-descriptor 16-bit field value.
@@ -154,6 +166,7 @@ void func_001375DC(DspComponent_001375DC *obj)
  * @param[in]     val     New 16-bit field value.
  * @return Previous 16-bit field value.
  */
+#ifdef __ARMCC_VERSION
 u16 func_00137920(DspChannel_00137920 *channel, u16 val)
 {
     DspSubChannel *sub = &channel->sub;
@@ -161,6 +174,7 @@ u16 func_00137920(DspChannel_00137920 *channel, u16 val)
     sub->field_10 = val;
     return old;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Exchanges bit 0 flag in flags_12 field.
@@ -171,6 +185,7 @@ u16 func_00137920(DspChannel_00137920 *channel, u16 val)
  * @param[in]     flag    New flag bit value.
  * @return Previous bit 0 value.
  */
+#ifdef __ARMCC_VERSION
 u16 func_00137930(DspChannel_00137920 *channel, u16 flag)
 {
     DspSubChannel *sub = &channel->sub;
@@ -179,6 +194,7 @@ u16 func_00137930(DspChannel_00137920 *channel, u16 flag)
     sub->flags_12 = (flags & ~1) | (flag & 1);
     return old;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Exchanges channel sub-descriptor 8-bit signed state.
@@ -189,6 +205,7 @@ u16 func_00137930(DspChannel_00137920 *channel, u16 flag)
  * @param[in]     state   New signed 8-bit state.
  * @return Previous signed 8-bit state.
  */
+#ifdef __ARMCC_VERSION
 s8 func_00137A0C(DspChannel_00137920 *channel, s8 state)
 {
     DspSubChannel *sub = &channel->sub;
@@ -196,6 +213,7 @@ s8 func_00137A0C(DspChannel_00137920 *channel, s8 state)
     sub->field_14 = state;
     return old;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Sound voice wrapper calling func_00147C74 with &unk_0088A85C.
@@ -204,10 +222,12 @@ s8 func_00137A0C(DspChannel_00137920 *channel, s8 state)
  *
  * @param[in] param Pointer passed to func_00147C74.
  */
+#ifdef __ARMCC_VERSION
 void func_00137F18(void *param)
 {
     func_00147C74(&unk_0088A85C, param);
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Conditional pair setter for channel audio parameters (+0x14, +0x18).
@@ -219,6 +239,7 @@ void func_00137F18(void *param)
  * @param[in]     param2 Second parameter pointer.
  * @return TRUE if param1 was non-NULL, FALSE otherwise.
  */
+#ifdef __ARMCC_VERSION
 bool32 func_00137F28(DspPair_00137F28 *obj, void *param1, void *param2)
 {
     if (param1 == NULL)
@@ -230,6 +251,7 @@ bool32 func_00137F28(DspPair_00137F28 *obj, void *param1, void *param2)
     obj->field_18 = param2;
     return TRUE;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Computes buffer size in bytes for PCM audio samples.
@@ -239,6 +261,7 @@ bool32 func_00137F28(DspPair_00137F28 *obj, void *param1, void *param2)
  * @param[in] obj Pointer to DspBuffer_00137F40 structure.
  * @return Buffer size in bytes.
  */
+#ifdef __ARMCC_VERSION
 u32 func_00137F40(DspBuffer_00137F40 *obj)
 {
     u32 arg0 = obj->field_3C;
@@ -248,6 +271,7 @@ u32 func_00137F40(DspBuffer_00137F40 *obj)
     arg0 <<= 7;
     return arg0 + 32;
 }
+#endif /* __ARMCC_VERSION */
 
 /**
  * @brief Conditional pair setter for channel audio parameters (+0x28, +0x2C).
@@ -259,6 +283,7 @@ u32 func_00137F40(DspBuffer_00137F40 *obj)
  * @param[in]     param2 Second parameter pointer.
  * @return TRUE if param1 was non-NULL, FALSE otherwise.
  */
+#ifdef __ARMCC_VERSION
 bool32 func_0013810C(DspPair_00137F28 *obj, void *param1, void *param2)
 {
     if (param1 == NULL)
@@ -270,6 +295,7 @@ bool32 func_0013810C(DspPair_00137F28 *obj, void *param1, void *param2)
     obj->field_2C = param2;
     return TRUE;
 }
+#endif /* __ARMCC_VERSION */
 
 #endif /* !SND_DSPSND_PASS_B1049 && !SND_DSPSND_PASS_B561 */
 
@@ -321,3 +347,7 @@ s32 func_00138770(DspContext_00138770 *ctx)
 #endif /* SND_DSPSND_PASS_B561 */
 
 } // extern "C"
+
+#ifndef __ARMCC_VERSION
+#include "snd_Dspsnd_gcc_fallback.inc"
+#endif /* __ARMCC_VERSION */

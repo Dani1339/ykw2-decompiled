@@ -38,16 +38,15 @@ __asm__(
     "    ldr r0, [r0]\n"
     "    bl func_001465C8\n"
     "    ands r1, r0, #-2147483648\n"
-    "    bpl 1f\n"
+    "    bpl .L_func_00136958_00136984\n"
     "    mov r1, pc\n"
     "    lsrs r2, r0, #31\n"
-    "    beq 1f\n"
+    "    beq .L_func_00136958_00136984\n"
     "    pop {r4, lr}\n"
-    "    b func_00146F50\n"
-    "1:\n"
+    "    b 0x146f50\n"
+    ".L_func_00136958_00136984:\n"
     "    pop {r4, pc}\n"
-    ".size func_00136958, . - func_00136958\n"
-    ".word 0x00828E94\n");
+    ".size func_00136958, . - func_00136958\n");
 
 /**
  * @brief Initialize the sound driver event used by the OS one-shot init.
@@ -65,16 +64,15 @@ __asm__(
     "    ldr r0, [r0]\n"
     "    bl func_00146418\n"
     "    ands r1, r0, #-2147483648\n"
-    "    bpl 1f\n"
+    "    bpl .L_func_00136920_00136950\n"
     "    mov r1, pc\n"
     "    lsrs r2, r0, #31\n"
-    "    beq 1f\n"
+    "    beq .L_func_00136920_00136950\n"
     "    pop {r4, lr}\n"
-    "    b func_00146F50\n"
-    "1:\n"
+    "    b 0x146f50\n"
+    ".L_func_00136920_00136950:\n"
     "    pop {r4, pc}\n"
-    ".size func_00136920, . - func_00136920\n"
-    ".word 0x00828E94\n");
+    ".size func_00136920, . - func_00136920\n");
 
 /**
  * @brief Close/release the global sound-driver event handle.
@@ -91,20 +89,18 @@ __asm__(
     "    ldr r4, [pc, #40]\n"
     "    ldr r0, [r4]\n"
     "    cmp r0, #0\n"
-    "    beq 1f\n"
+    "    beq .L_func_00137E20_00137E50\n"
     "    svc 0x00000023\n"
     "    lsrs r1, r0, #31\n"
-    "    bne 2f\n"
+    "    bne .L_func_00137E20_00137E54\n"
     "    ldr r0, [pc, #16]\n"
     "    ldr r0, [r0]\n"
     "    str r0, [r4]\n"
-    "1:\n"
+    ".L_func_00137E20_00137E50:\n"
     "    mov r0, #0\n"
-    "2:\n"
+    ".L_func_00137E20_00137E54:\n"
     "    pop {r4, pc}\n"
-    ".size func_00137E20, . - func_00137E20\n"
-    ".word 0x0082C648\n"
-    ".word 0x00712850\n");
+    ".size func_00137E20, . - func_00137E20\n");
 
 /**
  * @brief Write a DSP TLS command descriptor and issue svc 0x32.
@@ -128,16 +124,14 @@ __asm__(
     "    add r6, r4, #4\n"
     "    str r0, [r4, #20]\n"
     "    ldr r0, [pc, #28]\n"
-    "    stmia r6, {r1, r2, r3, ip}\n"
+    "    stm r6, {r1, r2, r3, ip}\n"
     "    ldr r0, [r0]\n"
     "    svc 0x00000032\n"
     "    and r1, r0, #-2147483648\n"
     "    cmp r1, #0\n"
     "    ldrge r0, [r4, #4]\n"
     "    pop {r4, r5, r6, pc}\n"
-    ".size func_00136FC4, . - func_00136FC4\n"
-    ".word 0x000100C2\n"
-    ".word 0x00828EF0\n");
+    ".size func_00136FC4, . - func_00136FC4\n");
 
 /**
  * @brief Lazy sound-driver event/queue initialization.
@@ -156,7 +150,7 @@ __asm__(
     "    ldr r0, [pc, #56]\n"
     "    ldr r0, [r0]\n"
     "    cmp r0, #0\n"
-    "    bne 1f\n"
+    "    bne .L_func_00137DD0_00137E10\n"
     "    mov r0, r4\n"
     "    bl func_002FEEBC\n"
     "    mov r2, r0\n"
@@ -165,14 +159,12 @@ __asm__(
     "    mov r1, r4\n"
     "    bl func_00138478\n"
     "    lsrs r1, r0, #31\n"
-    "    bne 2f\n"
-    "1:\n"
+    "    bne .L_func_00137DD0_00137E14\n"
+    ".L_func_00137DD0_00137E10:\n"
     "    mov r0, #0\n"
-    "2:\n"
+    ".L_func_00137DD0_00137E14:\n"
     "    pop {r4, pc}\n"
-    ".size func_00137DD0, . - func_00137DD0\n"
-    ".word 0x00712850\n"
-    ".word 0x0082C648\n");
+    ".size func_00137DD0, . - func_00137DD0\n");
 
 /**
  * @brief Atomic compare-and-swap on a 32-bit sound lock.
@@ -236,17 +228,15 @@ __asm__(
     "    add r3, sp, #8\n"
     "    str r1, [sp, #4]\n"
     "    mov r1, sp\n"
-    "    ldmia r2, {r0, r2}\n"
-    "    stmia r3, {r0, r2}\n"
+    "    ldm r2, {r0, r2}\n"
+    "    stm r3, {r0, r2}\n"
     "    add r0, sp, #8\n"
     "    bl func_00147280\n"
     "    ldrd r0, [r0]\n"
     "    strd r0, [r4]\n"
     "    add sp, sp, #20\n"
     "    pop {r4, r5, pc}\n"
-    ".size func_00137A1C, . - func_00137A1C\n"
-    ".word 0x000F4240\n"
-    ".word 0x00815D98\n");
+    ".size func_00137A1C, . - func_00137A1C\n");
 
 /**
  * @brief Initialize a DSP channel descriptor with default format fields.
@@ -281,7 +271,4 @@ __asm__(
     "    add r1, r0, #16\n"
     "    vstmia r1, {s1-s2}\n"
     "    bx lr\n"
-    ".size func_00137A7C, . - func_00137A7C\n"
-    ".word 0x00000000\n"
-    ".word 0x3FC00000\n"
-    ".word 0x430D0000\n");
+    ".size func_00137A7C, . - func_00137A7C\n");

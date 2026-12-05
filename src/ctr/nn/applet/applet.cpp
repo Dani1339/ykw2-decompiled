@@ -16,6 +16,7 @@ namespace applet
                  *
                  * @return true if the current title is an application, false otherwise.
                  */
+#ifdef __ARMCC_VERSION
                 bool IsApplication()
                 {
                         if ((detail::g_AppletState_00814E00.attribute & 7) != 0) {
@@ -23,6 +24,7 @@ namespace applet
                         }
                         return true;
                 }
+#endif /* __ARMCC_VERSION */
         }
 
         namespace detail
@@ -34,11 +36,13 @@ namespace applet
                  * @param callback Pointer to the notification callback function (stored at offset 0x2C).
                  * @param arg User context pointer passed to callback (stored at offset 0x6C).
                  */
+#ifdef __ARMCC_VERSION
                 void SetNotificationCallback(void *callback, void *arg)
                 {
                         g_AppletState_00815CA0.callbacks[3] = callback;
                         g_AppletState_00815CA0.callback_args[3] = arg;
                 }
+#endif /* __ARMCC_VERSION */
 
                 /**
                  * @brief Stores the given 32-bit state value into unk_10 (offset 0x10).
@@ -46,10 +50,12 @@ namespace applet
                  *
                  * @param[in] val The new 32-bit state value.
                  */
+#ifdef __ARMCC_VERSION
                 void SetState10(u32 val)
                 {
                         g_AppletState_00814E00.unk_10 = val;
                 }
+#endif /* __ARMCC_VERSION */
 
                 /**
                  * @brief Reads and returns the 8-bit unsigned value at offset 0x0C from g_AppletState_00814E00.
@@ -57,10 +63,12 @@ namespace applet
                  *
                  * @return u8 The state byte at offset 0x0C.
                  */
+#ifdef __ARMCC_VERSION
                 u8 GetState0C()
                 {
                         return g_AppletState_00814E00.unk_0C;
                 }
+#endif /* __ARMCC_VERSION */
 
                 /**
                  * @brief Stores the given 8-bit unsigned value into g_AppletState_00814E00.unk_0C (offset 0x0C).
@@ -68,10 +76,12 @@ namespace applet
                  *
                  * @param[in] val The new state byte to store.
                  */
+#ifdef __ARMCC_VERSION
                 void SetState0C(u8 val)
                 {
                         g_AppletState_00814E00.unk_0C = val;
                 }
+#endif /* __ARMCC_VERSION */
 
                 /**
                  * @brief Registers callback slot 0 and its user context argument.
@@ -80,20 +90,24 @@ namespace applet
                  * @param callback Pointer to the sleep callback function (stored at offset 0x20).
                  * @param arg User context pointer passed to callback (stored at offset 0x60).
                  */
+#ifdef __ARMCC_VERSION
                 void SetSleepCallback(void *callback, void *arg)
                 {
                         g_AppletState_00815CA0.callbacks[0] = callback;
                         g_AppletState_00815CA0.callback_args[0] = arg;
                 }
+#endif /* __ARMCC_VERSION */
 
                 /**
                  * @brief Sets the signed state byte at offset 0x08 of g_AppletState_00814E00 to 1.
                  * @address 0x0012859C
                  */
+#ifdef __ARMCC_VERSION
                 void SetState08_1()
                 {
                         g_AppletState_00814E00.unk_08 = 1;
                 }
+#endif /* __ARMCC_VERSION */
 
                 /**
                  * @brief Returns the signed 8-bit state value from g_AppletState_00814E00.unk_08 (offset 0x08).
@@ -101,10 +115,12 @@ namespace applet
                  *
                  * @return s8 The signed state byte at offset 0x08.
                  */
+#ifdef __ARMCC_VERSION
                 s8 GetState08()
                 {
                         return g_AppletState_00814E00.unk_08;
                 }
+#endif /* __ARMCC_VERSION */
 
                 /**
                  * @brief Registers callback slot 1 and its user context argument.
@@ -113,20 +129,24 @@ namespace applet
                  * @param callback Pointer to the awake callback function (stored at offset 0x24).
                  * @param arg User context pointer passed to callback (stored at offset 0x64).
                  */
+#ifdef __ARMCC_VERSION
                 void SetAwakeCallback(void *callback, void *arg)
                 {
                         g_AppletState_00815CA0.callbacks[1] = callback;
                         g_AppletState_00815CA0.callback_args[1] = arg;
                 }
+#endif /* __ARMCC_VERSION */
 
                 /**
                  * @brief Resets the signed state byte at offset 0x08 of g_AppletState_00814E00 to 0.
                  * @address 0x001285D4
                  */
+#ifdef __ARMCC_VERSION
                 void SetState08_0()
                 {
                         g_AppletState_00814E00.unk_08 = 0;
                 }
+#endif /* __ARMCC_VERSION */
 
                 /**
                  * @brief Reads and returns the 8-bit unsigned value at offset 0x0B from g_AppletState_00814E00.
@@ -134,10 +154,12 @@ namespace applet
                  *
                  * @return u8 The state byte at offset 0x0B.
                  */
+#ifdef __ARMCC_VERSION
                 u8 GetState0B()
                 {
                         return g_AppletState_00814E00.unk_0B;
                 }
+#endif /* __ARMCC_VERSION */
 
                 /**
                  * @brief Stores the given 8-bit unsigned value into g_AppletState_00814E00.unk_0B (offset 0x0B).
@@ -145,10 +167,12 @@ namespace applet
                  *
                  * @param[in] val The new state byte to store.
                  */
+#ifdef __ARMCC_VERSION
                 void SetState0B(u8 val)
                 {
                         g_AppletState_00814E00.unk_0B = val;
                 }
+#endif /* __ARMCC_VERSION */
 
                 /**
                  * @brief Returns the signed 8-bit state value from g_AppletState_00814E00.unk_0D (offset 0x0D).
@@ -156,10 +180,12 @@ namespace applet
                  *
                  * @return s8 The signed state byte at offset 0x0D.
                  */
+#ifdef __ARMCC_VERSION
                 s8 GetState0D()
                 {
                         return g_AppletState_00814E00.unk_0D;
                 }
+#endif /* __ARMCC_VERSION */
 
                 /**
                  * @brief Stores the given signed 8-bit value into g_AppletState_00814E00.unk_0D (offset 0x0D).
@@ -167,19 +193,23 @@ namespace applet
                  *
                  * @param[in] val The new state byte to store.
                  */
+#ifdef __ARMCC_VERSION
                 void SetState0D(s8 val)
                 {
                         g_AppletState_00814E00.unk_0D = val;
                 }
+#endif /* __ARMCC_VERSION */
 
                 /**
                  * @brief Sets the signed state byte at offset 0x07 of g_AppletState_00814E00 to 1.
                  * @address 0x00128628
                  */
+#ifdef __ARMCC_VERSION
                 void SetState07_1()
                 {
                         g_AppletState_00814E00.unk_07 = 1;
                 }
+#endif /* __ARMCC_VERSION */
 
                 /**
                  * @brief Returns the signed 8-bit state value from g_AppletState_00814E00.unk_07 (offset 0x07).
@@ -187,19 +217,27 @@ namespace applet
                  *
                  * @return s8 The signed state byte at offset 0x07.
                  */
+#ifdef __ARMCC_VERSION
                 s8 GetState07()
                 {
                         return g_AppletState_00814E00.unk_07;
                 }
+#endif /* __ARMCC_VERSION */
 
                 /**
                  * @brief Resets the signed state byte at offset 0x07 of g_AppletState_00814E00 to 0.
                  * @address 0x0012864C
                  */
+#ifdef __ARMCC_VERSION
                 void SetState07_0()
                 {
                         g_AppletState_00814E00.unk_07 = 0;
                 }
+#endif /* __ARMCC_VERSION */
         }
 }
 }
+
+#ifndef __ARMCC_VERSION
+#include "applet_gcc_fallback.inc"
+#endif /* __ARMCC_VERSION */

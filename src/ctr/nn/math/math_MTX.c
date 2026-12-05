@@ -77,9 +77,7 @@ __asm__(
     "    vadd.f32 s6, s6, s14\n"
     "    vstmia r0, {s0-s8}\n"
     "    bx lr\n"
-    ".size func_001516D4, . - func_001516D4\n"
-    ".word 0x40000000\n"
-    ".word 0x3F800000\n");
+    ".size func_001516D4, . - func_001516D4\n");
 
 /**
  * @brief nn::math::MTX33Mult — multiply two 3x3 floating-point matrices.
