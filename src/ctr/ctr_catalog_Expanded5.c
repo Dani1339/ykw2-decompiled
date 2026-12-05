@@ -491,27 +491,7 @@ __asm__(
     "    bx lr\n"
     ".size func_002B8EBC, . - func_002B8EBC\n");
 
-/* 0x002B8F74 — Local arithmetic/bitwise computation (size 52 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002B8F74\n"
-    ".type func_002B8F74, %function\n"
-    "func_002B8F74:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0, #16]\n"
-    "    str r1, [r0, #20]\n"
-    "    str r1, [r0, #24]\n"
-    "    str r1, [r0, #28]\n"
-    "    str r1, [r0, #32]\n"
-    "    str r1, [r0, #36]\n"
-    "    str r1, [r0, #40]\n"
-    "    str r1, [r0, #44]\n"
-    "    str r1, [r0, #48]\n"
-    "    str r1, [r0, #52]\n"
-    "    str r1, [r0, #56]\n"
-    "    bx lr\n"
-    ".size func_002B8F74, . - func_002B8F74\n");
+/* 0x002B8F74 — implemented in src/ctr/nn/cecd/func_002B8F74.c */
 
 /* 0x002B921C — Complex caller (4 calls) (size 52 B) */
 __asm__(

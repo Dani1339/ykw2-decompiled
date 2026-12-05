@@ -1743,29 +1743,7 @@ __asm__(
     "    b 0x153df0\n"
     ".size func_0024EE84, . - func_0024EE84\n");
 
-/* 0x0024EF34 — Local arithmetic/bitwise computation (size 60 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0024EF34\n"
-    ".type func_0024EF34, %function\n"
-    "func_0024EF34:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0]\n"
-    "    str r1, [r0, #4]\n"
-    "    str r1, [r0, #8]\n"
-    "    str r1, [r0, #12]\n"
-    "    str r1, [r0, #16]\n"
-    "    str r1, [r0, #20]\n"
-    "    str r1, [r0, #24]\n"
-    "    str r1, [r0, #28]\n"
-    "    str r1, [r0, #32]\n"
-    "    str r1, [r0, #36]\n"
-    "    str r1, [r0, #40]\n"
-    "    str r1, [r0, #44]\n"
-    "    str r1, [r0, #48]\n"
-    "    bx lr\n"
-    ".size func_0024EF34, . - func_0024EF34\n");
+/* 0x0024EF34 — implemented in src/engine/lxp/func_0024EF34.c */
 
 /* 0x0024EF70 — Local arithmetic/bitwise computation (size 56 B) */
 __asm__(

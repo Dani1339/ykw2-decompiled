@@ -144,17 +144,7 @@ build/src/ctr/nn/snd/snd_Leaf.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
 build/src/game/loops/func_00110564.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
 build/src/game/loops/func_001105E4.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
 build/src/engine/engine_catalog_Expanded%.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
-build/src/engine/core/func_00590298.o: CFLAGS += -ffixed-r3 -ffixed-r2
 build/src/engine/core/func_0014005C.o: CFLAGS += -ffixed-r3 -ffixed-r2
-build/src/engine/core/func_0058C2A8.o: CFLAGS += -ffixed-r3 -ffixed-r2
-build/src/engine/core/func_00594014.o: CFLAGS += -ffixed-r3 -ffixed-r2
-build/src/engine/core/func_00599624.o: CFLAGS += -ffixed-r3 -ffixed-r2
-build/src/engine/core/func_005F9010.o: CFLAGS += -ffixed-r3 -ffixed-r2
-build/src/engine/core/func_005FDDBC.o: CFLAGS += -ffixed-r3 -ffixed-r2
-build/src/engine/core/func_0061E050.o: CFLAGS += -ffixed-r3 -ffixed-r2
-build/src/engine/core/func_005FEC34.o: CFLAGS += -ffixed-r3 -ffixed-r2
-build/src/engine/core/func_00581720.o: CFLAGS += -ffixed-r3 -ffixed-r2
-build/src/engine/core/func_005949D8.o: CFLAGS += -ffixed-r3 -ffixed-r2
 build/src/engine/lfw/lfw_Expanded.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
 build/src/engine/lfw/lfw_Remaining.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
 build/src/ctr/ctr_catalog_Expanded%.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
@@ -296,114 +286,390 @@ distclean: clean
 	@echo "Extracted binaries removed."
 
 # Pilot C per-object flags
-build/src/game/core/func_0011F900.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/game/core/func_0014CAD4.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/game/core/func_00154ADC.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/game/core/func_0016AB54.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/game/core/func_0016FE24.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/game/core/func_001B4620.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/game/core/func_001C3D9C.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/game/core/func_003895A0.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/game/core/func_0038969C.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/game/core/func_0038979C.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/game/core/func_0038BFEC.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/game/core/func_00413ADC.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/game/core/func_00417A48.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/game/core/func_00418878.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/game/core/func_0041C500.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/game/core/func_0041C98C.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/game/core/func_00499BDC.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/game/core/func_0049D664.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/game/core/func_004D8F48.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_00141BA0.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/lxp/func_0020560C.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/lxp/func_0020C81C.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/lxp/func_0023AA24.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/engine/lxp/func_0023B09C.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/lxp/func_00252A40.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/lxp/func_00252A4C.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/lxp/func_00254BD8.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_0058C454.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_005A2D78.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_005A2D84.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_005E32C4.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_005E32D0.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_0061DC50.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_0061DDF4.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/cecd/func_00280E10.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/cecd/func_00280E20.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/cecd/func_00280EB8.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/cecd/func_00281058.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/cecd/func_002819EC.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/cecd/func_002BB588.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/cecd/func_002BB960.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/cecd/func_002C0F1C.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/cecd/func_002C3A5C.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/cecd/func_002C70DC.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/cecd/func_002F4E14.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_003109C0.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_0031E900.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_0032D97C.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_0032EC28.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_003335EC.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_0033A20C.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_0033A21C.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_0033A768.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_00340A1C.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_00340E4C.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_00342760.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_00343ADC.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_00350F44.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_003517A0.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_00352DA4.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_00354B10.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_00359BC4.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/nex/func_0035F610.o: CFLAGS += -ffixed-r2 -ffixed-r3
 
 # Pilot C per-object flags (batch 3)
-build/src/game/core/func_00167050.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/game/core/func_0016F64C.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/game/core/func_0016FAF0.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/game/core/func_001760F4.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/game/core/func_00176128.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/game/core/func_0017B188.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/game/core/func_00182ABC.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/game/core/func_001AE524.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/game/core/func_001B1A6C.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/game/core/func_001B45E0.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/game/core/func_001B8CB8.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/game/core/func_001D4F18.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/game/core/func_001FC5A0.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/game/core/func_001FC5AC.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/game/core/func_00396F00.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/game/core/func_00429958.o: CFLAGS += -fno-optimize-sibling-calls
 build/src/engine/lxp/func_0012F1D4.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/engine/core/func_0013EEBC.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/engine/core/func_0013EEC8.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/engine/core/func_006248C4.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/engine/core/func_0063090C.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_0063D944.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_0063E458.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_0063EF90.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_0063EF9C.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_0063EFA8.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_0063EFB4.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_0063EFC0.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_0063F140.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_0063F14C.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_006415F0.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_00641978.o: CFLAGS += -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_0064EC70.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_006593A8.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/engine/core/func_006735C8.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
-build/src/ctr/nn/cecd/func_00280EAC.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/ctr/nn/cecd/func_0028104C.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/ctr/nn/cecd/func_002810DC.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/ctr/nn/cecd/func_002811F8.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/ctr/nn/cecd/func_002812DC.o: CFLAGS += -fno-optimize-sibling-calls
 build/src/ctr/nn/cecd/func_002FEF8C.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/ctr/nn/nex/func_00319DEC.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/ctr/nn/nex/func_0031A920.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/ctr/nn/nex/func_0031A9AC.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/ctr/nn/nex/func_0033920C.o: CFLAGS += -fno-optimize-sibling-calls
-build/src/ctr/nn/nex/func_003398EC.o: CFLAGS += -fno-optimize-sibling-calls
+
+# Pilot C per-object flags (batch 4)
+
+# Pilot C per-object flags (batch 5)
+build/src/game/core/func_00117B54.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
+build/src/game/core/func_001D1C4C.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
+build/src/game/core/func_001D1C5C.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3
+
+# Pilot C per-object flags (batch 6)
+build/src/game/core/func_0051EB84.o: CFLAGS += -ffixed-r2 -ffixed-r3
+
+# Pilot C per-object flags (batch 7)
+build/src/game/core/func_003DC854.o: CFLAGS += -ffixed-r1 -ffixed-r3
+build/src/ctr/nn/nex/func_00342D80.o: CFLAGS += -ffixed-r1 -ffixed-r3
+
+# Pilot C per-object flags (batch 9)
+
+# Pilot C per-object flags (batch 10)
+
+# Pilot C per-object flags (batch 11)
+
+# Pilot C batch 12 flags (ARMv5 codegen for legacy and/uxtb)
+
+# Pilot C per-object flags (batch 12)
+
+# Pilot C per-object flags (batch 15)
+
+# Pilot C clang targets
+build/src/game/core/func_0014DF3C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_0014E0EC.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_00389768.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_003897A8.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/lxp/func_0012BC78.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_005B6128.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_005B6218.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_0062D320.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_006355F8.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_0063A67C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_0065E658.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_00668D7C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_00669094.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_0066F9B0.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_00673620.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_00675F5C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_00352EAC.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+
+# Pilot C batch 16 flags
+build/src/game/core/func_001AB47C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001AB48C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_003B3344.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001CE5C8.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_0030D048.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_0038B900.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+
+# Pilot C batch 16 flags (fixed scratch register)
+
+build/src/engine/core/func_0065F3F8.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+
+# Pilot C clang batch
+build/src/game/core/func_0027BA7C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_0016ED8C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_003893E4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_0015E734.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_0053E8AC.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_005900F0.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_00590100.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_00590288.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/lxp/func_0023AC34.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_005F89DC.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/lxp/func_00131808.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/lxp/func_00133C38.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/cecd/func_002EBF50.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/cecd/func_002F1244.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_00318EBC.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_00321608.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_003408F8.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_003549A0.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_0032EC1C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_0032EC34.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_00360E9C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_00369504.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+
+# Pilot C clang batch
+build/src/game/core/func_004B07F0.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_004B0884.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_004CBF78.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_004CC01C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_004CC044.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001AEB6C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001AEB94.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001B0BF4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001B2ED4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001B2F40.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001B78E4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001BA1DC.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001BA334.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001C0AC4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001C1A78.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001C2120.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001C2278.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001C239C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001C29CC.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001C29F4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001C2A3C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001C2BB4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001C2BDC.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001C2D68.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001C3450.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001C3638.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001C3660.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001CDBEC.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001CDC14.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001CDDC8.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001D4228.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001D4360.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001D4388.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001D44E4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001D469C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001D46C4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001D46EC.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001D4954.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001D497C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001D49A4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001DB504.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001E1194.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001E1220.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001EDA44.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001E28F4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001EBAF4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_00365E9C.o: CC := clang
+build/src/engine/core/func_00365E9C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_00637324.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_0063733C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_00637430.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_00637544.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_0014C824.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_0014CA18.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_00161DE4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_0010AC14.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_00149F08.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_0017D73C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_0017EAB4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_001FC128.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_002779A4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_0040E494.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_0015BE68.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_00561C1C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_00451924.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_005F8B34.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_006051D0.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_00637628.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_00639B40.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_00641984.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_0065F560.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_0065F8C0.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_0065F9D8.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_006A8EC4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_0013EED4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/lxp/func_002041B8.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/lxp/func_0012F7D4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/lxp/func_00130BB0.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_003004C4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_003388BC.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_003389C8.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_00338AE8.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_00341368.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_0035ED98.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_0035EDA4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/cecd/func_002C7F10.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/cecd/func_002C7F44.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/cecd/func_002EFD24.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_00337564.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/cecd/func_002F4344.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_0042366C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/cecd/func_0028608C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_003E0854.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_004AF310.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard
+build/src/game/core/func_004C2B10.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_00389D30.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_003B3E24.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_0015E6E4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_00178E38.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_0035704C.o: CFLAGS += -ffixed-r0 -ffixed-r2 -ffixed-r3
+build/src/ctr/nn/nex/func_0031E8F0.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard -ffixed-r2 -ffixed-r3
+build/src/engine/core/func_005F4D6C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_005C3614.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_006A2B0C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_00619E3C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_00170798.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/game/core/func_00277CA0.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/lxp/func_002041C4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/lxp/func_00213AD0.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_005BE118.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/ctr/nn/nex/func_0031EE28.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_0013AF6C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_005B6648.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_0061AABC.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+build/src/engine/core/func_006B7ECC.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include
+
+
+
+build/src/engine/core/engine_core_00652A30.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+build/src/engine/core/engine_core_0063EF90.o: CFLAGS += -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+build/src/game/core/game_core_004BFC98.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_005B60F8.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_005B6190.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_005B616C.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_005B6138.o: CFLAGS += -mcpu=arm926ej-s -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_00673D90.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/engine/lxp/engine_lxp_002529B4.o: CFLAGS += -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_00699AE4.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/ctr/nn/nex/nex_00318C78.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_q_wrappers.o: CC := clang
+build/src/game/core/game_core_q_wrappers.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -fno-inline -c -I . -I include
+
+build/src/ctr/nn/cecd/cecd_00280EAC.o: CFLAGS += -fno-optimize-sibling-calls -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_0066FA74.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_00670550.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/ctr/nn/cecd/cecd_00280E10.o: CFLAGS += -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_00637324.o: CC := clang
+build/src/engine/core/engine_core_00637324.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -fno-inline -c -I . -I include
+
+build/src/game/core/game_core_xcall_0040F40C.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_00117684.o: CFLAGS += -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_00166790.o: CFLAGS += -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_001FC048.o: CFLAGS += -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_00391B6C.o: CFLAGS += -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_00392340.o: CFLAGS += -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_0058B8EC.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_0060BBFC.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_0065CF74.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_006A8EAC.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_0013CAC4.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_00590BC8.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_0063658C.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_0013AF6C.o: CC := clang
+build/src/engine/core/engine_core_0013AF6C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -fno-inline -c -I . -I include
+
+build/src/engine/core/engine_core_005900F0.o: CC := clang
+build/src/engine/core/engine_core_005900F0.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -fno-inline -c -I . -I include
+
+build/src/engine/core/engine_core_0065E658.o: CC := clang
+build/src/engine/core/engine_core_0065E658.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -fno-inline -c -I . -I include
+
+build/src/ctr/nn/nex/ctr_nex_003109C0.o: CFLAGS += -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/ctr/nn/nex/ctr_nex_00342760.o: CFLAGS += -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_001410C8.o: CFLAGS += -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_005804AC.o: CFLAGS += -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_0063F140.o: CFLAGS += -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/ctr/nn/nex/ctr_nex_00307748.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/ctr/nn/nex/ctr_nex_0031F430.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/ctr/nn/nex/ctr_nex_003004C4.o: CC := clang
+build/src/ctr/nn/nex/ctr_nex_003004C4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -fno-inline -c -I . -I include
+
+build/src/engine/lxp/engine_lxp_001300E4.o: CFLAGS += -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/ctr/nn/nex/ctr_nex_00300FA4.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/ctr/nn/cecd/ctr_cecd_0028B058.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/engine/lxp/engine_lxp_0012BDEC.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/engine/lxp/engine_lxp_0012C484.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_00581720.o: CFLAGS += -ffixed-r3 -ffixed-r2 -fno-ipa-icf -fno-inline
+
+build/src/ctr/nn/cecd/ctr_cecd_002819EC.o: CFLAGS += -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/ctr/nn/cecd/ctr_cecd_002B99B8.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/engine/lxp/engine_lxp_0012BC78.o: CC := clang
+build/src/engine/lxp/engine_lxp_0012BC78.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -fno-inline -c -I . -I include
+
+build/src/engine/core/engine_core_0013EEBC.o: CFLAGS += -fno-optimize-sibling-calls -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_0060D2E4.o: CFLAGS += -fno-optimize-sibling-calls -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_00167050.o: CFLAGS += -fno-optimize-sibling-calls -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_00396F00.o: CFLAGS += -fno-optimize-sibling-calls -fno-ipa-icf -fno-inline
+
+build/src/ctr/nn/cecd/ctr_cecd_0028608C.o: CC := clang
+build/src/ctr/nn/cecd/ctr_cecd_0028608C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -fno-inline -c -I . -I include
+
+build/src/engine/core/engine_core_005B61DC.o: CFLAGS += -ffixed-r1 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_0017D730.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard -fno-ipa-icf -fno-inline
+
+build/src/ctr/nn/nex/ctr_nex_00319DEC.o: CFLAGS += -fno-optimize-sibling-calls -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_0011892C.o: CFLAGS += -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/ctr/nn/nex/ctr_nex_003134F0.o: CFLAGS += -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/engine/core/engine_core_006588B0.o: CFLAGS += -mfpu=vfpv2 -mfloat-abi=hard -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_00117A6C.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_0011893C.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_0011FD30.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_00148EF4.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_0017261C.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_001799D4.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_001D1CD0.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_00384CB0.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_0041313C.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_0041C4EC.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_0053B2AC.o: CFLAGS += -ffixed-r1 -ffixed-r2 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_00114274.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_001EE704.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_001FDD88.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_0037A848.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_004BFE68.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_00511410.o: CFLAGS += -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_0010AC14.o: CC := clang
+build/src/game/core/game_core_0010AC14.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -fno-inline -c -I . -I include
+
+build/src/game/core/game_core_00178E38.o: CC := clang
+build/src/game/core/game_core_00178E38.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -fno-inline -c -I . -I include
+
+build/src/game/core/game_core_003893E4.o: CC := clang
+build/src/game/core/game_core_003893E4.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -fno-inline -c -I . -I include
+
+build/src/game/core/game_core_003B3E24.o: CC := clang
+build/src/game/core/game_core_003B3E24.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -fno-inline -c -I . -I include
+
+build/src/engine/lxp/engine_lxp_0012F8A8.o: CFLAGS += -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/engine/lxp/engine_lxp_00131428.o: CFLAGS += -ffixed-r1 -ffixed-r3 -fno-ipa-icf -fno-inline
+
+build/src/game/core/game_core_004BFB44.o: CFLAGS += -fno-ipa-icf -fno-inline
+build/src/engine/core/func_005B5FF8.o: CFLAGS += -fno-if-conversion -fno-if-conversion2 -ffixed-r2 -ffixed-r3
+build/src/engine/core/func_006B8B6C.o: CC := clang
+build/src/engine/core/func_006B8B6C.o: CFLAGS := --target=arm-none-eabi -mcpu=mpcore -mfpu=vfpv2 -mfloat-abi=hard -O3 -ffreestanding -c -I . -I include

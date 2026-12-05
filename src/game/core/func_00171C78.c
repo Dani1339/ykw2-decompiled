@@ -1,3 +1,10 @@
+/**
+ * @file func_00171C78.c
+ * @brief func_00171C78
+ * @address 0x00171C78
+ */
+
+#include <types.h>
 #include <game/core.h>
 
 /**

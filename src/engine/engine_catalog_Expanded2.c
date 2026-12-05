@@ -6,53 +6,15 @@
  * Sizes include ARM/Thumb and non-word cases; bytes are exact.
  */
 
-/* 0x0012BC78 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0012BC78\n"
-    ".type func_0012BC78, %function\n"
-    "func_0012BC78:\n"
-    "    ldr r0, [r0, #4]\n"
-    "    cmp r0, #0\n"
-    "    movne r0, #1\n"
-    "    bx lr\n"
-    ".size func_0012BC78, . - func_0012BC78\n");
+/* 0x0012BC78 — implemented in src/engine/lxp/func_0012BC78.c */
 
 /* 0x0012C444 — implemented in src/engine/lxp/func_0012C444.c */
 
-/* 0x0012C484 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0012C484\n"
-    ".type func_0012C484, %function\n"
-    "func_0012C484:\n"
-    "    ldr r0, [pc]\n"
-    "    b 0x131f08\n"
-    ".size func_0012C484, . - func_0012C484\n");
+/* 0x0012C484 — implemented in src/engine/lxp/func_0012C484.c */
 
-/* 0x0012C4B8 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0012C4B8\n"
-    ".type func_0012C4B8, %function\n"
-    "func_0012C4B8:\n"
-    "    ldr r0, [pc]\n"
-    "    b 0x131fe0\n"
-    ".size func_0012C4B8, . - func_0012C4B8\n");
+/* 0x0012C4B8 — implemented in src/engine/lxp/func_0012C4B8.c */
 
-/* 0x0012C4C4 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0012C4C4\n"
-    ".type func_0012C4C4, %function\n"
-    "func_0012C4C4:\n"
-    "    ldr r0, [pc]\n"
-    "    b 0x1423fc\n"
-    ".size func_0012C4C4, . - func_0012C4C4\n");
+/* 0x0012C4C4 — implemented in src/engine/lxp/func_0012C4C4.c */
 
 /* 0x0012CA78 — implemented in src/engine/lxp/func_0012CA78.c */
 
@@ -76,17 +38,7 @@ __asm__(
 /* 0x0012F1D4 — implemented in src/engine/lxp/func_0012F1D4.c */
 
 /* 0x0012F7D4 — Single function call wrapper / thunk (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0012F7D4\n"
-    ".type func_0012F7D4, %function\n"
-    "func_0012F7D4:\n"
-    "    mov r2, r0\n"
-    "    ldr r0, [pc, #4]\n"
-    "    mov r3, #2\n"
-    "    b 0x1679c4\n"
-    ".size func_0012F7D4, . - func_0012F7D4\n");
+
 
 /* 0x0012F7E8 — Constant return stub or leaf identity (size 4 B) */
 __asm__(
@@ -101,16 +53,7 @@ __asm__(
 /* 0x0012F7EC — implemented in src/engine/lxp/func_0012F7EC.c */
 
 /* 0x0012F8A8 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0012F8A8\n"
-    ".type func_0012F8A8, %function\n"
-    "func_0012F8A8:\n"
-    "    ldr r2, [pc, #4]\n"
-    "    strd r0, [r2, #8]\n"
-    "    bx lr\n"
-    ".size func_0012F8A8, . - func_0012F8A8\n");
+
 
 /* 0x0013009C — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -125,29 +68,10 @@ __asm__(
     "    bx lr\n"
     ".size func_0013009C, . - func_0013009C\n");
 
-/* 0x001300E4 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001300E4\n"
-    ".type func_001300E4, %function\n"
-    "func_001300E4:\n"
-    "    ldr r1, [r0]\n"
-    "    ldr r1, [r1, #12]\n"
-    "    bx r1\n"
-    ".size func_001300E4, . - func_001300E4\n");
+/* 0x001300E4 — implemented in src/engine/lxp/func_001300E4.c */
 
 /* 0x00130BB0 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00130BB0\n"
-    ".type func_00130BB0, %function\n"
-    "func_00130BB0:\n"
-    "    stm r0, {r1, r2, r3}\n"
-    "    mov r0, #1\n"
-    "    bx lr\n"
-    ".size func_00130BB0, . - func_00130BB0\n");
+
 
 /* 0x00130D38 — Single function call wrapper / thunk (size 16 B) */
 __asm__(
@@ -164,16 +88,7 @@ __asm__(
     ".size func_00130D38, . - func_00130D38\n");
 
 /* 0x00130D60 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00130D60\n"
-    ".type func_00130D60, %function\n"
-    "func_00130D60:\n"
-    "    orr r1, r1, r2\n"
-    "    str r1, [r0]\n"
-    "    bx lr\n"
-    ".size func_00130D60, . - func_00130D60\n");
+
 
 /* 0x00131420 — Constant return stub or leaf identity (size 8 B) */
 __asm__(
@@ -186,17 +101,7 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_00131420, . - func_00131420\n");
 
-/* 0x00131824 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00131824\n"
-    ".type func_00131824, %function\n"
-    "func_00131824:\n"
-    "    ldr r1, [r0]\n"
-    "    ldr r1, [r1, #12]\n"
-    "    bx r1\n"
-    ".size func_00131824, . - func_00131824\n");
+/* 0x00131824 — implemented in src/engine/lxp/func_00131824.c */
 
 /* 0x00134570 — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -271,30 +176,9 @@ __asm__(
     "    bx lr\n"
     ".size func_0013C63C, . - func_0013C63C\n");
 
-/* 0x0013CAC4 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0013CAC4\n"
-    ".type func_0013CAC4, %function\n"
-    "func_0013CAC4:\n"
-    "    ldr r0, [pc, #8]\n"
-    "    ldr r0, [r0, #3480]\n"
-    "    add r0, r0, #388\n"
-    "    bx lr\n"
-    ".size func_0013CAC4, . - func_0013CAC4\n");
+/* 0x0013CAC4 — implemented in src/engine/core/func_0013CAC4.c */
 
-/* 0x0013CAD8 — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0013CAD8\n"
-    ".type func_0013CAD8, %function\n"
-    "func_0013CAD8:\n"
-    "    ldr r0, [pc]\n"
-    "    b 0x143a88\n"
-    "    .word 0x00867CF8\n"
-    ".size func_0013CAD8, . - func_0013CAD8\n");
+/* 0x0013CAD8 — implemented in src/engine/core/func_0013CAD8.c */
 
 /* 0x0013CB04 — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -366,17 +250,7 @@ __asm__(
 /* 0x0013EEC8 — implemented in src/engine/core/func_0013EEC8.c */
 
 /* 0x0013EED4 — Single function call wrapper / thunk (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0013EED4\n"
-    ".type func_0013EED4, %function\n"
-    "func_0013EED4:\n"
-    "    mov r2, r0\n"
-    "    ldr r0, [pc, #4]\n"
-    "    mov r3, #2\n"
-    "    b 0x1679c4\n"
-    ".size func_0013EED4, . - func_0013EED4\n");
+
 
 /* 0x0013EEE8 — Constant return stub or leaf identity (size 4 B) */
 __asm__(
@@ -400,18 +274,7 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_0013F298, . - func_0013F298\n");
 
-/* 0x001410C8 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001410C8\n"
-    ".type func_001410C8, %function\n"
-    "func_001410C8:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0]\n"
-    "    strb r1, [r0, #4]\n"
-    "    bx lr\n"
-    ".size func_001410C8, . - func_001410C8\n");
+/* 0x001410C8 — implemented in src/engine/core/func_001410C8.c */
 
 /* 0x00141240 — Constant return stub or leaf identity (size 4 B) */
 __asm__(
@@ -431,31 +294,9 @@ __asm__(
 
 /* 0x00201C7C — implemented in src/engine/lxp/func_00201C7C.c */
 
-/* 0x002022E8 — Moderate caller (2 subcalls) (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002022E8\n"
-    ".type func_002022E8, %function\n"
-    "func_002022E8:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002C4F50\n"
-    "    eor r0, r0, #1\n"
-    "    pop {r4, pc}\n"
-    ".size func_002022E8, . - func_002022E8\n");
+/* 0x002022E8 — implemented in src/engine/lxp/func_002022E8.c */
 
-/* 0x002022F8 — Moderate caller (2 subcalls) (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002022F8\n"
-    ".type func_002022F8, %function\n"
-    "func_002022F8:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002C504C\n"
-    "    eor r0, r0, #1\n"
-    "    pop {r4, pc}\n"
-    ".size func_002022F8, . - func_002022F8\n");
+/* 0x002022F8 — implemented in src/engine/lxp/func_002022F8.c */
 
 /* 0x002033E8 — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -483,16 +324,7 @@ __asm__(
     ".size func_0020356C, . - func_0020356C\n");
 
 /* 0x002041B8 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002041B8\n"
-    ".type func_002041B8, %function\n"
-    "func_002041B8:\n"
-    "    add r0, r0, #3\n"
-    "    bic r0, r0, #3\n"
-    "    bx lr\n"
-    ".size func_002041B8, . - func_002041B8\n");
+
 
 /* 0x00204494 — Constant return stub or leaf identity (size 4 B) */
 __asm__(
@@ -608,29 +440,9 @@ __asm__(
     "    pop {r4, pc}\n"
     ".size func_002298EC, . - func_002298EC\n");
 
-/* 0x0022EE40 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0022EE40\n"
-    ".type func_0022EE40, %function\n"
-    "func_0022EE40:\n"
-    "    ldr r1, [r0]\n"
-    "    ldr r1, [r1, #132]\n"
-    "    bx r1\n"
-    ".size func_0022EE40, . - func_0022EE40\n");
+/* 0x0022EE40 — implemented in src/engine/lxp/func_0022EE40.c */
 
-/* 0x0022F724 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0022F724\n"
-    ".type func_0022F724, %function\n"
-    "func_0022F724:\n"
-    "    ldr r1, [r0]\n"
-    "    ldr r1, [r1, #132]\n"
-    "    bx r1\n"
-    ".size func_0022F724, . - func_0022F724\n");
+/* 0x0022F724 — implemented in src/engine/lxp/func_0022F724.c */
 
 /* 0x0023AA24 — implemented in src/engine/lxp/func_0023AA24.c */
 
@@ -648,18 +460,7 @@ __asm__(
 
 /* 0x0023B09C — implemented in src/engine/lxp/func_0023B09C.c */
 
-/* 0x0023CC70 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0023CC70\n"
-    ".type func_0023CC70, %function\n"
-    "func_0023CC70:\n"
-    "    mov r1, #0\n"
-    "    strb r1, [r0]\n"
-    "    strb r1, [r0, #1]\n"
-    "    bx lr\n"
-    ".size func_0023CC70, . - func_0023CC70\n");
+/* 0x0023CC70 — implemented in src/engine/lxp/func_0023CC70.c */
 
 /* 0x0023CFE8 — Moderate caller (2 subcalls) (size 12 B) */
 __asm__(
@@ -686,43 +487,13 @@ __asm__(
     ".size func_0023F114, . - func_0023F114\n");
 
 /* 0x0024EFA8 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0024EFA8\n"
-    ".type func_0024EFA8, %function\n"
-    "func_0024EFA8:\n"
-    "    cmp r1, #0\n"
-    "    strne r1, [r0, #44]\n"
-    "    strneb r2, [r0, #48]\n"
-    "    bx lr\n"
-    ".size func_0024EFA8, . - func_0024EFA8\n");
+
 
 /* 0x002529B4 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002529B4\n"
-    ".type func_002529B4, %function\n"
-    "func_002529B4:\n"
-    "    ldrh r1, [r0, #16]\n"
-    "    add r1, r1, #1\n"
-    "    strh r1, [r0, #16]\n"
-    "    bx lr\n"
-    ".size func_002529B4, . - func_002529B4\n");
+
 
 /* 0x002529E4 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002529E4\n"
-    ".type func_002529E4, %function\n"
-    "func_002529E4:\n"
-    "    ldrh r1, [r0, #14]\n"
-    "    add r1, r1, #1\n"
-    "    strh r1, [r0, #14]\n"
-    "    bx lr\n"
-    ".size func_002529E4, . - func_002529E4\n");
+
 
 /* 0x00252A40 — implemented in src/engine/lxp/func_00252A40.c */
 
@@ -785,43 +556,13 @@ __asm__(
 /* 0x0058C454 — implemented in src/engine/core/func_0058C454.c */
 
 /* 0x005900F0 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005900F0\n"
-    ".type func_005900F0, %function\n"
-    "func_005900F0:\n"
-    "    mov r1, #0\n"
-    "    strb r1, [r0]\n"
-    "    mov r0, #1\n"
-    "    bx lr\n"
-    ".size func_005900F0, . - func_005900F0\n");
+
 
 /* 0x00590100 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00590100\n"
-    ".type func_00590100, %function\n"
-    "func_00590100:\n"
-    "    mov r1, #0\n"
-    "    strb r1, [r0]\n"
-    "    mov r0, #1\n"
-    "    bx lr\n"
-    ".size func_00590100, . - func_00590100\n");
+
 
 /* 0x00590288 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00590288\n"
-    ".type func_00590288, %function\n"
-    "func_00590288:\n"
-    "    mov r1, #0\n"
-    "    strb r1, [r0]\n"
-    "    mov r0, #1\n"
-    "    bx lr\n"
-    ".size func_00590288, . - func_00590288\n");
+
 
 /* 0x00590298 — implemented in src/engine/core/func_00590298.c */
 
@@ -849,30 +590,13 @@ __asm__(
     ".size func_0059A8E4, . - func_0059A8E4\n");
 
 /* 0x0059A990 — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0059A990\n"
-    ".type func_0059A990, %function\n"
-    "func_0059A990:\n"
-    "    b 0x1300f4\n"
-    ".size func_0059A990, . - func_0059A990\n");
+
 
 /* 0x0059AB3C — implemented in src/engine/core/func_0059AB3C.c */
 
 /* 0x0059AB48 — implemented in src/engine/core/func_0059AB48.c */
 
-/* 0x0059AB54 — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0059AB54\n"
-    ".type func_0059AB54, %function\n"
-    "func_0059AB54:\n"
-    "    mov r2, #60\n"
-    "    add r0, r0, #212\n"
-    "    b 0x1527a4\n"
-    ".size func_0059AB54, . - func_0059AB54\n");
+/* 0x0059AB54 — implemented in src/engine/core/func_0059AB54.c */
 
 /* 0x0059B274 — Constant return stub or leaf identity (size 4 B) */
 __asm__(
@@ -911,49 +635,13 @@ __asm__(
 
 /* 0x005A2D84 — implemented in src/engine/core/func_005A2D84.c */
 
-/* 0x005B60F8 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B60F8\n"
-    ".type func_005B60F8, %function\n"
-    "func_005B60F8:\n"
-    "    sxtb r1, r1\n"
-    "    b 0x5b60e8\n"
-    ".size func_005B60F8, . - func_005B60F8\n");
+/* 0x005B60F8 — implemented in src/engine/core/func_005B60F8.c */
 
-/* 0x005B6100 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B6100\n"
-    ".type func_005B6100, %function\n"
-    "func_005B6100:\n"
-    "    sxtb r1, r1\n"
-    "    b 0x5b60e8\n"
-    ".size func_005B6100, . - func_005B6100\n");
+/* 0x005B6100 — implemented in src/engine/core/func_005B6100.c */
 
-/* 0x005B6108 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B6108\n"
-    ".type func_005B6108, %function\n"
-    "func_005B6108:\n"
-    "    sxtb r1, r1\n"
-    "    b 0x5b60e8\n"
-    ".size func_005B6108, . - func_005B6108\n");
+/* 0x005B6108 — implemented in src/engine/core/func_005B6108.c */
 
-/* 0x005B6110 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B6110\n"
-    ".type func_005B6110, %function\n"
-    "func_005B6110:\n"
-    "    sxtb r1, r1\n"
-    "    b 0x5b60e8\n"
-    ".size func_005B6110, . - func_005B6110\n");
+/* 0x005B6110 — implemented in src/engine/core/func_005B6110.c */
 
 /* 0x005B6118 — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -968,51 +656,13 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_005B6118, . - func_005B6118\n");
 
-/* 0x005B6128 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B6128\n"
-    ".type func_005B6128, %function\n"
-    "func_005B6128:\n"
-    "    mov r2, #1\n"
-    "    strb r2, [r0]\n"
-    "    strb r1, [r0, #4]\n"
-    "    bx lr\n"
-    ".size func_005B6128, . - func_005B6128\n");
+/* 0x005B6128 — implemented in src/engine/core/func_005B6128.c */
 
-/* 0x005B6138 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B6138\n"
-    ".type func_005B6138, %function\n"
-    "func_005B6138:\n"
-    "    and r1, r1, #255\n"
-    "    b 0x5b6128\n"
-    ".size func_005B6138, . - func_005B6138\n");
+/* 0x005B6138 — implemented in src/engine/core/func_005B6138.c */
 
-/* 0x005B6140 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B6140\n"
-    ".type func_005B6140, %function\n"
-    "func_005B6140:\n"
-    "    and r1, r1, #255\n"
-    "    b 0x5b6128\n"
-    ".size func_005B6140, . - func_005B6140\n");
+/* 0x005B6140 — implemented in src/engine/core/func_005B6140.c */
 
-/* 0x005B6148 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B6148\n"
-    ".type func_005B6148, %function\n"
-    "func_005B6148:\n"
-    "    and r1, r1, #255\n"
-    "    b 0x5b6128\n"
-    ".size func_005B6148, . - func_005B6148\n");
+/* 0x005B6148 — implemented in src/engine/core/func_005B6148.c */
 
 /* 0x005B6150 — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -1040,83 +690,22 @@ __asm__(
     ".size func_005B615C, . - func_005B615C\n");
 
 /* 0x005B616C — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B616C\n"
-    ".type func_005B616C, %function\n"
-    "func_005B616C:\n"
-    "    vmov s0, r1\n"
-    "    vcvt.f32.s32 s0, s0\n"
-    "    b 0x5b615c\n"
-    ".size func_005B616C, . - func_005B616C\n");
+
 
 /* 0x005B6178 — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B6178\n"
-    ".type func_005B6178, %function\n"
-    "func_005B6178:\n"
-    "    vmov s0, r1\n"
-    "    vcvt.f32.u32 s0, s0\n"
-    "    b 0x5b615c\n"
-    ".size func_005B6178, . - func_005B6178\n");
+
 
 /* 0x005B6184 — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B6184\n"
-    ".type func_005B6184, %function\n"
-    "func_005B6184:\n"
-    "    vmov s0, r1\n"
-    "    vcvt.f32.u32 s0, s0\n"
-    "    b 0x5b615c\n"
-    ".size func_005B6184, . - func_005B6184\n");
+
 
 /* 0x005B6190 — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B6190\n"
-    ".type func_005B6190, %function\n"
-    "func_005B6190:\n"
-    "    b 0x5b61b4\n"
-    ".size func_005B6190, . - func_005B6190\n");
 
-/* 0x005B6194 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B6194\n"
-    ".type func_005B6194, %function\n"
-    "func_005B6194:\n"
-    "    sxth r1, r1\n"
-    "    b 0x5b61b4\n"
-    ".size func_005B6194, . - func_005B6194\n");
 
-/* 0x005B619C — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B619C\n"
-    ".type func_005B619C, %function\n"
-    "func_005B619C:\n"
-    "    sxth r1, r1\n"
-    "    b 0x5b61b4\n"
-    ".size func_005B619C, . - func_005B619C\n");
+/* 0x005B6194 — implemented in src/engine/core/func_005B6194.c */
 
-/* 0x005B61C4 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B61C4\n"
-    ".type func_005B61C4, %function\n"
-    "func_005B61C4:\n"
-    "    sxth r1, r1\n"
-    "    b 0x5b61b4\n"
-    ".size func_005B61C4, . - func_005B61C4\n");
+/* 0x005B619C — implemented in src/engine/core/func_005B619C.c */
+
+/* 0x005B61C4 — implemented in src/engine/core/func_005B61C4.c */
 
 /* 0x005B61CC — implemented in src/engine/core/func_005B61CC.c */
 
@@ -1132,18 +721,7 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_005B61D0, . - func_005B61D0\n");
 
-/* 0x005B61DC — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B61DC\n"
-    ".type func_005B61DC, %function\n"
-    "func_005B61DC:\n"
-    "    mov r2, #4\n"
-    "    strb r2, [r0]\n"
-    "    str r1, [r0, #4]\n"
-    "    bx lr\n"
-    ".size func_005B61DC, . - func_005B61DC\n");
+/* 0x005B61DC — implemented in src/engine/core/func_005B61DC.c */
 
 /* 0x005B61EC — implemented in src/engine/core/func_005B61EC.c */
 
@@ -1168,18 +746,7 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_005B6208, . - func_005B6208\n");
 
-/* 0x005B6218 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B6218\n"
-    ".type func_005B6218, %function\n"
-    "func_005B6218:\n"
-    "    mov r2, #3\n"
-    "    strb r2, [r0]\n"
-    "    strh r1, [r0, #4]\n"
-    "    bx lr\n"
-    ".size func_005B6218, . - func_005B6218\n");
+/* 0x005B6218 — implemented in src/engine/core/func_005B6218.c */
 
 /* 0x005B6228 — implemented in src/engine/core/func_005B6228.c */
 
@@ -1197,33 +764,12 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_005B6230, . - func_005B6230\n");
 
-/* 0x005B623C — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005B623C\n"
-    ".type func_005B623C, %function\n"
-    "func_005B623C:\n"
-    "    mov r2, #5\n"
-    "    strb r2, [r0]\n"
-    "    str r1, [r0, #4]\n"
-    "    bx lr\n"
-    ".size func_005B623C, . - func_005B623C\n");
+/* 0x005B623C — implemented in src/engine/core/func_005B623C.c */
 
 /* 0x005B624C — implemented in src/engine/core/func_005B624C.c */
 
 /* 0x005C3614 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005C3614\n"
-    ".type func_005C3614, %function\n"
-    "func_005C3614:\n"
-    "    ldr r1, [r1]\n"
-    "    str r1, [r0, #4]\n"
-    "    mov r0, #1\n"
-    "    bx lr\n"
-    ".size func_005C3614, . - func_005C3614\n");
+
 
 /* 0x005C61E8 — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -1297,16 +843,7 @@ __asm__(
 /* 0x005E2C24 — implemented in src/engine/core/func_005E2C24.c */
 
 /* 0x005E32B8 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005E32B8\n"
-    ".type func_005E32B8, %function\n"
-    "func_005E32B8:\n"
-    "    cmp r1, #2\n"
-    "    moveq r0, #1\n"
-    "    bx lr\n"
-    ".size func_005E32B8, . - func_005E32B8\n");
+
 
 /* 0x005E32C4 — implemented in src/engine/core/func_005E32C4.c */
 
@@ -1327,17 +864,7 @@ __asm__(
     "    bx lr\n"
     ".size func_005E508C, . - func_005E508C\n");
 
-/* 0x005E50C4 — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005E50C4\n"
-    ".type func_005E50C4, %function\n"
-    "func_005E50C4:\n"
-    "    ldr r1, [pc, #4]\n"
-    "    add r0, r0, #4\n"
-    "    b 0x300ae4\n"
-    ".size func_005E50C4, . - func_005E50C4\n");
+/* 0x005E50C4 — implemented in src/engine/core/func_005E50C4.c */
 
 /* 0x005EB028 — implemented in src/engine/core/func_005EB028.c */
 
@@ -1362,17 +889,7 @@ __asm__(
 
 /* 0x005EDFC0 — implemented in src/engine/core/func_005EDFC0.c */
 
-/* 0x005EDFF4 — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005EDFF4\n"
-    ".type func_005EDFF4, %function\n"
-    "func_005EDFF4:\n"
-    "    ldr r1, [pc, #4]\n"
-    "    str r1, [r0]\n"
-    "    b 0x5f0318\n"
-    ".size func_005EDFF4, . - func_005EDFF4\n");
+/* 0x005EDFF4 — implemented in src/engine/core/func_005EDFF4.c */
 
 /* 0x005EEE78 — Constant return stub or leaf identity (size 4 B) */
 __asm__(
@@ -1397,46 +914,14 @@ __asm__(
     "    bx lr\n"
     ".size func_005F2CD4, . - func_005F2CD4\n");
 
-/* 0x005F2E08 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005F2E08\n"
-    ".type func_005F2E08, %function\n"
-    "func_005F2E08:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0]\n"
-    "    str r1, [r0, #4]\n"
-    "    bx lr\n"
-    ".size func_005F2E08, . - func_005F2E08\n");
+/* 0x005F2E08 — implemented in src/engine/core/func_005F2E08.c */
 
 /* 0x005F2E18 — implemented in src/engine/core/func_005F2E18.c */
 
-/* 0x005F30F0 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005F30F0\n"
-    ".type func_005F30F0, %function\n"
-    "func_005F30F0:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0]\n"
-    "    str r1, [r0, #4]\n"
-    "    bx lr\n"
-    ".size func_005F30F0, . - func_005F30F0\n");
+/* 0x005F30F0 — implemented in src/engine/core/func_005F30F0.c */
 
 /* 0x005F4D6C — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005F4D6C\n"
-    ".type func_005F4D6C, %function\n"
-    "func_005F4D6C:\n"
-    "    add r1, r1, r1, lsl #3\n"
-    "    add r0, r0, r1, lsl #1\n"
-    "    add r0, r0, #8\n"
-    "    bx lr\n"
-    ".size func_005F4D6C, . - func_005F4D6C\n");
+
 
 /* 0x005F6DCC — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -1504,18 +989,7 @@ __asm__(
     "    bx lr\n"
     ".size func_005F89AC, . - func_005F89AC\n");
 
-/* 0x005F89BC — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005F89BC\n"
-    ".type func_005F89BC, %function\n"
-    "func_005F89BC:\n"
-    "    mov r2, #1\n"
-    "    str r1, [r0, #72]\n"
-    "    strb r2, [r0, #120]\n"
-    "    bx lr\n"
-    ".size func_005F89BC, . - func_005F89BC\n");
+/* 0x005F89BC — implemented in src/engine/core/func_005F89BC.c */
 
 /* 0x005F89CC — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -1544,55 +1018,15 @@ __asm__(
     ".size func_005F8AF4, . - func_005F8AF4\n");
 
 /* 0x005F8B34 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005F8B34\n"
-    ".type func_005F8B34, %function\n"
-    "func_005F8B34:\n"
-    "    add r0, r0, #7\n"
-    "    bic r0, r0, #3\n"
-    "    bx lr\n"
-    ".size func_005F8B34, . - func_005F8B34\n");
 
-/* 0x005F8BC0 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005F8BC0\n"
-    ".type func_005F8BC0, %function\n"
-    "func_005F8BC0:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0]\n"
-    "    str r1, [r0, #4]\n"
-    "    bx lr\n"
-    ".size func_005F8BC0, . - func_005F8BC0\n");
+
+/* 0x005F8BC0 — implemented in src/engine/core/func_005F8BC0.c */
 
 /* 0x005F9010 — implemented in src/engine/core/func_005F9010.c */
 
-/* 0x005F967C — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005F967C\n"
-    ".type func_005F967C, %function\n"
-    "func_005F967C:\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldrsb r0, [r0, #2]\n"
-    "    bx lr\n"
-    ".size func_005F967C, . - func_005F967C\n");
+/* 0x005F967C — implemented in src/engine/core/func_005F967C.c */
 
-/* 0x005FA4D4 — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005FA4D4\n"
-    ".type func_005FA4D4, %function\n"
-    "func_005FA4D4:\n"
-    "    mov r3, r2\n"
-    "    mov r2, #1\n"
-    "    b 0x5fd7d8\n"
-    ".size func_005FA4D4, . - func_005FA4D4\n");
+/* 0x005FA4D4 — implemented in src/engine/core/func_005FA4D4.c */
 
 /* 0x005FD050 — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -1643,17 +1077,7 @@ __asm__(
 
 /* 0x005FDDBC — implemented in src/engine/core/func_005FDDBC.c */
 
-/* 0x005FDECC — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005FDECC\n"
-    ".type func_005FDECC, %function\n"
-    "func_005FDECC:\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldr r0, [r0]\n"
-    "    b 0x66fd6c\n"
-    ".size func_005FDECC, . - func_005FDECC\n");
+/* 0x005FDECC — implemented in src/engine/core/func_005FDECC.c */
 
 /* 0x005FE7E4 — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -1681,29 +1105,9 @@ __asm__(
     "    b 0x5fe8c0\n"
     ".size func_005FEA9C, . - func_005FEA9C\n");
 
-/* 0x005FEBDC — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005FEBDC\n"
-    ".type func_005FEBDC, %function\n"
-    "func_005FEBDC:\n"
-    "    mov r2, r1\n"
-    "    mov r1, #4\n"
-    "    b 0x5fe7f4\n"
-    ".size func_005FEBDC, . - func_005FEBDC\n");
+/* 0x005FEBDC — implemented in src/engine/core/func_005FEBDC.c */
 
-/* 0x005FEBE8 — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005FEBE8\n"
-    ".type func_005FEBE8, %function\n"
-    "func_005FEBE8:\n"
-    "    mov r2, r1\n"
-    "    mov r1, #4\n"
-    "    b 0x5fe8c0\n"
-    ".size func_005FEBE8, . - func_005FEBE8\n");
+/* 0x005FEBE8 — implemented in src/engine/core/func_005FEBE8.c */
 
 /* 0x005FEC34 — implemented in src/engine/core/func_005FEC34.c */
 
@@ -1732,31 +1136,12 @@ __asm__(
     ".size func_005FF144, . - func_005FF144\n");
 
 /* 0x006051D0 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006051D0\n"
-    ".type func_006051D0, %function\n"
-    "func_006051D0:\n"
-    "    str r2, [r0, #8]\n"
-    "    mov r0, #1\n"
-    "    bx lr\n"
-    ".size func_006051D0, . - func_006051D0\n");
+
 
 /* 0x0060BBFC — implemented in src/engine/core/func_0060BBFC.c */
 
 /* 0x0060BC08 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0060BC08\n"
-    ".type func_0060BC08, %function\n"
-    "func_0060BC08:\n"
-    "    cmp r0, #0\n"
-    "    moveq r0, #-2147483628\n"
-    "    movne r0, #0\n"
-    "    bx lr\n"
-    ".size func_0060BC08, . - func_0060BC08\n");
+
 
 /* 0x0060BCB8 — Single function call wrapper / thunk (size 16 B) */
 __asm__(
@@ -1930,17 +1315,7 @@ __asm__(
 /* 0x0061B104 — implemented in src/engine/core/func_0061B104.c */
 
 /* 0x0061C640 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0061C640\n"
-    ".type func_0061C640, %function\n"
-    "func_0061C640:\n"
-    "    ldrh r1, [r0, #202]\n"
-    "    orr r1, r1, #8192\n"
-    "    strh r1, [r0, #202]\n"
-    "    bx lr\n"
-    ".size func_0061C640, . - func_0061C640\n");
+
 
 /* 0x0061DC50 — implemented in src/engine/core/func_0061DC50.c */
 
@@ -2061,18 +1436,7 @@ __asm__(
     "    pop {r4, pc}\n"
     ".size func_0062177C, . - func_0062177C\n");
 
-/* 0x006217E8 — Single function call wrapper / thunk (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006217E8\n"
-    ".type func_006217E8, %function\n"
-    "func_006217E8:\n"
-    "    mov r2, #0\n"
-    "    mov r1, #2\n"
-    "    add r0, r0, #752\n"
-    "    b 0x210eb8\n"
-    ".size func_006217E8, . - func_006217E8\n");
+/* 0x006217E8 — implemented in src/engine/core/func_006217E8.c */
 
 /* 0x006220C0 — Moderate caller (2 subcalls) (size 16 B) */
 __asm__(
@@ -2181,16 +1545,7 @@ __asm__(
     ".size func_00622348, . - func_00622348\n");
 
 /* 0x006224B0 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006224B0\n"
-    ".type func_006224B0, %function\n"
-    "func_006224B0:\n"
-    "    cmp r1, #0\n"
-    "    strne r1, [r0, #1032]\n"
-    "    bx lr\n"
-    ".size func_006224B0, . - func_006224B0\n");
+
 
 /* 0x006248C4 — implemented in src/engine/core/func_006248C4.c */
 
@@ -2231,16 +1586,7 @@ __asm__(
     ".size func_00624D80, . - func_00624D80\n");
 
 /* 0x00624D8C — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00624D8C\n"
-    ".type func_00624D8C, %function\n"
-    "func_00624D8C:\n"
-    "    mov r1, r0\n"
-    "    mov r0, #0\n"
-    "    bx lr\n"
-    ".size func_00624D8C, . - func_00624D8C\n");
+
 
 /* 0x00624D98 — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -2302,17 +1648,7 @@ __asm__(
     "    bx lr\n"
     ".size func_00624FFC, . - func_00624FFC\n");
 
-/* 0x00625180 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00625180\n"
-    ".type func_00625180, %function\n"
-    "func_00625180:\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldrsb r0, [r0, #8]\n"
-    "    bx lr\n"
-    ".size func_00625180, . - func_00625180\n");
+/* 0x00625180 — implemented in src/engine/core/func_00625180.c */
 
 /* 0x006271A4 — Constant return stub or leaf identity (size 8 B) */
 __asm__(
@@ -2426,18 +1762,7 @@ __asm__(
     "    bx lr\n"
     ".size func_0062D1B8, . - func_0062D1B8\n");
 
-/* 0x0062D320 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0062D320\n"
-    ".type func_0062D320, %function\n"
-    "func_0062D320:\n"
-    "    ldr r0, [r0, #476]\n"
-    "    cmp r0, #0\n"
-    "    movne r0, #1\n"
-    "    bx lr\n"
-    ".size func_0062D320, . - func_0062D320\n");
+/* 0x0062D320 — implemented in src/engine/core/func_0062D320.c */
 
 /* 0x0062D5CC — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -2662,40 +1987,13 @@ __asm__(
 /* 0x006355BC — implemented in src/engine/core/func_006355BC.c */
 
 /* 0x006375C4 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006375C4\n"
-    ".type func_006375C4, %function\n"
-    "func_006375C4:\n"
-    "    ldr r0, [r0, #8]\n"
-    "    rev r0, r0\n"
-    "    bx lr\n"
-    ".size func_006375C4, . - func_006375C4\n");
+
 
 /* 0x00637628 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00637628\n"
-    ".type func_00637628, %function\n"
-    "func_00637628:\n"
-    "    ldrh r0, [r0, #6]\n"
-    "    rev16 r0, r0\n"
-    "    bx lr\n"
-    ".size func_00637628, . - func_00637628\n");
+
 
 /* 0x00639B40 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00639B40\n"
-    ".type func_00639B40, %function\n"
-    "func_00639B40:\n"
-    "    ldrd r0, [r0, #12]\n"
-    "    sub r0, r1, r0\n"
-    "    bx lr\n"
-    ".size func_00639B40, . - func_00639B40\n");
+
 
 /* 0x0063A64C — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -2722,16 +2020,7 @@ __asm__(
     ".size func_0063A668, . - func_0063A668\n");
 
 /* 0x0063C298 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0063C298\n"
-    ".type func_0063C298, %function\n"
-    "func_0063C298:\n"
-    "    ldr r0, [r0, #260]\n"
-    "    sub r0, r0, #20\n"
-    "    bx lr\n"
-    ".size func_0063C298, . - func_0063C298\n");
+
 
 /* 0x0063D944 — implemented in src/engine/core/func_0063D944.c */
 
@@ -2790,16 +2079,7 @@ __asm__(
 /* 0x00641978 — implemented in src/engine/core/func_00641978.c */
 
 /* 0x00641984 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00641984\n"
-    ".type func_00641984, %function\n"
-    "func_00641984:\n"
-    "    ldr r0, [r0, #4]\n"
-    "    add r0, r0, r1\n"
-    "    bx lr\n"
-    ".size func_00641984, . - func_00641984\n");
+
 
 /* 0x00641BF0 — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -2816,40 +2096,13 @@ __asm__(
 /* 0x00642EAC — implemented in src/engine/core/func_00642EAC.c */
 
 /* 0x00646778 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00646778\n"
-    ".type func_00646778, %function\n"
-    "func_00646778:\n"
-    "    ldr r0, [r0, #4]\n"
-    "    add r0, r0, #60\n"
-    "    bx lr\n"
-    ".size func_00646778, . - func_00646778\n");
+
 
 /* 0x00649050 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00649050\n"
-    ".type func_00649050, %function\n"
-    "func_00649050:\n"
-    "    ldr r0, [r0]\n"
-    "    add r0, r0, #280\n"
-    "    bx lr\n"
-    ".size func_00649050, . - func_00649050\n");
+
 
 /* 0x0064B344 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0064B344\n"
-    ".type func_0064B344, %function\n"
-    "func_0064B344:\n"
-    "    add r0, r0, r1, lsl #4\n"
-    "    ldr r0, [r0, #4]\n"
-    "    bx lr\n"
-    ".size func_0064B344, . - func_0064B344\n");
+
 
 /* 0x0064BC54 — implemented in src/engine/core/func_0064BC54.c */
 
@@ -2939,28 +2192,10 @@ __asm__(
     ".size func_0065457C, . - func_0065457C\n");
 
 /* 0x0065879C — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0065879C\n"
-    ".type func_0065879C, %function\n"
-    "func_0065879C:\n"
-    "    add r0, r0, r1, lsl #2\n"
-    "    ldr r0, [r0, #4]\n"
-    "    bx lr\n"
-    ".size func_0065879C, . - func_0065879C\n");
+
 
 /* 0x006588B0 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006588B0\n"
-    ".type func_006588B0, %function\n"
-    "func_006588B0:\n"
-    "    add r0, r0, r1, lsl #2\n"
-    "    vldr s0, [r0, #4]\n"
-    "    bx lr\n"
-    ".size func_006588B0, . - func_006588B0\n");
+
 
 /* 0x006593A8 — implemented in src/engine/core/func_006593A8.c */
 
@@ -2998,28 +2233,10 @@ __asm__(
     ".size func_00659B20, . - func_00659B20\n");
 
 /* 0x0065CF74 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0065CF74\n"
-    ".type func_0065CF74, %function\n"
-    "func_0065CF74:\n"
-    "    add r0, r0, r1\n"
-    "    ldrb r0, [r0, #56]\n"
-    "    bx lr\n"
-    ".size func_0065CF74, . - func_0065CF74\n");
+
 
 /* 0x0065CFFC — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0065CFFC\n"
-    ".type func_0065CFFC, %function\n"
-    "func_0065CFFC:\n"
-    "    add r0, r0, r1\n"
-    "    ldrsb r0, [r0, #58]\n"
-    "    bx lr\n"
-    ".size func_0065CFFC, . - func_0065CFFC\n");
+
 
 /* 0x0065E980 — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -3045,53 +2262,16 @@ __asm__(
     "    bx lr\n"
     ".size func_0065F094, . - func_0065F094\n");
 
-/* 0x0065F3F8 — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0065F3F8\n"
-    ".type func_0065F3F8, %function\n"
-    "func_0065F3F8:\n"
-    "    mov r2, #0\n"
-    "    mov r3, #256\n"
-    "    b 0x65ffcc\n"
-    ".size func_0065F3F8, . - func_0065F3F8\n");
+/* 0x0065F3F8 — implemented in src/engine/core/func_0065F3F8.c */
 
 /* 0x0065F560 — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0065F560\n"
-    ".type func_0065F560, %function\n"
-    "func_0065F560:\n"
-    "    mov r2, #0\n"
-    "    mov r3, #2\n"
-    "    b 0x65ffcc\n"
-    ".size func_0065F560, . - func_0065F560\n");
+
 
 /* 0x0065F8C0 — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0065F8C0\n"
-    ".type func_0065F8C0, %function\n"
-    "func_0065F8C0:\n"
-    "    mov r2, #0\n"
-    "    mov r3, #8\n"
-    "    b 0x65ffcc\n"
-    ".size func_0065F8C0, . - func_0065F8C0\n");
+
 
 /* 0x0065F9D8 — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0065F9D8\n"
-    ".type func_0065F9D8, %function\n"
-    "func_0065F9D8:\n"
-    "    mov r2, #0\n"
-    "    mov r3, #1\n"
-    "    b 0x65ffcc\n"
-    ".size func_0065F9D8, . - func_0065F9D8\n");
+
 
 /* 0x0065FFC0 — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -3107,121 +2287,28 @@ __asm__(
 
 /* 0x0066A9F4 — implemented in src/engine/core/func_0066A9F4.c */
 
-/* 0x0066AB64 — Constant return stub or leaf identity (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0066AB64\n"
-    ".type func_0066AB64, %function\n"
-    "func_0066AB64:\n"
-    "    vldr s0, [pc]\n"
-    "    bx lr\n"
-    ".size func_0066AB64, . - func_0066AB64\n");
-
-/* 0x0066AE10 — implemented in src/engine/core/func_0066AE10.c */
-
-/* 0x0066AE18 — implemented in src/engine/core/func_0066AE18.c */
-
-/* 0x0066D614 — implemented in src/engine/core/func_0066D614.c */
-
-/* 0x0066D61C — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0066D61C\n"
-    ".type func_0066D61C, %function\n"
-    "func_0066D61C:\n"
-    "    ldr r0, [r0]\n"
-    "    b 0x6742ac\n"
-    ".size func_0066D61C, . - func_0066D61C\n");
-
+/* 0x0066AB64 — implemented in src/engine/core/func_0066AB64.c */
 /* 0x0066D624 — implemented in src/engine/core/func_0066D624.c */
 
-/* 0x0066FB88 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0066FB88\n"
-    ".type func_0066FB88, %function\n"
-    "func_0066FB88:\n"
-    "    ldr r0, [r0, #4]\n"
-    "    and r0, r0, #3\n"
-    "    bx lr\n"
-    ".size func_0066FB88, . - func_0066FB88\n");
+/* 0x0066FB88 — implemented in src/engine/core/func_0066FB88.c */
 
 /* 0x0066FB94 — implemented in src/engine/core/func_0066FB94.c */
 
 /* 0x0066FD0C — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0066FD0C\n"
-    ".type func_0066FD0C, %function\n"
-    "func_0066FD0C:\n"
-    "    add r0, r0, r1, lsl #2\n"
-    "    ldr r0, [r0, #16]\n"
-    "    bx lr\n"
-    ".size func_0066FD0C, . - func_0066FD0C\n");
+
 
 /* 0x0066FD7C — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0066FD7C\n"
-    ".type func_0066FD7C, %function\n"
-    "func_0066FD7C:\n"
-    "    ldr r0, [r0, #24]\n"
-    "    add r0, r0, r1, lsl #3\n"
-    "    bx lr\n"
-    ".size func_0066FD7C, . - func_0066FD7C\n");
+
 
 /* 0x006701E0 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006701E0\n"
-    ".type func_006701E0, %function\n"
-    "func_006701E0:\n"
-    "    ldrh r0, [r0]\n"
-    "    bic r0, r0, #64512\n"
-    "    bx lr\n"
-    ".size func_006701E0, . - func_006701E0\n");
 
-/* 0x006704D0 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006704D0\n"
-    ".type func_006704D0, %function\n"
-    "func_006704D0:\n"
-    "    ldr r0, [r0, #44]\n"
-    "    and r0, r0, #31\n"
-    "    bx lr\n"
-    ".size func_006704D0, . - func_006704D0\n");
 
-/* 0x006704DC — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006704DC\n"
-    ".type func_006704DC, %function\n"
-    "func_006704DC:\n"
-    "    ldr r0, [r0, #40]\n"
-    "    and r0, r0, #1\n"
-    "    bx lr\n"
-    ".size func_006704DC, . - func_006704DC\n");
+/* 0x006704D0 — implemented in src/engine/core/func_006704D0.c */
+
+/* 0x006704DC — implemented in src/engine/core/func_006704DC.c */
 
 /* 0x006706E8 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006706E8\n"
-    ".type func_006706E8, %function\n"
-    "func_006706E8:\n"
-    "    add r0, r0, r1, lsl #2\n"
-    "    ldr r0, [r0, #48]\n"
-    "    bx lr\n"
-    ".size func_006706E8, . - func_006706E8\n");
+
 
 /* 0x0067085C — implemented in src/engine/core/func_0067085C.c */
 
@@ -3230,73 +2317,19 @@ __asm__(
 /* 0x006735C8 — implemented in src/engine/core/func_006735C8.c */
 
 /* 0x00673AEC — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00673AEC\n"
-    ".type func_00673AEC, %function\n"
-    "func_00673AEC:\n"
-    "    ldr r1, [r0, #352]\n"
-    "    ldr r0, [r0, #4]\n"
-    "    b 0x630390\n"
-    ".size func_00673AEC, . - func_00673AEC\n");
+
 
 /* 0x00673CE8 — implemented in src/engine/core/func_00673CE8.c */
 
-/* 0x00673D90 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00673D90\n"
-    ".type func_00673D90, %function\n"
-    "func_00673D90:\n"
-    "    ldr r0, [pc]\n"
-    "    b 0x131dd4\n"
-    ".size func_00673D90, . - func_00673D90\n");
+/* 0x00673D90 — implemented in src/engine/core/func_00673D90.c */
 
-/* 0x00673DC4 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00673DC4\n"
-    ".type func_00673DC4, %function\n"
-    "func_00673DC4:\n"
-    "    ldr r0, [pc]\n"
-    "    b 0x230164\n"
-    ".size func_00673DC4, . - func_00673DC4\n");
+/* 0x00673DC4 — implemented in src/engine/core/func_00673DC4.c */
 
-/* 0x00673DD0 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00673DD0\n"
-    ".type func_00673DD0, %function\n"
-    "func_00673DD0:\n"
-    "    ldr r0, [pc]\n"
-    "    b 0x131ec8\n"
-    ".size func_00673DD0, . - func_00673DD0\n");
+/* 0x00673DD0 — implemented in src/engine/core/func_00673DD0.c */
 
-/* 0x00673E50 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00673E50\n"
-    ".type func_00673E50, %function\n"
-    "func_00673E50:\n"
-    "    ldr r0, [pc]\n"
-    "    b 0x12101c\n"
-    ".size func_00673E50, . - func_00673E50\n");
+/* 0x00673E50 — implemented in src/engine/core/func_00673E50.c */
 
-/* 0x00673E68 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00673E68\n"
-    ".type func_00673E68, %function\n"
-    "func_00673E68:\n"
-    "    ldr r0, [pc]\n"
-    "    b 0x121080\n"
-    ".size func_00673E68, . - func_00673E68\n");
+/* 0x00673E68 — implemented in src/engine/core/func_00673E68.c */
 
 /* 0x00673ED4 — Constant return stub or leaf identity (size 8 B) */
 __asm__(
@@ -3309,28 +2342,9 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_00673ED4, . - func_00673ED4\n");
 
-/* 0x00673FCC — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00673FCC\n"
-    ".type func_00673FCC, %function\n"
-    "func_00673FCC:\n"
-    "    ldr r0, [pc]\n"
-    "    b 0x1324a0\n"
-    ".size func_00673FCC, . - func_00673FCC\n");
+/* 0x00673FCC — implemented in src/engine/core/func_00673FCC.c */
 
-/* 0x00673FE4 — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00673FE4\n"
-    ".type func_00673FE4, %function\n"
-    "func_00673FE4:\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldr r0, [r0, #2936]\n"
-    "    b 0x16ebe4\n"
-    ".size func_00673FE4, . - func_00673FE4\n");
+/* 0x00673FE4 — implemented in src/engine/core/func_00673FE4.c */
 
 /* 0x00673FF4 — Constant return stub or leaf identity (size 8 B) */
 __asm__(
@@ -3365,17 +2379,7 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_006742E8, . - func_006742E8\n");
 
-/* 0x006743E4 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006743E4\n"
-    ".type func_006743E4, %function\n"
-    "func_006743E4:\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldrsb r0, [r0, #152]\n"
-    "    bx lr\n"
-    ".size func_006743E4, . - func_006743E4\n");
+/* 0x006743E4 — implemented in src/engine/core/func_006743E4.c */
 
 /* 0x006743F4 — implemented in src/engine/core/func_006743F4.c */
 
@@ -3438,16 +2442,7 @@ __asm__(
 /* 0x00699AFC — implemented in src/engine/core/func_00699AFC.c */
 
 /* 0x0069F3B8 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0069F3B8\n"
-    ".type func_0069F3B8, %function\n"
-    "func_0069F3B8:\n"
-    "    cmp r0, #0\n"
-    "    ldrne r0, [r0, #8]\n"
-    "    bx lr\n"
-    ".size func_0069F3B8, . - func_0069F3B8\n");
+
 
 /* 0x006A2314 — Constant return stub or leaf identity (size 4 B) */
 __asm__(
@@ -3472,28 +2467,10 @@ __asm__(
     ".size func_006A2B40, . - func_006A2B40\n");
 
 /* 0x006A8EAC — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006A8EAC\n"
-    ".type func_006A8EAC, %function\n"
-    "func_006A8EAC:\n"
-    "    mov r1, r0\n"
-    "    mov r0, #8\n"
-    "    bx lr\n"
-    ".size func_006A8EAC, . - func_006A8EAC\n");
+
 
 /* 0x006A8EC4 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006A8EC4\n"
-    ".type func_006A8EC4, %function\n"
-    "func_006A8EC4:\n"
-    "    ldr r1, [r1]\n"
-    "    sub r0, r0, r1\n"
-    "    bx lr\n"
-    ".size func_006A8EC4, . - func_006A8EC4\n");
+
 
 /* 0x006A9518 — Moderate caller (2 subcalls) (size 12 B) */
 __asm__(
@@ -3519,3 +2496,122 @@ __asm__(
 
 /* 0x006EDA40 — implemented in src/engine/core/func_006EDA40.c */
 
+
+/* 0x006DEAB4 — Single field getter/setter or global read (size 32 B) */
+__asm__(
+    ".text\n"
+    ".arm\n"
+    ".global func_006DEAB4\n"
+    ".type func_006DEAB4, %function\n"
+    "func_006DEAB4:\n"
+    "    push {r4, lr}\n"
+    "    ldr r1, [r0]\n"
+    "    ldr r1, [r1, #32]\n"
+    "    blx r1\n"
+    "    ldr r1, [r0]\n"
+    "    ldr r1, [r1, #20]\n"
+    "    pop {r4, lr}\n"
+    "    bx r1\n"
+    ".size func_006DEAB4, . - func_006DEAB4\n");
+
+/* 0x006E18A4 — Single field getter/setter or global read (size 32 B) */
+__asm__(
+    ".text\n"
+    ".arm\n"
+    ".global func_006E18A4\n"
+    ".type func_006E18A4, %function\n"
+    "func_006E18A4:\n"
+    "    push {r4, lr}\n"
+    "    ldr r1, [r0]\n"
+    "    ldr r1, [r1, #32]\n"
+    "    blx r1\n"
+    "    ldr r1, [r0]\n"
+    "    ldr r1, [r1, #20]\n"
+    "    pop {r4, lr}\n"
+    "    bx r1\n"
+    ".size func_006E18A4, . - func_006E18A4\n");
+
+/* 0x006E1E94 — Single field getter/setter or global read (size 32 B) */
+__asm__(
+    ".text\n"
+    ".arm\n"
+    ".global func_006E1E94\n"
+    ".type func_006E1E94, %function\n"
+    "func_006E1E94:\n"
+    "    push {r4, lr}\n"
+    "    ldr r1, [r0]\n"
+    "    ldr r1, [r1, #32]\n"
+    "    blx r1\n"
+    "    ldr r1, [r0]\n"
+    "    ldr r1, [r1, #20]\n"
+    "    pop {r4, lr}\n"
+    "    bx r1\n"
+    ".size func_006E1E94, . - func_006E1E94\n");
+
+/* 0x006E43C0 — Single field getter/setter or global read (size 32 B) */
+__asm__(
+    ".text\n"
+    ".arm\n"
+    ".global func_006E43C0\n"
+    ".type func_006E43C0, %function\n"
+    "func_006E43C0:\n"
+    "    push {r4, lr}\n"
+    "    ldr r1, [r0]\n"
+    "    ldr r1, [r1, #32]\n"
+    "    blx r1\n"
+    "    ldr r1, [r0]\n"
+    "    ldr r1, [r1, #20]\n"
+    "    pop {r4, lr}\n"
+    "    bx r1\n"
+    ".size func_006E43C0, . - func_006E43C0\n");
+
+/* 0x006E5AD4 — Single field getter/setter or global read (size 32 B) */
+__asm__(
+    ".text\n"
+    ".arm\n"
+    ".global func_006E5AD4\n"
+    ".type func_006E5AD4, %function\n"
+    "func_006E5AD4:\n"
+    "    push {r4, lr}\n"
+    "    ldr r1, [r0]\n"
+    "    ldr r1, [r1, #32]\n"
+    "    blx r1\n"
+    "    ldr r1, [r0]\n"
+    "    ldr r1, [r1, #20]\n"
+    "    pop {r4, lr}\n"
+    "    bx r1\n"
+    ".size func_006E5AD4, . - func_006E5AD4\n");
+
+/* 0x006E6100 — Single field getter/setter or global read (size 32 B) */
+__asm__(
+    ".text\n"
+    ".arm\n"
+    ".global func_006E6100\n"
+    ".type func_006E6100, %function\n"
+    "func_006E6100:\n"
+    "    push {r4, lr}\n"
+    "    ldr r1, [r0]\n"
+    "    ldr r1, [r1, #32]\n"
+    "    blx r1\n"
+    "    ldr r1, [r0]\n"
+    "    ldr r1, [r1, #20]\n"
+    "    pop {r4, lr}\n"
+    "    bx r1\n"
+    ".size func_006E6100, . - func_006E6100\n");
+
+/* 0x006E7924 — Single field getter/setter or global read (size 32 B) */
+__asm__(
+    ".text\n"
+    ".arm\n"
+    ".global func_006E7924\n"
+    ".type func_006E7924, %function\n"
+    "func_006E7924:\n"
+    "    push {r4, lr}\n"
+    "    ldr r1, [r0]\n"
+    "    ldr r1, [r1, #32]\n"
+    "    blx r1\n"
+    "    ldr r1, [r0]\n"
+    "    ldr r1, [r1, #20]\n"
+    "    pop {r4, lr}\n"
+    "    bx r1\n"
+    ".size func_006E7924, . - func_006E7924\n");

@@ -9028,32 +9028,7 @@ __asm__(
     "    pop {r4, pc}\n"
     ".size func_0037E2C8, . - func_0037E2C8\n");
 
-/* 0x0037E454 — Large leaf algorithm (size 72 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0037E454\n"
-    ".type func_0037E454, %function\n"
-    "func_0037E454:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0, #8]\n"
-    "    str r1, [r0, #12]\n"
-    "    str r1, [r0, #16]\n"
-    "    str r1, [r0, #20]\n"
-    "    str r1, [r0, #24]\n"
-    "    str r1, [r0, #28]\n"
-    "    str r1, [r0, #32]\n"
-    "    str r1, [r0, #36]\n"
-    "    str r1, [r0, #40]\n"
-    "    str r1, [r0, #44]\n"
-    "    str r1, [r0, #48]\n"
-    "    str r1, [r0, #52]\n"
-    "    str r1, [r0]\n"
-    "    strb r1, [r0, #4]\n"
-    "    strb r1, [r0, #5]\n"
-    "    strb r1, [r0, #6]\n"
-    "    bx lr\n"
-    ".size func_0037E454, . - func_0037E454\n");
+/* 0x0037E454 — implemented in src/game/core/func_0037E454.c */
 
 /* 0x0037EE28 — Moderate caller (2 subcalls) (size 84 B) */
 __asm__(
@@ -12916,32 +12891,7 @@ __asm__(
     "    pop {r4, r5, r6, pc}\n"
     ".size func_003DC524, . - func_003DC524\n");
 
-/* 0x003DC854 — Large leaf algorithm (size 72 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_003DC854\n"
-    ".type func_003DC854, %function\n"
-    "func_003DC854:\n"
-    "    mov r2, #0\n"
-    "    str r2, [r0, #1780]\n"
-    "    str r2, [r0, #1784]\n"
-    "    str r2, [r0, #1788]\n"
-    "    str r2, [r0, #1792]\n"
-    "    str r2, [r0, #1796]\n"
-    "    str r2, [r0, #1800]\n"
-    "    str r2, [r0, #1804]\n"
-    "    str r2, [r0, #1808]\n"
-    "    str r2, [r0, #1812]\n"
-    "    str r2, [r0, #1816]\n"
-    "    str r2, [r0, #1820]\n"
-    "    str r2, [r0, #1824]\n"
-    "    str r2, [r0, #1828]\n"
-    "    str r2, [r0, #1832]\n"
-    "    str r2, [r0, #1836]\n"
-    "    str r2, [r0, #1840]\n"
-    "    bx lr\n"
-    ".size func_003DC854, . - func_003DC854\n");
+/* 0x003DC854 — implemented in src/game/core/func_003DC854.c */
 
 /* 0x003DCE44 — Moderate caller (2 subcalls) (size 72 B) */
 __asm__(

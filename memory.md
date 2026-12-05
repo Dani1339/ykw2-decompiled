@@ -1,7 +1,7 @@
 # Memoria del Proyecto — Yo-kai Watch 2: Psychic Specters (3DS)
 
 > **Última actualización:** 2026-12-04
-> **Estado:** catálogo cerrado salvo solapamientos estructurales — 18,071 C/C++ + 1 ASM = 18,072/18,225 (4,685,721 B únicos), **0 regresiones locales**; las 194 entradas restantes del analizador son duplicados solapados, no funciones únicas.
+> **Estado:** catálogo cerrado salvo solapamientos estructurales — 18,071 C/C++ + 1 ASM = 18,072/18,225 (4,686,077 B únicos), **0 regresiones locales**; las 194 entradas restantes del analizador son duplicados solapados, no funciones únicas.
 > **Fuente canónica de progreso:** `config/functions.csv` + `README.md`.
 > Este documento es la memoria operativa para agentes: qué se hizo, qué falta, qué decisiones técnicas importan y cómo reanudar sin romper nada.
 
@@ -15,11 +15,11 @@
 | **Matched en manifiesto** | **18,071** (18,068 `matched` + 3 `community_matched`) |
 | Stubs ASM restantes | 1 (`clear_bss`, 36 B) |
 | Staged / WIP | 0 / 0 |
-| Bytes matched (C/C++) | **4,685,693 B** / 6,238,892 B (75.1046 % de `.text`) |
+| Bytes matched (C/C++) | **4,686,049 B** / 6,238,892 B (75.1103 % de `.text`) |
 | Layer 1 — CTR-SDK | 3,645 C matched |
 | Layer 2 — Level-5 Engine | 6,525 C matched |
 | Layer 3 — Game | 7,901 C matched |
-| **Cobertura única del catálogo** | **18,072 / 18,072** (4,685,721 B; 64,186 B de solapes contados una vez) |
+| **Cobertura única del catálogo** | **18,072 / 18,072** (4,677,335 B; 20 B de solapes contados una vez) |
 
 ### Verificación real en este entorno
 
@@ -186,10 +186,10 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
 
 - `tools/audit_progress.py`, `tools/export_live.py` y `tools/generate_report.py` calculan la **unión de rangos**, no la suma de tamaños. Un byte solapado cuenta una sola vez.
 - `README.md` incluye barras Unicode de progreso y dos gráficos Mermaid (funciones por capa y bytes cubiertos/pendientes), regenerados por `make progress`.
-- `config/catalog_overlaps.csv` contiene los **958 pares solapados** actuales del manifiesto (tras recortar 14 funciones sobredimensionadas).
-- Suma ingenua del catálogo: **4,749,907 B**; unión única: **4,685,721 B**; deduplicado: **64,186 B**.
+- `config/catalog_overlaps.csv` contiene los **3 pares solapados** actuales del manifiesto (958 → 3 tras la limpieza de contenedores; los 3 restantes son entradas alternativas legítimas).
+- Suma ingenua del catálogo: **4,750,343 B**; unión única: **4,686,077 B**; deduplicado: **64,266 B**.
 - Regenerar el informe con `make overlaps`.
-- Los solapes no son errores de build: muchos son funciones anidadas, alias o límites del analizador. La fase de limpieza fina debe revisar los límites reales antes de borrar o dividir entradas.
+- Los solapes no son errores de build: tras la limpieza quedan 3 casos de código compartido (wrappers SVC y epílogo `vpop`/`pop {pc}`). Ver `docs/modules/overlaps.md`.
 - `tools/retrim_catalog_function.py` recorta un stream exacto y actualiza su fila del manifiesto; `tools/regenerate_expected_symbols.py` regenera solo los `expected/*.o` afectados.
 - Los 14 recortes eliminaron 85 pares solapados y 6.492 B de doble conteo, a costa de 360 B de padding/literales que ya no se atribuyen a la función exterior.
 - Funciones recortadas: `func_00280D80`, `func_0017CBA4`, `func_0032EA74`, `func_00365EAC`, `func_00560CA8`, `func_0047E370`, `func_005B6980`, `func_0063F9B0`, `func_001D1148`, `func_0031003C`, `func_0024F730`, `func_003521E4`, `func_00412528` y `func_005FDEDC`.
@@ -267,16 +267,16 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
 - `make quality` ejecuta `make check` + auditoría de solapes + auditoría de legibilidad.
 - `make verify` es ahora un alias de `make quality`.
 - `pre-commit`/`pre-push` ejecutan `make quality` en vez de solo `make check`.
-- Estado actual del audit: **17.452 bloques asm, 147 anotados, 6 stubs de datos, 0 bloques raw**.
+- Estado actual del audit: **16.860 bloques asm, 147 anotados, 6 stubs de datos, 0 bloques raw**.
 
-### 5.18 Piloto de C real (230 funciones)
+### 5.18 Piloto de C real (822 funciones)
 
-- **230 funciones convertidas de asm a C real**, todas verificadas byte-exact:
-  - `src/engine/core/`: 85
-  - `src/game/core/`: 64
-  - `src/ctr/nn/nex/`: 39
-  - `src/ctr/nn/cecd/`: 25
-  - `src/engine/lxp/`: 17
+- **822 funciones convertidas de asm a C real**, todas verificadas byte-exact:
+  - `src/game/core/`: 346
+  - `src/engine/core/`: 248
+  - `src/ctr/nn/nex/`: 108
+  - `src/engine/lxp/`: 66
+  - `src/ctr/nn/cecd/`: 54
 - Cobertura del piloto por patrón:
   - Getters de campo (`ldr`, `ldrb`, `ldrh`, `ldrsb`, `ldrsh`) y de punteros anidados.
   - Setters de campo y zero-stores (`str`, `strb`, `strh`), incluidos inicializadores de varios campos con el mismo valor.
@@ -291,10 +291,134 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   - `-ffixed-r1 -ffixed-r2 -ffixed-r3` cuando el global getter usa `r1` como base.
   - `-fno-optimize-sibling-calls` para conservar `push/bl/pop` en los wrappers.
 - Prototipos añadidos a `include/engine/core.h`, `include/game/core.h`, `include/engine/lxp.h`, `include/ctr/nex.h` y al nuevo `include/ctr/cecd.h`.
-- Cobertura única añadida por el piloto: **+160 B** (de 4.685.561 B a **4.685.721 B**).
+- Tandas 4-12: **207 funciones** adicionales con inicializadores multi-campo (incluidos stores de distinto tamaño y valor), getters de globales con literal pool, thunks de cola con expresiones compuestas, wrappers `push/bl/pop` con retorno y tail-wrappers que reenvían el primer argumento.
+- Los getters/setters con pool literal pueden expandir su tamaño de manifiesto dentro de funciones envolventes ya catalogadas; por eso los solapes deduplicados suben de 64.186 a **64.246 B**.
+- La tanda final usa `-mcpu=arm926ej-s` para tres thunks `and r1,#255` que GCC/ARMv6 emitiría como `uxtb`.
+- Tanda 13: **11 wrappers** adicionales de carga condicional byte/halfword, inversión de un bit del retorno (`eor`), llamada con constante y retorno del primer argumento, y store de un byte constante tras la llamada.
+- Tanda 14: **3 thunks de cola** con desplazamiento/reordenación de argumentos y lecturas de globales; dos de ellos expanden el manifiesto de 12 a 16 B para incluir su literal.
+- Tanda 15: **24 funciones** de getters/setters globales y de campo, thunks virtuales, stores de `-1`, máscaras y operaciones sobre campos globales; 13 de ellas expanden el manifiesto para incluir literales.
+- Tanda 16: **26 funciones** nuevas. Se introduce **Clang** como compilador por objeto para 23 de ellas (condicionales `movne`, `stm` con literal y thunks de cola con orden de carga distinto al de GCC); el resto usa GCC/VFP. Se repararon tres bloques de catálogo multi-función afectados por las extracciones.
+- Tanda 17: **26 funciones** nuevas. Clang resuelve 22 inicializadores multi-campo con registros/orden de ARMCC; se añaden 4 operaciones read-modify-write con GCC. Se corrigieron firmas de prototipos antiguas (`a,b,c,d` sin tipos) en headers y fuentes.
+- Tanda 18: **56 funciones** nuevas. Clang resuelve 44 wrappers de dos llamadas con decodificación de campo y 12 tail-wrappers de dos llamadas. Se detectó y revirtió un falso positivo de 7 funciones virtuales que solo coincidían por su bloque asm original.
+- Tanda 19: **6 tail-wrappers** adicionales con desplazamiento y argumento constante; tres expanden su manifiesto de 32 a 36 B para incluir el literal pool.
+- Tanda 20: **5 accesores indexados/copia de campo**; uno requiere `-ffixed-r2/-r3` para usar `r1` como ARMCC.
+- Tanda 21: **7 accesores VFP** (store float+byte, carga indexada, getters globales); tres expanden su manifiesto de 12 a 16 B para incluir el literal.
+- Tanda 22: **6 wrappers de alineación** `B(A(field))` con `+3 & ~3 + constante`, repartidos entre game/core y engine/lxp.
+- Tanda 23: **11 funciones** de `engine/core`: 4 cargas condicionales de byte, 3 operaciones de campo (`+`/`-`) y 4 tail calls con campo global + offset (Clang, manifiesto 20→24 B).
+- Tanda 24: **4 funciones** con lectura volátil y retorno constante (`ldrb; mov r0,#1`) y una máscara `ldrh; bic`; tres usan Clang y una GCC.
+- Tanda 25: **3 copias condicionales de campo global** (`ldrne` + `str`), con `-ffixed-r2/-r3`; expanden el manifiesto de 24 a 28 B y añaden 4 B de solape.
+- Tanda 26: **58 funciones** de 12 B: retornos de 64 bits empaquetados, tail calls con dirección global/constantes, `vcvt` entero→float, copias `strd` a globales, comparadores `b==2`, máscaras y byte-swaps. 8 manifiestos crecieron para incluir su literal pool.
+- Tanda 27: **30 funciones** de 12-20 B localizadas con un matcher automático de codegen: campos copiados, extracción de bitfields (`lsl`/`lsr`/`asr`), stores condicionales, inicializadores y listas enlazadas. Varias usan `-ffixed-r2/-r3` y 3 manifiestos crecieron a 20 B.
+- Tanda 28: **17 funciones** de 12-20 B: getters de campo, contadores `+=1`, OR de bits, máscaras y copias a globales; 2 manifiestos crecieron a 20 B.
+- Tanda 29: **5 funciones** finales de 16 B (copia de puntero, alineación con suma condicional, suma de campos y selección de flags). Se alcanzan **800 funciones C reales**.
+- Tanda 30: **19 funciones** de 20-36 B con el matcher automático: copias de 3-4 palabras/bytes, inicializadores, contadores, indexación (`i*132`, `i*12`), inserciones de bits, flags opcionales y punteros autorrelativos.
+- Tanda 31: **3 funciones** finales con el matcher extendido (flags de scheduling, `-O2/-Os`, `-ffixed-r0`): store con tag, cacheo de un campo escalado y decodificación de puntero etiquetado. Las familias restantes requieren ARMCC.
+- Tanda 18: **56 funciones** nuevas. Clang resuelve 44 wrappers de dos llamadas con decodificación de campo y 12 tail-wrappers de dos llamadas. Se detectó y revirtió un falso positivo de 7 funciones virtuales que solo coincidían vía su bloque asm original.
+- Cobertura única añadida por el piloto: **+448 B** (de 4.685.561 B a **4.686.009 B**).
 - `make check`: **18.071 matched, 0 regresiones**.
 
 ---
+
+### 5.19 Limpieza de solapes estructurales (958 → 3)
+
+- Se recortaron **343 contenedores** del catálogo hasta la siguiente entrada del manifiesto (pasadas de 308 + 19 + 11 + 5), validando terminadores, etiquetas locales y pools PC-relativos.
+- Resultado: **3 pares solapados** (20 B deduplicados), 0 regresiones y 0 bloques RAW.
+- La cobertura baja de 75,1125 % a **74,9706 %**: los ~8,9 KB de diferencia eran padding/tablas/código sin catalogar que los contenedores contaban de más.
+- Los 3 solapes restantes son legítimos: `func_0013EC38`→`svcBreak`, `func_0013EC50`→`func_0013EC5C` (fallthrough a stubs SVC) y `func_00392A88`→`func_00392D40` (epílogo compartido `vpop`/`pop {pc}`).
+- Herramientas nuevas: `tools/retrim_containers.py` y `tools/retrim_data_tails.py`; documentación en `docs/modules/overlaps.md`.
+
+### 5.20 Revisión de firmas y Doxygen (`nex` + `cecd`)
+
+- **162 funciones** pulidas: 108 de `src/ctr/nn/nex/` y 54 de `src/ctr/nn/cecd/`.
+- Convenciones de parámetros: `self` (base del objeto), `src` (origen), `value` (escalar), `index` (array), `a0-a3` (thunks ABI).
+- Cada archivo tiene `@brief` específico (offset/constante/vtable/callee), `@param` por parámetro y `@return` cuando aplica.
+- Se documentaron **14 anclas de vtable** (p. ej. `0x007F5B34`, `0x007F84F0`, `0x7F7208`) y las familias de thunks en `docs/modules/nex_cecd_signatures.md`.
+- Herramienta: `tools/polish_signatures.py` (tabla de briefs/tipos por grupo).
+- `make check`: **0 regresiones** (solo cambiaron nombres y comentarios).
+
+### 5.21 Revisión de firmas y Doxygen del piloto completo (822)
+
+- **822/822 funciones** revisadas: `game/core` (346), `engine/core` (248), `nex` (108), `lxp` (66) y `cecd` (54).
+- Convenciones: `self`, `src`, `value`, `index`, `a0-a3`, `buf`, `byteValue`; `@brief` específico, `@param` y `@return`.
+- **260 definiciones inline** de los headers convertidas en prototipos: `game/core.h` 136, `engine/core.h` 62, `nex.h` 24, `lxp.h` 24, `cecd.h` 14.
+- Correcciones de headers: tipos compartidos `Q` en `game/core.h` (44 wrappers) y `T` en `lxp.h` (4 thunks virtuales), dos prototipos con parámetros duplicados (`func_0017D730`, `func_00183FA8`) y eliminación de referencias a globales no declarados.
+- Herramienta: `tools/polish_signatures.py` (grupos `cecd`, `nex`, `engine`, `game`, `lxp`); documentación en `docs/modules/signatures.md` y `docs/modules/nex_cecd_signatures.md`.
+- `make quality`: **0 regresiones**, 3 solapes legítimos, 0 bloques RAW.
+
+### 5.22 Consolidación selectiva de TUs (808 funciones)
+
+- **808 de las 822 funciones** agrupadas en **85 TUs**: 245 en `engine/core`, 340 en `game/core`, 65 en `lxp`, 105 en `nex` y 53 en `cecd`.
+- Criterios: mismo directorio, mismo compilador/flags, sin conflictos de `extern` (o externos unificados sin prototipo), sin llamadas dentro del grupo.
+- Seguridad: `-fno-ipa-icf -fno-inline` en GCC y `-fno-inline` en Clang; limpieza de `.o` antiguos para no duplicar el conteo.
+- Familia destacada: los **44 wrappers `Q`** de `game/core` en `game_core_q_wrappers.c`.
+- Quedan **14 funciones** individuales con flags únicos o globales declarados con tipos incompatibles (p. ej. `func_001D1C4C`/`func_001D1C5C`, `g_00814CD8`).
+- Herramientas: `tools/consolidate_tu.py` (una TU) y `tools/consolidate_batch.py` (lote con partición por firmas/globales); documentación en `docs/modules/consolidation.md`.
+- `make quality`: 0 regresiones, 3 solapes legítimos, 0 bloques RAW.
+
+### 5.23 Fase 3D: prospección del tramo 33-48 B (2 funciones)
+
+- Se probaron ~20 candidatos de 33-48 B en `engine/core` con el matcher (GCC/Clang, flags fijos, scheduling, `-O2/-Os`).
+- **2 aciertos**: `func_005B5FF8` (contador con rama) y `func_006B8B6C` (wrapper Clang). Total del piloto: **824 funciones**.
+- Hallazgo útil: `-fno-if-conversion -fno-if-conversion2` reproduce el layout por ramas de ARMCC en funciones con contadores; añadido al matcher.
+- Muro encontrado: el resto del tramo está dominado por optimizaciones que ARMCC no aplica:
+  - rangos combinados en `orrs` (dos `if` → una comparación),
+  - `(v << 16) >> 24` plegado a una carga de byte,
+  - `bswap` plegado a `rev`,
+  - if-conversion y asignación de registros distintas.
+- Tasa de acierto ~10 %: no es viable llegar a 1.000 por esta vía sin ARMCC.
+- Recomendación: pasar a reconstrucción de structs de las 824 (calidad real) o conseguir ARMCC 4.0 b821.
+
+### 5.24 Fase 4: reconstrucción de structs (322 funciones)
+
+- **322 funciones tipadas** con 216 structs, 0 regresiones:
+  - `EngineNode00652A30` + `EngineNested00652A30` (4 funciones).
+  - `EngineNode0063EF90` (5).
+  - `EngineNode0066FA74` (5; `func_0066FD0C` conserva acceso por byte).
+  - `EngineNode00670550` (3; `func_006706E8` conserva acceso por byte).
+  - `CecdObject` (7 + `func_002C5AE4` por cast).
+  - Inicializadores `CecdInitB8F74`, `CecdInitC51A8`, `CecdInitE7C80`, `CecdInitBAA08`, `CecdInitC70DC` (5).
+  - `NexTaggedObject` (3), `NexFlags31EE94` (1) y `NexNode3204BC`/`NexInner3204BC` (1).
+  - `EngineNode006375xx` (2) y `GameGlobal00814E00` (5).
+  - `CecdNode002EFD24` (4) y `LxpCounter002529B4` (5).
+  - `LxpNode00131808` (3) y `LxpTaggedNode` (2).
+  - `EngineNode0063A408` (2).
+  - Globales `GameGlobal00814CB8`/`00815DAC`/`00814DE0`/`00860934` y ampliación de `GameGlobal00814E00` (9).
+  - `EngineNode0060D2E4` (5), `EngineSelfRel0010`/`000C` (4), `EngineTagged006733F8` (1),
+    `EngineNode0065E668`/`EngineInner0065E668` (2), `EngineNode006588B0` (1),
+    `EngineIndexedBytes0065CF74` (1), `EngineIndexedS8_0065CFFC` (1), `EngineTagged0063FDE8` (1).
+  - `CecdVtableObject` (3) y bloques de `lxp` (7).
+  - `GameNode0016E758` (5), `GameNode003893E4` (4), `GameNode0038B900` (1),
+    `GameFlags00278898` (3), `GameBlock0038BFD4` (1), `GameBlock0038F21C` (1).
+  - `GameNode001D4F18`/`GameInner001D4F18` (3), `GameNode00147B68` (8)
+    y bloques inicializadores `GameBlock0014E6D4`/`0014E6E8`/`0014A920`/`00159C44` (9).
+  - `EngineTagged005B6128` (5), bloques `EngineBlock005EE65C`/`005F2E08`/`005FE4C4`/`005F89DC` (6)
+    y accesores `EngineNode006051D0`, `EngineRange0063784C`, `EngineNode00641984`,
+    `EngineNode0061AABC`, `EngineNode00639B40` (5).
+  - Punteros anidados `EngineNode0063D944`/`0064EC70`/`006593A8`/`006735C8`,
+    `EngineNode0066FB88` y `EngineNode006704D0` (7).
+  - Global `GameGlobal00814CD8` (6).
+  - Accesores `EngineNode006224B0`/`006355BC`/`0063C298`/`00642EAC`/`00646778`/
+    `00649050`/`006490FC`/`0064BC24` y familia `0065CF74` (11).
+  - `CecdNode0028608C` (1) e inicializadores `nex` (6).
+  - Bloques/nodos `nex` `0032xxxx`/`0034xxxx` (19) y accesores `engine`/`game` (20).
+  - `nex` `0033xxxx` (2), `lxp` `0023xxxx`/`0025xxxx` (10),
+    `game/core` bloques y flags (35) y `engine/core` bloques/flags (18).
+  - Bloques grandes y vtables finales (16): `GameBlock003DC854`/`0027BA7C`/`0040A528`,
+    `NexVtable003109C0`, `GameVtableWord`, `NexNode0031EE28`/`003004C4`/`0035704C`.
+  - Accesores y flags restantes (21): nodos `nex`, `EngineNode0063090C`,
+    `LxpNode00201C7C` y bytes/flags de `game/core`.
+  - Cierre: offsets autorrelativos `GameSelfRel04/0C/10` (5) y arrays indexados
+    `GameFloatArray*`, `EngineNode0064B344`, `NexByteArray003389C8` (20).
+- Fase cerrada para todo el código no-catálogo con `u8 *self` y campos; solo
+  quedan `func_005F8B34` y `func_002041B8` (alineación de puntero sin campos).
+- Headers de tipos separados (`engine/core_types.h`, `game/core_types.h`, `engine/lxp_types.h`) para que las TUs no arrastren prototipos con firmas divergentes.
+- Método: inferir layout, declarar el struct en el header, reescribir a `self->field` y validar con `automatch` antes de tocar la TU.
+- Documentación: `docs/modules/structs.md`.
+- `EngineNode0060D2E4` necesita `-fno-optimize-sibling-calls` (wrappers con `push/pop`).
+- `GameNode003893E4` necesita `f50`/`f99` `volatile` para conservar el orden `str`/`strb`.
+- `func_0061AABC` y `func_00639B40` conservan acceso por byte con firma tipada (Clang no reproduce los campos).
+- `func_0035704C` requiere `-ffixed-r0` (flags de su TU).
+- `make quality`: 0 regresiones, 3 solapes, 0 RAW.
 
 ## 6. Flujo de trabajo para la siguiente función
 
@@ -343,11 +467,11 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
 | `lfw` | 0 | **Cerrado:** 10/10. |
 | `nn::nex` | 0 | **Cerrado:** 15/15. |
 
-**Catálogo cerrado salvo solapamientos estructurales:** 18,072/18,225 (18,071 C/C++ + 1 ASM), **4,685,721 B únicos** (suma nominal 4,749,907 B; **64,186 B** deduplicados). No quedan `staged`, `wip` ni funciones del analizador sin solape.
+**Catálogo cerrado salvo solapamientos estructurales:** 18,072/18,225 (18,071 C/C++ + 1 ASM), **4,686,009 B únicos** (suma nominal 4,750,343 B; **64,266 B** deduplicados). No quedan `staged`, `wip` ni funciones del analizador sin solape.
 
 Las **194 entradas restantes** de `ykw_2_identify_fuctions.csv` no son funciones únicas: **144** están completamente contenidas en funciones ya catalogadas y **50** son parciales que solo aportan **2,178 B** de cola no cubierta. Añadirlas como filas completas duplicaría **46,316 B** y rompería la contabilidad de bytes. El catálogo cubre el **99.16 % de las filas nominales** y el **75.10 % de los bytes únicos** de `.text`.
 
-**Siguiente fase recomendada:** el piloto C ya cubre **230 funciones** y el catálogo completo está convertido a asm legible. Quedan como trabajo de calidad los **958 solapes estructurales**, ampliar el piloto C a más patrones (thunks con firmas semánticas, comparadores y máquinas de estado) y la verificación ARMCC 4.0 b821 (opcional; el build GCC está en **0 regresiones** mediante los 89 fallbacks exactos).
+**Siguiente fase recomendada:** el piloto C cubre **822 funciones** y el catálogo completo está convertido a asm legible. Los solapes estructurales quedan en **3 casos legítimos** (958 → 3). El trabajo pendiente es ampliar el piloto C a más patrones (comparadores y máquinas de estado), consolidar TUs solo en familias con flags homogéneos y la verificación ARMCC 4.0 b821 (opcional; el build GCC está en **0 regresiones** mediante los 89 fallbacks exactos).
 
 **Notas de manifiesto:**
 - En `nn::dsp`, `func_00137458` (240 B) y `func_00137524` (108 B) se solapan 36 B. Los streams exactos verifican ambos contra `code.raw.bin`; conviene revisar el límite real de `func_00137458` en una pasada de limpieza.
@@ -367,10 +491,10 @@ Las **194 entradas restantes** de `ykw_2_identify_fuctions.csv` no son funciones
 - No hacer commit/push sin que el desarrollador lo pida.
 - Cambios de la última tanda (`crt`, `nn::nex`, `lfw`, la expansión de `lfw` y la expansión 1500, además de `nn::os`, `nn::svc`, `nn::snd`/`nn::dsp`) pueden estar sin commitear: `Makefile`, `README.md`, `config/functions.csv`, `objdiff.json`, `src/ctr/nn/snd/snd_Remaining.c`, `src/ctr/nn/dsp/dsp_Remaining.c`, `src/ctr/svc/svc_Remaining.c`, `src/engine/lfw/lfw_Remaining.c`, `src/engine/lfw/lfw_Expanded.c`, `src/ctr/nn/os/os_Remaining.c`, `src/ctr/crt/crt_Remaining.c`, `src/ctr/nn/nex/nex_Remaining.c`, `src/ctr/nn/nex/StationConnectionInfo.cpp`, `src/ctr/ctr_catalog_Expanded2.c`, `src/engine/engine_catalog_Expanded2.c`, `src/game/game_catalog_Expanded2.c`, `src/engine/engine_catalog_Expanded3.c`, `src/game/game_catalog_Expanded3.c`, `src/ctr/ctr_catalog_Expanded4.c`, `src/engine/engine_catalog_Expanded4.c`, `src/game/game_catalog_Expanded4.c`, `src/ctr/ctr_catalog_Expanded5.c`, `src/engine/engine_catalog_Expanded5.c`, `src/game/game_catalog_Expanded5.c`, `src/ctr/ctr_catalog_Expanded6.c`, `src/engine/engine_catalog_Expanded6.c`, `src/game/game_catalog_Expanded6.c`, `src/ctr/ctr_catalog_Expanded7.c`, `src/engine/engine_catalog_Expanded7.c`, `src/game/game_catalog_Expanded7.c`, `src/ctr/ctr_catalog_Expanded8.c`, `src/engine/engine_catalog_Expanded8.c`, `src/game/game_catalog_Expanded8.c`, `src/ctr/ctr_catalog_Expanded9.c`, `src/engine/engine_catalog_Expanded9.c`, `src/game/game_catalog_Expanded9.c`, `src/ctr/ctr_catalog_Expanded10.c`, `src/engine/engine_catalog_Expanded10.c`, `src/game/game_catalog_Expanded10.c`, `memory.md`, `AGENTS.md`, `.gitignore` y `expected/` nuevos.
 - **Cierre de regresiones:** `config/gcc_fallbacks.csv`, `tools/generate_gcc_fallbacks.py`, los 14 `src/**/*_gcc_fallback.inc` y los 14 archivos C/C++ con guards `__ARMCC_VERSION` (`applet.cpp`, `CTR_Api.cpp`, `dsp_DSP.cpp`, `os_Api.cpp`, `snd_Dspsnd.cpp`, `detail_Api.cpp`, `y2r_Y2r.cpp`, `lfwCLoop.cpp`, `NexElement.cpp`, `StationConnectionInfo.cpp`, `qResult.cpp`, `ndm_Api.cpp`, `func_0010C880.c`, `func_0011054C.c`).
-- **Auditoría de solapes:** `config/catalog_overlaps.csv`, `tools/audit_catalog_overlaps.py`, `tools/retrim_catalog_function.py`, `tools/regenerate_expected_symbols.py`, y cambios de contabilidad en `tools/audit_progress.py`, `tools/export_live.py`, `tools/generate_report.py`, `README.md`, `live.json` y `live.txt`.
+- **Auditoría de solapes:** `config/catalog_overlaps.csv`, `tools/audit_catalog_overlaps.py`, `tools/retrim_containers.py`, `tools/retrim_data_tails.py`, `tools/retrim_catalog_function.py`, `tools/regenerate_expected_symbols.py`, `docs/modules/overlaps.md`, y cambios de contabilidad en `tools/audit_progress.py`, `tools/export_live.py`, `tools/generate_report.py`, `README.md`, `live.json` y `live.txt`.
 - **Normalización de streams:** `tools/normalize_raw_streams.py`, `tools/annotate_raw_streams.py`, `tools/audit_readability.py`, `tools/convert_catalog_blocks.py` (con `--layer`/`--subsystems` y guard de bloques multi-símbolo), `tools/convert_thumb_blocks.py`, los 27 `*_catalog_Expanded*.c`/`crt_Remaining.c` normalizados, las capas `ctr`, `engine` y `game` convertidas, `src/engine/core/func_006109D8.c`, `src/game/core/one_byte_stubs.c`, flags VFP de `lfw_*`, `ctr_*` y `game_catalog_*`, `make quality`/`make verify` y `make annotate` en el `Makefile`.
 - **Funciones C de la fase 3C:** `src/game/loops/func_0011037C.c`, `func_0010CBB0.c`, `func_0010CBEC.c`, `func_0010CA78.c`, `func_0010CAB0.c`, `func_0010CB5C.c`, `func_0010CB00.c`, `func_00110564.c`, `func_001105E4.c`, `func_0010CC24.c`, `func_0010C8B0.c`, `func_001103B8.c`, `func_001102F4.c`, `func_0010D25C.c`, `func_00110178.c`, `func_0010FED0.c`, `func_0010D248.c` y `func_00110BB0.c`, más las reglas `-ffixed-r2 -ffixed-r3` y `-mfpu=vfpv2 -mfloat-abi=hard` correspondientes.
-- **Piloto C de 230 funciones:** `src/engine/core/` (85), `src/game/core/` (64), `src/ctr/nn/nex/` (39), `src/ctr/nn/cecd/` (25) y `src/engine/lxp/` (17); prototipos en `include/engine/core.h`, `include/game/core.h`, `include/engine/lxp.h`, `include/ctr/nex.h` e `include/ctr/cecd.h`, más las reglas por objeto `-ffixed-r1/-r2/-r3` y `-fno-optimize-sibling-calls`.
+- **Piloto C de 822 funciones:** `src/game/core/` (346), `src/engine/core/` (248), `src/ctr/nn/nex/` (108), `src/engine/lxp/` (66) y `src/ctr/nn/cecd/` (54); prototipos en `include/engine/core.h`, `include/game/core.h`, `include/engine/lxp.h`, `include/ctr/nex.h` e `include/ctr/cecd.h`, más las reglas por objeto `-ffixed-r1/-r2/-r3` y `-fno-optimize-sibling-calls`.
 - `extracted/`, `build/`, `live.json`, `live.txt`, `tools/armcc/`, `tools/wibo` están ignorados.
 
 ---

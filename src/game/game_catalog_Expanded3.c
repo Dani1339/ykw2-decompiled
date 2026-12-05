@@ -6062,19 +6062,7 @@ __asm__(
     "    pop {r4, pc}\n"
     ".size func_00119A0C, . - func_00119A0C\n");
 
-/* 0x00119AD8 — Moderate caller (2 subcalls) (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00119AD8\n"
-    ".type func_00119AD8, %function\n"
-    "func_00119AD8:\n"
-    "    push {r4, lr}\n"
-    "    bl func_0012A7E8\n"
-    "    ldr r1, [pc, #4]\n"
-    "    str r1, [r0]\n"
-    "    pop {r4, pc}\n"
-    ".size func_00119AD8, . - func_00119AD8\n");
+/* 0x00119AD8 — implemented in src/game/core/func_00119AD8.c */
 
 /* 0x00119AF0 — Complex caller (13 calls) (size 204 B) */
 __asm__(
@@ -12441,19 +12429,7 @@ __asm__(
     "    pop {r4, pc}\n"
     ".size func_0011FD60, . - func_0011FD60\n");
 
-/* 0x0011FFAC — Moderate caller (2 subcalls) (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0011FFAC\n"
-    ".type func_0011FFAC, %function\n"
-    "func_0011FFAC:\n"
-    "    push {r4, lr}\n"
-    "    mov r4, r0\n"
-    "    bl func_00153704\n"
-    "    mov r0, r4\n"
-    "    pop {r4, pc}\n"
-    ".size func_0011FFAC, . - func_0011FFAC\n");
+/* 0x0011FFAC — implemented in src/game/core/func_0011FFAC.c */
 
 /* 0x0011FFC0 — Single field getter/setter or global read (size 20 B) */
 __asm__(
