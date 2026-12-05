@@ -185,6 +185,7 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
 ### 5.9 Contabilidad única de bytes y solapes
 
 - `tools/audit_progress.py`, `tools/export_live.py` y `tools/generate_report.py` calculan la **unión de rangos**, no la suma de tamaños. Un byte solapado cuenta una sola vez.
+- `README.md` incluye barras Unicode de progreso y dos gráficos Mermaid (funciones por capa y bytes cubiertos/pendientes), regenerados por `make progress`.
 - `config/catalog_overlaps.csv` contiene los **958 pares solapados** actuales del manifiesto (tras recortar 14 funciones sobredimensionadas).
 - Suma ingenua del catálogo: **4,749,603 B**; unión única: **4,685,425 B**; deduplicado: **64,178 B**.
 - Regenerar el informe con `make overlaps`.

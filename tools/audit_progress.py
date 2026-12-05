@@ -168,6 +168,43 @@ def calculate_metrics(functions):
     }
 
 
+def progress_bar(current, total, width=20):
+    """Return a compact Unicode progress bar."""
+    ratio = (current / total) if total else 0.0
+    ratio = max(0.0, min(1.0, ratio))
+    filled = int(ratio * width)
+    return "█" * filled + "░" * (width - filled)
+
+
+def format_progress_charts(metrics):
+    """Return GitHub-renderable Mermaid charts for the README."""
+    layers = metrics["c_by_layer"]
+    cmb = metrics["c_matched_bytes"]
+    pending = max(0, TOTAL_CODE_BYTES - cmb)
+    return "\n".join(
+        [
+            "### 📊 Progreso visual",
+            "",
+            "```mermaid",
+            "pie showData",
+            "    title Funciones matched por capa",
+            f'    "CTR" : {len(layers["ctr"])}',
+            f'    "Engine" : {len(layers["engine"])}',
+            f'    "Game" : {len(layers["game"])}',
+            "```",
+            "",
+            "```mermaid",
+            "pie showData",
+            "    title Cobertura de bytes de .text",
+            f'    "Cubierto" : {cmb}',
+            f'    "Pendiente" : {pending}',
+            "```",
+            "",
+            "> Los gráficos y las barras se regeneran automáticamente con `make progress`.",
+        ]
+    )
+
+
 def format_progress_table(metrics):
     cmc = metrics["c_matched_count"]
     amc = metrics["asm_count"]
@@ -192,24 +229,26 @@ def format_progress_table(metrics):
     asm_layer = metrics["asm_by_layer"]
 
     lines = [
-        "| Category | Count | Meaning |",
-        "| :--- | :---: | :--- |",
-        f"| **Decompiled C/C++ (Functions)** | **{cmc}** / {ESTIMATED_TOTAL_FUNCTIONS:,} ({cfp:.2f}%) | Functions implemented in C/C++ and verified byte-exact |",
-        f"| **Total Binary Code Covered** | **{cmb:,} B** / {TOTAL_CODE_BYTES:,} B ({cbp:.4f}%) | Unique C/C++ bytes vs total executable `.text` ({c_bin_percent:.4f}% of `{TOTAL_BINARY_BYTES:,} B` binary) |",
-        f"| **Assembly Stubs (`.s` extracted)** | **{amc}** / {ESTIMATED_TOTAL_FUNCTIONS:,} ({afp:.2f}%) | Split stubs for building & progressive replacement ({amb:,} B / {abp:.4f}%) |",
-        f"| **Build Coverage (C/C++ + ASM Stubs)** | **{tot_count}** / {ESTIMATED_TOTAL_FUNCTIONS:,} ({tot_func_percent:.2f}%) | Combined unique C/C++ & assembly bytes matching `code.raw.bin` ({tot_bytes:,} B / {tot_text_percent:.4f}%) |",
-        f"| **Overlapping catalog bytes (deduplicated)** | **{overlap_bytes:,} B** | Shared by overlapping ranges; counted once in coverage |",
-        f"| **Layer 1: Nintendo CTR-SDK (`src/ctr/`)** | **{len(c_layer['ctr'])}** C matched + **{len(asm_layer['ctr'])}** stubs | CRT startup, `svc`, `nn::os`, `nn::y2r`, `nn::nex`, `nn::dsp` |",
-        f"| **Layer 2: Level-5 Engine (`src/engine/`)** | **{len(c_layer['engine'])}** C matched + **{len(asm_layer['engine'])}** stubs | `lfw` base classes, `lfwCLoop`, `lxp`, `gds` |",
-        f"| **Layer 3: Yo-kai Watch 2 Game (`src/game/`)** | **{len(c_layer['game'])}** C matched + **{len(asm_layer['game'])}** stubs | `ywCLoop*` state machines, battle, RPG entities |",
-        f"| **Cataloged in Manifest** | **{staged}** / {ESTIMATED_TOTAL_FUNCTIONS:,} | Functions actively tracked across `src/` and `scratches/` |",
-        "| **Executable Size (`.text`)** | 6,238,892 B | Exact code segment size from NCCH ExHeader (EU `00040000001B2900`) |",
-        "| **Full Binary Image (`code.raw.bin`)** | 7,737,344 B | Decompressed CXI `.code` image (`.text` + `.rodata` + `.data`) |",
-        "| **Architecture** | ARM11 MPCore (ARMv6K) | 32-bit Little Endian, VMA `0x00100000` |",
-        "| **Compiler** | ARMCC / RVCT 4.0 b821 | CTR-SDK 1.2.7 (`1.2.7.f-NINTENDO-CTR-SDK-v1`) |",
+        "| Category | Count | Progress | Meaning |",
+        "| :--- | :---: | :---: | :--- |",
+        f"| **Decompiled C/C++ (Functions)** | **{cmc}** / {ESTIMATED_TOTAL_FUNCTIONS:,} ({cfp:.2f}%) | `{progress_bar(cmc, ESTIMATED_TOTAL_FUNCTIONS)}` | Functions implemented in C/C++ and verified byte-exact |",
+        f"| **Total Binary Code Covered** | **{cmb:,} B** / {TOTAL_CODE_BYTES:,} B ({cbp:.4f}%) | `{progress_bar(cmb, TOTAL_CODE_BYTES)}` | Unique C/C++ bytes vs total executable `.text` ({c_bin_percent:.4f}% of `{TOTAL_BINARY_BYTES:,} B` binary) |",
+        f"| **Assembly Stubs (`.s` extracted)** | **{amc}** / {ESTIMATED_TOTAL_FUNCTIONS:,} ({afp:.2f}%) | — | Split stubs for building & progressive replacement ({amb:,} B / {abp:.4f}%) |",
+        f"| **Build Coverage (C/C++ + ASM Stubs)** | **{tot_count}** / {ESTIMATED_TOTAL_FUNCTIONS:,} ({tot_func_percent:.2f}%) | `{progress_bar(tot_count, ESTIMATED_TOTAL_FUNCTIONS)}` | Combined unique C/C++ & assembly bytes matching `code.raw.bin` ({tot_bytes:,} B / {tot_text_percent:.4f}%) |",
+        f"| **Overlapping catalog bytes (deduplicated)** | **{overlap_bytes:,} B** | — | Shared by overlapping ranges; counted once in coverage |",
+        f"| **Layer 1: Nintendo CTR-SDK (`src/ctr/`)** | **{len(c_layer['ctr'])}** C matched + **{len(asm_layer['ctr'])}** stubs | — | CRT startup, `svc`, `nn::os`, `nn::y2r`, `nn::nex`, `nn::dsp` |",
+        f"| **Layer 2: Level-5 Engine (`src/engine/`)** | **{len(c_layer['engine'])}** C matched + **{len(asm_layer['engine'])}** stubs | — | `lfw` base classes, `lfwCLoop`, `lxp`, `gds` |",
+        f"| **Layer 3: Yo-kai Watch 2 Game (`src/game/`)** | **{len(c_layer['game'])}** C matched + **{len(asm_layer['game'])}** stubs | — | `ywCLoop*` state machines, battle, RPG entities |",
+        f"| **Cataloged in Manifest** | **{staged}** / {ESTIMATED_TOTAL_FUNCTIONS:,} | `{progress_bar(staged, ESTIMATED_TOTAL_FUNCTIONS)}` | Functions actively tracked across `src/` and `scratches/` |",
+        "| **Executable Size (`.text`)** | 6,238,892 B | — | Exact code segment size from NCCH ExHeader (EU `00040000001B2900`) |",
+        "| **Full Binary Image (`code.raw.bin`)** | 7,737,344 B | — | Decompressed CXI `.code` image (`.text` + `.rodata` + `.data`) |",
+        "| **Architecture** | ARM11 MPCore (ARMv6K) | — | 32-bit Little Endian, VMA `0x00100000` |",
+        "| **Compiler** | ARMCC / RVCT 4.0 b821 | — | CTR-SDK 1.2.7 (`1.2.7.f-NINTENDO-CTR-SDK-v1`) |",
         "",
         f"> **Byte accounting:** coverage uses the union of function ranges; "
-        f"**{overlap_bytes:,} B** of overlapping catalog entries are counted once."
+        f"**{overlap_bytes:,} B** of overlapping catalog entries are counted once.",
+        "",
+        format_progress_charts(metrics),
     ]
     return "\n".join(lines)
 
