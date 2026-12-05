@@ -3,7 +3,7 @@
 #  Git Pre-Commit Hook — Yo-kai Watch 2 (Nintendo 3DS Decompilation)
 #
 #  Verifica automáticamente antes de commitear o subir a GitHub:
-#    1. Byte-matching exacto sin regresiones (make check)
+#    1. Byte-matching exacto, solapes y legibilidad (make quality)
 #    2. Ejecución correcta de la GitHub Action (make report)
 #    3. Sincronización exacta de README.md y objdiff.json con el progreso real
 # ==============================================================================
@@ -25,14 +25,14 @@ echo -e "${BLUE}${BOLD}=========================================================
 # ------------------------------------------------------------------------------
 # 1. Verificación de Byte-Matching (Cero Regresiones)
 # ------------------------------------------------------------------------------
-echo -e "\n${CYAN}${BOLD}[1/3] Verificando byte-matching de funciones (make check)...${NC}"
-if ! make check; then
-    echo -e "\n${RED}${BOLD}❌ ERROR: 'make check' ha fallado.${NC}"
-    echo -e "${RED}Se han detectado errores de compilación o regresiones en funciones que no coinciden byte-exact.${NC}"
+echo -e "\n${CYAN}${BOLD}[1/3] Verificando matching, solapes y legibilidad (make quality)...${NC}"
+if ! make quality; then
+    echo -e "\n${RED}${BOLD}❌ ERROR: 'make quality' ha fallado.${NC}"
+    echo -e "${RED}Se han detectado regresiones, solapes nuevos o bloques raw sin anotación.${NC}"
     echo -e "${YELLOW}Por favor, corrige el código antes de hacer commit.${NC}"
     exit 1
 fi
-echo -e "${GREEN}✓ Matching byte-exact verificado sin regresiones.${NC}"
+echo -e "${GREEN}✓ Matching, solapes y legibilidad verificados.${NC}"
 
 # ------------------------------------------------------------------------------
 # 2. Verificación de la GitHub Action (make report / objdiff-cli)

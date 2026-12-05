@@ -130,6 +130,49 @@ typedef struct StationConnectionInfo
         s64 func_0063A6E8(const NexElement *element);                          /* 0x0063A6E8 */
 #endif
 
+
+/* Pilot C batch 3 additions */
+u32 func_00300FA4(void);                                   /* 0x00300FA4 */
+u32 func_00300FF0(void);                                   /* 0x00300FF0 */
+void func_00302ABC(void);                                  /* 0x00302ABC */
+void func_00318C78(u32 a, u32 b, u32 c, u32 d);            /* 0x00318C78 */
+void func_00318D34(u32 a, u32 b, u32 c, u32 d);            /* 0x00318D34 */
+void func_00318D3C(u32 a, u32 b, u32 c, u32 d);            /* 0x00318D3C */
+void func_00318E14(u32 a, u32 b, u32 c, u32 d);            /* 0x00318E14 */
+void func_00319DEC(u32 a, u32 b, u32 c, u32 d);                                  /* 0x00319DEC */
+void func_0031A920(u32 a, u32 b, u32 c, u32 d);                                  /* 0x0031A920 */
+void func_0031A9AC(u32 a, u32 b, u32 c, u32 d);                                  /* 0x0031A9AC */
+void func_00334584(u32 a, u32 b, u32 c, u32 d);            /* 0x00334584 */
+u32 func_003377C4(u8 *p);                                  /* 0x003377C4 */
+void func_0033920C(u32 a, u32 b, u32 c, u32 d);                                  /* 0x0033920C */
+void func_003398EC(u32 a, u32 b, u32 c, u32 d);                                  /* 0x003398EC */
+void func_00349B08(u32 a, u32 b, u32 c, u32 d);            /* 0x00349B08 */
+void func_0034E2D4(u32 a, u32 b, u32 c, u32 d);            /* 0x0034E2D4 */
+void func_00351AB8(u32 a, u32 b, u32 c, u32 d);            /* 0x00351AB8 */
+void func_0035794C(u32 a, u32 b, u32 c, u32 d);            /* 0x0035794C */
+void func_00359B4C(u32 a, u32 b, u32 c, u32 d);            /* 0x00359B4C */
+void func_0035EB30(u32 a, u32 b, u32 c, u32 d);            /* 0x0035EB30 */
+void func_0035F4B0(u32 a, u32 b, u32 c, u32 d);            /* 0x0035F4B0 */
+
+/* Pilot C batch 2 additions */
+void func_003109C0(u8 *p);                                 /* pilot C */
+void func_0031E900(u8 *p);                                 /* pilot C */
+s8 func_0032D97C(void);                                    /* pilot C */
+void func_0032EC28(u8 *p);                                 /* pilot C */
+void func_003335EC(u8 *p);                                 /* pilot C */
+s8 func_0033A20C(void);                                    /* pilot C */
+void func_0033A21C(u8 *p);                                 /* pilot C */
+void func_0033A768(u8 *p);                                 /* pilot C */
+void func_00340A1C(u8 *p);                                 /* pilot C */
+s8 func_00340E4C(void);                                    /* pilot C */
+void func_00342760(u8 *p);                                 /* pilot C */
+s8 func_00343ADC(void);                                    /* pilot C */
+void func_00350F44(u8 *p);                                 /* pilot C */
+void func_003517A0(u8 *p);                                 /* pilot C */
+void func_00352DA4(u8 *p);                                 /* pilot C */
+s8 func_00354B10(void);                                    /* pilot C */
+void func_00359BC4(u8 *p);                                 /* pilot C */
+void func_0035F610(u8 *p);                                 /* pilot C */
 #ifdef __cplusplus
 }
 #endif

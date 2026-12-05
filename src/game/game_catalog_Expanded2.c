@@ -320,17 +320,7 @@ __asm__(
     "    b 0x130018\n"
     ".size func_0011F6D8, . - func_0011F6D8\n");
 
-/* 0x0011F900 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0011F900\n"
-    ".type func_0011F900, %function\n"
-    "func_0011F900:\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldrsb r0, [r0]\n"
-    "    bx lr\n"
-    ".size func_0011F900, . - func_0011F900\n");
+/* 0x0011F900 — implemented in src/game/core/func_0011F900.c */
 
 /* 0x0011F910 — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -540,16 +530,7 @@ __asm__(
     "    bx lr\n"
     ".size func_0014920C, . - func_0014920C\n");
 
-/* 0x00149A44 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00149A44\n"
-    ".type func_00149A44, %function\n"
-    "func_00149A44:\n"
-    "    add r0, r0, #452\n"
-    "    b 0x15a9b8\n"
-    ".size func_00149A44, . - func_00149A44\n");
+/* 0x00149A44 — implemented in src/game/core/func_00149A44.c */
 
 /* 0x00149CE0 — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -635,17 +616,7 @@ __asm__(
     "    bx lr\n"
     ".size func_0014CAC8, . - func_0014CAC8\n");
 
-/* 0x0014CAD4 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0014CAD4\n"
-    ".type func_0014CAD4, %function\n"
-    "func_0014CAD4:\n"
-    "    mov r1, #1\n"
-    "    strb r1, [r0, #1257]\n"
-    "    bx lr\n"
-    ".size func_0014CAD4, . - func_0014CAD4\n");
+/* 0x0014CAD4 — implemented in src/game/core/func_0014CAD4.c */
 
 /* 0x0014D4B4 — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -697,15 +668,7 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_0014D528, . - func_0014D528\n");
 
-/* 0x0014D530 — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0014D530\n"
-    ".type func_0014D530, %function\n"
-    "func_0014D530:\n"
-    "    b 0x172898\n"
-    ".size func_0014D530, . - func_0014D530\n");
+/* 0x0014D530 — implemented in src/game/core/func_0014D530.c */
 
 /* 0x0014D534 — Constant return stub or leaf identity (size 8 B) */
 __asm__(
@@ -718,15 +681,7 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_0014D534, . - func_0014D534\n");
 
-/* 0x0014D53C — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0014D53C\n"
-    ".type func_0014D53C, %function\n"
-    "func_0014D53C:\n"
-    "    b 0x172938\n"
-    ".size func_0014D53C, . - func_0014D53C\n");
+/* 0x0014D53C — implemented in src/game/core/func_0014D53C.c */
 
 /* 0x0014D728 — Moderate caller (2 subcalls) (size 16 B) */
 __asm__(
@@ -805,27 +760,9 @@ __asm__(
     "    bx lr\n"
     ".size func_0014E708, . - func_0014E708\n");
 
-/* 0x0014FED8 — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0014FED8\n"
-    ".type func_0014FED8, %function\n"
-    "func_0014FED8:\n"
-    "    b 0x151fbc\n"
-    ".size func_0014FED8, . - func_0014FED8\n");
+/* 0x0014FED8 — implemented in src/game/core/func_0014FED8.c */
 
-/* 0x00154ADC — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00154ADC\n"
-    ".type func_00154ADC, %function\n"
-    "func_00154ADC:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0]\n"
-    "    bx lr\n"
-    ".size func_00154ADC, . - func_00154ADC\n");
+/* 0x00154ADC — implemented in src/game/core/func_00154ADC.c */
 
 /* 0x00154DD0 — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -864,15 +801,7 @@ __asm__(
     "    bx lr\n"
     ".size func_001596C4, . - func_001596C4\n");
 
-/* 0x0015BD48 — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0015BD48\n"
-    ".type func_0015BD48, %function\n"
-    "func_0015BD48:\n"
-    "    b 0x172938\n"
-    ".size func_0015BD48, . - func_0015BD48\n");
+/* 0x0015BD48 — implemented in src/game/core/func_0015BD48.c */
 
 /* 0x0015C460 — Single function call wrapper / thunk (size 16 B) */
 __asm__(
@@ -995,17 +924,7 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_00166EE8, . - func_00166EE8\n");
 
-/* 0x00167050 — Moderate caller (2 subcalls) (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00167050\n"
-    ".type func_00167050, %function\n"
-    "func_00167050:\n"
-    "    push {r4, lr}\n"
-    "    bl func_001718A4\n"
-    "    pop {r4, pc}\n"
-    ".size func_00167050, . - func_00167050\n");
+/* 0x00167050 — implemented in src/game/core/func_00167050.c */
 
 /* 0x001677B0 — Constant return stub or leaf identity (size 4 B) */
 __asm__(
@@ -1039,17 +958,7 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_0016AB50, . - func_0016AB50\n");
 
-/* 0x0016AB54 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0016AB54\n"
-    ".type func_0016AB54, %function\n"
-    "func_0016AB54:\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldr r0, [r0]\n"
-    "    bx lr\n"
-    ".size func_0016AB54, . - func_0016AB54\n");
+/* 0x0016AB54 — implemented in src/game/core/func_0016AB54.c */
 
 /* 0x0016C1F0 — Moderate caller (2 subcalls) (size 16 B) */
 __asm__(
@@ -1172,51 +1081,13 @@ __asm__(
     "    bx lr\n"
     ".size func_0016ED8C, . - func_0016ED8C\n");
 
-/* 0x0016F64C — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0016F64C\n"
-    ".type func_0016F64C, %function\n"
-    "func_0016F64C:\n"
-    "    ldr r1, [r0, #4]\n"
-    "    add r0, r0, r1\n"
-    "    bx lr\n"
-    ".size func_0016F64C, . - func_0016F64C\n");
+/* 0x0016F64C — implemented in src/game/core/func_0016F64C.c */
 
-/* 0x0016FAF0 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0016FAF0\n"
-    ".type func_0016FAF0, %function\n"
-    "func_0016FAF0:\n"
-    "    ldr r1, [r0, #4]\n"
-    "    add r0, r0, r1\n"
-    "    bx lr\n"
-    ".size func_0016FAF0, . - func_0016FAF0\n");
+/* 0x0016FAF0 — implemented in src/game/core/func_0016FAF0.c */
 
-/* 0x0016FE24 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0016FE24\n"
-    ".type func_0016FE24, %function\n"
-    "func_0016FE24:\n"
-    "    mov r1, #1\n"
-    "    str r1, [r0]\n"
-    "    bx lr\n"
-    ".size func_0016FE24, . - func_0016FE24\n");
+/* 0x0016FE24 — implemented in src/game/core/func_0016FE24.c */
 
-/* 0x00170D9C — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00170D9C\n"
-    ".type func_00170D9C, %function\n"
-    "func_00170D9C:\n"
-    "    b 0x173eec\n"
-    ".size func_00170D9C, . - func_00170D9C\n");
+/* 0x00170D9C — implemented in src/game/core/func_00170D9C.c */
 
 /* 0x00171AEC — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -1230,15 +1101,7 @@ __asm__(
     "    bx lr\n"
     ".size func_00171AEC, . - func_00171AEC\n");
 
-/* 0x00171C74 — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00171C74\n"
-    ".type func_00171C74, %function\n"
-    "func_00171C74:\n"
-    "    b 0x17656c\n"
-    ".size func_00171C74, . - func_00171C74\n");
+/* 0x00171C74 — implemented in src/game/core/func_00171C74.c */
 
 /* 0x00171ED0 — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -1287,16 +1150,7 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_00172378, . - func_00172378\n");
 
-/* 0x00172648 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00172648\n"
-    ".type func_00172648, %function\n"
-    "func_00172648:\n"
-    "    add r0, r0, #4\n"
-    "    b 0x141244\n"
-    ".size func_00172648, . - func_00172648\n");
+/* 0x00172648 — implemented in src/game/core/func_00172648.c */
 
 /* 0x001727D0 — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -1400,29 +1254,9 @@ __asm__(
     "    bx lr\n"
     ".size func_00175BC4, . - func_00175BC4\n");
 
-/* 0x001760F4 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001760F4\n"
-    ".type func_001760F4, %function\n"
-    "func_001760F4:\n"
-    "    ldr r1, [r0, #16]\n"
-    "    add r0, r0, r1\n"
-    "    bx lr\n"
-    ".size func_001760F4, . - func_001760F4\n");
+/* 0x001760F4 — implemented in src/game/core/func_001760F4.c */
 
-/* 0x00176128 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00176128\n"
-    ".type func_00176128, %function\n"
-    "func_00176128:\n"
-    "    ldr r1, [r0, #16]\n"
-    "    add r0, r0, r1\n"
-    "    bx lr\n"
-    ".size func_00176128, . - func_00176128\n");
+/* 0x00176128 — implemented in src/game/core/func_00176128.c */
 
 /* 0x00176568 — Constant return stub or leaf identity (size 4 B) */
 __asm__(
@@ -1493,17 +1327,7 @@ __asm__(
     "    bx lr\n"
     ".size func_0017ADAC, . - func_0017ADAC\n");
 
-/* 0x0017B188 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0017B188\n"
-    ".type func_0017B188, %function\n"
-    "func_0017B188:\n"
-    "    ldr r1, [r0, #12]\n"
-    "    add r0, r0, r1\n"
-    "    bx lr\n"
-    ".size func_0017B188, . - func_0017B188\n");
+/* 0x0017B188 — implemented in src/game/core/func_0017B188.c */
 
 /* 0x0017B530 — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -1517,25 +1341,9 @@ __asm__(
     "    bx lr\n"
     ".size func_0017B530, . - func_0017B530\n");
 
-/* 0x0017B540 — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0017B540\n"
-    ".type func_0017B540, %function\n"
-    "func_0017B540:\n"
-    "    b 0x1796b4\n"
-    ".size func_0017B540, . - func_0017B540\n");
+/* 0x0017B540 — implemented in src/game/core/func_0017B540.c */
 
-/* 0x0017B544 — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0017B544\n"
-    ".type func_0017B544, %function\n"
-    "func_0017B544:\n"
-    "    b 0x151fbc\n"
-    ".size func_0017B544, . - func_0017B544\n");
+/* 0x0017B544 — implemented in src/game/core/func_0017B544.c */
 
 /* 0x0017C1C0 — Constant return stub or leaf identity (size 4 B) */
 __asm__(
@@ -1665,16 +1473,7 @@ __asm__(
     "    bx lr\n"
     ".size func_00180EB4, . - func_00180EB4\n");
 
-/* 0x00180FA0 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00180FA0\n"
-    ".type func_00180FA0, %function\n"
-    "func_00180FA0:\n"
-    "    add r0, r0, #4\n"
-    "    b 0x16aa2c\n"
-    ".size func_00180FA0, . - func_00180FA0\n");
+/* 0x00180FA0 — implemented in src/game/core/func_00180FA0.c */
 
 /* 0x00181400 — Single function call wrapper / thunk (size 16 B) */
 __asm__(
@@ -1689,15 +1488,7 @@ __asm__(
     "    b 0x1807dc\n"
     ".size func_00181400, . - func_00181400\n");
 
-/* 0x00181D0C — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00181D0C\n"
-    ".type func_00181D0C, %function\n"
-    "func_00181D0C:\n"
-    "    b 0x3f99e0\n"
-    ".size func_00181D0C, . - func_00181D0C\n");
+/* 0x00181D0C — implemented in src/game/core/func_00181D0C.c */
 
 /* 0x001827EC — Single function call wrapper / thunk (size 12 B) */
 __asm__(
@@ -1711,17 +1502,7 @@ __asm__(
     "    b 0x180784\n"
     ".size func_001827EC, . - func_001827EC\n");
 
-/* 0x00182ABC — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00182ABC\n"
-    ".type func_00182ABC, %function\n"
-    "func_00182ABC:\n"
-    "    ldr r1, [r0, #16]\n"
-    "    add r0, r0, r1\n"
-    "    bx lr\n"
-    ".size func_00182ABC, . - func_00182ABC\n");
+/* 0x00182ABC — implemented in src/game/core/func_00182ABC.c */
 
 /* 0x00182AC8 — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -1808,15 +1589,7 @@ __asm__(
     "    pop {r0, pc}\n"
     ".size func_0018A9CC, . - func_0018A9CC\n");
 
-/* 0x00196240 — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00196240\n"
-    ".type func_00196240, %function\n"
-    "func_00196240:\n"
-    "    b 0x196c4c\n"
-    ".size func_00196240, . - func_00196240\n");
+/* 0x00196240 — implemented in src/game/core/func_00196240.c */
 
 /* 0x001996B8 — Constant return stub or leaf identity (size 4 B) */
 __asm__(
@@ -1885,17 +1658,7 @@ __asm__(
     "    bx r1\n"
     ".size func_001ADE04, . - func_001ADE04\n");
 
-/* 0x001AE524 — Moderate caller (2 subcalls) (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001AE524\n"
-    ".type func_001AE524, %function\n"
-    "func_001AE524:\n"
-    "    push {r4, lr}\n"
-    "    bl func_006ABC38\n"
-    "    pop {r4, pc}\n"
-    ".size func_001AE524, . - func_001AE524\n");
+/* 0x001AE524 — implemented in src/game/core/func_001AE524.c */
 
 /* 0x001AF32C — Constant return stub or leaf identity (size 8 B) */
 __asm__(
@@ -1908,41 +1671,11 @@ __asm__(
     "    bx lr\n"
     ".size func_001AF32C, . - func_001AF32C\n");
 
-/* 0x001B1A6C — Moderate caller (2 subcalls) (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001B1A6C\n"
-    ".type func_001B1A6C, %function\n"
-    "func_001B1A6C:\n"
-    "    push {r4, lr}\n"
-    "    bl func_006ABE64\n"
-    "    pop {r4, pc}\n"
-    ".size func_001B1A6C, . - func_001B1A6C\n");
+/* 0x001B1A6C — implemented in src/game/core/func_001B1A6C.c */
 
-/* 0x001B45E0 — Moderate caller (2 subcalls) (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001B45E0\n"
-    ".type func_001B45E0, %function\n"
-    "func_001B45E0:\n"
-    "    push {r4, lr}\n"
-    "    bl func_006ABDD4\n"
-    "    pop {r4, pc}\n"
-    ".size func_001B45E0, . - func_001B45E0\n");
+/* 0x001B45E0 — implemented in src/game/core/func_001B45E0.c */
 
-/* 0x001B4620 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001B4620\n"
-    ".type func_001B4620, %function\n"
-    "func_001B4620:\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldrsb r0, [r0]\n"
-    "    bx lr\n"
-    ".size func_001B4620, . - func_001B4620\n");
+/* 0x001B4620 — implemented in src/game/core/func_001B4620.c */
 
 /* 0x001B793C — Moderate caller (2 subcalls) (size 16 B) */
 __asm__(
@@ -1957,17 +1690,7 @@ __asm__(
     "    pop {r4, pc}\n"
     ".size func_001B793C, . - func_001B793C\n");
 
-/* 0x001B8CB8 — Moderate caller (2 subcalls) (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001B8CB8\n"
-    ".type func_001B8CB8, %function\n"
-    "func_001B8CB8:\n"
-    "    push {r4, lr}\n"
-    "    bl func_006ABB78\n"
-    "    pop {r4, pc}\n"
-    ".size func_001B8CB8, . - func_001B8CB8\n");
+/* 0x001B8CB8 — implemented in src/game/core/func_001B8CB8.c */
 
 /* 0x001BB838 — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -2016,17 +1739,7 @@ __asm__(
     "    bx lr\n"
     ".size func_001C3CD4, . - func_001C3CD4\n");
 
-/* 0x001C3D9C — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001C3D9C\n"
-    ".type func_001C3D9C, %function\n"
-    "func_001C3D9C:\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldrsb r0, [r0]\n"
-    "    bx lr\n"
-    ".size func_001C3D9C, . - func_001C3D9C\n");
+/* 0x001C3D9C — implemented in src/game/core/func_001C3D9C.c */
 
 /* 0x001C444C — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -2100,17 +1813,7 @@ __asm__(
     "    bx lr\n"
     ".size func_001D1CD0, . - func_001D1CD0\n");
 
-/* 0x001D4F18 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001D4F18\n"
-    ".type func_001D4F18, %function\n"
-    "func_001D4F18:\n"
-    "    ldr r0, [r0]\n"
-    "    ldr r0, [r0, #72]\n"
-    "    bx lr\n"
-    ".size func_001D4F18, . - func_001D4F18\n");
+/* 0x001D4F18 — implemented in src/game/core/func_001D4F18.c */
 
 /* 0x001E28F4 — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -2149,15 +1852,7 @@ __asm__(
     "    bx lr\n"
     ".size func_001EBAF4, . - func_001EBAF4\n");
 
-/* 0x001EE464 — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001EE464\n"
-    ".type func_001EE464, %function\n"
-    "func_001EE464:\n"
-    "    b 0x1ee498\n"
-    ".size func_001EE464, . - func_001EE464\n");
+/* 0x001EE464 — implemented in src/game/core/func_001EE464.c */
 
 /* 0x001EE704 — Moderate caller (2 subcalls) (size 16 B) */
 __asm__(
@@ -2325,29 +2020,9 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_001FC3F0, . - func_001FC3F0\n");
 
-/* 0x001FC5A0 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001FC5A0\n"
-    ".type func_001FC5A0, %function\n"
-    "func_001FC5A0:\n"
-    "    ldr r0, [r0]\n"
-    "    ldr r0, [r0, #236]\n"
-    "    bx lr\n"
-    ".size func_001FC5A0, . - func_001FC5A0\n");
+/* 0x001FC5A0 — implemented in src/game/core/func_001FC5A0.c */
 
-/* 0x001FC5AC — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001FC5AC\n"
-    ".type func_001FC5AC, %function\n"
-    "func_001FC5AC:\n"
-    "    ldr r0, [r0]\n"
-    "    ldr r0, [r0, #240]\n"
-    "    bx lr\n"
-    ".size func_001FC5AC, . - func_001FC5AC\n");
+/* 0x001FC5AC — implemented in src/game/core/func_001FC5AC.c */
 
 /* 0x001FC5B8 — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -2373,16 +2048,7 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_001FC6C0, . - func_001FC6C0\n");
 
-/* 0x002630C8 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002630C8\n"
-    ".type func_002630C8, %function\n"
-    "func_002630C8:\n"
-    "    mov r1, #1\n"
-    "    b 0x6253d8\n"
-    ".size func_002630C8, . - func_002630C8\n");
+/* 0x002630C8 — implemented in src/game/core/func_002630C8.c */
 
 /* 0x00263B38 — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -2605,16 +2271,7 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_0027AD18, . - func_0027AD18\n");
 
-/* 0x0037A848 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0037A848\n"
-    ".type func_0037A848, %function\n"
-    "func_0037A848:\n"
-    "    ldr r1, [pc]\n"
-    "    b 0x300ae4\n"
-    ".size func_0037A848, . - func_0037A848\n");
+/* 0x0037A848 — implemented in src/game/core/func_0037A848.c */
 
 /* 0x0037A904 — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -2665,40 +2322,11 @@ __asm__(
     "    bx lr\n"
     ".size func_003893E4, . - func_003893E4\n");
 
-/* 0x003895A0 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_003895A0\n"
-    ".type func_003895A0, %function\n"
-    "func_003895A0:\n"
-    "    mov r1, #1\n"
-    "    strb r1, [r0, #148]\n"
-    "    bx lr\n"
-    ".size func_003895A0, . - func_003895A0\n");
+/* 0x003895A0 — implemented in src/game/core/func_003895A0.c */
 
-/* 0x0038969C — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0038969C\n"
-    ".type func_0038969C, %function\n"
-    "func_0038969C:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0, #20]\n"
-    "    bx lr\n"
-    ".size func_0038969C, . - func_0038969C\n");
+/* 0x0038969C — implemented in src/game/core/func_0038969C.c */
 
-/* 0x00389760 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00389760\n"
-    ".type func_00389760, %function\n"
-    "func_00389760:\n"
-    "    ldr r0, [r0, #12]\n"
-    "    b 0x16cd54\n"
-    ".size func_00389760, . - func_00389760\n");
+/* 0x00389760 — implemented in src/game/core/func_00389760.c */
 
 /* 0x00389768 — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -2713,17 +2341,7 @@ __asm__(
     "    bx lr\n"
     ".size func_00389768, . - func_00389768\n");
 
-/* 0x0038979C — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0038979C\n"
-    ".type func_0038979C, %function\n"
-    "func_0038979C:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0, #24]\n"
-    "    bx lr\n"
-    ".size func_0038979C, . - func_0038979C\n");
+/* 0x0038979C — implemented in src/game/core/func_0038979C.c */
 
 /* 0x003897A8 — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -2813,17 +2431,7 @@ __asm__(
     "    bx lr\n"
     ".size func_0038BFC8, . - func_0038BFC8\n");
 
-/* 0x0038BFEC — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0038BFEC\n"
-    ".type func_0038BFEC, %function\n"
-    "func_0038BFEC:\n"
-    "    ldr r1, [pc, #4]\n"
-    "    str r1, [r0]\n"
-    "    bx lr\n"
-    ".size func_0038BFEC, . - func_0038BFEC\n");
+/* 0x0038BFEC — implemented in src/game/core/func_0038BFEC.c */
 
 /* 0x003920E0 — Constant return stub or leaf identity (size 8 B) */
 __asm__(
@@ -2894,17 +2502,7 @@ __asm__(
     "    pop {r4, r5, r6, r7, r8, r9, sl, pc}\n"
     ".size func_00392D40, . - func_00392D40\n");
 
-/* 0x00396F00 — Moderate caller (2 subcalls) (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00396F00\n"
-    ".type func_00396F00, %function\n"
-    "func_00396F00:\n"
-    "    push {r4, lr}\n"
-    "    bl func_006DB71C\n"
-    "    pop {r4, pc}\n"
-    ".size func_00396F00, . - func_00396F00\n");
+/* 0x00396F00 — implemented in src/game/core/func_00396F00.c */
 
 /* 0x0039AE30 — Constant return stub or leaf identity (size 4 B) */
 __asm__(
@@ -3003,16 +2601,7 @@ __asm__(
     "    bx lr\n"
     ".size func_003C34C0, . - func_003C34C0\n");
 
-/* 0x003D51F4 — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_003D51F4\n"
-    ".type func_003D51F4, %function\n"
-    "func_003D51F4:\n"
-    "    add r0, r0, #4\n"
-    "    b 0x62dff8\n"
-    ".size func_003D51F4, . - func_003D51F4\n");
+/* 0x003D51F4 — implemented in src/game/core/func_003D51F4.c */
 
 /* 0x003D6CBC — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -3027,16 +2616,7 @@ __asm__(
     "    bx lr\n"
     ".size func_003D6CBC, . - func_003D6CBC\n");
 
-/* 0x003D6CCC — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_003D6CCC\n"
-    ".type func_003D6CCC, %function\n"
-    "func_003D6CCC:\n"
-    "    add r0, r0, #4\n"
-    "    b 0x23f114\n"
-    ".size func_003D6CCC, . - func_003D6CCC\n");
+/* 0x003D6CCC — implemented in src/game/core/func_003D6CCC.c */
 
 /* 0x003D8B08 — Single function call wrapper / thunk (size 12 B) */
 __asm__(
@@ -3166,17 +2746,7 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_004114E0, . - func_004114E0\n");
 
-/* 0x00413ADC — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00413ADC\n"
-    ".type func_00413ADC, %function\n"
-    "func_00413ADC:\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldr r0, [r0]\n"
-    "    bx lr\n"
-    ".size func_00413ADC, . - func_00413ADC\n");
+/* 0x00413ADC — implemented in src/game/core/func_00413ADC.c */
 
 /* 0x0041565C — Constant return stub or leaf identity (size 8 B) */
 __asm__(
@@ -3189,65 +2759,15 @@ __asm__(
     "    bx lr\n"
     ".size func_0041565C, . - func_0041565C\n");
 
-/* 0x00417A48 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00417A48\n"
-    ".type func_00417A48, %function\n"
-    "func_00417A48:\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldrh r0, [r0]\n"
-    "    bx lr\n"
-    ".size func_00417A48, . - func_00417A48\n");
+/* 0x00417A48 — implemented in src/game/core/func_00417A48.c */
 
-/* 0x00418878 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00418878\n"
-    ".type func_00418878, %function\n"
-    "func_00418878:\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldrh r0, [r0]\n"
-    "    bx lr\n"
-    ".size func_00418878, . - func_00418878\n");
+/* 0x00418878 — implemented in src/game/core/func_00418878.c */
 
-/* 0x0041C500 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0041C500\n"
-    ".type func_0041C500, %function\n"
-    "func_0041C500:\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldrh r0, [r0]\n"
-    "    bx lr\n"
-    ".size func_0041C500, . - func_0041C500\n");
+/* 0x0041C500 — implemented in src/game/core/func_0041C500.c */
 
-/* 0x0041C98C — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0041C98C\n"
-    ".type func_0041C98C, %function\n"
-    "func_0041C98C:\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldrh r0, [r0]\n"
-    "    bx lr\n"
-    ".size func_0041C98C, . - func_0041C98C\n");
+/* 0x0041C98C — implemented in src/game/core/func_0041C98C.c */
 
-/* 0x00429958 — Moderate caller (2 subcalls) (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00429958\n"
-    ".type func_00429958, %function\n"
-    "func_00429958:\n"
-    "    push {r4, lr}\n"
-    "    bl func_004328E8\n"
-    "    pop {r4, pc}\n"
-    ".size func_00429958, . - func_00429958\n");
+/* 0x00429958 — implemented in src/game/core/func_00429958.c */
 
 /* 0x0043021C — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -3373,29 +2893,9 @@ __asm__(
     "    bx lr\n"
     ".size func_004974AC, . - func_004974AC\n");
 
-/* 0x00499BDC — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00499BDC\n"
-    ".type func_00499BDC, %function\n"
-    "func_00499BDC:\n"
-    "    mov r1, #4\n"
-    "    strb r1, [r0, #536]\n"
-    "    bx lr\n"
-    ".size func_00499BDC, . - func_00499BDC\n");
+/* 0x00499BDC — implemented in src/game/core/func_00499BDC.c */
 
-/* 0x0049D664 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0049D664\n"
-    ".type func_0049D664, %function\n"
-    "func_0049D664:\n"
-    "    mov r1, #1\n"
-    "    strb r1, [r0, #394]\n"
-    "    bx lr\n"
-    ".size func_0049D664, . - func_0049D664\n");
+/* 0x0049D664 — implemented in src/game/core/func_0049D664.c */
 
 /* 0x004AEFD4 — Constant return stub or leaf identity (size 4 B) */
 __asm__(
@@ -3468,15 +2968,7 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_004CD7F0, . - func_004CD7F0\n");
 
-/* 0x004D6804 — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_004D6804\n"
-    ".type func_004D6804, %function\n"
-    "func_004D6804:\n"
-    "    b 0x511258\n"
-    ".size func_004D6804, . - func_004D6804\n");
+/* 0x004D6804 — implemented in src/game/core/func_004D6804.c */
 
 /* 0x004D8CA4 — Single field getter/setter or global read (size 16 B) */
 __asm__(
@@ -3504,17 +2996,7 @@ __asm__(
     "    bx lr\n"
     ".size func_004D8EB0, . - func_004D8EB0\n");
 
-/* 0x004D8F48 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_004D8F48\n"
-    ".type func_004D8F48, %function\n"
-    "func_004D8F48:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0, #28]\n"
-    "    bx lr\n"
-    ".size func_004D8F48, . - func_004D8F48\n");
+/* 0x004D8F48 — implemented in src/game/core/func_004D8F48.c */
 
 /* 0x004EC55C — Single field getter/setter or global read (size 12 B) */
 __asm__(
@@ -3541,35 +3023,11 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_004EFF38, . - func_004EFF38\n");
 
-/* 0x004F65FC — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_004F65FC\n"
-    ".type func_004F65FC, %function\n"
-    "func_004F65FC:\n"
-    "    b 0x511258\n"
-    ".size func_004F65FC, . - func_004F65FC\n");
+/* 0x004F65FC — implemented in src/game/core/func_004F65FC.c */
 
-/* 0x00503168 — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00503168\n"
-    ".type func_00503168, %function\n"
-    "func_00503168:\n"
-    "    b 0x511258\n"
-    ".size func_00503168, . - func_00503168\n");
+/* 0x00503168 — implemented in src/game/core/func_00503168.c */
 
-/* 0x005032E0 — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005032E0\n"
-    ".type func_005032E0, %function\n"
-    "func_005032E0:\n"
-    "    b 0x511258\n"
-    ".size func_005032E0, . - func_005032E0\n");
+/* 0x005032E0 — implemented in src/game/core/func_005032E0.c */
 
 /* 0x00511254 — Constant return stub or leaf identity (size 4 B) */
 __asm__(
@@ -3581,55 +3039,15 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_00511254, . - func_00511254\n");
 
-/* 0x00511258 — Constant return stub or leaf identity (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00511258\n"
-    ".type func_00511258, %function\n"
-    "func_00511258:\n"
-    "    bx lr\n"
-    ".size func_00511258, . - func_00511258\n");
+/* 0x00511258 — implemented in src/game/core/func_00511258.c */
 
-/* 0x00511410 — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00511410\n"
-    ".type func_00511410, %function\n"
-    "func_00511410:\n"
-    "    b 0x511258\n"
-    ".size func_00511410, . - func_00511410\n");
+/* 0x00511410 — implemented in src/game/core/func_00511410.c */
 
-/* 0x00511760 — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00511760\n"
-    ".type func_00511760, %function\n"
-    "func_00511760:\n"
-    "    b 0x511258\n"
-    ".size func_00511760, . - func_00511760\n");
+/* 0x00511760 — implemented in src/game/core/func_00511760.c */
 
-/* 0x0051EA30 — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0051EA30\n"
-    ".type func_0051EA30, %function\n"
-    "func_0051EA30:\n"
-    "    b 0x511258\n"
-    ".size func_0051EA30, . - func_0051EA30\n");
+/* 0x0051EA30 — implemented in src/game/core/func_0051EA30.c */
 
-/* 0x0051EB9C — Single function call wrapper / thunk (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0051EB9C\n"
-    ".type func_0051EB9C, %function\n"
-    "func_0051EB9C:\n"
-    "    b 0x511258\n"
-    ".size func_0051EB9C, . - func_0051EB9C\n");
+/* 0x0051EB9C — implemented in src/game/core/func_0051EB9C.c */
 
 /* 0x00534358 — Moderate caller (2 subcalls) (size 16 B) */
 __asm__(
@@ -3644,16 +3062,7 @@ __asm__(
     "    pop {r4, pc}\n"
     ".size func_00534358, . - func_00534358\n");
 
-/* 0x0053D5DC — Single function call wrapper / thunk (size 8 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0053D5DC\n"
-    ".type func_0053D5DC, %function\n"
-    "func_0053D5DC:\n"
-    "    mov r2, #0\n"
-    "    b 0x53dc28\n"
-    ".size func_0053D5DC, . - func_0053D5DC\n");
+/* 0x0053D5DC — implemented in src/game/core/func_0053D5DC.c */
 
 /* 0x0053DC20 — Constant return stub or leaf identity (size 8 B) */
 __asm__(

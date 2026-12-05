@@ -19688,19 +19688,7 @@ __asm__(
     "    bx lr\n"
     ".size func_0013FFE8, . - func_0013FFE8\n");
 
-/* 0x0014005C — Single field getter/setter or global read (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0014005C\n"
-    ".type func_0014005C, %function\n"
-    "func_0014005C:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0]\n"
-    "    str r1, [r0, #4]\n"
-    "    str r1, [r0, #8]\n"
-    "    bx lr\n"
-    ".size func_0014005C, . - func_0014005C\n");
+/* 0x0014005C — implemented in src/engine/core/func_0014005C.c */
 
 /* 0x001400DC — Moderate caller (2 subcalls) (size 20 B) */
 __asm__(

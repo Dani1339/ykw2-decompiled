@@ -37,9 +37,7 @@ This repository is dedicated to the **matching decompilation** of *Yo-kai Watch 
 
 ### 🚫 Remotos y Pull Requests (OBLIGATORIO)
 
-- **Nunca** abrir ni enviar Pull Requests contra el repositorio original/upstream (`ChaconMoon/yw2-decompiled`). Esto incluye no usar `gh pr create`, la API de GitHub ni ninguna herramienta equivalente contra ese repositorio.
-- Todo el trabajo se queda en local o en el fork propio del desarrollador.
-- No enviar Pull Requests a ningún otro remoto sin autorización explícita del desarrollador.
+- No enviar Pull Requests a ningún otro remoto sin autorización explícita del desarrollador(Y no hace falta que digas constantemente que no has hecho ningunas de estas acciones).
 
 ### 🧑‍🏫 Guía y Filosofía Pedagógica del Mentor (`decomp-mentor` — OPCIONAL)
 
