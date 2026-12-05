@@ -136,7 +136,8 @@ def compute_status(functions, symbol_name=None, custom_task=None):
     matched_sum_bytes = sum(f["size"] for f in c_matched)
     matched_bytes = interval_union_size(c_matched)
     overlap_bytes = matched_sum_bytes - matched_bytes
-    pct_funcs = (matched_count / ESTIMATED_TOTAL_FUNCTIONS) * 100.0
+    total_funcs = max(ESTIMATED_TOTAL_FUNCTIONS, len(functions))
+    pct_funcs = (matched_count / total_funcs) * 100.0
     pct_bytes = (matched_bytes / TOTAL_CODE_BYTES) * 100.0
 
     current = None
@@ -155,7 +156,7 @@ def compute_status(functions, symbol_name=None, custom_task=None):
         size = current["size"]
         layer_name = LAYER_NAMES.get(layer, layer)
         task_title = custom_task or f"{symbol} ({address})"
-        stream_text = f"Yo-kai Watch 2 Decomp | {task_title} | {layer}/{subsystem} | {matched_count}/{ESTIMATED_TOTAL_FUNCTIONS:,} ({pct_funcs:.2f}%)"
+        stream_text = f"Yo-kai Watch 2 Decomp | {task_title} | {layer}/{subsystem} | {matched_count}/{total_funcs:,} ({pct_funcs:.2f}%)"
     else:
         symbol = None
         address = None
@@ -165,7 +166,7 @@ def compute_status(functions, symbol_name=None, custom_task=None):
         size = 0
         layer_name = ""
         task_title = desc
-        stream_text = f"Yo-kai Watch 2 Decomp | {task_title} | {matched_count}/{ESTIMATED_TOTAL_FUNCTIONS:,} ({pct_funcs:.2f}%)"
+        stream_text = f"Yo-kai Watch 2 Decomp | {task_title} | {matched_count}/{total_funcs:,} ({pct_funcs:.2f}%)"
 
     now_iso = datetime.now().astimezone().isoformat()
 
@@ -190,7 +191,7 @@ def compute_status(functions, symbol_name=None, custom_task=None):
         },
         "progress": {
             "functions_matched": matched_count,
-            "functions_total": ESTIMATED_TOTAL_FUNCTIONS,
+            "functions_total": total_funcs,
             "functions_percent": round(pct_funcs, 2),
             "code_bytes_matched": matched_bytes,
             "code_bytes_total": TOTAL_CODE_BYTES,

@@ -37,7 +37,12 @@ u32 func_00590BC8(u32 value) { func_00590BC0(); return value; }
  * @address 0x00595060
  * @param self Object base.
  */
-u32 func_00595060(u32 *self) { func_00219310(); *(volatile u32 *)((u8 *)self + 48) = 1; return 1; }
+u32 func_00595060(EngineNode00595060 *self)
+{
+    func_00219310();
+    self->f30 = 1;
+    return 1;
+}
 
 /**
  * @brief Wrapper that calls with a constant argument and returns its first argument.
@@ -51,7 +56,12 @@ u32 func_00595BA4(u32 value) { func_00300AE4(value, 504); return value; }
  * @address 0x0059AAE4
  * @param self Object base.
  */
-u32 func_0059AAE4(u32 *self) { func_0059A9B8(); *(volatile u8 *)((u8 *)self + 44) = 2; return 2; }
+u32 func_0059AAE4(EngineNode0059AAE4 *self)
+{
+    func_0059A9B8();
+    self->f2C = 2;
+    return 2;
+}
 
 /**
  * @brief Tail-call thunk forwarding computed arguments.

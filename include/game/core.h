@@ -135,6 +135,7 @@ void func_003F2E14(GameBlock003F2E14 *self); /* 0x003F2E14 */
 /* Pilot C batch 5 additions */
 s32 func_00117B54(void); /* 0x00117B54 */
 u32 func_0011FA6C(void); /* 0x0011FA6C */
+void func_0011FABC(u32 a0, u32 a1, u32 a2, u32 a3); /* 0x0011FABC */
 u32 func_0011FD30(void); /* 0x0011FD30 */
 u32 func_0011FD40(void); /* 0x0011FD40 */
 u32 func_0011FD50(void); /* 0x0011FD50 */
@@ -205,7 +206,7 @@ void func_001827EC(u32 a0, u32 a1, u32 a2, u32 a3); /* 0x001827EC */
 void func_00273B78(u32 a0, u32 a1, u32 a2, u32 a3); /* 0x00273B78 */
 u32 func_004BC854(u32 value); /* 0x004BC854 */
 u32 func_004BD0F0(u32 value); /* 0x004BD0F0 */
-u32 func_0053E8C0(u32 *self); /* 0x0053E8C0 */
+u32 func_0053E8C0(GameNode0053E8C0 *self); /* 0x0053E8C0 */
 u32 func_00579784(u32 value); /* 0x00579784 */
 
 /* Pilot C batch 10 additions */
@@ -373,7 +374,7 @@ u32 func_0038CDB0(u32 value); /* 0x0038CDB0 */
 u32 func_004BFDC8(u32 value); /* 0x004BFDC8 */
 u32 func_005004C4(u32 value); /* 0x005004C4 */
 u32 func_005542B4(u32 value); /* 0x005542B4 */
-void func_0038A004(u32 *self); /* 0x0038A004 */
+void func_0038A004(GameNode0038A004 *self); /* 0x0038A004 */
 void func_0017D730(float value, u8 *self, u8 byteValue); /* 0x0017D730 */
 void func_00183FA8(float value, u8 *self, u8 byteValue); /* 0x00183FA8 */
 float func_00183FB4(GameFloatArray0017D73C *self, u32 index); /* 0x00183FB4 */
@@ -385,9 +386,9 @@ u32 func_0027933C(GameNode00147B68 *self); /* 0x0027933C */
 u32 func_0014C824(GameByte0014C824 *self); /* 0x0014C824 */
 u32 func_0014CA18(GameByte0014CA18 *self); /* 0x0014CA18 */
 u32 func_00161DE4(GameByte00161DE4 *self); /* 0x00161DE4 */
-void func_00391B6C(u32 *self); /* 0x00391B6C */
-void func_00391CC8(u32 *self); /* 0x00391CC8 */
-void func_00392150(u32 *self); /* 0x00392150 */
+void func_00391B6C(GameInner00391B6C *self); /* 0x00391B6C */
+void func_00391CC8(GameInner00391B6C *self); /* 0x00391CC8 */
+void func_00392150(GameInner00391B6C *self); /* 0x00392150 */
 u64 func_0010AC14(void); /* 0x0010AC14 */
 void func_0011892C(u64 value); /* 0x0011892C */
 u32 func_00149F08(u32 a, u32 b); /* 0x00149F08 */

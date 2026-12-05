@@ -252,6 +252,73 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0010DD48,_ZN15ywCLoopWatchmap12getClassNameEv,12,game,loops,2_accessor,matched,ywCLoopWatchmap::getClassName()
 0x0010E35C,_ZN16ywCLoopYokaispot12getClassTypeEv,8,game,loops,1_leaf_stub,matched,ywCLoopYokaispot::getClassType()
 0x0010E364,_ZN16ywCLoopYokaispot12getClassNameEv,12,game,loops,2_accessor,matched,ywCLoopYokaispot::getClassName()
+0x0010E370,func_0010E370,228,game,loops,7_complex_caller,asm_stub,ywCLoopEnenTunnel main method (uncatalogued gap, asm stub)
+0x0010E454,_ZN17ywCLoopEnenTunnel12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopEnenTunnel::getClassType()
+0x0010E45C,_ZN17ywCLoopEnenTunnel12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopEnenTunnel::getClassName()
+0x0010E468,func_0010E468,360,game,loops,7_complex_caller,asm_stub,ywCLoopFaceDetect main method (uncatalogued gap, asm stub)
+0x0010E5D0,_ZN17ywCLoopFaceDetect12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopFaceDetect::getClassType()
+0x0010E5D8,_ZN17ywCLoopFaceDetect12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopFaceDetect::getClassName()
+0x0010E5E4,func_0010E5E4,436,game,loops,7_complex_caller,asm_stub,ywCLoopMenuMember main method (uncatalogued gap, asm stub)
+0x0010E798,_ZN17ywCLoopMenuMember12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuMember::getClassType()
+0x0010E7A0,_ZN17ywCLoopMenuMember12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuMember::getClassName()
+0x0010E7AC,func_0010E7AC,280,game,loops,7_complex_caller,asm_stub,ywCLoopMenuWanted main method (uncatalogued gap, asm stub)
+0x0010E8C4,_ZN17ywCLoopMenuWanted12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuWanted::getClassType()
+0x0010E8CC,_ZN17ywCLoopMenuWanted12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuWanted::getClassName()
+0x0010E8D8,func_0010E8D8,240,game,loops,7_complex_caller,asm_stub,ywCLoopMenuCombine main method (uncatalogued gap, asm stub)
+0x0010E9C8,_ZN18ywCLoopMenuCombine12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuCombine::getClassType()
+0x0010E9D0,_ZN18ywCLoopMenuCombine12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuCombine::getClassName()
+0x0010E9DC,func_0010E9DC,240,game,loops,7_complex_caller,asm_stub,ywCLoopMenuFilmApp main method (uncatalogued gap, asm stub)
+0x0010EACC,_ZN18ywCLoopMenuFilmApp12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuFilmApp::getClassType()
+0x0010EAD4,_ZN18ywCLoopMenuFilmApp12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuFilmApp::getClassName()
+0x0010EAE0,func_0010EAE0,252,game,loops,7_complex_caller,asm_stub,ywCLoopMenuLinkage main method (uncatalogued gap, asm stub)
+0x0010EBDC,_ZN18ywCLoopMenuLinkage12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuLinkage::getClassType()
+0x0010EBE4,_ZN18ywCLoopMenuLinkage12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuLinkage::getClassName()
+0x0010EBF0,func_0010EBF0,332,game,loops,7_complex_caller,asm_stub,ywCLoopMenuLottery main method (uncatalogued gap, asm stub)
+0x0010ED3C,_ZN18ywCLoopMenuLottery12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuLottery::getClassType()
+0x0010ED44,_ZN18ywCLoopMenuLottery12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuLottery::getClassName()
+0x0010ED50,func_0010ED50,364,game,loops,7_complex_caller,asm_stub,ywCLoopMenuObserve main method (uncatalogued gap, asm stub)
+0x0010EEBC,_ZN18ywCLoopMenuObserve12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuObserve::getClassType()
+0x0010EEC4,_ZN18ywCLoopMenuObserve12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuObserve::getClassName()
+0x0010EED0,func_0010EED0,280,game,loops,7_complex_caller,asm_stub,ywCLoopMenuScratch main method (uncatalogued gap, asm stub)
+0x0010EFE8,_ZN18ywCLoopMenuScratch12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuScratch::getClassType()
+0x0010EFF0,_ZN18ywCLoopMenuScratch12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuScratch::getClassName()
+0x0010EFFC,func_0010EFFC,248,game,loops,7_complex_caller,asm_stub,ywCLoopMenuDownload main method (uncatalogued gap, asm stub)
+0x0010F0F4,_ZN19ywCLoopMenuDownload12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuDownload::getClassType()
+0x0010F0FC,_ZN19ywCLoopMenuDownload12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuDownload::getClassName()
+0x0010F108,func_0010F108,276,game,loops,7_complex_caller,asm_stub,ywCLoopMenuMatching main method (uncatalogued gap, asm stub)
+0x0010F21C,_ZN19ywCLoopMenuMatching12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuMatching::getClassType()
+0x0010F224,_ZN19ywCLoopMenuMatching12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuMatching::getClassName()
+0x0010F230,func_0010F230,240,game,loops,7_complex_caller,asm_stub,ywCLoopMenuMovieApp main method (uncatalogued gap, asm stub)
+0x0010F320,_ZN19ywCLoopMenuMovieApp12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuMovieApp::getClassType()
+0x0010F328,_ZN19ywCLoopMenuMovieApp12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuMovieApp::getClassName()
+0x0010F334,func_0010F334,240,game,loops,7_complex_caller,asm_stub,ywCLoopMenuMusicApp main method (uncatalogued gap, asm stub)
+0x0010F424,_ZN19ywCLoopMenuMusicApp12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuMusicApp::getClassType()
+0x0010F42C,_ZN19ywCLoopMenuMusicApp12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuMusicApp::getClassName()
+0x0010F438,func_0010F438,272,game,loops,7_complex_caller,asm_stub,ywCLoopMenuQuestSub main method (uncatalogued gap, asm stub)
+0x0010F548,_ZN19ywCLoopMenuQuestSub12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuQuestSub::getClassType()
+0x0010F550,_ZN19ywCLoopMenuQuestSub12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuQuestSub::getClassName()
+0x0010F55C,func_0010F55C,252,game,loops,7_complex_caller,asm_stub,ywCLoopMenuEcommerce main method (uncatalogued gap, asm stub)
+0x0010F658,_ZN20ywCLoopMenuEcommerce12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuEcommerce::getClassType()
+0x0010F660,_ZN20ywCLoopMenuEcommerce12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuEcommerce::getClassName()
+0x0010F66C,func_0010F66C,248,game,loops,7_complex_caller,asm_stub,ywCLoopMenuMapScroll main method (uncatalogued gap, asm stub)
+0x0010F764,_ZN20ywCLoopMenuMapScroll12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuMapScroll::getClassType()
+0x0010F76C,_ZN20ywCLoopMenuMapScroll12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuMapScroll::getClassName()
+0x0010F778,func_0010F778,380,game,loops,7_complex_caller,asm_stub,ywCLoopMenuScrollList main method (uncatalogued gap, asm stub)
+0x0010F8F4,_ZN21ywCLoopMenuScrollList12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuScrollList::getClassType()
+0x0010F8FC,_ZN21ywCLoopMenuScrollList12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuScrollList::getClassName()
+0x0010F908,func_0010F908,316,game,loops,7_complex_caller,asm_stub,ywCLoopMenuDataMigration main method (uncatalogued gap, asm stub)
+0x0010FA44,_ZN24ywCLoopMenuDataMigration12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuDataMigration::getClassType()
+0x0010FA4C,_ZN24ywCLoopMenuDataMigration12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuDataMigration::getClassName()
+0x0010FA58,func_0010FA58,248,game,loops,7_complex_caller,asm_stub,ywCLoopMenuTrueOrgeMatching main method (uncatalogued gap, asm stub)
+0x0010FB50,_ZN27ywCLoopMenuTrueOrgeMatching12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuTrueOrgeMatching::getClassType()
+0x0010FB58,_ZN27ywCLoopMenuTrueOrgeMatching12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuTrueOrgeMatching::getClassName()
+0x0010FB64,func_0010FB64,308,game,loops,7_complex_caller,asm_stub,ywCLoopMenuFriendBookRanking main method (uncatalogued gap, asm stub)
+0x0010FC98,_ZN28ywCLoopMenuFriendBookRanking12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuFriendBookRanking::getClassType()
+0x0010FCA0,_ZN28ywCLoopMenuFriendBookRanking12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuFriendBookRanking::getClassName()
+0x0010FCAC,func_0010FCAC,240,game,loops,7_complex_caller,asm_stub,ywCLoopMenuFriendBookFriendList main method (uncatalogued gap, asm stub)
+0x0010FD9C,_ZN31ywCLoopMenuFriendBookFriendList12getClassTypeEv,8,game,loops,1_leaf_stub,asm_stub,ywCLoopMenuFriendBookFriendList::getClassType()
+0x0010FDA4,_ZN31ywCLoopMenuFriendBookFriendList12getClassNameEv,12,game,loops,2_accessor,asm_stub,ywCLoopMenuFriendBookFriendList::getClassName()
+0x0010FDB0,func_0010FDB0,260,game,loops,7_complex_caller,asm_stub,Uncatalogued loop gap function (asm stub)
 0x0010FEBC,_ZN9ywCLoopQR12getClassTypeEv,8,game,loops,1_leaf_stub,matched,ywCLoopQR::getClassType()
 0x0010FEC4,_ZN9ywCLoopQR12getClassNameEv,12,game,loops,2_accessor,matched,ywCLoopQR::getClassName()
 0x0010FED0,func_0010FED0,568,game,loops,7_complex_caller,matched,"Complex caller (34 calls, vtable)"
@@ -466,6 +533,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0011FA7C,func_0011FA7C,12,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0011FA88,func_0011FA88,16,game,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x0011FA98,func_0011FA98,28,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x0011FABC,func_0011FABC,16,game,core,2_control_flow,matched,Tail thunk forwarding a0 and constant 0x00867CF8 to func_00132C78
 0x0011FACC,func_0011FACC,184,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0011FBA8,func_0011FBA8,328,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0011FCFC,func_0011FCFC,28,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -806,6 +874,9 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001324A0,func_001324A0,100,engine,lxp,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00132504,func_00132504,320,engine,lxp,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00132644,func_00132644,1580,engine,lxp,7_complex_caller,matched,Complex caller (20 calls)
+0x00132C78,func_00132C78,1988,engine,lxp,7_complex_caller,asm_stub,Uncatalogued gap function (1988 B; validated ARM start; asm stub)
+0x0013343C,func_0013343C,592,engine,lxp,7_complex_caller,asm_stub,Uncatalogued gap function (592 B; validated ARM start; asm stub)
+0x0013368C,func_0013368C,32,engine,lxp,6_moderate_caller,asm_stub,Uncatalogued gap function (32 B; validated ARM start; asm stub)
 0x001336AC,func_001336AC,156,engine,lxp,7_complex_caller,matched,Complex caller (6 calls)
 0x00133748,func_00133748,232,engine,lxp,7_complex_caller,matched,Complex caller (14 calls)
 0x00133834,func_00133834,136,engine,lxp,7_complex_caller,matched,Complex caller (6 calls)
@@ -2363,10 +2434,68 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00185370,func_00185370,52,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x001853A4,func_001853A4,1116,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00185804,func_00185804,1316,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
+0x00185F04,func_00185F04,224,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00185FE4,func_00185FE4,216,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001860BC,func_001860BC,212,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00186190,func_00186190,276,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001862A4,func_001862A4,248,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0018639C,func_0018639C,276,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001864B0,func_001864B0,260,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001865B4,func_001865B4,320,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001866F4,func_001866F4,220,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001867D0,func_001867D0,208,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001868A0,func_001868A0,216,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00186978,func_00186978,272,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00186A88,func_00186A88,244,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00186B7C,func_00186B7C,336,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00186CCC,func_00186CCC,264,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00186DD4,func_00186DD4,348,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00186F30,func_00186F30,216,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00187008,func_00187008,200,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001870D0,func_001870D0,196,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00187194,func_00187194,272,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001872A4,func_001872A4,252,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001873A0,func_001873A0,272,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001874B0,func_001874B0,244,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001875A4,func_001875A4,316,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001876E0,func_001876E0,220,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001877BC,func_001877BC,208,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0018788C,func_0018788C,216,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00187964,func_00187964,272,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00187A74,func_00187A74,224,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00187B54,func_00187B54,200,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00187C1C,func_00187C1C,196,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00187CE0,func_00187CE0,260,game,core,7_complex_caller,asm_stub,game/core gap function
 0x00187DE4,func_00187DE4,60,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00187E20,func_00187E20,44,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00187E4C,func_00187E4C,320,game,core,7_complex_caller,matched,Complex caller (9 calls)
 0x00187FE4,func_00187FE4,136,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x00188154,func_00188154,480,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00188334,func_00188334,212,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00188408,func_00188408,276,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0018851C,func_0018851C,396,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001886A8,func_001886A8,268,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001887B4,func_001887B4,300,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001888E0,func_001888E0,492,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00188ACC,func_00188ACC,304,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00188BFC,func_00188BFC,288,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00188D1C,func_00188D1C,412,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00188EB8,func_00188EB8,284,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00188FD4,func_00188FD4,304,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00189104,func_00189104,508,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00189300,func_00189300,312,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00189438,func_00189438,276,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0018954C,func_0018954C,400,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001896DC,func_001896DC,268,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001897E8,func_001897E8,296,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00189910,func_00189910,496,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00189B00,func_00189B00,304,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00189C30,func_00189C30,288,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00189D50,func_00189D50,412,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00189EEC,func_00189EEC,272,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00189FFC,func_00189FFC,276,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0018A110,func_0018A110,400,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0018A2A0,func_0018A2A0,248,game,core,7_complex_caller,asm_stub,game/core gap function
 0x0018A398,func_0018A398,472,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x0018A5B0,func_0018A5B0,44,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0018A714,svcCloseHandle,8,ctr,svc,1_leaf_stub,matched,CTR kernel syscall wrapper stub (svc 0x23)
@@ -2808,7 +2937,129 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001C444C,func_001C444C,16,game,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x001C464C,func_001C464C,144,game,core,7_complex_caller,matched,Complex caller (13 calls)
 0x001C4964,func_001C4964,192,game,core,7_complex_caller,matched,Complex caller (17 calls)
+0x001C4BB8,func_001C4BB8,244,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C4CAC,func_001C4CAC,164,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C4D50,func_001C4D50,260,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C4E54,func_001C4E54,104,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C4EBC,func_001C4EBC,228,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C4FA0,func_001C4FA0,212,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C5074,func_001C5074,432,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C5224,func_001C5224,176,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C52D4,func_001C52D4,348,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C5430,func_001C5430,88,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C5488,func_001C5488,300,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C55B4,func_001C55B4,300,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C56E0,func_001C56E0,128,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C5760,func_001C5760,128,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C57E0,func_001C57E0,172,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C588C,func_001C588C,104,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C58F4,func_001C58F4,156,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C5990,func_001C5990,128,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C5A10,func_001C5A10,188,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C5ACC,func_001C5ACC,104,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C5B34,func_001C5B34,172,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C5BE0,func_001C5BE0,124,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C5C5C,func_001C5C5C,92,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C5CB8,func_001C5CB8,128,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C5D38,func_001C5D38,128,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C5DB8,func_001C5DB8,92,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C5E14,func_001C5E14,248,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C5F0C,func_001C5F0C,248,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6004,func_001C6004,248,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C60FC,func_001C60FC,84,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6150,func_001C6150,84,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C61A4,func_001C61A4,180,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6258,func_001C6258,180,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C630C,func_001C630C,228,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C63F0,func_001C63F0,156,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C648C,func_001C648C,200,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6554,func_001C6554,92,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C65B0,func_001C65B0,180,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6664,func_001C6664,360,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C67CC,func_001C67CC,156,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6868,func_001C6868,308,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C699C,func_001C699C,164,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6A40,func_001C6A40,128,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6AC0,func_001C6AC0,104,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6B28,func_001C6B28,80,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6B78,func_001C6B78,108,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6BE4,func_001C6BE4,128,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6C64,func_001C6C64,208,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6D34,func_001C6D34,104,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6D9C,func_001C6D9C,192,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6E5C,func_001C6E5C,128,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6EDC,func_001C6EDC,208,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C6FAC,func_001C6FAC,192,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C706C,func_001C706C,192,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C712C,func_001C712C,244,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C7220,func_001C7220,240,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C7310,func_001C7310,468,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C74E4,func_001C74E4,248,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C75DC,func_001C75DC,360,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C7744,func_001C7744,240,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C7834,func_001C7834,468,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C7A08,func_001C7A08,268,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C7B14,func_001C7B14,360,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C7C7C,func_001C7C7C,236,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C7D68,func_001C7D68,136,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C7DF0,func_001C7DF0,112,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001C7E60,func_001C7E60,144,game,core,7_complex_caller,matched,Complex caller (13 calls)
+0x001C802C,func_001C802C,184,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C80E4,func_001C80E4,244,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C81D8,func_001C81D8,164,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C827C,func_001C827C,260,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C8380,func_001C8380,104,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C83E8,func_001C83E8,228,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C84CC,func_001C84CC,212,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C85A0,func_001C85A0,432,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C8750,func_001C8750,176,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C8800,func_001C8800,348,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C895C,func_001C895C,88,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C89B4,func_001C89B4,328,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C8AFC,func_001C8AFC,352,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C8C5C,func_001C8C5C,280,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C8D74,func_001C8D74,300,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C8EA0,func_001C8EA0,300,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C8FCC,func_001C8FCC,124,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C9048,func_001C9048,92,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C90A4,func_001C90A4,128,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C9124,func_001C9124,128,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C91A4,func_001C91A4,164,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C9248,func_001C9248,92,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C92A4,func_001C92A4,248,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C939C,func_001C939C,248,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C9494,func_001C9494,248,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C958C,func_001C958C,84,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C95E0,func_001C95E0,84,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C9634,func_001C9634,212,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C9708,func_001C9708,476,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C98E4,func_001C98E4,212,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C99B8,func_001C99B8,260,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C9ABC,func_001C9ABC,176,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C9B6C,func_001C9B6C,220,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C9C48,func_001C9C48,212,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C9D1C,func_001C9D1C,260,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C9E20,func_001C9E20,176,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C9ED0,func_001C9ED0,220,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C9FAC,func_001C9FAC,212,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CA080,func_001CA080,108,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CA0EC,func_001CA0EC,212,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CA1C0,func_001CA1C0,296,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CA2E8,func_001CA2E8,176,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CA398,func_001CA398,260,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CA49C,func_001CA49C,212,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CA570,func_001CA570,296,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CA698,func_001CA698,176,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CA748,func_001CA748,260,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CA84C,func_001CA84C,212,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CA920,func_001CA920,212,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CA9F4,func_001CA9F4,260,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CAAF8,func_001CAAF8,176,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CABA8,func_001CABA8,220,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CAC84,func_001CAC84,212,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CAD58,func_001CAD58,260,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CAE5C,func_001CAE5C,176,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CAF0C,func_001CAF0C,208,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001CAFDC,func_001CAFDC,216,game,core,7_complex_caller,matched,Complex caller (19 calls)
 0x001CB120,func_001CB120,280,game,core,7_complex_caller,matched,Complex caller (20 calls)
 0x001CB364,func_001CB364,224,game,core,7_complex_caller,matched,Complex caller (19 calls)
@@ -3887,6 +4138,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00231CBC,func_00231CBC,7976,engine,lxp,7_complex_caller,matched,"Complex caller (190 calls, vtable)"
 0x00233C18,func_00233C18,256,engine,lxp,7_complex_caller,matched,Complex caller (6 calls)
 0x00233D38,func_00233D38,3656,engine,lxp,7_complex_caller,matched,"Complex caller (143 calls, vtable)"
+0x00236A60,func_00236A60,3028,engine,lxp,7_complex_caller,asm_stub,engine/lxp gap function
 0x00237634,func_00237634,836,engine,lxp,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00237978,func_00237978,756,engine,lxp,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00237C6C,func_00237C6C,24,engine,lxp,6_moderate_caller,matched,Moderate caller (3 subcalls)
@@ -17073,7 +17325,26 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00679600,func_00679600,512,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00679A84,func_00679A84,440,engine,core,7_complex_caller,matched,Complex caller (14 calls)
 0x0067A3FC,func_0067A3FC,168,engine,core,7_complex_caller,matched,Complex caller (7 calls)
+0x0067A4C0,func_0067A4C0,308,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0067A5F4,func_0067A5F4,140,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0067A680,func_0067A680,28576,engine,core,7_complex_caller,asm_stub,engine/core large gap function (table initializer)
+0x00681620,func_00681620,4768,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006828C0,func_006828C0,40,engine,core,7_complex_caller,asm_stub,engine/core gap function (tail call)
+0x006828E8,func_006828E8,56,engine,core,7_complex_caller,asm_stub,engine/core gap function (tail call)
 0x00682920,func_00682920,44,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x00682A20,func_00682A20,148,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00682AB4,func_00682AB4,96,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00682B14,func_00682B14,27164,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00689530,func_00689530,420,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006896D4,func_006896D4,404,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00689868,func_00689868,2928,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068A3D8,func_0068A3D8,208,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068A4A8,func_0068A4A8,36,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068A4CC,func_0068A4CC,40,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068A4F4,func_0068A4F4,116,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068A568,func_0068A568,232,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068A650,func_0068A650,164,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068A6F4,func_0068A6F4,32,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x0068A714,func_0068A714,1552,engine,core,7_complex_caller,matched,Complex caller (7 calls)
 0x0068B174,func_0068B174,1032,engine,core,7_complex_caller,matched,Complex caller (45 calls)
 0x0068C530,func_0068C530,76,engine,core,7_complex_caller,matched,Complex caller (5 calls)
@@ -17083,9 +17354,129 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0068D5AC,func_0068D5AC,116,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0068D6A4,func_0068D6A4,144,engine,core,7_complex_caller,matched,Complex caller (5 calls)
 0x0068EBC0,func_0068EBC0,84,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x0068EC28,func_0068EC28,204,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068ECF4,func_0068ECF4,284,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068EE10,func_0068EE10,612,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068F074,func_0068F074,128,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068F0F4,func_0068F0F4,872,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068F45C,func_0068F45C,128,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068F4DC,func_0068F4DC,556,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068F708,func_0068F708,200,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068F7D0,func_0068F7D0,540,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068F9EC,func_0068F9EC,768,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068FCEC,func_0068FCEC,748,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068FFD8,func_0068FFD8,260,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006900DC,func_006900DC,596,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00690330,func_00690330,420,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006904D4,func_006904D4,96,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00690534,func_00690534,148,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006905C8,func_006905C8,100,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0069062C,func_0069062C,72,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00690674,func_00690674,40,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0069069C,func_0069069C,164,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00690740,func_00690740,40,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00690768,func_00690768,132,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006907EC,func_006907EC,556,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00690A18,func_00690A18,636,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00690C94,func_00690C94,440,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00690E4C,func_00690E4C,204,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00690F18,func_00690F18,116,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00690F8C,func_00690F8C,560,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006911BC,func_006911BC,264,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006912C4,func_006912C4,120,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0069133C,func_0069133C,312,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00691474,func_00691474,80,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006914C4,func_006914C4,240,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006915B4,func_006915B4,64,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006915F4,func_006915F4,60,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00691630,func_00691630,1296,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00691B40,func_00691B40,184,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00691BF8,func_00691BF8,112,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00691C68,func_00691C68,524,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00691E74,func_00691E74,28,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x00691E90,func_00691E90,332,engine,core,7_complex_caller,matched,Complex caller (17 calls)
+0x00692034,func_00692034,152,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006920CC,func_006920CC,396,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00692258,func_00692258,1160,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006926E0,func_006926E0,108,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0069274C,func_0069274C,128,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006927CC,func_006927CC,200,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00692894,func_00692894,764,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00692B90,func_00692B90,128,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00692C10,func_00692C10,360,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00692D78,func_00692D78,96,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00692DD8,func_00692DD8,116,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00692E4C,func_00692E4C,960,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0069320C,func_0069320C,380,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00693388,func_00693388,1856,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00693AC8,func_00693AC8,140,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00693B54,func_00693B54,84,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00693BA8,func_00693BA8,124,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00693C24,func_00693C24,716,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00693EF0,func_00693EF0,172,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00693F9C,func_00693F9C,228,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00694080,func_00694080,100,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006940E4,func_006940E4,312,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0069421C,func_0069421C,392,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006943A4,func_006943A4,684,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00694650,func_00694650,236,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0069473C,func_0069473C,1396,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00694CB0,func_00694CB0,780,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00694FBC,func_00694FBC,100,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00695020,func_00695020,2024,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00695808,func_00695808,436,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006959BC,func_006959BC,40,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006959E4,func_006959E4,40,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00695A0C,func_00695A0C,104,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00695A74,func_00695A74,204,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00695B40,func_00695B40,112,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00695BB0,func_00695BB0,116,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00695C24,func_00695C24,192,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00695CE4,func_00695CE4,148,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00695D78,func_00695D78,408,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00695F10,func_00695F10,124,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00695F8C,func_00695F8C,344,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x006960E4,func_006960E4,308,engine,core,7_complex_caller,matched,Complex caller (15 calls)
 0x0069623C,func_0069623C,308,engine,core,7_complex_caller,matched,Complex caller (15 calls)
+0x006964AC,func_006964AC,248,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006965A4,func_006965A4,460,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00696770,func_00696770,564,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006969A4,func_006969A4,128,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00696A24,func_00696A24,764,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00696D20,func_00696D20,460,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00696EEC,func_00696EEC,104,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00696F54,func_00696F54,128,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00696FD4,func_00696FD4,484,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006971B8,func_006971B8,532,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006973CC,func_006973CC,96,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0069742C,func_0069742C,368,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0069759C,func_0069759C,144,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0069762C,func_0069762C,428,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006977D8,func_006977D8,448,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00697998,func_00697998,340,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00697AEC,func_00697AEC,848,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00697E3C,func_00697E3C,64,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00697E7C,func_00697E7C,164,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00697F20,func_00697F20,128,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00697FA0,func_00697FA0,108,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0069800C,func_0069800C,100,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00698070,func_00698070,236,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0069815C,func_0069815C,1868,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006988A8,func_006988A8,660,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00698B3C,func_00698B3C,568,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00698D74,func_00698D74,344,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00698ECC,func_00698ECC,276,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00698FE0,func_00698FE0,288,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00699100,func_00699100,252,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006991FC,func_006991FC,100,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00699260,func_00699260,148,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006992F4,func_006992F4,512,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006994F4,func_006994F4,348,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00699650,func_00699650,116,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006996C4,func_006996C4,100,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00699728,func_00699728,152,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006997C0,func_006997C0,728,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00699A98,func_00699A98,76,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x00699AE4,func_00699AE4,8,engine,core,1_trivial,matched,Constant return stub or leaf identity
 0x00699AEC,func_00699AEC,8,engine,core,1_trivial,matched,Constant return stub or leaf identity
 0x00699AF4,func_00699AF4,8,engine,core,1_trivial,matched,Constant return stub or leaf identity

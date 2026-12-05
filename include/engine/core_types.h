@@ -252,6 +252,15 @@ typedef struct EngineNode00673AEC
 typedef struct EngineQuad0013AF6C { u8 f00, f01, f02, f03; } EngineQuad0013AF6C;
 
 #endif /* ENGINE_CORE_TYPES_H */
+typedef struct EngineNode00595060 { u8 pad_00[48]; volatile u32 f30; } EngineNode00595060;
+typedef struct EngineNode0059AAE4 { u8 pad_00[44]; volatile u8 f2C; } EngineNode0059AAE4;
+typedef struct EngineVtable00581720 { volatile u32 vtable; } EngineVtable00581720;
+typedef struct EngineTriple0014005C { u32 f00, f04, f08; } EngineTriple0014005C;
+typedef struct EngineArray0066D14C { u32 array[1]; } EngineArray0066D14C;
+typedef struct EngineWord0066D3A4 { u32 f00; } EngineWord0066D3A4;
+typedef struct EngineNode0069F3B8 { u8 pad_00[8]; u32 f08; } EngineNode0069F3B8;
+
+
 typedef struct EngineNode006701E0 { u16 f00; } EngineNode006701E0;
 typedef struct EngineNode00647524 { u32 f00; } EngineNode00647524;
 typedef struct EngineNode0064B344 { u8 pad_00[4]; u32 array[][4]; } EngineNode0064B344;

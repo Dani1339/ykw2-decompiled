@@ -122,9 +122,9 @@ void func_0066AE18(u32 a0, u32 a1, u32 a2, u32 a3)
  * @param index Element index.
  * @param d Input value.
  */
-u32 func_0066D14C(u32 *self, u32 index, u32 d)
+u32 func_0066D14C(EngineArray0066D14C *self, u32 index, u32 d)
 {
-    u32 value = self[index];
+    u32 value = self->array[index];
     return value ? value : d;
 }
 
@@ -134,9 +134,9 @@ u32 func_0066D14C(u32 *self, u32 index, u32 d)
  * @param self Object base.
  * @param d Input value.
  */
-u32 func_0066D3A4(u32 *self, u32 d)
+u32 func_0066D3A4(EngineWord0066D3A4 *self, u32 d)
 {
-    u32 value = *self;
+    u32 value = self->f00;
     return value ? value : d;
 }
 
@@ -249,7 +249,7 @@ void *func_0067440C(void)
  * @address 0x0069F3B8
  * @param self Object base.
  */
-u32 func_0069F3B8(u32 *self)
+u32 func_0069F3B8(EngineNode0069F3B8 *self)
 {
-    return self ? self[2] : 0;
+    return self ? self->f08 : 0;
 }

@@ -104,6 +104,11 @@ typedef struct NexByteArray003389C8 { u8 pad_00[20]; u8 array[]; } NexByteArray0
 typedef struct NexNode00340DBC { u8 f00, f01; } NexNode00340DBC;
 typedef struct NexNode00329BD4 { u8 pad_00[760]; u8 array[][20]; } NexNode00329BD4;
 
+typedef struct NexNode0034157C { u8 pad_00[48]; volatile u8 f30; } NexNode0034157C;
+typedef struct NexNode00358E60 { u8 pad_00[124]; volatile u32 f7C; } NexNode00358E60;
+typedef struct NexVtable0030D048 { u32 vtable; u32 f04; } NexVtable0030D048;
+
+
 
 
 
@@ -341,8 +346,8 @@ void func_003242F8(NexNode003242F8 *self); /* 0x003242F8 */
 void func_00342D80(NexVtable003109C0 *self); /* 0x00342D80 */
 
 /* Pilot C batch 9 additions */
-u32 func_00358E60(u32 *self); /* 0x00358E60 */
-u32 func_0035EAD8(u32 *self); /* 0x0035EAD8 */
+u32 func_00358E60(NexNode00358E60 *self); /* 0x00358E60 */
+u32 func_0035EAD8(NexNode00358E60 *self); /* 0x0035EAD8 */
 void func_0032F0C0(u32 a0, u32 a1, u32 a2, u32 a3); /* 0x0032F0C0 */
 void func_003415EC(u32 a0, u32 a1, u32 a2, u32 a3); /* 0x003415EC */
 void func_0034222C(u32 a0, u32 a1, u32 a2, u32 a3); /* 0x0034222C */
@@ -355,7 +360,7 @@ u32 func_0030D548(void); /* 0x0030D548 */
 u32 func_0031F4D4(void); /* 0x0031F4D4 */
 
 /* Pilot C batch 12 additions */
-u32 func_0034157C(u32 *self); /* 0x0034157C */
+u32 func_0034157C(NexNode0034157C *self); /* 0x0034157C */
 
 /* Pilot C batch 15 additions */
 u32 func_0031F430(void); /* 0x0031F430 */
@@ -365,7 +370,7 @@ u32 func_003201F0(void); /* 0x003201F0 */
 u32 func_00352EAC(u8 *self); /* 0x00352EAC */
 
 /* Pilot C batch 16 additions */
-void func_0030D048(u32 *self); /* 0x0030D048 */
+void func_0030D048(NexVtable0030D048 *self); /* 0x0030D048 */
 
 
 /* Pilot C clang batch additions */

@@ -11,9 +11,9 @@
  * @address 0x00581720
  * @param self Object base.
  */
-void func_00581720(u32 *self)
+void func_00581720(EngineVtable00581720 *self)
 {
-    self[0] = 0x007FE988;
+    self->vtable = 0x007FE988;
 }
 
 /**
@@ -51,9 +51,9 @@ void func_00594014(EngineByteZero *self)
  * @address 0x005949D8
  * @param self Object base.
  */
-void func_005949D8(u32 *self)
+void func_005949D8(EngineVtable00581720 *self)
 {
-    self[0] = 0x007FEE0C;
+    self->vtable = 0x007FEE0C;
 }
 
 /**
@@ -91,9 +91,9 @@ void func_005FDDBC(u8 *self)
  * @address 0x005FEC34
  * @param self Object base.
  */
-void func_005FEC34(u32 *self)
+void func_005FEC34(EngineVtable00581720 *self)
 {
-    self[0] = 0;
+    self->vtable = 0;
 }
 
 /**

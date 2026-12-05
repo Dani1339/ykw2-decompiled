@@ -4,6 +4,7 @@
  */
 
 #include <types.h>
+#include <game/core_types.h>
 
 extern u32 func_00112CB0(u32,u32);
 extern u32 func_00112D58(u32,u32);
@@ -28,7 +29,12 @@ u32 func_0053B2AC(u32 value) { func_0021A24C(); return func_00153DF0((u8 *)(uint
  * @address 0x0053E8C0
  * @param self Object base.
  */
-u32 func_0053E8C0(u32 *self) { func_00219310(); *(volatile u32 *)((u8 *)self + 52) = 1; return 1; }
+u32 func_0053E8C0(GameNode0053E8C0 *self)
+{
+    func_00219310();
+    self->f34 = 1;
+    return 1;
+}
 
 /**
  * @brief Tail wrapper returning the first argument and the callee result.

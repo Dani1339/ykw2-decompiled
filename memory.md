@@ -368,9 +368,9 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
 - Tasa de acierto ~10 %: no es viable llegar a 1.000 por esta vía sin ARMCC.
 - Recomendación: pasar a reconstrucción de structs de las 824 (calidad real) o conseguir ARMCC 4.0 b821.
 
-### 5.24 Fase 4: reconstrucción de structs (322 funciones)
+### 5.24 Fase 4: reconstrucción de structs (342 funciones)
 
-- **322 funciones tipadas** con 216 structs, 0 regresiones:
+- **342 funciones tipadas** con 231 structs, 0 regresiones:
   - `EngineNode00652A30` + `EngineNested00652A30` (4 funciones).
   - `EngineNode0063EF90` (5).
   - `EngineNode0066FA74` (5; `func_0066FD0C` conserva acceso por byte).
@@ -409,8 +409,11 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
     `LxpNode00201C7C` y bytes/flags de `game/core`.
   - Cierre: offsets autorrelativos `GameSelfRel04/0C/10` (5) y arrays indexados
     `GameFloatArray*`, `EngineNode0064B344`, `NexByteArray003389C8` (20).
-- Fase cerrada para todo el código no-catálogo con `u8 *self` y campos; solo
-  quedan `func_005F8B34` y `func_002041B8` (alineación de puntero sin campos).
+  - Barrido de `u32 *self` (20): globales `00391B6C`, vtables `00581720`,
+    arrays `0066D14C` y nodos `nex`.
+- Fase cerrada para todo el código no-catálogo con `u8 *self` y `u32 *self` con
+  campos; solo quedan helpers sin campos (`func_005F8B34`, `func_002041B8`,
+  `func_00451924`).
 - Headers de tipos separados (`engine/core_types.h`, `game/core_types.h`, `engine/lxp_types.h`) para que las TUs no arrastren prototipos con firmas divergentes.
 - Método: inferir layout, declarar el struct en el header, reescribir a `self->field` y validar con `automatch` antes de tocar la TU.
 - Documentación: `docs/modules/structs.md`.
@@ -419,6 +422,40 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
 - `func_0061AABC` y `func_00639B40` conservan acceso por byte con firma tipada (Clang no reproduce los campos).
 - `func_0035704C` requiere `-ffixed-r0` (flags de su TU).
 - `make quality`: 0 regresiones, 3 solapes, 0 RAW.
+
+### 5.25 Auditoría de huecos del manifiesto
+
+- Nuevo `tools/audit_manifest_gaps.py`: recorre los huecos de `.text` y detecta
+  prólogos ARM (`push`, `push lr`, `sub sp`, `str lr`).
+- Resultado inicial: **3.444 huecos** y **4.376 candidatos**; tras catalogar
+  los dos primeros bloques quedan **3.442 huecos** y **4.349 candidatos**.
+- **Primeros 4 huecos catalogados** (0 regresiones):
+  - `func_0011FABC` (16 B, C, `matched`): thunk a `func_00132C78`.
+  - `func_00132C78` (1.988 B, `.s`, `asm_stub`).
+  - `func_0013343C` (592 B, `.s`, `asm_stub`).
+  - `func_0013368C` (32 B, `.s`, `asm_stub`).
+- **Hueco `0x10E370`**: 22 clases de bucles, **67 funciones** y 6.980 B:
+  - 44 accesores `getClassType`/`getClassName` en `yw_loop_gap_accessors.s`.
+  - 23 funciones principales en `yw_loop_gap_mains.s` (`.incbin`).
+  - Quedan 8 B de padding.
+- **Hueco `0x67A4A4`**: 6 funciones, **33.888 B** (`.incbin`), incluida una
+  función de 28.576 B; quedan 28 B de padding.
+- **Hueco `0x68294C`**: 13 funciones, **31.988 B** (`.incbin`), con un
+  inicializador de 27.164 B.
+- **Hueco `0x691FDC`**: 41 funciones, **16.560 B** (`.incbin`).
+- **Lotes de continuación** (260 funciones, 71.664 B):
+  - `0x696370` (39, 13.880 B), `0x1C4A24` (66, 12.968 B),
+    `0x68EC14` (40, 12.904 B), `0x1C7EF0` (56, 12.208 B),
+    `0x236A60` (1, 3.028 B), `0x18806C` (26, 8.772 B),
+    `0x185D28` (32, 7.904 B).
+- Verificación: `18072 decompiled (C/C++), 391 assembly stubs verified, 0 regressed`.
+- Auditor actualizado: **3.440 huecos** y **3.972 candidatos**.
+- Unión única: `4.841.043 B`; documento `docs/modules/manifest_gaps.md`.
+- `0x3A66D8`, `0x5AFF58` y `0x46BD0C` son continuaciones de funciones ya
+  existentes (sin prólogo); necesitan auditoría de límites, no catalogación.
+- Informe: `build/manifest_gaps.csv`; documentación: `docs/modules/manifest_gaps.md`.
+- Pendiente: validar más candidatos (regiones `0x67xxxx`/`0x68xxxx`,
+  `0x0010E370`) y decidir tamaños/nombres/estrategia de matching.
 
 ## 6. Flujo de trabajo para la siguiente función
 

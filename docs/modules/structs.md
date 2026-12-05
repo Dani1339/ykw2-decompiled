@@ -1,7 +1,7 @@
 # Fase 4 — Reconstrucción de structs
 
 **Fecha:** 2026-12-05
-**Estado:** 322 funciones tipadas con 216 structs (+`func_002C5AE4` por cast);
+**Estado:** 342 funciones tipadas con 231 structs (+`func_002C5AE4` por cast);
 `make check` en 0 regresiones.
 
 ## Método
@@ -763,16 +763,46 @@ typedef struct CecdNode0028608C {
 Solo quedan `func_005F8B34` y `func_002041B8`, que alinean el puntero
 (`(u32)self + 7/3 & ~3`) y no acceden a campos; no requieren struct.
 
+## Decimoséptima tanda — barrido de firmas `u32 *`
+
+### `game/core` y `engine/core`
+
+| Struct | Layout | Función |
+| :--- | :--- | :--- |
+| `GameInner00391B6C` | campos `+0x2F0/+0x2F4/+0x300` | `func_00391B6C`, `00391CC8`, `00392150` |
+| `GameNode0053E8C0` | palabra `+0x34` | `func_0053E8C0` |
+| `GameNode0038A004` | palabras `+0x0C/+0x14` | `func_0038A004` |
+| `EngineNode00595060` | palabra `+0x30` | `func_00595060` |
+| `EngineNode0059AAE4` | byte `+0x2C` | `func_0059AAE4` |
+| `EngineVtable00581720` | vtable `+0x00` | `func_00581720`, `005949D8`, `005FEC34` |
+| `EngineTriple0014005C` | 3 palabras | `func_0014005C` |
+| `EngineArray0066D14C` | array `u32` | `func_0066D14C` |
+| `EngineWord0066D3A4` | palabra `+0x00` | `func_0066D3A4` |
+| `EngineNode0069F3B8` | palabra `+0x08` | `func_0069F3B8` |
+
+### `nex` y `lxp`
+
+| Struct | Layout | Función |
+| :--- | :--- | :--- |
+| `NexNode0034157C` | byte `+0x30` | `func_0034157C` |
+| `NexNode00358E60` | palabra `+0x7C` | `func_00358E60`, `0035EAD8` |
+| `NexVtable0030D048` | vtable `+0x00`, palabra `+0x04` | `func_0030D048` |
+| `LxpTriple00130BB0` | 3 palabras | `func_00130BB0` |
+| `LxpWord00130D60` | palabra `+0x00` | `func_00130D60` |
+
+Con esto queda cubierto el barrido de `u32 *self`/`u32 *p` con acceso a
+campos, salvo `func_00451924` (avance de puntero sin struct).
+
 ## Total acumulado
 
 | Header de tipos | Structs | Funciones |
 | :--- | ---: | ---: |
-| `engine/core_types.h` | 80 | 108 |
+| `engine/core_types.h` | 87 | 117 |
 | `ctr/cecd.h` | 9 | 20 |
-| `ctr/nex.h` | 43 | 54 |
-| `game/core_types.h` | 65 | 111 |
-| `engine/lxp_types.h` | 19 | 29 |
-| **Total** | **216** | **322** |
+| `ctr/nex.h` | 46 | 58 |
+| `game/core_types.h` | 68 | 116 |
+| `engine/lxp_types.h` | 21 | 31 |
+| **Total** | **231** | **342** |
 
 Además, `func_002C5AE4` usa `CecdObject` mediante cast (sin parámetro `self`).
 
@@ -787,16 +817,16 @@ RAW code blocks: 0
 
 ## Cierre de la fase en el código no-catálogo
 
-Todas las funciones con acceso a campos mediante `u8 *self` en `game/core`,
-`engine/core`, `engine/lxp` y `ctr/nn/{cecd,nex}` están tipadas. Los únicos dos
-casos restantes (`func_005F8B34`, `func_002041B8`) son helpers de alineación de
-puntero sin campos.
+Todas las funciones con acceso a campos mediante `u8 *self` y `u32 *self` en
+`game/core`, `engine/core`, `engine/lxp` y `ctr/nn/{cecd,nex}` están tipadas.
+Solo quedan helpers sin campos: `func_005F8B34`/`func_002041B8` (alineación de
+puntero) y `func_00451924` (avance de puntero).
 
 ## Siguientes frentes
 
-- Revisar funciones con `void *`/`u32 *` fuera del alcance anterior.
-- `cecd` objetos de `002C8xxx`/`002E7xxx`.
 - `lxp` constructores con vtable (`func_001300E4`, `func_00131824`).
+- Funciones con firmas especiales (`void *`, punteros a puntero).
+- Conversión asm→C del catálogo (bloqueada por ARMCC 4.0 b821).
 - Documentar la fase y actualizar `memory.md`/métricas.
 
 La regla es la misma: el struct debe explicar los offsets; si el compilador no

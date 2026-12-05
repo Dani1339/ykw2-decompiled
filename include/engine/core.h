@@ -29,7 +29,7 @@ void *func_0067440C(void);         /* 0x0067440C: returns 0x00867CF8 */
 u32   func_0060BBFC(void);         /* 0x0060BBFC: returns 0x000005C6 */
 void  func_006EDA40(void);         /* 0x006EDA40: empty callback */
 void func_00590298(EngineByteZero *self);        /* 0x00590298: clears byte field */
-void  func_0014005C(u32 *p);       /* 0x0014005C: clears three fields */
+void func_0014005C(EngineTriple0014005C *self);       /* 0x0014005C: clears three fields */
 s32   func_00699AE4(void);         /* 0x00699AE4: returns -1 */
 s32   func_00699AEC(void);         /* 0x00699AEC: returns -1 */
 s32   func_00699AF4(void);         /* 0x00699AF4: returns -1 */
@@ -40,9 +40,9 @@ void func_00599624(EngineByteZero *self);        /* 0x00599624: clears byte at 0
 void func_005F9010(EngineByteZero *self);        /* 0x005F9010: clears byte at 0x00 */
 void  func_005FDDBC(u8 *p);        /* 0x005FDDBC: clears byte at 0x04 */
 void  func_0061E050(u8 *p);        /* 0x0061E050: clears byte at 0xC6 */
-void  func_005FEC34(u32 *p);       /* 0x005FEC34: clears word at 0x00 */
-void  func_00581720(u32 *p);       /* 0x00581720: writes 0x007FE988 */
-void  func_005949D8(u32 *p);       /* 0x005949D8: writes 0x007FEE0C */
+void func_005FEC34(EngineVtable00581720 *self);       /* 0x005FEC34: clears word at 0x00 */
+void func_00581720(EngineVtable00581720 *self);       /* 0x00581720: writes 0x007FE988 */
+void func_005949D8(EngineVtable00581720 *self);       /* 0x005949D8: writes 0x007FEE0C */
 
 
 /* Pilot C batch 3 additions */
@@ -171,7 +171,7 @@ void func_005FEBDC(u32 a0, u32 a1, u32 a2, u32 a3); /* 0x005FEBDC */
 void func_005FEBE8(u32 a0, u32 a1, u32 a2, u32 a3); /* 0x005FEBE8 */
 void func_006217E8(u32 a0, u32 a1, u32 a2, u32 a3); /* 0x006217E8 */
 void func_0066D61C(u32 a0, u32 a1, u32 a2, u32 a3); /* 0x0066D61C */
-u32 func_00595060(u32 *self); /* 0x00595060 */
+u32 func_00595060(EngineNode00595060 *self); /* 0x00595060 */
 u32 func_005E24FC(u32 value); /* 0x005E24FC */
 void func_0063A344(u32 a0, u32 a1, u32 a2, u32 a3); /* 0x0063A344 */
 
@@ -197,7 +197,7 @@ void func_005B6148(u32 a0, u32 a1, u32 a2, u32 a3); /* 0x005B6148 */
 
 /* Pilot C batch 12 additions */
 u32 func_00595BA4(u32 value); /* 0x00595BA4 */
-u32 func_0059AAE4(u32 *self); /* 0x0059AAE4 */
+u32 func_0059AAE4(EngineNode0059AAE4 *self); /* 0x0059AAE4 */
 u16 func_00636578(void); /* 0x00636578 */
 
 /* Pilot C batch 14 additions */
@@ -277,15 +277,15 @@ u32 func_005E32B8(u32 a, u32 b); /* 0x005E32B8 */
 void func_0059A990(void); /* 0x0059A990 */
 void func_005B6190(void); /* 0x005B6190 */
 void func_0013EED4(u32 a, u32 b); /* 0x0013EED4 */
-u32 func_0066D14C(u32 *self, u32 index, u32 d); /* 0x0066D14C */
+u32 func_0066D14C(EngineArray0066D14C *self, u32 index, u32 d); /* 0x0066D14C */
 s32 func_006733F8(EngineTagged006733F8 *self); /* 0x006733F8 */
 u32 func_0066F0DC(EngineNode0066F0DC *self); /* 0x0066F0DC */
 s32 func_0066FBA0(EngineNode0066FA74 *self); /* 0x0066FBA0 */
 u32 func_00670550(EngineNode00670550 *self); /* 0x00670550 */
 u32 func_006705B4(EngineNode00670550 *self); /* 0x006705B4 */
-u32 func_0066D3A4(u32 *self, u32 d); /* 0x0066D3A4 */
+u32 func_0066D3A4(EngineWord0066D3A4 *self, u32 d); /* 0x0066D3A4 */
 u32 func_00647524(EngineNode00647524 *self); /* 0x00647524 */
-u32 func_0069F3B8(u32 *self); /* 0x0069F3B8 */
+u32 func_0069F3B8(EngineNode0069F3B8 *self); /* 0x0069F3B8 */
 u32 func_005F4D6C(u32 self, u32 index); /* 0x005F4D6C */
 u32 func_0060BC08(u32 value); /* 0x0060BC08 */
 void func_0061C640(EngineNode0061C640 *self); /* 0x0061C640 */

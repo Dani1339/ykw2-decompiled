@@ -6,10 +6,11 @@
  */
 
 #include <types.h>
+#include <engine/core_types.h>
 
-void func_0014005C(u32 *self)
+void func_0014005C(EngineTriple0014005C *self)
 {
-    self[0] = 0;
-    self[1] = 0;
-    self[2] = 0;
+    self->f00 = 0;
+    self->f04 = 0;
+    self->f08 = 0;
 }

@@ -36,11 +36,11 @@ void func_0012F7D4(u32 a, u32 b)
  * @param b Input value.
  * @param c Input value.
  */
-u32 func_00130BB0(u32 *self, u32 a, u32 b, u32 c)
+u32 func_00130BB0(LxpTriple00130BB0 *self, u32 a, u32 b, u32 c)
 {
-    self[0] = a;
-    self[1] = b;
-    self[2] = c;
+    self->f00 = a;
+    self->f04 = b;
+    self->f08 = c;
     return 1;
 }
 

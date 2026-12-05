@@ -177,6 +177,11 @@ typedef struct GameSelfRel0C { u8 pad_00[12]; volatile u32 offset_0C; } GameSelf
 typedef struct GameSelfRel10 { u8 pad_00[16]; volatile u32 offset_10; } GameSelfRel10;
 
 #endif /* GAME_CORE_TYPES_H */
+typedef struct GameInner00391B6C { u8 pad_00[752]; u32 f2F0, f2F4; u8 pad_2F8[8]; u32 f300; } GameInner00391B6C;
+typedef struct GameNode0053E8C0 { u8 pad_00[52]; volatile u32 f34; } GameNode0053E8C0;
+typedef struct GameNode0038A004 { u8 pad_00[12]; u32 f0C; u8 pad_10[4]; u32 f14; } GameNode0038A004;
+
+
 typedef struct GameFloatArray004AF310 { u8 pad_00[32]; float array[][7]; } GameFloatArray004AF310;
 typedef struct GameByteArray00561C1C { u8 pad_00[58]; u8 array[]; } GameByteArray00561C1C;
 typedef struct GameFloatArray0017D73C { u8 pad_00[56]; float array[]; } GameFloatArray0017D73C;

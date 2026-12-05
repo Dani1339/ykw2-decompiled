@@ -60,6 +60,10 @@ typedef struct LxpNode0023B09C { u8 pad_00[8]; u8 f08; } LxpNode0023B09C;
 typedef struct LxpNode00254BD8 { u8 pad_00[34]; u8 f22; } LxpNode00254BD8;
 
 #endif /* ENGINE_LXP_TYPES_H */
+typedef struct LxpTriple00130BB0 { u32 f00, f04, f08; } LxpTriple00130BB0;
+typedef struct LxpWord00130D60 { u32 f00; } LxpWord00130D60;
+
+
 typedef struct LxpNode0012BDEC { u8 pad_00[80]; u8 array[][12]; } LxpNode0012BDEC;
 
 

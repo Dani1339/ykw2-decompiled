@@ -99,9 +99,9 @@ void func_0012F7EC(u32 a0, u32 a1, u32 a2, u32 a3)
  * @param a Input value.
  * @param b Input value.
  */
-void func_00130D60(u32 *self, u32 a, u32 b)
+void func_00130D60(LxpWord00130D60 *self, u32 a, u32 b)
 {
-    *self = a | b;
+    self->f00 = a | b;
 }
 
 /**

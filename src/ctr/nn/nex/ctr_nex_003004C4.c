@@ -22,10 +22,10 @@ u32 func_003004C4(NexNode003004C4 *self, u32 index)
  * @address 0x0030D048
  * @param self Object base.
  */
-void func_0030D048(u32 *self)
+void func_0030D048(NexVtable0030D048 *self)
 {
-    self[0] = 0x007F8158;
-    self[1] = 0;
+    self->vtable = 0x007F8158;
+    self->f04 = 0;
 }
 
 /**

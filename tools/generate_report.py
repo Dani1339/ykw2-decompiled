@@ -574,6 +574,7 @@ def assign_target_unit(fn: dict) -> str:
 def main():
     BUILD_DIR.mkdir(parents=True, exist_ok=True)
     all_funcs = load_all_functions()
+    total_functions = max(TOTAL_FUNCTIONS_EXPECTED, len(all_funcs))
 
     # Track matched status
     matched_statuses = ("matched", "community_matched", "matched_community")
@@ -729,7 +730,7 @@ def main():
         matched_code=total_code_matched,
         total_data=TOTAL_ALL_DATA_BYTES,
         matched_data=0,
-        total_fns=TOTAL_FUNCTIONS_EXPECTED,
+        total_fns=total_functions,
         matched_fns=total_matched_functions_count,
         total_units=total_units_count,
         complete_units=complete_units_count
@@ -796,7 +797,7 @@ def main():
     with open(REPORT_OUTPUT, "w", encoding="utf-8") as f:
         json.dump(report, f, separators=(',', ':'))
 
-    print(f"✅ build/report.json generated successfully in objdiff-cli v2 format ({len(report_units)} units, {total_matched_functions_count}/{TOTAL_FUNCTIONS_EXPECTED} functions matched).")
+    print(f"✅ build/report.json generated successfully in objdiff-cli v2 format ({len(report_units)} units, {total_matched_functions_count}/{total_functions} functions matched).")
     return 0
 
 

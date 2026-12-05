@@ -186,9 +186,9 @@ void func_0038979C(GameNode00147B68 *self) { self->f18 = 0; }
  * @address 0x0038A004
  * @param self Object base.
  */
-void func_0038A004(u32 *self)
+void func_0038A004(GameNode0038A004 *self)
 {
-    self[5] = self[3];
+    self->f14 = self->f0C;
 }
 
 /**

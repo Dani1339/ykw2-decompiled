@@ -4,6 +4,7 @@
  */
 
 #include <types.h>
+#include <ctr/nex.h>
 
 extern s8 g_0082C7A0;
 extern s8 g_0082D279;
@@ -86,7 +87,12 @@ s8 func_00340E4C(void) { return g_0082C7A0; }
  * @address 0x0034157C
  * @param self Object base.
  */
-u32 func_0034157C(u32 *self) { func_00342A5C(); *(volatile u8 *)((u8 *)self + 48) = 0; return 0; }
+u32 func_0034157C(NexNode0034157C *self)
+{
+    func_00342A5C();
+    self->f30 = 0;
+    return 0;
+}
 
 /**
  * @brief Tail-call thunk forwarding computed arguments.
@@ -130,14 +136,24 @@ s8 func_00354B10(void) { return g_0082D290; }
  * @address 0x00358E60
  * @param self Object base.
  */
-u32 func_00358E60(u32 *self) { func_0036219C(); *(volatile u32 *)((u8 *)self + 124) = 0; return 0; }
+u32 func_00358E60(NexNode00358E60 *self)
+{
+    func_0036219C();
+    self->f7C = 0;
+    return 0;
+}
 
 /**
  * @brief Wrapper that stores and returns a constant after a call.
  * @address 0x0035EAD8
  * @param self Object base.
  */
-u32 func_0035EAD8(u32 *self) { func_0036219C(); *(volatile u32 *)((u8 *)self + 124) = 0; return 0; }
+u32 func_0035EAD8(NexNode00358E60 *self)
+{
+    func_0036219C();
+    self->f7C = 0;
+    return 0;
+}
 
 /**
  * @brief Tail-call thunk forwarding computed arguments.

@@ -105,8 +105,8 @@ u32 func_0025F288(LxpNode0025E900 *self); /* 0x0025F288 */
 u32 func_002041B8(u8 *self); /* 0x002041B8 */
 void func_0012F7D4(u32 a, u32 b); /* 0x0012F7D4 */
 void func_0012F8A8(u64 value); /* 0x0012F8A8 */
-u32 func_00130BB0(u32 *self, u32 a, u32 b, u32 c); /* 0x00130BB0 */
-void func_00130D60(u32 *self, u32 a, u32 b); /* 0x00130D60 */
+u32 func_00130BB0(LxpTriple00130BB0 *self, u32 a, u32 b, u32 c); /* 0x00130BB0 */
+void func_00130D60(LxpWord00130D60 *self, u32 a, u32 b); /* 0x00130D60 */
 void func_002529B4(LxpCounter002529B4 *self); /* 0x002529B4 */
 void func_002529E4(LxpCounter002529B4 *self); /* 0x002529E4 */
 void func_0024EFA8(LxpNode0024EFA8 *self, u32 a, u32 b); /* 0x0024EFA8 */
