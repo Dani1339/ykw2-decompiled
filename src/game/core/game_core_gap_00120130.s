@@ -47,14 +47,3 @@ func_00120130:
     .word 0xE8BD4070
     .word 0xE1A00000
 .size func_00120130, . - func_00120130
-
-.global func_001201D4
-.type func_001201D4, %function
-func_001201D4:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xEB00BEC3
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEA007FA0
-.size func_001201D4, . - func_001201D4

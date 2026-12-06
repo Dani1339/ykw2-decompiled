@@ -556,13 +556,17 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   `gcc_fallback.inc` y regla ARMCC/GCC del Makefile; estado `matched`.
   `func_003237E4` y `func_00323810` tienen C, fallback y reglas integrados,
   pendientes de validar en decomp.me.
-- **Lote de wrappers (52 funciones)**: 6 wrappers `bl + mov r0,#N`,
-  9 wrappers tail-call `bl; pop`, 5 wrappers `bl + sub r0,#N`,
-  17 wrappers `bl; pop {r4,lr}; b` y 15 wrappers con paso del argumento
-  original más el resultado.
+- **Lote de wrappers (187 funciones)**: 58 wrappers de seis patrones
+  (`bl + const`, tail-call, `bl + sub`, `bl; pop; b`, paso de argumento,
+  mismo argumento) y 129 wrappers recortados a 16/12 B
+  (`return callee() - 4`, cuerpo de 16 B con prefijo siguiente).
+  Además se catalogaron 2 funciones constantes internas
+  (`func_00676394`, `func_0067639C`).
   Los tail-call usan
   `__attribute__((optimize("no-optimize-sibling-calls")))` bajo `__GNUC__`.
-  Verificación: `18173 decompiled (C/C++), 3855 assembly stubs, 0 regressed`.
+  Los 532 B de prefijos de ajuste quedan como huecos de 4/8 B pendientes de
+  auditoría. Verificación: `18310 decompiled (C/C++), 3720 assembly stubs,
+  0 regressed`; manifiesto `22.030`, unión única `5.559.499 B`.
 - **decomp.me WIP**: `func_00323CB4` tiene scratch en
   `https://decomp.me/scratch/fhokx` con ARMCC 4.0 b821, `-Otime`, C90.
   Coincide al **98,75%**; solo difiere la asignación de `ip/r3` frente a

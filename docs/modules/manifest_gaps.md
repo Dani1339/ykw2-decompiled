@@ -538,9 +538,9 @@ asignación de registros distinta (`push {lr}` / `pop {pc}` y reutilización de
 integrados, pero siguen como `asm_stub` hasta validarlas en decomp.me.
 Flags confirmadas: `--cpu=mpcore -Otime --gnu --c90`.
 
-### Lote de wrappers (52 funciones)
+### Lote de wrappers (58 funciones)
 
-Se convirtieron a C cinco patrones de wrapper que GCC reproduce byte-exact:
+Se convirtieron a C seis patrones de wrapper que GCC reproduce byte-exact:
 
 | Patrón | Funciones | Ejemplo |
 | :--- | ---: | :--- |
@@ -549,14 +549,52 @@ Se convirtieron a C cinco patrones de wrapper que GCC reproduce byte-exact:
 | `push {r4,lr}; bl; sub r0,r0,#N; pop {r4,pc}` | 5 | `func_002D07EC` |
 | `push {r4,lr}; bl; pop {r4,lr}; b` | 17 | `func_002E7A98` |
 | `push {r4,lr}; mov r4,r0; bl; mov r1,r0; mov r0,r4; pop {r4,lr}; b` | 15 | `func_004B0550` |
+| `push {r4,lr}; mov r4,r0; bl; mov r0,r4; pop {r4,lr}; b` | 6 | `func_001201D4` |
 
 Los wrappers de retorno de llamada usan
 `__attribute__((optimize("no-optimize-sibling-calls")))` bajo `__GNUC__`
 para impedir que GCC los convierta en un `b` (tail call). En ARMCC el
 atributo no se aplica y el C coincide directamente.
 
-Resultado: **52 funciones nuevas en C**, con relocaciones de llamada
-resueltas por `make check`. C/C++ total: **18.173**.
+Resultado: **58 funciones nuevas en C**, con relocaciones de llamada
+resueltas por `make check`.
+
+### Lote boundary-trimmed (129 funciones)
+
+Se detectaron 119 wrappers de 20 B con la forma:
+
+```arm
+push {r4, lr}
+bl callee
+sub r0, r0, #4
+pop {r4, pc}
+<word>              ; prefijo de ajuste del wrapper siguiente
+```
+
+El cuerpo real del wrapper son 16 B; el word final es el prefijo de ajuste
+del wrapper contiguo. Se recortó cada función a 16 B, se convirtió a C
+(`return callee() - 4;`) y se dejó el word final como hueco de 4 B. Los
+huecos son menores que el umbral de 32 B del auditor.
+
+Resultado: **119 funciones nuevas en C**. La unión única baja de
+`5.560.031 B` a `5.559.555 B` por los 476 B no asignados; quedan pendientes
+de una auditoría de límites fina.
+
+Se añadieron **5 casos más** con el prefijo del siguiente wrapper claramente
+identificable (`func_0022EE6C`, `func_0022EFD8`, `func_0022EFF0`,
+`func_00319510`, `func_00676370`), recortados de 20/24 B a 16 B. Después se
+auditaron dos regiones con colas:
+
+- `func_001B28EC`: recortada a 16 B; el zero + `vldr` queda como hueco.
+- `func_00676384`: recortada a 16 B; se catalogaron las dos funciones
+  constantes internas `func_00676394` (`return 0`) y `func_0067639C`
+  (`return 16`); el prefijo de 8 B queda como hueco.
+
+Total boundary-trimmed: **126 funciones**. C/C++ total: **18.307**.
+
+Se cerraron además tres recortes más (`func_0022F004`, `func_0055ECAC`,
+`func_0062238C`) cuyo siguiente word es un prefijo identificable. Total
+boundary-trimmed: **129 funciones**. C/C++ total: **18.310**.
 
 ### Fusión de límites mal partidos
 

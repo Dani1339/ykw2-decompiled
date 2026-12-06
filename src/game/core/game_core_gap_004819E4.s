@@ -68,14 +68,3 @@ func_00481AB8:
     .word 0x004DCCA0
     .word 0x00815178
 .size func_00481AB8, . - func_00481AB8
-
-.global func_00481B68
-.type func_00481B68, %function
-func_00481B68:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xEB056DD2
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAFD0FF2
-.size func_00481B68, . - func_00481B68

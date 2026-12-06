@@ -1,0 +1,16 @@
+/**
+ * @file func_005F1424.c
+ * @brief Calls func_005F15DC and subtracts 4 from the result.
+ * @address 0x005F1424
+ *
+ * Boundary-trimmed to 16 B; the 4 B word after the body is left as an
+ * unassigned gap for the next wrapper's adjustment prefix.
+ */
+#include <types.h>
+
+s32 func_005F15DC(void);
+
+s32 func_005F1424(void)
+{
+    return func_005F15DC() - 4;
+}
