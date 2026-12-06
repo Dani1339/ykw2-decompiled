@@ -167,13 +167,3 @@ func_00622FF0:
     .word 0x00150150
     .word 0x00171B10
 .size func_00622FF0, . - func_00622FF0
-
-.global func_006230A0
-.type func_006230A0, %function
-func_006230A0:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xEBFFFF55
-    .word 0xE1A00004
-    .word 0xE8BD8010
-.size func_006230A0, . - func_006230A0

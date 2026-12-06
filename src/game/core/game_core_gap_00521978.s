@@ -462,24 +462,6 @@ func_00521FB4:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_00521FB4, . - func_00521FB4
-
-.global func_00522040
-.type func_00522040, %function
-func_00522040:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE1A00002
-    .word 0xEB040D12
-    .word 0xEBF01E0A
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAEFC312
-    .word 0xE3530002
-    .word 0x33A00000
-    .word 0x312FFF1E
-.size func_00522040, . - func_00522040
-
 .global func_00522070
 .type func_00522070, %function
 func_00522070:

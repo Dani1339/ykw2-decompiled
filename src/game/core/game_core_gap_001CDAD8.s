@@ -63,22 +63,3 @@ func_001CDB50:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001CDB50, . - func_001CDB50
-
-.global func_001CDBB4
-.type func_001CDBB4, %function
-func_001CDBB4:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE5910004
-    .word 0xE5904000
-    .word 0xE1A00002
-    .word 0xEB115E33
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEB110EE2
-    .word 0xE1A01000
-    .word 0xE1A00005
-    .word 0xEBFD1432
-    .word 0xE3A00001
-    .word 0xE8BD8070
-.size func_001CDBB4, . - func_001CDBB4

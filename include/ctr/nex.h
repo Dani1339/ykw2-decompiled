@@ -417,6 +417,15 @@ typedef struct NexParserToken
     u8 field_0A; /* +0x0A */
 } NexParserToken;
 
+/* Variant used by the signed guard helpers (16-bit token field). */
+typedef struct NexParserToken16
+{
+    u8 pad_00[8];
+    u8 field_08; /* +0x08 */
+    u8 pad_09;
+    u16 field_0A; /* +0x0A */
+} NexParserToken16;
+
 typedef struct NexParserState
 {
     u8 pad_00[16];
@@ -425,11 +434,21 @@ typedef struct NexParserState
     s32 field_18; /* +0x18 */
 } NexParserState;
 
+/* State variant that emits tokens from a 16-bit table. */
+typedef struct NexParserStateTable
+{
+    u8 pad_00[12];
+    u16 *table; /* +0x0C */
+    u32 index;  /* +0x10 */
+} NexParserStateTable;
+
 s32 func_003237B8(NexParserState *state, NexParserToken **parser); /* 0x003237B8 */
 s32 func_003237E4(NexParserState *state, NexParserToken **parser); /* 0x003237E4 */
 s32 func_00323810(NexParserState *state, NexParserToken **parser); /* 0x00323810 */
-s32 func_00323CB4(NexParserState *state, NexParserToken **parser); /* 0x00323CB4 */
-s32 func_00323CF4(NexParserState *state, NexParserToken **parser); /* 0x00323CF4 */
+s32 func_00323CB4(NexParserState *state, NexParserToken16 **parser); /* 0x00323CB4 */
+s32 func_00323CF4(NexParserState *state, NexParserToken16 **parser); /* 0x00323CF4 */
+s32 func_00324048(NexParserState *state, NexParserToken16 **parser); /* 0x00324048 */
+s32 func_003240C8(NexParserStateTable *state, NexParserToken16 **parser); /* 0x003240C8 */
 #ifdef __cplusplus
 }
 #endif

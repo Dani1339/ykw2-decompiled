@@ -63,22 +63,3 @@ func_0054DDE0:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_0054DDE0, . - func_0054DDE0
-
-.global func_0054DE30
-.type func_0054DE30, %function
-func_0054DE30:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE5910004
-    .word 0xE5904000
-    .word 0xE1A00002
-    .word 0xEB04957A
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEB0353A0
-    .word 0xE1A01000
-    .word 0xE1A00005
-    .word 0xEBEF1393
-    .word 0xE3A00001
-    .word 0xE8BD8070
-.size func_0054DE30, . - func_0054DE30

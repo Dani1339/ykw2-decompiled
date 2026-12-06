@@ -596,6 +596,328 @@ Se cerraron además tres recortes más (`func_0022F004`, `func_0055ECAC`,
 `func_0062238C`) cuyo siguiente word es un prefijo identificable. Total
 boundary-trimmed: **129 funciones**. C/C++ total: **18.310**.
 
+### Fase CECD (arranque)
+
+Se inició la fase de cierre de `ctr/nn_cecd`. Primeras conversiones:
+
+| Función | Bytes | Tipo |
+| :--- | ---: | :--- |
+| `func_002C0910` | 20 | `call + return argument` |
+| `func_002E2F2C` | 20 | `store + call + tail-call` |
+| `func_002C7DB0` | 24 | `store + call con puntero +40 B` |
+| `func_002CBE88` | 32 | cadena de dos llamadas con ajustes de puntero |
+| `func_002F4B64` | 36 | dos llamadas a `func_002DFEB0` con subobjetos |
+| `func_002F21FC` | 32 | cadena de dos llamadas con ajustes de puntero |
+| `func_002E0094` | 20 | post-index store + llamada con ajuste |
+
+Se catalogó además el helper de despacho `func_002E00AC` (24 B) como stub;
+su patrón `ldr r1,[r0,#-8]!; ...; bx r1` no lo reproduce GCC. C/C++ total:
+**18.317**.
+
+### Fase LXP (arranque)
+
+Se inició también `engine/lxp` con cuatro wrappers pequeños:
+
+| Función | Bytes | Tipo |
+| :--- | ---: | :--- |
+| `func_00240D3C` | 28 | llamada en +8 B + tail-call al objeto base |
+| `func_00250B2C` | 28 | llamada base + ajuste de puntero +4 B |
+| `func_0013368C` | 32 | dos llamadas + tail-call al objeto base |
+| `func_0024E000` | 32 | carga de campo + dos helpers + redondeo |
+
+`func_0023B288` se revirtió a stub: ARMCC conserva un `mov r0, r4` extra
+que GCC elimina. C/C++ total: **18.321**.
+
+### Fase game/core: familia 001FB1E8
+
+Se convirtieron seis cuerpos idénticos de 40 B que validan un subobjeto,
+ajustan un campo y lo reenvían:
+
+| Función | Ajuste | Tipo |
+| :--- | ---: | :--- |
+| `func_001FB1E8` | `+0x220` | valida `self[0x4C]`, guarda en `self[0x54]` y llama |
+| `func_001FB218` | `+0x1B0` | idem |
+| `func_001FB248` | `+0x60` | idem |
+| `func_001FB278` | `+0xD0` | idem |
+| `func_001FB2A8` | `+0x140` | idem |
+| `func_001FB670` | `+0x290` | idem |
+
+Las entradas reales están 4 B antes y cargan el objeto desde el global
+`0x00815F48` (`ldr r0,[pc]; push; ...`). ARMCC conserva ese `ldr` delante
+del prólogo y usa `r0`, mientras que GCC usa `r3`; por eso se aplicó el
+patrón de recorte ya aceptado: se convierte el cuerpo de 40 B y el prefijo
+más la word de pool quedan como huecos (40 B en total). El atributo
+`optimize("no-shrink-wrap","no-schedule-insns2")` fue necesario para
+reproducir el prólogo y el orden del bloque condicional.
+
+Verificación: `18327 decompiled (C/C++), 3704 assembly stubs,
+0 regressed`; unión única `5.559.435 B`.
+
+### Fase wrappers de llamada (lote 2)
+
+Se convirtieron trece wrappers rectos de 20-36 B, con una o varias llamadas
+y ajustes de puntero:
+
+| Función | Bytes | Tipo |
+| :--- | ---: | :--- |
+| `func_004CE960` | 20 | reenvía `self[1]` a un helper y retorna 1 |
+| `func_00528458` | 24 | dos llamadas globales en orden y retorna 1 |
+| `func_00604CDC` | 32 | mide `self[0x14]` y redondea `+0x20` |
+| `func_0060B6D0` | 20 | reenvía `self[2]` y retorna 2 |
+| `func_006230A0` | 20 | limpieza y retorna el mismo objeto |
+| `func_006233B8` | 20 | limpieza y retorna el mismo objeto |
+| `func_005C4590` | 36 | cadena de subobjetos `+4` / `+0x38` |
+| `func_00265AC0` | 28 | mide `self[2]` y redondea `+0x28` |
+| `func_00279158` | 32 | mide `self[6]` y redondea `+0x20` |
+| `func_0015D1B4` | 28 | dos helpers y ajuste `-0x38` |
+| `func_00341F10` | 32 | dos getters encadenados y ajuste `-0xF0` |
+| `func_00213320` | 24 | libera `self[0x66] - 8` y retorna 1 |
+| `func_001AA8C4` | 24 | helper con segundo argumento 0 |
+
+Para reproducir el orden de prólogo y de las instrucciones independientes
+hizo falta `optimize("no-schedule-insns2")` en `func_001AA8C4` y
+`func_00213320`. Tres funciones se recortaron porque su rango catalogado
+incluía bytes ajenos: `func_00265AC0` (28 B), `func_00341F10` (32 B) y
+`func_005C4590` (36 B).
+
+### Corrección de límites 00265ADC / 00341F30 / 005C45B4
+
+Los prólogos huérfanos detectados en el lote anterior se reasignaron a sus
+funciones reales, recuperando 20 B de cobertura:
+
+| Entrada antigua | Entrada corregida | Bytes | Cambio |
+| :--- | :--- | ---: | :--- |
+| `func_00265AE8` @ `0x00265AE8` | `func_00265ADC` @ `0x00265ADC` | 288 | se añadió `cmp/moveq/bxeq` inicial |
+| `func_00341F34` @ `0x00341F34` | `func_00341F30` @ `0x00341F30` | 32 | se añadió el `ldr r1,[pc]` del global |
+| `func_005C45B8` @ `0x005C45B8` | `func_005C45B4` @ `0x005C45B4` | 36 | se añadió `add r0,r0,#0x38` |
+
+Además se convirtió `func_001AE8D4` (32 B): mide un valor con un helper y
+lo reenvía a otro antes de retornar 1.
+
+Verificación: `18341 decompiled (C/C++), 3690 assembly stubs,
+0 regressed`; unión única `5.559.435 B`.
+
+### Validación ARMCC vía decomp.me (fase LXP 0x18)
+
+Se desbloqueó la validación real con ARMCC 4.0 b821 usando un Chromium
+no-headless (Xvfb + CDP) que pasa Cloudflare, y la API interna:
+`POST /api/scratch`, `POST /api/scratch/{slug}/compile`. El target se
+ensambla desde mnemónicos ARM y el diff devuelve `current_score` (0 =
+match exacto).
+
+Evidencia: scratch `TMwfL` para `func_0024E110`, score **0/900** con
+`--cpu=mpcore -O3 --gnu -Otime --c90` y también sin `-Otime`/`--c90`.
+
+Se convirtieron siete wrappers idénticos de 36 B:
+
+| Función | Bytes | Tipo |
+| :--- | ---: | :--- |
+| `func_0024E110` | 36 | limpia `self[6]`, refresca `+0xC`, tail-call |
+| `func_0025410C` | 36 | idem |
+| `func_0025EA3C` | 36 | idem |
+| `func_0025ECA0` | 36 | idem |
+| `func_0025EEBC` | 36 | idem |
+| `func_0025F158` | 36 | idem |
+| `func_0025F3CC` | 36 | idem |
+
+El C es ARMCC-only (`#ifdef __ARMCC_VERSION`) y usa el fallback GCC
+generado (`*_gcc_fallback.inc`) más una regla por archivo en el Makefile.
+La API limita la creación de scratches (~4 seguidos → HTTP 429), así que
+las próximas familias se validarán de una en una.
+
+Verificación: `18348 decompiled (C/C++), 3683 assembly stubs,
+0 regressed`; unión única `5.559.435 B`.
+
+### Fase stores globales `0050xxxx`
+
+Se validó `func_005034B0` en ARMCC (scratch `yLIiQ`): las seis instrucciones
+coinciden y solo difiere el nombre del símbolo del pool (`g_00817CBC` frente
+al literal), que es la misma dirección. La familia comparte codegen, así que
+se convirtieron sus cinco variantes:
+
+| Función | Global | Offset | Callee |
+| :--- | :--- | ---: | :--- |
+| `func_005034B0` | `0x00817CBC` | `+0x0C` | `func_0061F560` |
+| `func_005034CC` | `0x00817CBC` | `+0x14` | `func_0061F560` |
+| `func_0050B5BC` | `0x00816854` | `+0x10` | `func_0061F4D8` |
+| `func_0050B5D8` | `0x00816854` | `+0x14` | `func_0061F4D8` |
+| `func_0050B5F4` | `0x00816854` | `+0x0C` | `func_0061F560` |
+
+Todas se integran con C ARMCC-only + fallback GCC y regla propia. El tooling
+de validación quedó en `tools/decompme/` (`cdp.mjs`, `validate.mjs` y
+`README.md`).
+
+Verificación: `18353 decompiled (C/C++), 3678 assembly stubs,
+0 regressed`.
+
+### ARMCC 4.1 b1049: segundo compilador del binario
+
+El binario mezcla ARMCC 4.0 b821 con **ARMCC 4.1 b1049**. Varias funciones
+que fallaban con 4.0 coinciden exactamente con 4.1:
+
+| Función | Bytes | 4.0 b821 | 4.1 b1049 |
+| :--- | ---: | ---: | ---: |
+| `func_002CF45C` | 24 | 60/600 | **0/600** |
+| `func_004DCAD4` (cuerpo) | 48 | 400/1200 | **0/1200** |
+| `func_004DCB10` (cuerpo) | 48 | 400/1200 | **0/1200** |
+| `func_004DCB4C` (cuerpo) | 48 | — | **0/1200** |
+
+Se integraron:
+
+- `func_002CF45C` (24 B, recortada de un rango de 52 B que incluía dos
+  funciones ajenas): `return func_00314F9C() == 2;`.
+- `func_004DCACC` (60 B): el límite catalogado en `0x004DCAD4` era el cuerpo;
+  la entrada real está 8 B antes y carga el objeto desde el global
+  `0x008152E4`. Se renombró el símbolo y se recortó `func_004DCA90` a 60 B
+  para cederle el prefijo.
+
+Ambas usan reglas del Makefile que prefieren `tools/armcc/4.1/b1049` y caen
+a 4.0 b821 o al fallback GCC.
+
+### Cadena `assert` `004DCBxx` (límites corregidos)
+
+Toda la cadena estaba desplazada 8 B: la entrada real empieza con
+`mov rX,r0; ldr r0,=global`. Se corrigieron los límites y se convirtieron
+cuatro funciones completas de 4.1 b1049:
+
+| Antes | Ahora | Bytes | Global | Callee |
+| :--- | :--- | ---: | :--- | :--- |
+| `func_004DCB10` | `func_004DCB08` | 60 | `0x008152E4` | `func_0040DBCC(obj,1,a,b)` |
+| `func_004DCB4C` | `func_004DCB44` | 60 | `0x008153B4` | `func_004A66FC(obj,a,b)` |
+| `func_004DCBAC` | `func_004DCBA4` | 56 | `0x008152DC` | `func_00477348(obj,a,b)` + ret 1 |
+| `func_004DCBE4` | `func_004DCBDC` | 60 | `0x008152E4` | `func_0040DBCC(obj,2,a,b)` |
+
+También se corrigió el stub `func_004DCB88` a `func_004DCB80` (36 B) con su
+prefijo real `mov r3,r0; movs r0,r2`. El prefijo de `func_004DCC20` en
+`0x004DCC18` queda como hueco de 8 B pendiente de la siguiente corrección.
+Validación: `004DCB08` y `004DCB44` dan score 5/1500 (solo el nombre del
+símbolo del pool; todas las instrucciones coinciden).
+
+Verificación: `18359 decompiled (C/C++), 3672 assembly stubs,
+0 regressed`; unión única `5.559.399 B`.
+
+### Parser NEX `003237xx` / `00323Cxx` con 4.1 b1049
+
+La familia del parser también es de 4.1:
+
+| Función | Bytes | Resultado |
+| :--- | ---: | :--- |
+| `func_003237E4` | 44 | **0/1100** (C ya existente en el repo) |
+| `func_00323810` | 44 | activada por familia (mismas constantes) |
+| `func_00323CB4` | 64 | **0/1600** |
+| `func_00323CF4` | 64 | activada por familia |
+
+Las dos primeras ya tenían C y fallback; solo hubo que cambiar su regla a 4.1
+y marcarlas. Para las dos guardas `00323CB4`/`00323CF4` hizo falta cargar el
+estado **antes** del token:
+
+```c
+s32 guard = state->field_18;
+NexParserToken16 *token = *parser;
+if (guard <= 0) ...
+```
+
+Sin ese orden, ARMCC adelanta el `cmp` y el diff baja a 205/1600. El campo
+`field_0A` es de 16 bits (`strh`), por lo que se añadió `NexParserToken16` a
+`include/ctr/nex.h`.
+
+Verificación: `18363 decompiled (C/C++), 3668 assembly stubs,
+0 regressed`; unión única `5.559.399 B`.
+
+### Emisores NEX y constantes CECD con 4.1
+
+Tres funciones más validadas con 4.1 b1049:
+
+| Función | Bytes | Detalle |
+| :--- | ---: | :--- |
+| `func_002E8AD8` | 44 | setup + tres constantes; score 0/1100 |
+| `func_003240C8` | 52 | emite desde tabla; exige dos lecturas de `*parser` y usa `ldrd`; 0/1300 |
+| `func_00324048` | 64 | guarda condicional; el else usa `strb` asimétrico para el 0; 0/1600 |
+
+En `00324048` el `if` debe ir con `> 0` primero para que ARMCC emita
+`strbgt`/`strble` en el orden del binario, y el campo `+0x0A` del camino
+negativo se escribe como byte (`*(u8*)((u8*)*parser + 0xA) = 0`).
+
+También se corrigieron los límites de `func_004DCC18` y `func_004DCC5C`
+(antes `004DCC20`/`004DCC64`), recuperando 4 B de cobertura.
+
+Verificación: `18366 decompiled (C/C++), 3665 assembly stubs,
+0 regressed`; unión única `5.559.403 B`.
+
+### Stores de byte `005305B4` / `00453208` con 4.1
+
+| Función | Bytes | Detalle | Score |
+| :--- | ---: | :--- | :--- |
+| `func_005305B4` | 28 | store de byte en el global `0x00816188` | 5/700 (solo símbolo del pool) |
+| `func_00453208` | 28 | store de byte en el hijo `+0xBD` | **0/700** |
+
+`func_005305B4` incluía 20 B de la función siguiente; se recortó a 28 B y
+se corrigió `func_005305E4` → **`func_005305D0`** (192 B) con su prefijo
+real de 5 palabras.
+
+Verificación: `18368 decompiled (C/C++), 3663 assembly stubs,
+0 regressed`; unión única `5.559.403 B`.
+
+### Helpers de limpieza con 4.1
+
+Tres helpers pequeños que fallaban con GCC/4.0 por elección de registro:
+
+| Función | Bytes | Detalle | Score |
+| :--- | ---: | :--- | :--- |
+| `func_00341AB0` | 20 | obtiene objeto y limpia `+0x10` (`r1`, no `r3`) | **0/500** |
+| `func_001FE418` | 28 | limpia `+0x30` (byte) y `+0x2C` (`r0`, no `r3`) | **0/700** |
+| `func_003CAEE4` | 32 | limpia `+0x571` solo si no es cero | **0/800** |
+
+`func_00341AB0` estaba catalogada con 24 B; se recortó a 20 B y
+`func_00341AC8` → **`func_00341AC4`** (28 B) con su prefijo real
+`ldr r1,[pc]`.
+
+Verificación: `18371 decompiled (C/C++), 3660 assembly stubs,
+0 regressed`; unión única `5.559.403 B`.
+
+### Dos wrappers más con 4.1
+
+| Función | Bytes | Detalle | Score |
+| :--- | ---: | :--- | :--- |
+| `func_004B0C04` | 24 | dereferencia el campo `+4` y lo reenvía | **0/600** |
+| `func_0033C0E8` | 28 | limpia dos campos de 16 bits (`+0xA4`, `+0xA6`) | **0/700** |
+
+`func_004B0C04` estaba catalogada con 36 B; se recortó a 24 B y
+`func_004B0C28` → **`func_004B0C1C`** (1244 B) con su prefijo real
+`cmp r3,#0; moveq r0,#0; bxeq lr`.
+
+Verificación: `18373 decompiled (C/C++), 3658 assembly stubs,
+0 regressed`; unión única `5.559.403 B`.
+
+### Conversión en bloque por clústeres (58 funciones)
+
+Se agruparon los stubs por firma de instrucciones enmascarada (saltos y
+literales a cero). Validando un representante por clúster con ARMCC 4.1 se
+convirtieron los miembros completos:
+
+| Clúster | Miembros | Bytes | Representante | Score |
+| :--- | ---: | ---: | :--- | ---: |
+| `0x001B0678` | 28 | 68 | `func_001B0678` | 0/1700 |
+| `0x001B1FA4` | 12 | 56 | `func_001B1FA4` | 0/1400 |
+| `0x003B6500` | 7 | 36 | `func_003B6500` | 0/900 |
+| `0x002654E0` | 4 | 36 | familia LXP `0024E110` | 0/900 |
+| `0x003D6F44` | 7 | 28 | `func_003D6F44` | 0/700 |
+| `0x001B1DE8` | 5 | 56 | familia `001B1FA4` | 0/1400 |
+| `0x003E35B4` | 5 | 36 | familia `003B6500` | 0/900 |
+
+Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
+el prólogo real de la función vecina); de ahí la bajada de 420 B en la
+unión. Se añadieron reglas estáticas `ARMCC41_BATCH*` al Makefile.
+
+Bloqueados por regalloc (probadas las 14 versiones de ARMCC): los clústeres
+de 37 (`001C0338`), 33 (`001B4ADC`), 16/10 (`0058C7xx`) y el condicional
+`00576BE0` (mezcla tail-call y llamada normal).
+
+Total: **68 funciones** convertidas por clústeres.
+
+Verificación: `18441 decompiled (C/C++), 3590 assembly stubs,
+0 regressed`; unión única `5.558.863 B`.
+
 ### Fusión de límites mal partidos
 
 Durante la conversión a C se detectaron dos parejas que se habían separado

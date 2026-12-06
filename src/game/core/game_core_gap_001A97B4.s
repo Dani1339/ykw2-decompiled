@@ -16,14 +16,3 @@ func_001AA89C:
     .word 0x002C0E04
     .word 0x0086C8C0
 .size func_001AA89C, . - func_001AA89C
-
-.global func_001AA8C4
-.type func_001AA8C4, %function
-func_001AA8C4:
-    .word 0xE92D4010
-    .word 0xE3A01000
-    .word 0xE1A04000
-    .word 0xEB11CD93
-    .word 0xE1A00004
-    .word 0xE8BD8010
-.size func_001AA8C4, . - func_001AA8C4

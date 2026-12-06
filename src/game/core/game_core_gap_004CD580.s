@@ -91,22 +91,6 @@ func_004CD588:
     .word 0x00815178
     .word 0x00000B54
 .size func_004CD588, . - func_004CD588
-
-.global func_004CD6DC
-.type func_004CD6DC, %function
-func_004CD6DC:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xEBFD074D
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAF11597
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_004CD6DC, . - func_004CD6DC
-
 .global func_004CD704
 .type func_004CD704, %function
 func_004CD704:

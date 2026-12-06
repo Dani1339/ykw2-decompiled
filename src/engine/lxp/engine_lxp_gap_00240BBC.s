@@ -104,15 +104,3 @@ func_00240CB4:
     .word 0x00707720
     .word 0x3F800000
 .size func_00240CB4, . - func_00240CB4
-
-.global func_00240D3C
-.type func_00240D3C, %function
-func_00240D3C:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE2800008
-    .word 0xEBFC013D
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAFC4C25
-.size func_00240D3C, . - func_00240D3C

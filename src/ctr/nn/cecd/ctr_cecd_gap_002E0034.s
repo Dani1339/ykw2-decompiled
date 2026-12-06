@@ -28,20 +28,3 @@ func_002E003C:
     .word 0x007F7208
     .word 0xE59F1010
 .size func_002E003C, . - func_002E003C
-
-.global func_002E0094
-.type func_002E0094, %function
-func_002E0094:
-    .word 0xE92D4010
-    .word 0xE4801008
-    .word 0xEBFF9B69
-    .word 0xE2400008
-    .word 0xE8BD8010
-    .word 0x007F7658
-    .word 0xE5301008
-    .word 0xE3510000
-    .word 0x0A000000
-    .word 0xE12FFF11
-    .word 0xE320F000
-    .word 0xEA0082DC
-.size func_002E0094, . - func_002E0094

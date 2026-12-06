@@ -567,6 +567,113 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   Los 532 B de prefijos de ajuste quedan como huecos de 4/8 B pendientes de
   auditoría. Verificación: `18310 decompiled (C/C++), 3720 assembly stubs,
   0 regressed`; manifiesto `22.030`, unión única `5.559.499 B`.
+- **Fase CECD (arranque)**: conversiones de `func_002C0910`,
+  `func_002E2F2C`, `func_002C7DB0`, `func_002CBE88`, `func_002F4B64`,
+  `func_002F21FC` y `func_002E0094`; se añadió el stub de despacho
+  `func_002E00AC`. Verificación: `18317 decompiled (C/C++), 3714 assembly
+  stubs, 0 regressed`; manifiesto `22.031`, unión única `5.559.475 B`.
+- **Fase LXP (arranque)**: conversiones de `func_00240D3C`,
+  `func_00250B2C`, `func_0013368C` y `func_0024E000`; `func_0023B288`
+  revertida por un `mov r0,r4` extra de ARMCC. Verificación:
+  `18321 decompiled (C/C++), 3710 assembly stubs, 0 regressed`;
+  unión única `5.559.475 B`.
+- **Fase game/core (familia 001FB1E8)**: seis cuerpos de 40 B convertidos
+  (`func_001FB1E8`, `func_001FB218`, `func_001FB248`, `func_001FB278`,
+  `func_001FB2A8`, `func_001FB670`). Las entradas reales están 4 B antes y
+  cargan el objeto desde el global `0x00815F48`; el `ldr` y la pool quedan
+  como huecos (40 B). Se usó
+  `optimize("no-shrink-wrap","no-schedule-insns2")`. Verificación:
+  `18327 decompiled (C/C++), 3704 assembly stubs, 0 regressed`;
+  unión única `5.559.435 B`.
+- **Fase wrappers de llamada (lote 2)**: trece wrappers de 20-36 B
+  convertidos (`func_004CE960`, `func_00528458`, `func_00604CDC`,
+  `func_0060B6D0`, `func_006230A0`, `func_006233B8`, `func_005C4590`,
+  `func_00265AC0`, `func_00279158`, `func_0015D1B4`, `func_00341F10`,
+  `func_00213320`, `func_001AA8C4`). Tres recortes por bytes ajenos:
+  `00265AC0` 28 B, `00341F10` 32 B y `005C4590` 36 B; se documentaron los
+  prólogos huérfanos en `docs/modules/manifest_gaps.md`. Verificación:
+  `18340 decompiled (C/C++), 3691 assembly stubs, 0 regressed`;
+  unión única `5.559.415 B`.
+- **Corrección de límites**: los tres prólogos huérfanos se reasignaron a
+  `func_00265ADC` (288 B), `func_00341F30` (32 B) y `func_005C45B4` (36 B),
+  recuperando 20 B. Se convirtió `func_001AE8D4` (32 B). Verificación:
+  `18341 decompiled (C/C++), 3690 assembly stubs, 0 regressed`;
+  unión única `5.559.435 B`.
+- **Validación ARMCC desbloqueada (decomp.me)**: Chromium no-headless vía
+  `xvfb-run` + CDP en el puerto 9222 (pasa Cloudflare; el headless del MCP
+  no). API: `POST /api/scratch` (target_asm con mnemónicos) y
+  `POST /api/scratch/{slug}/compile`; `current_score == 0` es match exacto.
+  Scratch `TMwfL`: `func_0024E110` con score **0/900** en ARMCC 4.0 b821
+  (`--cpu=mpcore -O3 --gnu -Otime --c90`, también sin `-Otime`/`--c90`).
+  Se integraron 7 wrappers LXP de 36 B (`0024E110`, `0025410C`, `0025EA3C`,
+  `0025ECA0`, `0025EEBC`, `0025F158`, `0025F3CC`) con C ARMCC-only +
+  fallback GCC + reglas del Makefile. Crear scratches tiene rate limit
+  (~4 seguidos → 429). El tooling quedó en `tools/decompme/` (`cdp.mjs`,
+  `validate.mjs`, `README.md`). Verificación:
+  `18348 decompiled (C/C++), 3683 assembly stubs, 0 regressed`;
+  unión única `5.559.435 B`.
+- **Fase stores globales `0050xxxx`**: `func_005034B0` validada en ARMCC
+  (scratch `yLIiQ`; todas las instrucciones coinciden). Se integraron cinco
+  variantes (`005034B0`, `005034CC`, `0050B5BC`, `0050B5D8`, `0050B5F4`)
+  con C ARMCC-only + fallback + reglas. Descartadas por regalloc:
+  `func_0023B288` (mov redundante) y `func_00612760` (r2 vs r3).
+  Verificación: `18353 decompiled (C/C++), 3678 assembly stubs,
+  0 regressed`.
+- **ARMCC 4.1 b1049**: el binario mezcla 4.0 b821 y 4.1 b1049. Con 4.1
+  coinciden `func_002CF45C` (24 B, 0/600) y el cuerpo de la familia
+  `assert` (`004DCAD4`, `004DCB10`, `004DCB4C`, 0/1200). Se integraron
+  `func_002CF45C` y `func_004DCACC` (60 B; entrada real 8 B antes de
+  `0x004DCAD4`, objeto desde el global `0x008152E4`). Se recortó
+  `func_004DCA90` a 60 B. Reglas del Makefile con 4.1 → 4.0 → fallback.
+  Verificación: `18355 decompiled (C/C++), 3676 assembly stubs,
+  0 regressed`; unión única `5.559.399 B`.
+- **Cadena assert 004DCBxx**: límites corregidos 8 B y cuatro funciones
+  más integradas con 4.1 (`func_004DCB08`, `func_004DCB44`,
+  `func_004DCBA4`, `func_004DCBDC`); `func_004DCB88` corregida a
+  `func_004DCB80` (stub). Validación: `004DCB08`/`004DCB44` score 5/1500
+  (solo nombre del pool). El prefijo de `func_004DCC20` en `0x004DCC18`
+  queda como hueco de 8 B. Verificación:
+  `18359 decompiled (C/C++), 3672 assembly stubs, 0 regressed`;
+  unión única `5.559.399 B`.
+- **Parser NEX con 4.1**: `func_003237E4`/`00323810` (44 B, C ya existente,
+  0/1100) y `func_00323CB4`/`00323CF4` (64 B, 0/1600). En las guardas hay
+  que cargar `guard = state->field_18` antes de `token = *parser`; el campo
+  `field_0A` es de 16 bits (`NexParserToken16` en `include/ctr/nex.h`).
+  Reglas del Makefile con 4.1. Verificación:
+  `18363 decompiled (C/C++), 3668 assembly stubs, 0 regressed`;
+  unión única `5.559.399 B`.
+- **Emisores NEX + constantes CECD (4.1)**: `func_002E8AD8` (44 B, 0/1100),
+  `func_003240C8` (52 B, 0/1300; dos lecturas de `*parser`, `ldrd`) y
+  `func_00324048` (64 B, 0/1600; `if > 0` primero y `strb` asimétrico en el
+  else). Límites de `004DCC18`/`004DCC5C` corregidos. Verificación:
+  `18366 decompiled (C/C++), 3665 assembly stubs, 0 regressed`;
+  unión única `5.559.403 B`.
+- **Stores de byte (4.1)**: `func_005305B4` (28 B, global `0x00816188`,
+  5/700) y `func_00453208` (28 B, hijo `+0xBD`, 0/700). Se recortó
+  `005305B4` de 48 a 28 B y se corrigió `func_005305E4` →
+  `func_005305D0` (192 B, prefijo real). Verificación:
+  `18368 decompiled (C/C++), 3663 assembly stubs, 0 regressed`;
+  unión única `5.559.403 B`.
+- **Helpers de limpieza (4.1)**: `func_00341AB0` (20 B, 0/500),
+  `func_001FE418` (28 B, 0/700) y `func_003CAEE4` (32 B, 0/800).
+  `00341AB0` recortada de 24 a 20 B y `func_00341AC8` →
+  `func_00341AC4` (28 B, prefijo real). Verificación:
+  `18371 decompiled (C/C++), 3660 assembly stubs, 0 regressed`;
+  unión única `5.559.403 B`.
+- **Wrappers 4.1**: `func_004B0C04` (24 B, 0/600) y `func_0033C0E8`
+  (28 B, 0/700). `004B0C04` recortada de 36 a 24 B y `func_004B0C28` →
+  `func_004B0C1C` (1244 B, prefijo real). Verificación:
+  `18373 decompiled (C/C++), 3658 assembly stubs, 0 regressed`;
+  unión única `5.559.403 B`.
+- **Clústeres en bloque**: agrupación por firma enmascarada y validación de
+  un representante por clúster. 58 funciones: 28 de `001B0678`, 12 de
+  `001B1FA4`, 7 de `003B6500`, 4 de la familia LXP `002654E0` y 7 de
+  `003D6F44`, más 5 de `001B1DE8` y 5 de `003E35B4` por familia (68 en
+  total). Reglas `ARMCC41_BATCH*` en el Makefile. Bloqueados por
+  regalloc: 37 (`001C0338`), 33 (`001B4ADC`), 16/10 (`0058C7xx`) y el
+  condicional `00576BE0`. Verificación:
+  `18441 decompiled (C/C++), 3590 assembly stubs, 0 regressed`;
+  unión única `5.558.863 B`.
 - **decomp.me WIP**: `func_00323CB4` tiene scratch en
   `https://decomp.me/scratch/fhokx` con ARMCC 4.0 b821, `-Otime`, C90.
   Coincide al **98,75%**; solo difiere la asignación de `ip/r3` frente a

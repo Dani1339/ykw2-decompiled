@@ -1,49 +1,6 @@
 .arm
 .syntax unified
 .section .text, "ax", %progbits
-
-.global func_00323CB4
-.type func_00323CB4, %function
-func_00323CB4:
-    .word 0xE5903018
-    .word 0xE5912000
-    .word 0xE3530000
-    .word 0xD3A0100C
-    .word 0xD5C21008
-    .word 0xDA000004
-    .word 0xE3A0C000
-    .word 0xE5C2C008
-    .word 0xE5911000
-    .word 0xE3A0302A
-    .word 0xE1C130BA
-    .word 0xE5901010
-    .word 0xE2811001
-    .word 0xE5801010
-    .word 0xE3A00000
-    .word 0xE12FFF1E
-.size func_00323CB4, . - func_00323CB4
-
-.global func_00323CF4
-.type func_00323CF4, %function
-func_00323CF4:
-    .word 0xE5903018
-    .word 0xE5912000
-    .word 0xE3530000
-    .word 0xD3A0100B
-    .word 0xD5C21008
-    .word 0xDA000004
-    .word 0xE3A0C000
-    .word 0xE5C2C008
-    .word 0xE5911000
-    .word 0xE3A0303F
-    .word 0xE1C130BA
-    .word 0xE5901010
-    .word 0xE2811001
-    .word 0xE5801010
-    .word 0xE3A00000
-    .word 0xE12FFF1E
-.size func_00323CF4, . - func_00323CF4
-
 .global func_00323D34
 .type func_00323D34, %function
 func_00323D34:
@@ -255,28 +212,6 @@ func_00323E20:
     .word 0xE3A00000
     .word 0xE12FFF1E
 .size func_00323E20, . - func_00323E20
-
-.global func_00324048
-.type func_00324048, %function
-func_00324048:
-    .word 0xE590C018
-    .word 0xE5912000
-    .word 0xE3A03000
-    .word 0xE35C0000
-    .word 0xD3A0C011
-    .word 0xC5C23008
-    .word 0xD5C2C008
-    .word 0xE5911000
-    .word 0xC3A0C05E
-    .word 0xC1C1C0BA
-    .word 0xD5C1300A
-    .word 0xE5901010
-    .word 0xE2811001
-    .word 0xE5801010
-    .word 0xE3A00000
-    .word 0xE12FFF1E
-.size func_00324048, . - func_00324048
-
 .global func_00324088
 .type func_00324088, %function
 func_00324088:
@@ -297,21 +232,3 @@ func_00324088:
     .word 0xE3A00000
     .word 0xE12FFF1E
 .size func_00324088, . - func_00324088
-
-.global func_003240C8
-.type func_003240C8, %function
-func_003240C8:
-    .word 0xE5913000
-    .word 0xE3A02000
-    .word 0xE5C32008
-    .word 0xE1C020DC
-    .word 0xE5911000
-    .word 0xE0822083
-    .word 0xE1D220B0
-    .word 0xE1C120BA
-    .word 0xE5901010
-    .word 0xE2811001
-    .word 0xE5801010
-    .word 0xE3A00000
-    .word 0xE12FFF1E
-.size func_003240C8, . - func_003240C8

@@ -457,22 +457,6 @@ func_004E5DE4:
     .word 0xE8BD81F0
     .word 0x008151CC
 .size func_004E5DE4, . - func_004E5DE4
-
-.global func_004E5EC0
-.type func_004E5EC0, %function
-func_004E5EC0:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xEBFAB0A7
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAF0B374
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_004E5EC0, . - func_004E5EC0
-
 .global func_004E5EE8
 .type func_004E5EE8, %function
 func_004E5EE8:

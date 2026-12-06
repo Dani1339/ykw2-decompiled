@@ -111,22 +111,3 @@ func_004F15C4:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_004F15C4, . - func_004F15C4
-
-.global func_004F172C
-.type func_004F172C, %function
-func_004F172C:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE5910004
-    .word 0xE5904000
-    .word 0xE1A00002
-    .word 0xEB04CFD4
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEB05FE50
-    .word 0xE1A01000
-    .word 0xE1A00005
-    .word 0xEBF08554
-    .word 0xE3A00001
-    .word 0xE8BD8070
-.size func_004F172C, . - func_004F172C

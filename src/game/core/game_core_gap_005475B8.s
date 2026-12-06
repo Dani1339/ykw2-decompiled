@@ -96,17 +96,3 @@ func_00547654:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_00547654, . - func_00547654
-
-.global func_0054771C
-.type func_0054771C, %function
-func_0054771C:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE1A00002
-    .word 0xEB03775B
-    .word 0xEBFB42A9
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAEF2D5B
-.size func_0054771C, . - func_0054771C

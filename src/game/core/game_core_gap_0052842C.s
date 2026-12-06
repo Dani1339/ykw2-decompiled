@@ -16,14 +16,3 @@ func_00528430:
     .word 0xE1A01002
     .word 0xE1A00002
 .size func_00528430, . - func_00528430
-
-.global func_00528458
-.type func_00528458, %function
-func_00528458:
-    .word 0xE92D4010
-    .word 0xEBFBC926
-    .word 0xE3A00000
-    .word 0xEBFBD128
-    .word 0xE3A00001
-    .word 0xE8BD8010
-.size func_00528458, . - func_00528458

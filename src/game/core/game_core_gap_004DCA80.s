@@ -20,73 +20,12 @@ func_004DCA90:
     .word 0xE320F000
     .word 0xEBF88418
     .word 0x008153D4
-    .word 0xE1A02000
-    .word 0xE59F002C
 .size func_004DCA90, . - func_004DCA90
-
-.global func_004DCAD4
-.type func_004DCAD4, %function
-func_004DCAD4:
-    .word 0xE92D4010
-    .word 0xE5900000
-    .word 0xE3500000
-    .word 0x0A000005
-    .word 0xE1A03001
-    .word 0xE3A01000
-    .word 0xEBFCC436
-    .word 0xE3500000
-    .word 0x13A00001
-    .word 0xE8BD8010
-    .word 0xE320F000
-    .word 0xEBF88409
-    .word 0x008152E4
-    .word 0xE1A02000
-    .word 0xE59F002C
-.size func_004DCAD4, . - func_004DCAD4
-
-.global func_004DCB10
-.type func_004DCB10, %function
-func_004DCB10:
-    .word 0xE92D4010
-    .word 0xE5900000
-    .word 0xE3500000
-    .word 0x0A000005
-    .word 0xE1A03001
-    .word 0xE3A01001
-    .word 0xEBFCC427
-    .word 0xE3500000
-    .word 0x13A00001
-    .word 0xE8BD8010
-    .word 0xE320F000
-    .word 0xEBF883FA
-    .word 0x008152E4
-    .word 0xE1A03000
-    .word 0xE59F002C
-.size func_004DCB10, . - func_004DCB10
-
-.global func_004DCB4C
-.type func_004DCB4C, %function
-func_004DCB4C:
-    .word 0xE92D4010
-    .word 0xE5900000
-    .word 0xE3500000
-    .word 0x0A000005
-    .word 0xE1A02001
-    .word 0xE1A01003
-    .word 0xEBFF26E4
-    .word 0xE3500000
-    .word 0x13A00001
-    .word 0xE8BD8010
-    .word 0xE320F000
-    .word 0xEBF883EB
-    .word 0x008153B4
+.global func_004DCB80
+.type func_004DCB80, %function
+func_004DCB80:
     .word 0xE1A03000
     .word 0xE1B00002
-.size func_004DCB4C, . - func_004DCB4C
-
-.global func_004DCB88
-.type func_004DCB88, %function
-func_004DCB88:
     .word 0xE92D4010
     .word 0x0A000003
     .word 0xE1A02001
@@ -94,52 +33,12 @@ func_004DCB88:
     .word 0xEBFED92B
     .word 0xE3A00001
     .word 0xE8BD8010
-    .word 0xE1A03000
-    .word 0xE59F0028
-.size func_004DCB88, . - func_004DCB88
-
-.global func_004DCBAC
-.type func_004DCBAC, %function
-func_004DCBAC:
-    .word 0xE92D4010
-    .word 0xE5900000
-    .word 0xE3500000
-    .word 0x0A000004
-    .word 0xE1A02001
-    .word 0xE1A01003
-    .word 0xEBFE69DF
-    .word 0xE3A00001
-    .word 0xE8BD8010
-    .word 0xE320F000
-    .word 0xEBF883D4
-    .word 0x008152DC
-    .word 0xE1A02000
-    .word 0xE59F002C
-.size func_004DCBAC, . - func_004DCBAC
-
-.global func_004DCBE4
-.type func_004DCBE4, %function
-func_004DCBE4:
-    .word 0xE92D4010
-    .word 0xE5900000
-    .word 0xE3500000
-    .word 0x0A000005
-    .word 0xE1A03001
-    .word 0xE3A01002
-    .word 0xEBFCC3F2
-    .word 0xE3500000
-    .word 0x13A00001
-    .word 0xE8BD8010
-    .word 0xE320F000
-    .word 0xEBF883C5
-    .word 0x008152E4
+.size func_004DCB80, . - func_004DCB80
+.global func_004DCC18
+.type func_004DCC18, %function
+func_004DCC18:
     .word 0xE1A02000
     .word 0xE59F0034
-.size func_004DCBE4, . - func_004DCBE4
-
-.global func_004DCC20
-.type func_004DCC20, %function
-func_004DCC20:
     .word 0xE92D4010
     .word 0xE5900000
     .word 0xE3500000
@@ -155,13 +54,12 @@ func_004DCC20:
     .word 0xE320F000
     .word 0xEBF883B4
     .word 0x008153D4
+.size func_004DCC18, . - func_004DCC18
+.global func_004DCC5C
+.type func_004DCC5C, %function
+func_004DCC5C:
     .word 0xE1A02000
     .word 0xE59F0034
-.size func_004DCC20, . - func_004DCC20
-
-.global func_004DCC64
-.type func_004DCC64, %function
-func_004DCC64:
     .word 0xE92D4010
     .word 0xE5900000
     .word 0xE3500000
@@ -177,9 +75,7 @@ func_004DCC64:
     .word 0xE320F000
     .word 0xEBF883A3
     .word 0x008153D4
-    .word 0xE1A0C001
-.size func_004DCC64, . - func_004DCC64
-
+.size func_004DCC5C, . - func_004DCC5C
 .global func_004DCCA4
 .type func_004DCCA4, %function
 func_004DCCA4:
@@ -199,7 +95,6 @@ func_004DCCA4:
     .word 0xE1A02001
     .word 0xE1A01003
 .size func_004DCCA4, . - func_004DCCA4
-
 .global func_004DCCE0
 .type func_004DCCE0, %function
 func_004DCCE0:
@@ -214,7 +109,6 @@ func_004DCCE0:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_004DCCE0, . - func_004DCCE0
-
 .global func_004DCD08
 .type func_004DCD08, %function
 func_004DCD08:

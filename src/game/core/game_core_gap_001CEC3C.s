@@ -858,32 +858,6 @@ func_001CF7C4:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001CF7C4, . - func_001CF7C4
-
-.global func_001CF814
-.type func_001CF814, %function
-func_001CF814:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE5910004
-    .word 0xE5904000
-    .word 0xE1A00002
-    .word 0xEB11571B
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEB128812
-    .word 0xE3500000
-    .word 0x0A000004
-    .word 0xEB116D50
-    .word 0xE1A01000
-    .word 0xE1A00005
-    .word 0xEBFD0D17
-    .word 0xE3A00001
-    .word 0xE8BD8070
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_001CF814, . - func_001CF814
-
 .global func_001CF864
 .type func_001CF864, %function
 func_001CF864:

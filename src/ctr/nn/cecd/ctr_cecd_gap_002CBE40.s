@@ -22,17 +22,3 @@ func_002CBE48:
     .word 0x007F72C8
     .word 0xE59F101C
 .size func_002CBE48, . - func_002CBE48
-
-.global func_002CBE88
-.type func_002CBE88, %function
-func_002CBE88:
-    .word 0xE92D4010
-    .word 0xE4801038
-    .word 0xEB014152
-    .word 0xE2400008
-    .word 0xEB014150
-    .word 0xE8BD4010
-    .word 0xE2400030
-    .word 0xEAFFE718
-    .word 0x007F72C8
-.size func_002CBE88, . - func_002CBE88

@@ -2,23 +2,12 @@
 .syntax unified
 .section .text, "ax", %progbits
 
-.global func_004B0C04
-.type func_004B0C04, %function
-func_004B0C04:
-    .word 0xE92D4010
-    .word 0xE5910004
-    .word 0xE5900000
-    .word 0xEB0584A5
-    .word 0xE3A00001
-    .word 0xE8BD8010
+.global func_004B0C1C
+.type func_004B0C1C, %function
+func_004B0C1C:
     .word 0xE3530000
     .word 0x03A00000
     .word 0x012FFF1E
-.size func_004B0C04, . - func_004B0C04
-
-.global func_004B0C28
-.type func_004B0C28, %function
-func_004B0C28:
     .word 0xE92D4FFF
     .word 0xE24DD07C
     .word 0xE3A00000
@@ -327,4 +316,4 @@ func_004B0C28:
     .word 0xE28DD08C
     .word 0xE1A00005
     .word 0xE8BD8FF0
-.size func_004B0C28, . - func_004B0C28
+.size func_004B0C1C, . - func_004B0C1C

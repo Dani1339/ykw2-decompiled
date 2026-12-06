@@ -58,17 +58,3 @@ func_004F2AB4:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_004F2AB4, . - func_004F2AB4
-
-.global func_004F2B00
-.type func_004F2B00, %function
-func_004F2B00:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE1A00002
-    .word 0xEB04CA62
-    .word 0xEBFC8F92
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAF0808C
-.size func_004F2B00, . - func_004F2B00
