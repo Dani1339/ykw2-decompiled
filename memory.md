@@ -674,6 +674,11 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   condicional `00576BE0`. Verificación:
   `18441 decompiled (C/C++), 3590 assembly stubs, 0 regressed`;
   unión única `5.558.863 B`.
+- **Commit local `93d83876`** con todas las fases anteriores. Herramienta
+  nueva: `tools/cluster_stubs.py` agrupa stubs por firma enmascarada y
+  sugiere representantes (`--min`, `--max-size`, `--size`, `--json`).
+  Quedan 24 clústeres con ≥4 miembros; los mayores (37, 33, 16, 10) están
+  bloqueados por regalloc. El commit no se ha empujado.
 - **decomp.me WIP**: `func_00323CB4` tiene scratch en
   `https://decomp.me/scratch/fhokx` con ARMCC 4.0 b821, `-Otime`, C90.
   Coincide al **98,75%**; solo difiere la asignación de `ip/r3` frente a
