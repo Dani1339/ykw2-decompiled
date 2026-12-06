@@ -143,15 +143,3 @@ func_0033A71C:
     .word 0x007F9914
     .word 0xE3A00068
 .size func_0033A71C, . - func_0033A71C
-
-.global func_0033A74C
-.type func_0033A74C, %function
-func_0033A74C:
-    .word 0xE92D4010
-    .word 0xEB00184C
-    .word 0xE3500000
-    .word 0x0A000001
-    .word 0xE8BD4010
-    .word 0xEA000924
-    .word 0xE8BD8010
-.size func_0033A74C, . - func_0033A74C

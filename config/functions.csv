@@ -8413,7 +8413,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0032EE54,func_0032EE54,36,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
 0x0032EE78,func_0032EE78,32,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
 0x0032EE98,func_0032EE98,48,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0032EEC8,func_0032EEC8,28,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0032EEC8,func_0032EEC8,28,ctr,nn_nex,7_complex_caller,matched,Conditional tail wrapper (ARMCC 4.1)
 0x0032EEE4,func_0032EEE4,392,ctr,nn_nex,7_complex_caller,matched,Complex caller (18 calls)
 0x0032F0C0,func_0032F0C0,16,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0032F0D0,func_0032F0D0,28,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -8617,7 +8617,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0033A6DC,func_0033A6DC,32,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
 0x0033A6FC,func_0033A6FC,32,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
 0x0033A71C,func_0033A71C,48,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0033A74C,func_0033A74C,28,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0033A74C,func_0033A74C,28,ctr,nn_nex,7_complex_caller,matched,Conditional tail wrapper (ARMCC 4.1)
 0x0033A768,func_0033A768,16,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x0033A778,func_0033A778,52,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0033A7AC,func_0033A7AC,56,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
@@ -19164,7 +19164,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00637AD4,func_00637AD4,172,engine,core,7_complex_caller,matched,Complex caller (16 calls
 0x00637B80,func_00637B80,440,engine,core,7_complex_caller,matched,Complex caller (37 calls
 0x00637D50,func_00637D50,372,engine,core,7_complex_caller,matched,Complex caller (35 calls
-0x00637F14,func_00637F14,28,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00637F14,func_00637F14,28,engine,core,7_complex_caller,matched,Conditional tail wrapper (ARMCC 4.1)
 0x00637F30,func_00637F30,280,engine,core,7_complex_caller,matched,Complex caller (12 calls
 0x0063804C,func_0063804C,28,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00638068,func_00638068,76,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -19193,7 +19193,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00638F2C,func_00638F2C,204,engine,core,7_complex_caller,matched,Complex caller (20 calls
 0x00639034,func_00639034,460,engine,core,7_complex_caller,matched,Complex caller (41 calls
 0x00639244,func_00639244,244,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
-0x00639344,func_00639344,36,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00639344,func_00639344,36,engine,core,7_complex_caller,matched,Conditional tail wrapper (ARMCC 4.1)
 0x00639368,func_00639368,80,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x006393B8,func_006393B8,168,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x00639460,func_00639460,68,engine,core,7_complex_caller,asm_stub,engine/core gap function
@@ -19204,11 +19204,11 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00639730,func_00639730,256,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x00639830,func_00639830,60,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006398C8,func_006398C8,32,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006398E8,func_006398E8,36,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0063990C,func_0063990C,36,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006398E8,func_006398E8,36,engine,core,7_complex_caller,matched,Conditional tail wrapper (ARMCC 4.1)
+0x0063990C,func_0063990C,36,engine,core,7_complex_caller,matched,Conditional tail wrapper (ARMCC 4.1)
 0x00639930,func_00639930,48,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x00639960,func_00639960,44,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0063998C,func_0063998C,36,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0063998C,func_0063998C,36,engine,core,7_complex_caller,matched,Conditional tail wrapper (ARMCC 4.1)
 0x006399B0,func_006399B0,44,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x006399DC,func_006399DC,32,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x006399FC,func_006399FC,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
@@ -20027,7 +20027,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006588DC,func_006588DC,184,engine,core,7_complex_caller,matched,Complex caller (9 calls
 0x006589CC,func_006589CC,32,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x006589EC,func_006589EC,104,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x00658A58,func_00658A58,28,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00658A58,func_00658A58,28,engine,core,7_complex_caller,matched,Conditional tail wrapper (ARMCC 4.1)
 0x00658A74,func_00658A74,60,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00658AB0,func_00658AB0,48,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00658AE0,func_00658AE0,48,engine,core,7_complex_caller,matched,Complex caller (4 calls)

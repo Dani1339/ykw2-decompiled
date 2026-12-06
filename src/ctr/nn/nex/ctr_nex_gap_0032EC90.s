@@ -206,15 +206,3 @@ func_0032EE98:
     .word 0x007F9914
     .word 0xE3A00068
 .size func_0032EE98, . - func_0032EE98
-
-.global func_0032EEC8
-.type func_0032EEC8, %function
-func_0032EEC8:
-    .word 0xE92D4010
-    .word 0xEB00466D
-    .word 0xE3500000
-    .word 0x0A000001
-    .word 0xE8BD4010
-    .word 0xEA001EFF
-    .word 0xE8BD8010
-.size func_0032EEC8, . - func_0032EEC8

@@ -1192,3 +1192,24 @@ $(ARMCC41_BATCH6_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# Bulk ARMCC 4.1 batch: conditional tail wrappers (0x0032EEC8 / 0x00639344).
+build/src/ctr/nn_nex/func_0032EEC8.o: src/ctr/nn_nex/func_0032EEC8_gcc_fallback.inc
+build/src/ctr/nn_nex/func_0033A74C.o: src/ctr/nn_nex/func_0033A74C_gcc_fallback.inc
+build/src/engine/core/func_00637F14.o: src/engine/core/func_00637F14_gcc_fallback.inc
+build/src/engine/core/func_00658A58.o: src/engine/core/func_00658A58_gcc_fallback.inc
+build/src/engine/core/func_00639344.o: src/engine/core/func_00639344_gcc_fallback.inc
+build/src/engine/core/func_006398E8.o: src/engine/core/func_006398E8_gcc_fallback.inc
+build/src/engine/core/func_0063990C.o: src/engine/core/func_0063990C_gcc_fallback.inc
+build/src/engine/core/func_0063998C.o: src/engine/core/func_0063998C_gcc_fallback.inc
+ARMCC41_BATCH7_OBJS := build/src/ctr/nn_nex/func_0032EEC8.o build/src/ctr/nn_nex/func_0033A74C.o build/src/engine/core/func_00637F14.o build/src/engine/core/func_00658A58.o build/src/engine/core/func_00639344.o build/src/engine/core/func_006398E8.o build/src/engine/core/func_0063990C.o build/src/engine/core/func_0063998C.o
+$(ARMCC41_BATCH7_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.1/b1049/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.1/b1049/bin/armcc.exe $(ARMFLAGS) $< -o $@; \
+	elif [ -f "tools/armcc/4.0/b821/bin/armcc.exe" ]; then \
+		$(ARMCC) $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
