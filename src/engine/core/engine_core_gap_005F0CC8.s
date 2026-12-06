@@ -1051,12 +1051,3 @@ func_005F14EC:
     .word 0xE8BD8010
     .word 0xE2800004
 .size func_005F14EC, . - func_005F14EC
-
-.global func_005F1500
-.type func_005F1500, %function
-func_005F1500:
-    .word 0xE92D4010
-    .word 0xEB000034
-    .word 0xE2400004
-    .word 0xE8BD8010
-.size func_005F1500, . - func_005F1500

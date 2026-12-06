@@ -141,12 +141,3 @@ func_005F0BEC:
     .word 0xE8BD8010
     .word 0xE2800004
 .size func_005F0BEC, . - func_005F0BEC
-
-.global func_005F0C00
-.type func_005F0C00, %function
-func_005F0C00:
-    .word 0xE92D4010
-    .word 0xEB000274
-    .word 0xE2400004
-    .word 0xE8BD8010
-.size func_005F0C00, . - func_005F0C00

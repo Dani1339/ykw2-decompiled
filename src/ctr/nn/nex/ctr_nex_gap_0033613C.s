@@ -495,12 +495,3 @@ func_003367D4:
     .word 0x00737D90
     .word 0x0082D29C
 .size func_003367D4, . - func_003367D4
-
-.global func_003368F0
-.type func_003368F0, %function
-func_003368F0:
-    .word 0xE92D4010
-    .word 0xEB000001
-    .word 0xE8BD4010
-    .word 0xEA0027DD
-.size func_003368F0, . - func_003368F0

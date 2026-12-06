@@ -89,15 +89,3 @@ func_004B0508:
     .word 0xEAF189D8
     .word 0x008156DA
 .size func_004B0508, . - func_004B0508
-
-.global func_004B0550
-.type func_004B0550, %function
-func_004B0550:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xEBFBFBA3
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAF189FA
-.size func_004B0550, . - func_004B0550

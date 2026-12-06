@@ -1,18 +1,8 @@
 # Yo-kai Watch 2: Psychic Specters — Decompilation
 
-A work-in-progress matching decompilation of *Yo-kai Watch 2: Psychic Specters* (*Mentespectros / Shin'uchi*, Level-5, 2014–2017) for the Nintendo 3DS (CTR).
+A matching decompilation of *Yo-kai Watch 2: Psychic Specters* (*Mentespectros / Shin'uchi*, Level-5, 2014–2017) made for the Nintendo 3DS .
 
-The goal is clean, readable C/C++ source code that recompiles to a binary byte-for-byte identical to the original retail game (`code.raw.bin`).
-
----
-
-## Disclaimer
-
-This repository does **NOT** contain the game ROM, any copyrighted game assets, or proprietary Nintendo SDK binaries. An existing, legally obtained copy of the game is required to extract and verify the matching code.
-
-This project is a **matching decompilation only**. It does not produce a standalone or playable game build, nor does it distribute proprietary code.
-
-All trademarks, characters, game assets, and the original game binary are property of Level-5 Inc. and Nintendo.
+The goal is clean, readable C/C++ source code that recompiles to a binary byte-for-byte identical to the original retail game.
 
 ---
 
@@ -26,14 +16,14 @@ Progress is split into categories so that extracted assembly stubs are never cou
 
 | Category | Count | Progress | Meaning |
 | :--- | :---: | :---: | :--- |
-| **Decompiled C/C++ (Functions)** | **18136** / 22,028 (82.33%) | `████████████████░░░░` | Functions implemented in C/C++ and verified byte-exact |
-| **Total Binary Code Covered** | **4,686,007 B** / 6,238,892 B (75.1096%) | `███████████████░░░░░` | Unique C/C++ bytes vs total executable `.text` (60.5635% of `7,737,344 B` binary) |
-| **Assembly Stubs (`.s` extracted)** | **3892** / 22,028 (17.67%) | — | Split stubs for building & progressive replacement (874,024 B / 14.0093%) |
+| **Decompiled C/C++ (Functions)** | **18173** / 22,028 (82.50%) | `████████████████░░░░` | Functions implemented in C/C++ and verified byte-exact |
+| **Total Binary Code Covered** | **4,686,779 B** / 6,238,892 B (75.1220%) | `███████████████░░░░░` | Unique C/C++ bytes vs total executable `.text` (60.5735% of `7,737,344 B` binary) |
+| **Assembly Stubs (`.s` extracted)** | **3855** / 22,028 (17.50%) | — | Split stubs for building & progressive replacement (873,252 B / 13.9969%) |
 | **Build Coverage (C/C++ + ASM Stubs)** | **22028** / 22,028 (100.00%) | `████████████████████` | Combined unique C/C++ & assembly bytes matching `code.raw.bin` (5,560,031 B / 89.1189%) |
 | **Overlapping catalog bytes (deduplicated)** | **20 B** | — | Shared by overlapping ranges; counted once in coverage |
-| **Layer 1: Nintendo CTR-SDK (`src/ctr/`)** | **3648** C matched + **366** stubs | — | CRT startup, `svc`, `nn::os`, `nn::y2r`, `nn::nex`, `nn::dsp` |
-| **Layer 2: Level-5 Engine (`src/engine/`)** | **6532** C matched + **824** stubs | — | `lfw` base classes, `lfwCLoop`, `lxp`, `gds` |
-| **Layer 3: Yo-kai Watch 2 Game (`src/game/`)** | **7956** C matched + **2702** stubs | — | `ywCLoop*` state machines, battle, RPG entities |
+| **Layer 1: Nintendo CTR-SDK (`src/ctr/`)** | **3663** C matched + **351** stubs | — | CRT startup, `svc`, `nn::os`, `nn::y2r`, `nn::nex`, `nn::dsp` |
+| **Layer 2: Level-5 Engine (`src/engine/`)** | **6534** C matched + **822** stubs | — | `lfw` base classes, `lfwCLoop`, `lxp`, `gds` |
+| **Layer 3: Yo-kai Watch 2 Game (`src/game/`)** | **7976** C matched + **2682** stubs | — | `ywCLoop*` state machines, battle, RPG entities |
 | **Cataloged in Manifest** | **22028** / 22,028 | `████████████████████` | Functions actively tracked across `src/` and `scratches/` |
 | **Executable Size (`.text`)** | 6,238,892 B | — | Exact code segment size from NCCH ExHeader (EU `00040000001B2900`) |
 | **Full Binary Image (`code.raw.bin`)** | 7,737,344 B | — | Decompressed CXI `.code` image (`.text` + `.rodata` + `.data`) |
@@ -47,26 +37,23 @@ Progress is split into categories so that extracted assembly stubs are never cou
 ```mermaid
 pie showData
     title Funciones matched por capa
-    "CTR" : 3648
-    "Engine" : 6532
-    "Game" : 7956
+    "CTR" : 3663
+    "Engine" : 6534
+    "Game" : 7976
 ```
 
 ```mermaid
 pie showData
     title Cobertura de bytes de .text
-    "Cubierto" : 4686007
-    "Pendiente" : 1552885
+    "Cubierto" : 4686779
+    "Pendiente" : 1552113
 ```
 
 > Los gráficos y las barras se regeneran automáticamente con `make progress`.
 
 <!-- PROGRESS_STATS_END -->
 
-> 📊 **Manifest & Catalogs:**
-> - The active function catalog is maintained in [`config/functions.csv`](config/functions.csv).
-> - The complete database of 18,225 functions classified by layer and difficulty is in [`config/functions_classified.csv`](config/functions_classified.csv).
-> - All identified C++ classes and structures with vtable mappings are tracked in [`config/classes_identified.csv`](config/classes_identified.csv).
+> **Byte accounting:** coverage uses the union of function ranges; **20 B** of overlapping catalog entries are counted once.
 
 ---
 
@@ -117,3 +104,4 @@ The codebase is organized into **three distinct architectural layers**:
 - **Jack Price-Burns ([Decomp Academy](https://decomp-academy.dev/))**: Interactive matching decompilation foundations.
 - **[pyctr](https://github.com/ihaveamac/pyctr)**: 3DS container parsing and LZSS decompression tooling.
 - **[yw2-decompiled](https://github.com/ChaconMoon/yw2-decompiled)**: Original repo used to develop my own decompilation.
+- **[decomp.me](https://decomp.me)**: Program used for ARMCC compilation and decompilation

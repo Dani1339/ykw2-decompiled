@@ -538,22 +538,25 @@ asignación de registros distinta (`push {lr}` / `pop {pc}` y reutilización de
 integrados, pero siguen como `asm_stub` hasta validarlas en decomp.me.
 Flags confirmadas: `--cpu=mpcore -Otime --gnu --c90`.
 
-### Lote de wrappers (15 funciones)
+### Lote de wrappers (52 funciones)
 
-Se convirtieron a C dos patrones de wrapper que GCC reproduce byte-exact:
+Se convirtieron a C cinco patrones de wrapper que GCC reproduce byte-exact:
 
 | Patrón | Funciones | Ejemplo |
 | :--- | ---: | :--- |
 | `push {r4,lr}; bl; mov r0,#N; pop {r4,pc}` | 6 | `func_001D468C` |
 | `push {r4,lr}; bl; pop {r4,pc}` | 9 | `func_00251314` |
+| `push {r4,lr}; bl; sub r0,r0,#N; pop {r4,pc}` | 5 | `func_002D07EC` |
+| `push {r4,lr}; bl; pop {r4,lr}; b` | 17 | `func_002E7A98` |
+| `push {r4,lr}; mov r4,r0; bl; mov r1,r0; mov r0,r4; pop {r4,lr}; b` | 15 | `func_004B0550` |
 
 Los wrappers de retorno de llamada usan
 `__attribute__((optimize("no-optimize-sibling-calls")))` bajo `__GNUC__`
 para impedir que GCC los convierta en un `b` (tail call). En ARMCC el
 atributo no se aplica y el C coincide directamente.
 
-Resultado: **15 funciones nuevas en C**, con relocaciones de llamada
-resueltas por `make check`. C/C++ total: **18.136**.
+Resultado: **52 funciones nuevas en C**, con relocaciones de llamada
+resueltas por `make check`. C/C++ total: **18.173**.
 
 ### Fusión de límites mal partidos
 

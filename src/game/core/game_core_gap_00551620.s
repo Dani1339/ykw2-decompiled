@@ -60,15 +60,3 @@ func_00551670:
     .word 0x008156D9
     .word 0x008156D8
 .size func_00551670, . - func_00551670
-
-.global func_005516F8
-.type func_005516F8, %function
-func_005516F8:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xEBFB2B79
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAEF0590
-.size func_005516F8, . - func_005516F8

@@ -146,15 +146,3 @@ func_0052FF6C:
     .word 0xEBF736E2
     .word 0x0081521C
 .size func_0052FF6C, . - func_0052FF6C
-
-.global func_0052FFA4
-.type func_0052FFA4, %function
-func_0052FFA4:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xEBFBADAE
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAEF8B65
-.size func_0052FFA4, . - func_0052FFA4

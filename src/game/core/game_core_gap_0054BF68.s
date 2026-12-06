@@ -1515,15 +1515,3 @@ func_0054D070:
     .word 0xE8BD87F0
     .word 0x00815504
 .size func_0054D070, . - func_0054D070
-
-.global func_0054D6C0
-.type func_0054D6C0, %function
-func_0054D6C0:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xEBFB28DE
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAEF1574
-.size func_0054D6C0, . - func_0054D6C0

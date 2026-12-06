@@ -432,15 +432,3 @@ func_0051DEE0:
     .word 0x0081521C
     .word 0x0081518C
 .size func_0051DEE0, . - func_0051DEE0
-
-.global func_0051DFB0
-.type func_0051DFB0, %function
-func_0051DFB0:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xEBF9D0C9
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAEFD338
-.size func_0051DFB0, . - func_0051DFB0

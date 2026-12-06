@@ -22,12 +22,3 @@ func_002D07AC:
     .word 0x007190C4
     .word 0xE2800010
 .size func_002D07AC, . - func_002D07AC
-
-.global func_002D07EC
-.type func_002D07EC, %function
-func_002D07EC:
-    .word 0xE92D4010
-    .word 0xEB012EFA
-    .word 0xE2400010
-    .word 0xE8BD8010
-.size func_002D07EC, . - func_002D07EC

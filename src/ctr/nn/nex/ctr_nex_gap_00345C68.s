@@ -22,12 +22,3 @@ func_00345C94:
     .word 0x007F979C
     .word 0x00001388
 .size func_00345C94, . - func_00345C94
-
-.global func_00345CD4
-.type func_00345CD4, %function
-func_00345CD4:
-    .word 0xE92D4010
-    .word 0xEBFFEE43
-    .word 0xE8BD4010
-    .word 0xEAFFEAE4
-.size func_00345CD4, . - func_00345CD4
