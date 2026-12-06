@@ -894,9 +894,6 @@ func_001D34E8:
     .word 0xE3A00001
     .word 0xECBD8B02
     .word 0xE8BD81F0
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
 .size func_001D34E8, . - func_001D34E8
 .global func_001D35C0
 .type func_001D35C0, %function
@@ -1724,9 +1721,6 @@ func_001D4088:
     .word 0xEBFCFAF4
     .word 0xE3A00001
     .word 0xE8BD81F0
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
 .size func_001D4088, . - func_001D4088
 .global func_001D4140
 .type func_001D4140, %function

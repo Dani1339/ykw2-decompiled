@@ -673,8 +673,15 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   `00465A98` (89 en total). Reglas `ARMCC41_BATCH*` en el Makefile.
   Bloqueados por regalloc: 37 (`001C0338`), 33 (`001B4ADC`), 16/10
   (`0058C7xx`), el condicional `00576BE0` y `0040D9D0` (r0/r1).
-  Verificación: `18462 decompiled (C/C++), 3569 assembly stubs,
-  0 regressed`; unión única `5.558.791 B`.
+  Verificación: `18461 decompiled (C/C++), 3569 assembly stubs,
+  0 regressed`; unión única `5.559.171 B`.
+- **Límites y solapes**: se separaron los fall-through de `func_0013EC38`
+  / `svcBreak` y `func_0013EC50` / `func_0013EC5C`, se eliminó el falso
+  positivo `func_00392D40` (era el `pop` de `func_00392A88`, ahora 728 B)
+  y se recuperó el guard de entrada `cmp r3,#0` en 38 wrappers virtuales
+  (31 de `001B0678` validadas con el scratch `TRAUm`, 7 más con `gEwym`).
+  Siete stubs vecinos se recortaron 12 B. El catálogo queda con **0
+  solapes** y la unión gana 380 B.
 - **Commit local `93d83876`** con todas las fases anteriores. Herramienta
   nueva: `tools/cluster_stubs.py` agrupa stubs por firma enmascarada y
   sugiere representantes (`--min`, `--max-size`, `--size`, `--json`).

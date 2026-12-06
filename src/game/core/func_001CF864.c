@@ -1,9 +1,9 @@
 /**
  * @file func_001CF864.c
  * @brief Virtual-wrapper setter.
- * @address 0x001CF864
+ * @address 0x001CF858
  *
- * Same codegen as the validated func_001B0678 family (ARMCC 4.1, scratch cIDNR, 0/1700). Trimmed to 68 B.
+ * Same codegen as the validated func_001B0678 family (ARMCC 4.1, scratch cIDNR, 0/1700). Extended to the full 80 B body with its leading a3 guard (scratch TRAUm, score 0/2000).
  */
 #include <types.h>
 
@@ -13,8 +13,11 @@ s32 func_00671884(s32 obj, s32 x);
 s32 func_0062ADC4(void);
 void func_00112CB0(s32 *self, s32 v);
 
-s32 func_001CF864(s32 *self, s32 **a1, s32 a2)
+s32 func_001CF864(s32 *self, s32 **a1, s32 a2, s32 a3)
 {
+    if (a3 == 0)
+        return 0;
+
     s32 *p = (s32 *)a1[1];
     s32 obj = *p;
     s32 x = func_0062549C(a2);

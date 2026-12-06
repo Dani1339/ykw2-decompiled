@@ -160,7 +160,8 @@ svcCreateResourceLimit(Handle *resourceLimit)
  * @address 0x0013EC38
  * CTR kernel syscall wrapper for svc 0x3C with panic reason code #4.
  * Halts execution and triggers the CTR system panic handler.
- * Preserves ARM instruction alignment with an explicit 'mov r0, r0'.
+ * Sets the svcBreak arguments and falls through into the adjacent
+ * svcBreak body; the trailing 'mov r0, r0' is alignment padding.
  * @param arg0 First debug/diagnostic argument.
  * @param arg1 Second debug/diagnostic argument.
  */
@@ -171,9 +172,7 @@ void func_0013EC38(u32 arg0, u32 arg1)
         "mov r2, r1\n"
         "mov r1, r0\n"
         "mov r0, #4\n"
-        "mov r0, r0\n"
-        "svc 0x0000003c\n"
-        "bx lr");
+        "mov r0, r0");
 }
 
 /**
@@ -189,16 +188,16 @@ void svcBreak(u32 reason)
 /**
  * @brief func_0013EC50
  * @address 0x0013EC50
- * Thread yield stub via svc 0x0A (svcSleepThread(0))
+ * Thread yield stub via svc 0x0A (svcSleepThread(0)).
+ * Prepares the svcSleepThread arguments and falls through into the
+ * adjacent func_0013EC5C body; 'mov r0, r0' is alignment padding.
  */
 __attribute__((naked)) void func_0013EC50(void)
 {
     __asm__ volatile(
         "mov r0, #0\n"
         "mov r1, r0\n"
-        "mov r0, r0\n"
-        "svc 0x0000000a\n"
-        "bx lr");
+        "mov r0, r0");
 }
 
 /**

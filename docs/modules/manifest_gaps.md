@@ -921,8 +921,31 @@ de 37 (`001C0338`), 33 (`001B4ADC`), 16/10 (`0058C7xx`) y el condicional
 
 Total: **89 funciones** convertidas por clústeres.
 
-Verificación: `18462 decompiled (C/C++), 3569 assembly stubs,
-0 regressed`; unión única `5.558.791 B`.
+Verificación: `18461 decompiled (C/C++), 3569 assembly stubs,
+0 regressed`; unión única `5.559.171 B`; 0 solapes de catálogo.
+
+### Corrección de solapes y prefijos `a3`
+
+Tres ajustes de límites y una limpieza de solapes:
+
+| Caso | Corrección |
+| :--- | :--- |
+| `func_0013EC38` / `svcBreak` | El wrapper cae en `svcBreak`; se le quitan los 8 B del cuerpo compartido (24 → 16 B) para que el TU reconstruya el layout real. |
+| `func_0013EC50` / `func_0013EC5C` | Igual: el wrapper cae en el `svc`; 20 → 12 B. |
+| `func_00392D40` | Falso positivo: era el `pop` de salida de `func_00392A88`. Se elimina y la función grande se extiende 720 → 728 B (incluye `pop` y pool). |
+
+Además, la familia de wrappers virtuales estaba recortada a 68 B: faltaba
+el guard de entrada `cmp r3,#0; moveq r0,#0; bxeq lr`. Se validó el cuerpo
+completo en decomp.me (scratch `TRAUm`, 0/2000) y se corrigieron **31**
+funciones de la familia `001B0678`/`001CF864`. El mismo guard aparecía en
+otros wrappers: se validó `func_001B24E8` completo (scratch `gEwym`,
+0/1700) y se corrigieron **7** más (`001B1FA4`, `001B9B50`, `003B6500` y
+`003D6F44`).
+
+Resultado: 38 funciones empiezan 12 B antes y cubren su guard; 7 stubs
+vecinos se recortaron 12 B (el guard pertenecía al wrapper siguiente).
+La unión recupera **380 B** y el catálogo queda sin solapes.
+
 
 ### Fusión de límites mal partidos
 

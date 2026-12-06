@@ -854,9 +854,6 @@ func_001CF7C4:
     .word 0xEBFD0D2B
     .word 0xE3A00001
     .word 0xE8BD8070
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
 .size func_001CF7C4, . - func_001CF7C4
 .global func_001CF8B4
 .type func_001CF8B4, %function

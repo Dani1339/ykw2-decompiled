@@ -1154,9 +1154,9 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0013E504,func_0013E504,16,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x0013E514,func_0013E514,904,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x0013E89C,func_0013E89C,924,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
-0x0013EC38,func_0013EC38,24,ctr,svc,1_leaf_stub,matched,CTR kernel syscall wrapper stub (svc 0x3C panic reason 4)
+0x0013EC38,func_0013EC38,16,ctr,svc,1_leaf_stub,matched,CTR kernel syscall wrapper stub (svc 0x3C panic reason 4)
 0x0013EC48,svcBreak,8,ctr,svc,1_leaf_stub,matched,CTR kernel syscall wrapper stub (svc 0x3C)
-0x0013EC50,func_0013EC50,20,ctr,svc,1_leaf_stub,matched,Thread yield stub via svc 0x0A (svcSleepThread(0))
+0x0013EC50,func_0013EC50,12,ctr,svc,1_leaf_stub,matched,Thread yield stub via svc 0x0A (svcSleepThread(0))
 0x0013EC5C,func_0013EC5C,8,ctr,svc,1_leaf_stub,matched,CTR kernel syscall wrapper stub (svc 0x0A)
 0x0013EC64,svcWaitSynchronizationN,36,ctr,svc,1_leaf_stub,matched,CTR kernel syscall wrapper stub (svc 0x25 WaitSynchronizationN)
 0x0013EC88,func_0013EC88,236,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
@@ -3036,7 +3036,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001B04D4,func_001B04D4,48,game,core,7_complex_caller,matched,Complex caller (3 calls
 0x001B0504,func_001B0504,52,game,core,7_complex_caller,matched,Complex caller (3 calls
 0x001B0538,func_001B0538,208,game,core,7_complex_caller,matched,Complex caller (19 calls)
-0x001B0678,func_001B0678,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001B066C,func_001B0678,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
 0x001B06C8,func_001B06C8,96,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001B0728,func_001B0728,84,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001B077C,func_001B077C,160,game,core,7_complex_caller,matched,Complex caller (8 calls)
@@ -3070,8 +3070,8 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001B1FA4,func_001B1FA4,56,game,core,7_complex_caller,matched,Resolves child value via setter (ARMCC 4.1)
 0x001B1FDC,func_001B1FDC,64,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x001B24C0,func_001B24C0,28,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x001B24E8,func_001B24E8,56,game,core,7_complex_caller,matched,Cluster-family wrapper (ARMCC 4.1)
-0x001B252C,func_001B252C,56,game,core,7_complex_caller,matched,Cluster-family wrapper (ARMCC 4.1)
+0x001B24DC,func_001B24E8,68,game,core,7_complex_caller,matched,Cluster-family wrapper (ARMCC 4.1)
+0x001B2520,func_001B252C,68,game,core,7_complex_caller,matched,Cluster-family wrapper (ARMCC 4.1)
 0x001B2570,func_001B2570,68,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001B25B4,func_001B25B4,128,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001B2634,func_001B2634,68,game,core,7_complex_caller,asm_stub,game/core gap function
@@ -3095,7 +3095,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001B2E40,func_001B2E40,32,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x001B2E60,func_001B2E60,84,game,core,7_complex_caller,matched,Complex caller (5 calls
 0x001B2ED4,func_001B2ED4,40,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x001B2F08,func_001B2F08,56,game,core,7_complex_caller,matched,Resolves child value via setter (ARMCC 4.1)
+0x001B2EFC,func_001B2F08,68,game,core,7_complex_caller,matched,Resolves child value via setter (ARMCC 4.1)
 0x001B2F40,func_001B2F40,40,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x001B2F68,func_001B2F68,512,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x001B317C,func_001B317C,260,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
@@ -3329,7 +3329,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001BDE48,func_001BDE48,32,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x001BDE68,func_001BDE68,208,game,core,7_complex_caller,matched,Complex caller (19 calls)
 0x001BDFA8,func_001BDFA8,56,game,core,7_complex_caller,matched,Cluster-family wrapper (ARMCC 4.1)
-0x001BDFEC,func_001BDFEC,56,game,core,7_complex_caller,matched,Resolves child value via setter (ARMCC 4.1)
+0x001BDFE0,func_001BDFEC,68,game,core,7_complex_caller,matched,Resolves child value via setter (ARMCC 4.1)
 0x001BE024,func_001BE024,388,game,core,7_complex_caller,matched,Complex caller (28 calls)
 0x001BE1A8,func_001BE1A8,448,game,core,7_complex_caller,matched,Complex caller (40 calls)
 0x001BE380,func_001BE380,72,game,core,7_complex_caller,asm_stub,game/core gap function
@@ -3704,9 +3704,9 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001CF5B8,func_001CF5B8,128,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001CF638,func_001CF638,72,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001CF680,func_001CF680,324,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001CF7C4,func_001CF7C4,80,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001CF814,func_001CF814,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001CF864,func_001CF864,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001CF7C4,func_001CF7C4,68,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001CF808,func_001CF814,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001CF858,func_001CF864,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
 0x001CF8B4,func_001CF8B4,112,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001CF924,func_001CF924,564,game,core,7_complex_caller,matched,Complex caller (44 calls)
 0x001CFB68,func_001CFB68,68,game,core,7_complex_caller,asm_stub,game/core gap function
@@ -3769,8 +3769,8 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001D33C8,func_001D33C8,104,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001D3430,func_001D3430,104,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001D3498,func_001D3498,80,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001D34E8,func_001D34E8,136,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001D3570,func_001D3570,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001D34E8,func_001D34E8,124,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001D3564,func_001D3570,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
 0x001D35C0,func_001D35C0,88,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001D3618,func_001D3618,248,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001D3710,func_001D3710,124,game,core,7_complex_caller,asm_stub,game/core gap function
@@ -3793,8 +3793,8 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001D3F50,func_001D3F50,104,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001D3FB8,func_001D3FB8,104,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001D4020,func_001D4020,104,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001D4088,func_001D4088,104,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001D40F0,func_001D40F0,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001D4088,func_001D4088,92,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001D40E4,func_001D40F0,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
 0x001D4140,func_001D4140,232,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001D4228,func_001D4228,40,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x001D4250,func_001D4250,148,game,core,7_complex_caller,matched,Complex caller (14 calls)
@@ -3816,7 +3816,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001D4748,func_001D4748,52,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x001D477C,func_001D477C,296,game,core,7_complex_caller,matched,Complex caller (24 calls)
 0x001D48A4,func_001D48A4,100,game,core,7_complex_caller,matched,Complex caller (10 calls)
-0x001D4914,func_001D4914,64,game,core,7_complex_caller,matched,Cluster wrapper (ARMCC 4.1)
+0x001D4908,func_001D4914,76,game,core,7_complex_caller,matched,Cluster wrapper (ARMCC 4.1)
 0x001D4954,func_001D4954,40,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x001D497C,func_001D497C,40,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x001D49A4,func_001D49A4,40,game,core,7_complex_caller,matched,Complex caller (4 calls)
@@ -4088,44 +4088,44 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001E9854,func_001E9854,68,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001E9898,func_001E9898,80,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001E98E8,func_001E98E8,196,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001E99AC,func_001E99AC,196,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001E9A70,func_001E9A70,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001E9AC0,func_001E9AC0,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001E9B10,func_001E9B10,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001E9B60,func_001E9B60,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001E9BB0,func_001E9BB0,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001E9C00,func_001E9C00,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001E99AC,func_001E99AC,184,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001E9A64,func_001E9A70,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001E9AB4,func_001E9AC0,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001E9B04,func_001E9B10,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001E9B54,func_001E9B60,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001E9BA4,func_001E9BB0,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001E9BF4,func_001E9C00,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
 0x001E9C50,func_001E9C50,216,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001E9D28,func_001E9D28,72,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001E9D70,func_001E9D70,324,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001E9EB4,func_001E9EB4,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001E9F04,func_001E9F04,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001E9F54,func_001E9F54,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001E9FA4,func_001E9FA4,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001E9FF4,func_001E9FF4,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001EA044,func_001EA044,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001EA094,func_001EA094,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001EA0E4,func_001EA0E4,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001E9D70,func_001E9D70,312,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001E9EA8,func_001E9EB4,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001E9EF8,func_001E9F04,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001E9F48,func_001E9F54,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001E9F98,func_001E9FA4,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001E9FE8,func_001E9FF4,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001EA038,func_001EA044,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001EA088,func_001EA094,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001EA0D8,func_001EA0E4,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
 0x001EA134,func_001EA134,80,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001EA184,func_001EA184,92,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001EA1E0,func_001EA1E0,80,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001EA230,func_001EA230,196,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001EA2F4,func_001EA2F4,196,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001EA3B8,func_001EA3B8,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001EA408,func_001EA408,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001EA458,func_001EA458,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001EA2F4,func_001EA2F4,184,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001EA3AC,func_001EA3B8,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001EA3FC,func_001EA408,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001EA44C,func_001EA458,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
 0x001EA4A8,func_001EA4A8,216,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001EA580,func_001EA580,72,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001EA5C8,func_001EA5C8,324,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001EA70C,func_001EA70C,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001EA75C,func_001EA75C,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001EA7AC,func_001EA7AC,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001EA7FC,func_001EA7FC,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001EA84C,func_001EA84C,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001EA89C,func_001EA89C,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001EA8EC,func_001EA8EC,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001EA93C,func_001EA93C,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
-0x001EA98C,func_001EA98C,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001EA5C8,func_001EA5C8,312,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001EA700,func_001EA70C,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001EA750,func_001EA75C,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001EA7A0,func_001EA7AC,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001EA7F0,func_001EA7FC,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001EA840,func_001EA84C,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001EA890,func_001EA89C,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001EA8E0,func_001EA8EC,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001EA930,func_001EA93C,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
+0x001EA980,func_001EA98C,80,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
 0x001EA9DC,func_001EA9DC,268,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001EAAE8,func_001EAAE8,88,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001EAB40,func_001EAB40,88,game,core,7_complex_caller,asm_stub,game/core gap function
@@ -10328,8 +10328,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003929EC,func_003929EC,36,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00392A10,func_00392A10,44,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00392A3C,func_00392A3C,76,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x00392A88,func_00392A88,720,game,core,7_complex_caller,matched,Complex caller (18 calls
-0x00392D40,func_00392D40,4,game,core,1_trivial,matched,Constant return stub or leaf identity
+0x00392A88,func_00392A88,728,game,core,7_complex_caller,matched,Complex caller (18 calls
 0x00392D64,func_00392D64,104,game,core,7_complex_caller,matched,Complex caller (2 calls
 0x00392DCC,func_00392DCC,400,game,core,7_complex_caller,matched,Complex caller (15 calls
 0x00392F64,func_00392F64,204,game,core,7_complex_caller,matched,Complex caller (14 calls
@@ -10982,7 +10981,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003D6CD4,func_003D6CD4,468,game,core,7_complex_caller,matched,Complex caller (22 calls)
 0x003D6EC8,func_003D6EC8,120,game,core,7_complex_caller,matched,Complex caller (12 calls)
 0x003D6F44,func_003D6F44,28,game,core,7_complex_caller,matched,Resolves value via setter (ARMCC 4.1)
-0x003D6F6C,func_003D6F6C,36,game,core,7_complex_caller,matched,Resolves value via setter (ARMCC 4.1)
+0x003D6F60,func_003D6F6C,48,game,core,7_complex_caller,matched,Resolves value via setter (ARMCC 4.1)
 0x003D6F90,func_003D6F90,108,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x003D6FFC,func_003D6FFC,196,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x003D70C4,func_003D70C4,1116,game,core,7_complex_caller,matched,Complex caller (28 calls)
@@ -14430,7 +14429,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00500214,func_00500214,48,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x00500244,func_00500244,68,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x0050028C,func_0050028C,28,game,core,7_complex_caller,matched,Resolves value via setter (ARMCC 4.1)
-0x005002B4,func_005002B4,36,game,core,7_complex_caller,matched,Cluster-family wrapper (ARMCC 4.1)
+0x005002A8,func_005002B4,48,game,core,7_complex_caller,matched,Cluster-family wrapper (ARMCC 4.1)
 0x005002E4,func_005002E4,120,game,core,7_complex_caller,asm_stub,game/core gap function
 0x0050035C,func_0050035C,140,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x005003F8,func_005003F8,204,game,core,7_complex_caller,asm_stub,game/core gap function

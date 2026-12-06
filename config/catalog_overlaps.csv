@@ -1,4 +1,1 @@
 address_a,symbol_a,size_a,address_b,symbol_b,size_b,overlap_bytes,relation
-0x0013EC38,func_0013EC38,24,0x0013EC48,svcBreak,8,8,contains
-0x0013EC50,func_0013EC50,20,0x0013EC5C,func_0013EC5C,8,8,contains
-0x00392A88,func_00392A88,720,0x00392D40,func_00392D40,4,4,contains

@@ -119927,6 +119927,8 @@ __asm__(
     "    strh r8, [r6, #6]\n"
     "    add sp, sp, #80\n"
     "    vpop {d8}\n"
+    "    pop {r4, r5, r6, r7, r8, r9, sl, pc}\n"
+    "    .word 0x00000000\n"
     ".size func_00392A88, . - func_00392A88\n");
 
 /* 0x00392DCC — Complex caller (15 calls, vtable) (size 400 B) */

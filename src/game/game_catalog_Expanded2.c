@@ -1494,16 +1494,6 @@ __asm__(
     "    mov r0, r0\n"
     ".size func_003928B0, . - func_003928B0\n");
 
-/* 0x00392D40 — Constant return stub or leaf identity (size 4 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00392D40\n"
-    ".type func_00392D40, %function\n"
-    "func_00392D40:\n"
-    "    pop {r4, r5, r6, r7, r8, r9, sl, pc}\n"
-    ".size func_00392D40, . - func_00392D40\n");
-
 /* 0x00396F00 — implemented in src/game/core/func_00396F00.c */
 
 /* 0x0039AE30 — Constant return stub or leaf identity (size 4 B) */
