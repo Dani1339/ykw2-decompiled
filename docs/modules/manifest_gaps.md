@@ -908,6 +908,8 @@ convirtieron los miembros completos:
 | `0x00639344` | 4 | 36 | `func_00639344` | 0/800 |
 | `0x001BC000` | 3 | 68 | `func_001BC000` | 0/1700 |
 | `0x001CF864` | 3 | 68 | familia `001B0678` | 0/1700 |
+| `0x001B9B50` | 4 | 64 | `func_001B9B50` (booleano) | 0/1600 |
+| `0x00465A98` | 3 | 48 | `func_00465A98` | 0/1200 |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -917,9 +919,9 @@ Bloqueados por regalloc (probadas las 14 versiones de ARMCC): los clústeres
 de 37 (`001C0338`), 33 (`001B4ADC`), 16/10 (`0058C7xx`) y el condicional
 `00576BE0` (mezcla tail-call y llamada normal).
 
-Total: **82 funciones** convertidas por clústeres.
+Total: **89 funciones** convertidas por clústeres.
 
-Verificación: `18455 decompiled (C/C++), 3576 assembly stubs,
+Verificación: `18462 decompiled (C/C++), 3569 assembly stubs,
 0 regressed`; unión única `5.558.791 B`.
 
 ### Fusión de límites mal partidos

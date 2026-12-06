@@ -669,12 +669,12 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   un representante por clúster. 58 funciones: 28 de `001B0678`, 12 de
   `001B1FA4`, 7 de `003B6500`, 4 de la familia LXP `002654E0` y 7 de
   `003D6F44`, 5 de `001B1DE8`, 5 de `003E35B4`, 4 de `0032EEC8`, 4 de
-  `00639344`, 3 de `001BC000` y 3 de `001CF864` (82 en total). Reglas
-  `ARMCC41_BATCH*` en el Makefile. Bloqueados por regalloc: 37
-  (`001C0338`), 33 (`001B4ADC`), 16/10 (`0058C7xx`), el condicional
-  `00576BE0` y `0040D9D0` (r0/r1). Verificación:
-  `18455 decompiled (C/C++), 3576 assembly stubs, 0 regressed`;
-  unión única `5.558.791 B`.
+  `00639344`, 3 de `001BC000`, 3 de `001CF864`, 4 de `001B9B50` y 3 de
+  `00465A98` (89 en total). Reglas `ARMCC41_BATCH*` en el Makefile.
+  Bloqueados por regalloc: 37 (`001C0338`), 33 (`001B4ADC`), 16/10
+  (`0058C7xx`), el condicional `00576BE0` y `0040D9D0` (r0/r1).
+  Verificación: `18462 decompiled (C/C++), 3569 assembly stubs,
+  0 regressed`; unión única `5.558.791 B`.
 - **Commit local `93d83876`** con todas las fases anteriores. Herramienta
   nueva: `tools/cluster_stubs.py` agrupa stubs por firma enmascarada y
   sugiere representantes (`--min`, `--max-size`, `--size`, `--json`).

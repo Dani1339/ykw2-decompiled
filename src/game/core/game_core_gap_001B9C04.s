@@ -313,24 +313,3 @@ func_001BA00C:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001BA00C, . - func_001BA00C
-
-.global func_001BA08C
-.type func_001BA08C, %function
-func_001BA08C:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE5910004
-    .word 0xE5904000
-    .word 0xE1A00002
-    .word 0xEB11ACFD
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEB12DF27
-    .word 0xE3500000
-    .word 0x13A01001
-    .word 0x03A01000
-    .word 0xE1A00005
-    .word 0xEBFD62FA
-    .word 0xE3A00001
-    .word 0xE8BD8070
-.size func_001BA08C, . - func_001BA08C
