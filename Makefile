@@ -179,6 +179,9 @@ build/src/ctr/nn/y2r/y2r_Y2r.o: src/ctr/nn/y2r/y2r_Y2r_gcc_fallback.inc
 build/src/engine/lfw/lfwCLoop.o: src/engine/lfw/lfwCLoop_gcc_fallback.inc
 build/src/game/loops/func_0010C880.o: src/game/loops/func_0010C880_gcc_fallback.inc
 build/src/game/loops/func_0011054C.o: src/game/loops/func_0011054C_gcc_fallback.inc
+build/src/ctr/nn/nex/func_003237B8.o: src/ctr/nn/nex/func_003237B8_gcc_fallback.inc
+build/src/ctr/nn/nex/func_003237E4.o: src/ctr/nn/nex/func_003237E4_gcc_fallback.inc
+build/src/ctr/nn/nex/func_00323810.o: src/ctr/nn/nex/func_00323810_gcc_fallback.inc
 
 WIBO     := tools/wibo
 ARMCC    := $(WIBO) tools/armcc/4.0/b821/bin/armcc.exe
@@ -198,6 +201,9 @@ build/src/engine/lxp/lxpCMemory.o: ARMFLAGS += --split_sections
 build/src/engine/core/lfwCObjManager.o: ARMFLAGS += --split_sections
 
 build/src/game/loops/func_0010C880.o: ARMFLAGS += -Otime
+build/src/ctr/nn/nex/func_003237B8.o: ARMFLAGS += -Otime
+build/src/ctr/nn/nex/func_003237E4.o: ARMFLAGS += -Otime
+build/src/ctr/nn/nex/func_00323810.o: ARMFLAGS += -Otime
 build/src/game/loops/func_0010C880.o: src/game/loops/func_0010C880.c
 	@mkdir -p $(dir $@)
 	@if [ -f "tools/armcc/4.0/b821/bin/armcc.exe" ]; then \
@@ -208,6 +214,33 @@ build/src/game/loops/func_0010C880.o: src/game/loops/func_0010C880.c
 	fi
 
 build/src/game/loops/func_0011054C.o: src/game/loops/func_0011054C.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b821/bin/armcc.exe" ]; then \
+		$(ARMCC) $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+build/src/ctr/nn/nex/func_003237B8.o: src/ctr/nn/nex/func_003237B8.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b821/bin/armcc.exe" ]; then \
+		$(ARMCC) $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+build/src/ctr/nn/nex/func_003237E4.o: src/ctr/nn/nex/func_003237E4.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b821/bin/armcc.exe" ]; then \
+		$(ARMCC) $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+build/src/ctr/nn/nex/func_00323810.o: src/ctr/nn/nex/func_00323810.c
 	@mkdir -p $(dir $@)
 	@if [ -f "tools/armcc/4.0/b821/bin/armcc.exe" ]; then \
 		$(ARMCC) $(ARMFLAGS) $< -o $@; \

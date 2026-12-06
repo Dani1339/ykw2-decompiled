@@ -1,0 +1,111 @@
+.arm
+.syntax unified
+.section .text, "ax", %progbits
+
+.global func_0063C110
+.type func_0063C110, %function
+func_0063C110:
+    .word 0xE92D4070
+    .word 0xE1A04001
+    .word 0xE590101C
+    .word 0xE20110FF
+    .word 0xE1510004
+    .word 0x9A000004
+    .word 0xE5900018
+    .word 0xE0841084
+    .word 0xE8BD4070
+    .word 0xE0800281
+    .word 0xEA0000A5
+    .word 0xE59F0040
+    .word 0xE5905000
+    .word 0xE3550000
+    .word 0x0A00000B
+    .word 0xE3A01008
+    .word 0xE1A00005
+    .word 0xE1A00000
+    .word 0xE1A03004
+    .word 0xE28F2024
+    .word 0xE3A01008
+    .word 0xE1A00005
+    .word 0xE2012020
+    .word 0xE28F2044
+    .word 0xE3A01008
+    .word 0xE1A00005
+    .word 0xE2012020
+    .word 0xE3E00000
+    .word 0xE8BD8070
+    .word 0x0082D2B8
+    .word 0x50747452
+    .word 0x6F746F72
+    .word 0x3A6C6F63
+    .word 0x7465473A
+    .word 0x28747452
+    .word 0x6F672029
+    .word 0x6E692074
+    .word 0x696C6176
+    .word 0x65702064
+    .word 0x64497265
+    .word 0x6425203A
+    .word 0x00000000
+    .word 0x0000000A
+.size func_0063C110, . - func_0063C110
+
+.global func_0063C1BC
+.type func_0063C1BC, %function
+func_0063C1BC:
+    .word 0xE92D4070
+    .word 0xE1A04001
+    .word 0xE590101C
+    .word 0xE20110FF
+    .word 0xE1510004
+    .word 0x9A000005
+    .word 0xE5900018
+    .word 0xE0841084
+    .word 0xE8BD4070
+    .word 0xE0800281
+    .word 0xE1A01002
+    .word 0xEA000071
+    .word 0xE59F0040
+    .word 0xE5905000
+    .word 0xE3550000
+    .word 0x0A00000B
+    .word 0xE3A01008
+    .word 0xE1A00005
+    .word 0xE1A00000
+    .word 0xE1A03004
+    .word 0xE28F2024
+    .word 0xE3A01008
+    .word 0xE1A00005
+    .word 0xE2012020
+    .word 0xE28F2054
+    .word 0xE3A01008
+    .word 0xE1A00005
+    .word 0xE2012020
+    .word 0xE3E00000
+    .word 0xE8BD8070
+    .word 0x0082D2B8
+    .word 0x50747452
+    .word 0x6F746F72
+    .word 0x3A6C6F63
+    .word 0x7465473A
+    .word 0x28747452
+    .word 0x74617453
+    .word 0x496E6F69
+    .word 0x73202C64
+    .word 0x5F657A69
+    .word 0x67202974
+    .word 0x6920746F
+    .word 0x6C61766E
+    .word 0x70206469
+    .word 0x49726565
+    .word 0x25203A64
+    .word 0x00000064
+    .word 0x0000000A
+    .word 0xE5901118
+    .word 0xE5900008
+    .word 0xE590000C
+    .word 0xE1510000
+    .word 0xA3A00001
+    .word 0xB3A00000
+    .word 0xE12FFF1E
+.size func_0063C1BC, . - func_0063C1BC

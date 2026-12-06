@@ -1,0 +1,79 @@
+.arm
+.syntax unified
+.section .text, "ax", %progbits
+
+.global func_0033E094
+.type func_0033E094, %function
+func_0033E094:
+    .word 0xE92D4070
+    .word 0xE1A04001
+    .word 0xE1A05000
+    .word 0xE3A01000
+    .word 0xE1A00004
+    .word 0xEBFFEA8E
+    .word 0xE59F10F4
+    .word 0xE1A02000
+    .word 0xE19110B4
+    .word 0xE2854A01
+    .word 0xE5943184
+    .word 0xE20110FF
+    .word 0xE1A00003
+    .word 0xEBFFF4DB
+    .word 0xE5940184
+    .word 0xE5D01004
+    .word 0xE3510004
+    .word 0x0A000002
+    .word 0xE3510005
+    .word 0x1A00002E
+    .word 0xEA00001B
+    .word 0xE320F000
+    .word 0xEBFFF1A1
+    .word 0xE3500000
+    .word 0xE320F000
+    .word 0x0A000028
+    .word 0xE5940184
+    .word 0xE3A01005
+    .word 0xEBFFF4FF
+    .word 0xE5940184
+    .word 0xE59F1098
+    .word 0xE5D02004
+    .word 0xE2850B07
+    .word 0xE2800F5A
+    .word 0xE19110B5
+    .word 0xE1A06000
+    .word 0xEBFFF526
+    .word 0xE1A00006
+    .word 0xE320F000
+    .word 0xEBFFEA27
+    .word 0xE5940184
+    .word 0xE5D01004
+    .word 0xEBFFF1A8
+    .word 0xE1A01006
+    .word 0xE1A00005
+    .word 0xEBFFFF3A
+    .word 0xE320F000
+    .word 0xE320F000
+    .word 0xEA000011
+    .word 0xE320F000
+    .word 0xEBFFF185
+    .word 0xE3500000
+    .word 0xE320F000
+    .word 0x0A00000C
+    .word 0xE5940184
+    .word 0xE5D01004
+    .word 0xE3510000
+    .word 0x0A000008
+    .word 0xE3A01000
+    .word 0xEBFFF4E0
+    .word 0xE595304C
+    .word 0xE3530000
+    .word 0x0A000003
+    .word 0xE5952050
+    .word 0xE3A01000
+    .word 0xE3A00005
+    .word 0xE12FFF33
+    .word 0xE3A00001
+    .word 0xE8BD8070
+    .word 0x000005E4
+    .word 0x00001150
+.size func_0033E094, . - func_0033E094

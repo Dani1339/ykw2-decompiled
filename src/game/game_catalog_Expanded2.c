@@ -461,7 +461,7 @@ __asm__(
 
 /* 0x0015BD48 — implemented in src/game/core/func_0015BD48.c */
 
-/* 0x0015C460 — Single function call wrapper / thunk (size 16 B) */
+/* 0x0015C460 — Single function call wrapper / thunk (size 12 B) */
 __asm__(
     ".text\n"
     ".arm\n"
@@ -471,7 +471,6 @@ __asm__(
     "    ldr r0, [pc]\n"
     "    b 0x16c130\n"
     "    .word 0x0088A85C\n"
-    "    push {r4, r5, r6, r7, r8, r9, sl, fp, lr}\n"
     ".size func_0015C460, . - func_0015C460\n");
 
 /* 0x0015E1AC — Single field getter/setter or global read (size 12 B) */

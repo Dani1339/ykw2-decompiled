@@ -102,6 +102,162 @@ public:
         static const char *getClassName();  /* 0x0010FEC4 */
 };
 
+
+/* Gap-audit loop accessors (2026-12-05). */
+class ywCLoopEnenTunnel
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopFaceDetect
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuMember
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuWanted
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuCombine
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuFilmApp
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuLinkage
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuLottery
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuObserve
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuScratch
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuDownload
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuMatching
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuMovieApp
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuMusicApp
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuQuestSub
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuEcommerce
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuMapScroll
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuScrollList
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuDataMigration
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuTrueOrgeMatching
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuFriendBookRanking
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
+class ywCLoopMenuFriendBookFriendList
+{
+public:
+        static s32 getClassType();
+        static const char *getClassName();
+};
+
 #endif /* __cplusplus */
 
 #ifdef __cplusplus

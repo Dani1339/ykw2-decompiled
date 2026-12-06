@@ -87176,7 +87176,7 @@ __asm__(
     "    add r0, r0, #131072\n"
     ".size func_005A762C, . - func_005A762C\n");
 
-/* 0x005A8654 — Complex caller (206 calls) (size 2620 B) */
+/* 0x005A8654 — Complex caller (206 calls) (size 2740 B) */
 __asm__(
     ".text\n"
     ".arm\n"
@@ -87852,6 +87852,36 @@ __asm__(
     ".L_func_005A8654_005A9088:\n"
     "    ldr r0, [sp, #592]\n"
     "    ldr r0, [r0]\n"
+    ".word 0xE5D01618\n"
+    ".word 0xE3510000\n"
+    ".word 0x13A01001\n"
+    ".word 0x1BF7EEC2\n"
+    ".word 0xE59D0158\n"
+    ".word 0xE3500000\n"
+    ".word 0x0A000031\n"
+    ".word 0xE59F40B8\n"
+    ".word 0xE0800004\n"
+    ".word 0xEBF96B52\n"
+    ".word 0xE59F00B0\n"
+    ".word 0xE320F000\n"
+    ".word 0xEBF99D5F\n"
+    ".word 0xE1A01000\n"
+    ".word 0xE28D2F42\n"
+    ".word 0xE28D0008\n"
+    ".word 0xEBF995F9\n"
+    ".word 0xE59D0158\n"
+    ".word 0xE3500000\n"
+    ".word 0x0A000024\n"
+    ".word 0xE0800004\n"
+    ".word 0xE3A03001\n"
+    ".word 0xE3A02000\n"
+    ".word 0xE28D1008\n"
+    ".word 0xEBF96B1B\n"
+    ".word 0xE28D0F56\n"
+    ".word 0xE320F000\n"
+    ".word 0xEB011EC3\n"
+    ".word 0xE28DDF95\n"
+    ".word 0xE8BD8FF0\n"
     ".size func_005A8654, . - func_005A8654\n");
 
 /* 0x005A9630 — Complex caller (93 calls) (size 1104 B) */

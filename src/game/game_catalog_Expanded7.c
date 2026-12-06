@@ -60185,7 +60185,7 @@ __asm__(
     "    bx lr\n"
     ".size func_004AF320, . - func_004AF320\n");
 
-/* 0x004AF6AC — Moderate caller (3 subcalls) (size 100 B) */
+/* 0x004AF6AC — Moderate caller (3 subcalls) (size 84 B) */
 __asm__(
     ".text\n"
     ".arm\n"
@@ -60213,10 +60213,6 @@ __asm__(
     "    .word 0x008150CC\n"
     "    .word 0x004F474C\n"
     "    .word 0x008150D0\n"
-    "    push {r4, r5, r6, r7, r8, r9, sl, lr}\n"
-    "    mov r6, r0\n"
-    "    mov ip, r2\n"
-    "    mov r5, r1\n"
     ".size func_004AF6AC, . - func_004AF6AC\n");
 
 /* 0x004AFC38 — Complex caller (10 calls) (size 100 B) */

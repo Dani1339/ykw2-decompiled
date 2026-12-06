@@ -404,6 +404,32 @@ void func_0034F1F4(NexNode0034F1F4 *self); /* 0x0034F1F4 */
 u32 func_00329BD4(NexNode00329BD4 *self, u32 index); /* 0x00329BD4 */
 void func_0031EE28(NexNode0031EE28 *self, u8 *src); /* 0x0031EE28 */
 void func_003204BC(NexNode3204BC *self); /* 0x003204BC */
+
+/* ========================================================================
+ * Parser token helpers (0x003237xx)
+ * ======================================================================== */
+
+typedef struct NexParserToken
+{
+    u8 pad_00[8];
+    u8 field_08; /* +0x08 */
+    u8 pad_09;
+    u8 field_0A; /* +0x0A */
+} NexParserToken;
+
+typedef struct NexParserState
+{
+    u8 pad_00[16];
+    u32 field_10; /* +0x10 */
+    u8 pad_14[4];
+    s32 field_18; /* +0x18 */
+} NexParserState;
+
+s32 func_003237B8(NexParserState *state, NexParserToken **parser); /* 0x003237B8 */
+s32 func_003237E4(NexParserState *state, NexParserToken **parser); /* 0x003237E4 */
+s32 func_00323810(NexParserState *state, NexParserToken **parser); /* 0x00323810 */
+s32 func_00323CB4(NexParserState *state, NexParserToken **parser); /* 0x00323CB4 */
+s32 func_00323CF4(NexParserState *state, NexParserToken **parser); /* 0x00323CF4 */
 #ifdef __cplusplus
 }
 #endif

@@ -88,3 +88,6 @@ _ZN2nn3nex10NexElementC1ERKS1_,0x00340D1C,20,src/ctr/nn/nex/NexElement.cpp,armcc
 _ZN2nn3nex21StationConnectionInfo7setPortEt,0x00340EAC,12,src/ctr/nn/nex/StationConnectionInfo.cpp,armcc_only_codegen
 _ZN2nn3nex21StationConnectionInfo10setElementERKNS0_10NexElementE,0x00340EB8,20,src/ctr/nn/nex/StationConnectionInfo.cpp,armcc_only_codegen
 _ZN2nn3nex21StationConnectionInfo5resetEv,0x00340ECC,20,src/ctr/nn/nex/StationConnectionInfo.cpp,armcc_only_codegen
+func_003237B8,0x003237B8,44,src/ctr/nn/nex/func_003237B8.c,armcc_only_codegen
+func_003237E4,0x003237E4,44,src/ctr/nn/nex/func_003237E4.c,armcc_only_codegen
+func_00323810,0x00323810,44,src/ctr/nn/nex/func_00323810.c,armcc_only_codegen

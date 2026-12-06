@@ -435,27 +435,150 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   - `func_0013343C` (592 B, `.s`, `asm_stub`).
   - `func_0013368C` (32 B, `.s`, `asm_stub`).
 - **Hueco `0x10E370`**: 22 clases de bucles, **67 funciones** y 6.980 B:
-  - 44 accesores `getClassType`/`getClassName` en `yw_loop_gap_accessors.s`.
-  - 23 funciones principales en `yw_loop_gap_mains.s` (`.incbin`).
+  - 44 accesores `getClassType`/`getClassName` en `yw_loop_gap_accessors.cpp` (C++ real).
+  - 23 funciones principales en `yw_loop_gap_mains.s` (stub `.word`).
   - Quedan 8 B de padding.
-- **Hueco `0x67A4A4`**: 6 funciones, **33.888 B** (`.incbin`), incluida una
+- **Hueco `0x67A4A4`**: 6 funciones, **33.888 B** (stub `.word`), incluida una
   función de 28.576 B; quedan 28 B de padding.
-- **Hueco `0x68294C`**: 13 funciones, **31.988 B** (`.incbin`), con un
+- **Hueco `0x68294C`**: 13 funciones, **31.988 B** (stub `.word`), con un
   inicializador de 27.164 B.
-- **Hueco `0x691FDC`**: 41 funciones, **16.560 B** (`.incbin`).
-- **Lotes de continuación** (260 funciones, 71.664 B):
+- **Hueco `0x691FDC`**: 41 funciones, **16.560 B** (stub `.word`).
+- **Lotes de continuación** (456 funciones, 104.084 B):
   - `0x696370` (39, 13.880 B), `0x1C4A24` (66, 12.968 B),
     `0x68EC14` (40, 12.904 B), `0x1C7EF0` (56, 12.208 B),
     `0x236A60` (1, 3.028 B), `0x18806C` (26, 8.772 B),
-    `0x185D28` (32, 7.904 B).
-- Verificación: `18072 decompiled (C/C++), 391 assembly stubs verified, 0 regressed`.
-- Auditor actualizado: **3.440 huecos** y **3.972 candidatos**.
-- Unión única: `4.841.043 B`; documento `docs/modules/manifest_gaps.md`.
+    `0x185D28` (32, 7.904 B), `0x1DEAEC` (36, 7.056 B),
+    `0x1EBB04` (39, 6.492 B), `0x1B4644` (32, 6.440 B),
+    `0x1D2948` (51, 6.344 B), `0x1BBB54` (38, 6.088 B),
+    `0x54BF68` (6, 5.984 B), `0x3CF7CC` (1, 5.364 B),
+    `0x1F2010` (30, 5.736 B), `0x1E9784` (53, 5.724 B),
+    `0x4C9EF4` (15, 5.564 B), `0x1CBB20` (22, 5.148 B),
+    `0x5CDDDC` (1, 5.304 B), `0x68D734` (10, 5.244 B),
+    `0x1DA314` (39, 4.564 B), `0x50CED4` (10, 4.404 B),
+    `0x1A97B4` (2, 64 B), `0x5BA334` (1, 276 B),
+    `0x207E2C` (2, 4.164 B), `0x50FAFC` (20, 4.096 B),
+    `0x199DC0` (5, 3.372 B), `0x1A03C0` (5, 3.372 B),
+    `0x1A69C0` (5, 3.372 B), `0x3349B8` (7, 3.796 B),
+    `0x68B57C` (7, 3.920 B), `0x1C0AEC` (23, 3.968 B),
+    `0x46E508` (1, 1.260 B), `0x432B20` (3, 3.512 B),
+    `0x4F3C80` (10, 3.480 B), `0x493738` (12, 3.296 B),
+    `0x2D22D4` (2, 3.316 B), `0x49DC3C` (2, 3.320 B),
+    `0x1CEC3C` (24, 3.280 B), `0x6787C8` (9, 3.184 B),
+    `0x463F70` (2, 428 B), `0x52F1BC` (12, 2.920 B),
+    `0x51CA6C` (9, 2.804 B), `0x34BC3C` (5, 2.836 B),
+    `0x551C38` (13, 2.820 B), `0x560040` (2, 2.812 B),
+    `0x52DA80` (5, 2.704 B), `0x554DA4` (7, 2.708 B),
+    `0x52C510` (5, 2.660 B), `0x23095C` (1, 2.612 B),
+    `0x43F890` (1, 2.572 B), `0x525A9C` (13, 2.608 B),
+    `0x522D60` (11, 2.544 B), `0x5AF480` (1, 2.500 B),
+    `0x1E30EC` (14, 2.476 B), `0x2EDB04` (5, 2.472 B),
+    `0x176570` (1, 2.468 B), `0x589AA4` (1, 920 B),
+    `0x68C670` (2, 2.412 B), `0x4F20A0` (13, 2.296 B).
+- Verificación: `18116 decompiled (C/C++), 1294 assembly stubs verified, 0 regressed`.
+- **Lote automático 1**: 38 huecos, **301 funciones** (66.040 B):
+  `game/core` 164, `engine/core` 113, `ctr/nn_nex` 19,
+  `ctr/nn_cecd` 3, `engine/lxp` 2.
+- **Lote automático 2**: 60 huecos, **231 funciones** (74.656 B):
+  `game/core` 201, `engine/core` 11, `game/loops` 11,
+  `engine/lxp` 4, `ctr/nn_nex` 3, `ctr/nn_cecd` 1.
+- **Lote automático 3**: 120 huecos, **366 funciones** (97.904 B):
+  `game/core` 297, `engine/core` 30, `engine/lxp` 23,
+  `ctr/nn_nex` 13, `ctr/nn_cecd` 3.
+- **Lote automático 4**: 120 huecos, **285 funciones** (64.516 B):
+  `game/core` 219, `ctr/nn_nex` 34, `engine/core` 17,
+  `ctr/nn_cecd` 10, `engine/lxp` 5.
+- **Lote automático 5**: 150 huecos, **292 funciones** (60.524 B):
+  `game/core` 199, `engine/core` 43, `ctr/nn_nex` 27,
+  `engine/lxp` 16, `ctr/nn_cecd` 4, `engine/lfw` 2, `game/loops` 1.
+- **Lote automático 6**: 150 huecos, **241 funciones** (39.800 B):
+  `game/core` 144, `engine/core` 54, `ctr/nn_nex` 19,
+  `engine/lxp` 12, `ctr/nn_cecd` 9, `game/loops` 3.
+- **Lote automático 7**: 150 huecos, **199 funciones** (28.848 B):
+  `game/core` 130, `engine/core` 39, `ctr/nn_nex` 12,
+  `ctr/nn_cecd` 7, `engine/lxp` 5, `game/loops` 3,
+  `ctr/nn_os` 2, `ctr/svc` 1.
+- **Lote automático 8**: 150 huecos, **197 funciones** (21.460 B):
+  `game/core` 112, `engine/core` 48, `ctr/nn_nex` 17,
+  `ctr/nn_cecd` 12, `engine/lxp` 6, `engine/lfw` 2.
+- **Lote automático 9**: 150 huecos, **184 funciones** (13.652 B):
+  `game/core` 80, `engine/core` 50, `engine/lxp` 22,
+  `ctr/nn_nex` 18, `ctr/nn_cecd` 12, `ctr/nn_os` 1, `ctr/nn_y2r` 1.
+- **Lote automático 10**: 150 huecos, **166 funciones** (8.944 B):
+  `game/core` 80, `engine/core` 31, `ctr/nn_nex` 21,
+  `ctr/nn_cecd` 17, `engine/lxp` 15, `ctr/nn_y2r` 2.
+- **Lote automático 11**: 150 huecos, **156 funciones** (5.456 B):
+  `game/core` 73, `engine/core` 30, `ctr/nn_nex` 28,
+  `ctr/nn_cecd` 15, `engine/lxp` 9, `ctr/nn_os` 1.
+- **Lote automático 12**: 34 huecos, **35 funciones** (876 B):
+  `game/core` 18, `engine/core` 7, `engine/lxp` 5,
+  `ctr/nn_nex` 3, `ctr/nn_cecd` 2.
+- **Lote de inicios fuertes sin `push_lr`**: 113 huecos,
+  **181 funciones** (22.328 B): `game/core` 130, `engine/core` 31,
+  `engine/lxp` 13, `ctr/nn_nex` 4, `ctr/nn_cecd` 3.
+- **Auditoría manual de regiones hoja**: **19 funciones** (5.524 B):
+  `0x323CB4` 9 (`ctr/nn_nex`), `0x69B45C` 2 (`engine/core`),
+  `0x34572C` 2 (`ctr/nn_nex`), `0x3FD4A0` 2 (`game/core`),
+  `0x185D28` 4 (`game/core`).
+- **Corrección de límites de contenedores**: **7 funciones** nuevas
+  (5.668 B) y contenedores extendidos (+6.720 B):
+  `func_0015C460` → `func_0015C46C`; `func_00540948` → `func_00540980`;
+  `func_004AF6AC` → `func_004AF700`; `func_003B5364` → `func_003B5388` +
+  `func_003B539C`; `func_005BA274` → `func_005BB228`;
+  `func_0027E5EC` → `func_0027F2D4`. Cobertura neta: **12.308 B**.
+- **Segunda pasada de huecos (300–500 B)**: **10 funciones** nuevas
+  (2.456 B) y 3 contenedores extendidos (+608 B):
+  `func_0042EAA0`, `func_005A9180`, `func_004DA0D8`, `func_003427C4`,
+  `func_00601740`, `func_005036B0`, `func_00323688`, `func_003237B8`,
+  `func_003237E4`, `func_00323810`. Cobertura neta: **3.064 B**.
+- **Tercera pasada de huecos (240–336 B)**: **10 funciones** nuevas
+  (1.548 B) y 2 contenedores extendidos (+544 B):
+  `func_0040042C`, `func_002D7B4C`, `func_004C5744`, `func_004C57F8`,
+  `func_002D04D0`, `func_002D04D8`, `func_004BEED4`, `func_004BEF4C`,
+  `func_0021BA68`, `func_0034A364`. Cobertura neta: **2.092 B**.
+- **Cuarta pasada de huecos (< 200 B)**: **14 funciones** nuevas
+  (1.204 B) y 1 contenedor extendido (+180 B):
+  `func_004F8500`, `func_004F8508`, `func_004F852C`, `func_004F85BC`,
+  `func_0041DBD8`, `func_003031B4`, `func_004F8644`, `func_004F8668`,
+  `func_006477C4`, `func_006477E4`, `func_00431840`, `func_0015DF80`,
+  `func_0015DF9C`, `func_0015E000`. Cobertura neta: **1.384 B**.
+- **Quinta pasada de huecos (< 160 B)**: **6 funciones** nuevas (488 B):
+  `func_0044E3CC`, `func_00303308`, `func_003033A0`, `func_003033D4`,
+  `func_004BF9C0`, `func_002803A8`.
+- **Sexta pasada: grupos de thunks**: **24 funciones** nuevas
+  (3 regiones × 8 thunks) y cobertura neta **+48 B**:
+  `0x197784`, `0x19DD84`, `0x1A4384`.
+- **Conversión a C real**: 3 stubs triviales convertidos con matching
+  byte-exact (`func_004F8500`, `func_004F85BC`, `func_002D04D0`, 24 B).
+  Las tres funciones de parser de 44 B se revirtieron porque GCC no
+  reproduce la asignación de registros original.
+- **decomp.me**: `func_003237B8` matched con ARMCC 4.0 b821 y flags
+  `--cpu=mpcore -Otime --gnu --c90`. Integrada en `src/` con C canónico,
+  `gcc_fallback.inc` y regla ARMCC/GCC del Makefile; estado `matched`.
+  `func_003237E4` y `func_00323810` tienen C, fallback y reglas integrados,
+  pendientes de validar en decomp.me.
+- **Lote de wrappers (15 funciones)**: 6 wrappers `bl + mov r0,#N` y
+  9 wrappers tail-call `bl; pop`. Los segundos usan
+  `__attribute__((optimize("no-optimize-sibling-calls")))` bajo `__GNUC__`.
+  Verificación: `18136 decompiled (C/C++), 3892 assembly stubs, 0 regressed`.
+- **decomp.me WIP**: `func_00323CB4` tiene scratch en
+  `https://decomp.me/scratch/fhokx` con ARMCC 4.0 b821, `-Otime`, C90.
+  Coincide al **98,75%**; solo difiere la asignación de `ip/r3` frente a
+  `r3/r2` en las constantes 0 y 42. El C está en
+  `scratches/ctr/nn_nex/func_00323CB4.c`; el repo sigue usando el stub
+  byte-exact hasta resolverlo.
+- **Fusión de límites**: `func_004F8508` + `func_004F852C` → `func_004F8508`
+  (180 B); `func_004F8644` + `func_004F8668` → `func_004F8644` (180 B).
+- Verificación: `18120 decompiled (C/C++), 3908 assembly stubs verified, 0 regressed`.
+- Auditor actualizado: **2.240 huecos** y **26 candidatos débiles**.
+- Candidatos `push_lr` restantes: **0**. Candidatos con frontera fuerte: **0**.
+- Unión única: `5.560.031 B`; documento `docs/modules/manifest_gaps.md`.
+- Acumulado de candidatos de huecos completados: **3.961** (objetivo 700 superado).
+- 44 accesores de bucles convertidos de stub a C++ real (`4.677.755 B` C).
 - `0x3A66D8`, `0x5AFF58` y `0x46BD0C` son continuaciones de funciones ya
   existentes (sin prólogo); necesitan auditoría de límites, no catalogación.
 - Informe: `build/manifest_gaps.csv`; documentación: `docs/modules/manifest_gaps.md`.
-- Pendiente: validar más candidatos (regiones `0x67xxxx`/`0x68xxxx`,
-  `0x0010E370`) y decidir tamaños/nombres/estrategia de matching.
+- Pendiente: validar más candidatos (`0x54BF68`, `0x3CF7CC`, `0x1F2010`,
+  `0x1E9784`, `0x4C9EF4`) y decidir tamaños/nombres/estrategia de matching.
 
 ## 6. Flujo de trabajo para la siguiente función
 

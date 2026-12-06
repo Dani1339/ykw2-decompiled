@@ -11994,7 +11994,7 @@ __asm__(
     "    bx lr\n"
     ".size func_003B5248, . - func_003B5248\n");
 
-/* 0x003B5364 — Complex caller (4 calls) (size 92 B) */
+/* 0x003B5364 — Complex caller (4 calls) (size 36 B) */
 __asm__(
     ".text\n"
     ".arm\n"
@@ -12010,20 +12010,6 @@ __asm__(
     "    pop {r4, lr}\n"
     "    b 0x50c704\n"
     "    .word 0x0081C0BC\n"
-    "    mov r1, r0\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldr r0, [r0]\n"
-    "    b 0x3ff538\n"
-    "    .word 0x0081C054\n"
-    "    cmp r1, #0\n"
-    "    moveq r0, #0\n"
-    "    bxeq lr\n"
-    "    push {r4, r5, r6, r7, r8, r9, sl, fp, lr}\n"
-    "    mov r5, r1\n"
-    "    add r7, r1, #80\n"
-    "    add r8, r1, #97\n"
-    "    mov fp, r0\n"
-    "    mov r1, #17\n"
     ".size func_003B5364, . - func_003B5364\n");
 
 /* 0x003B5770 — Moderate caller (2 subcalls) (size 64 B) */

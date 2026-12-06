@@ -1,0 +1,111 @@
+.arm
+.syntax unified
+.section .text, "ax", %progbits
+
+.global func_003FAF68
+.type func_003FAF68, %function
+func_003FAF68:
+    .word 0xE92D4008
+    .word 0xE2800FC5
+    .word 0xE59DC008
+    .word 0xE58DC000
+    .word 0xEB02BFF6
+    .word 0xE8BD8008
+.size func_003FAF68, . - func_003FAF68
+
+.global func_003FAF80
+.type func_003FAF80, %function
+func_003FAF80:
+    .word 0xE92D40F8
+    .word 0xE3A03000
+    .word 0xE1A0C003
+    .word 0xE080510C
+    .word 0xE59550E4
+    .word 0xE1550001
+    .word 0x1A000007
+    .word 0xE28040E4
+    .word 0xE084C10C
+    .word 0xE59C4000
+    .word 0xE1A04824
+    .word 0xE1A04804
+    .word 0xE58C4000
+    .word 0xE1CC30B2
+    .word 0xEA000002
+    .word 0xE28CC001
+    .word 0xE35C0006
+    .word 0x3AFFFFF0
+    .word 0xE1A03002
+    .word 0xE59F2080
+    .word 0xE59F4080
+    .word 0xE2800FC5
+    .word 0xE1D2C0F4
+    .word 0xE3A02000
+    .word 0xE080510C
+    .word 0xE5955004
+    .word 0xE1550001
+    .word 0x1A000010
+    .word 0xE35C0000
+    .word 0xBA00000D
+    .word 0xE59F6054
+    .word 0xE3A01002
+    .word 0xE5CD1000
+    .word 0xE1A0200D
+    .word 0xE3A01001
+    .word 0xE20140FF
+    .word 0xE0865084
+    .word 0xE1D550F0
+    .word 0xE15C0005
+    .word 0x3A000009
+    .word 0xE5C24000
+    .word 0xE5DD1000
+    .word 0xE04C2005
+    .word 0xEB02C05B
+    .word 0xE8BD80F8
+    .word 0xE2822001
+    .word 0xE1520004
+    .word 0xE28CC001
+    .word 0x3AFFFFE6
+    .word 0xE8BD80F8
+    .word 0xE2511001
+    .word 0x5AFFFFEE
+    .word 0xE8BD80F8
+    .word 0x0070AC08
+    .word 0x00000196
+    .word 0xE5902018
+    .word 0xE3510000
+    .word 0xB2613000
+    .word 0xB1520003
+    .word 0xB3A01000
+    .word 0xB5801018
+    .word 0xBA000004
+    .word 0xE59F3010
+    .word 0xE0811002
+    .word 0xE5801018
+    .word 0xE1510003
+    .word 0x85803018
+    .word 0xE12FFF1E
+    .word 0x000F423F
+    .word 0xE52D4004
+    .word 0xE580200C
+    .word 0xE280CC01
+    .word 0xE5C03010
+    .word 0xE5801108
+    .word 0xE59C1000
+    .word 0xE2802C01
+    .word 0xE3A00001
+    .word 0xE582100C
+    .word 0xE49D4004
+    .word 0xE12FFF1E
+    .word 0xE1A0C000
+    .word 0xE5A02004
+    .word 0xE5C03004
+    .word 0xE3A00001
+    .word 0xE58C1100
+    .word 0xE12FFF1E
+    .word 0xE59F200C
+    .word 0xE5801018
+    .word 0xE1510002
+    .word 0x85802018
+    .word 0xE12FFF1E
+    .word 0x000F423F
+.size func_003FAF80, . - func_003FAF80

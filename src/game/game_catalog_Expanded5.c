@@ -16137,7 +16137,7 @@ __asm__(
     "    bx lr\n"
     ".size func_004C2ADC, . - func_004C2ADC\n");
 
-/* 0x004C2C38 — Single function call wrapper / thunk (size 44 B) */
+/* 0x004C2C38 — Function with cold path (size 224 B) */
 __asm__(
     ".text\n"
     ".arm\n"
@@ -16156,6 +16156,51 @@ __asm__(
     "    mov r5, #0\n"
     "    vpush {d8}\n"
     "    vmov.f32 s16, s0\n"
+    ".word 0xE5900000\n"
+    ".word 0xE24DD00C\n"
+    ".word 0xE3500000\n"
+    ".word 0x0A000002\n"
+    ".word 0xEEB00A48\n"
+    ".word 0xEB01F650\n"
+    ".word 0xE1A05000\n"
+    ".word 0xE5940004\n"
+    ".word 0xE3500000\n"
+    ".word 0x0A00001A\n"
+    ".word 0xEEB00A48\n"
+    ".word 0xE3A00000\n"
+    ".word 0xE58D0000\n"
+    ".word 0xE58D0004\n"
+    ".word 0xE1A0100D\n"
+    ".word 0xED8D0A00\n"
+    ".word 0xE5940000\n"
+    ".word 0xE3500000\n"
+    ".word 0x0D9F0A19\n"
+    ".word 0x1D900A68\n"
+    ".word 0xED8D0A01\n"
+    ".word 0xE5940004\n"
+    ".word 0xEB01FA61\n"
+    ".word 0xE5940000\n"
+    ".word 0xE3500000\n"
+    ".word 0x0A00000A\n"
+    ".word 0xE5D0113C\n"
+    ".word 0xE2800004\n"
+    ".word 0xE3510005\n"
+    ".word 0x1A000006\n"
+    ".word 0xE5941004\n"
+    ".word 0xE5D117C9\n"
+    ".word 0xE3510000\n"
+    ".word 0x0A000002\n"
+    ".word 0xE590113C\n"
+    ".word 0xE3811020\n"
+    ".word 0xE580113C\n"
+    ".word 0xE5940008\n"
+    ".word 0xE3500000\n"
+    ".word 0x1EB00A48\n"
+    ".word 0x13A00000\n"
+    ".word 0xE28DD00C\n"
+    ".word 0xE1A00005\n"
+    ".word 0xECBD8B02\n"
+    ".word 0xE8BD8030\n"
     ".size func_004C2C38, . - func_004C2C38\n");
 
 /* 0x004C2D70 — Complex caller (4 calls) (size 52 B) */
@@ -17977,7 +18022,7 @@ __asm__(
     "    pop {r4, pc}\n"
     ".size func_00540728, . - func_00540728\n");
 
-/* 0x00540948 — Complex caller (4 calls) (size 60 B) */
+/* 0x00540948 — Complex caller (4 calls) (size 56 B) */
 __asm__(
     ".text\n"
     ".arm\n"
@@ -17999,7 +18044,6 @@ __asm__(
     "    add r0, r0, #1024\n"
     "    add r0, r0, #516\n"
     "    b 0x135b2c\n"
-    "    push {r4, r5, r6, r7, r8, r9, sl, lr}\n"
     ".size func_00540948, . - func_00540948\n");
 
 /* 0x00541B10 — Local arithmetic/bitwise computation (size 44 B) */
