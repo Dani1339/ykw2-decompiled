@@ -1252,3 +1252,47 @@ $(ARMCC41_BATCH9_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# Bulk ARMCC 4.1 batch: chained/predicate wrapper clusters.
+build/src/game/core/func_004BE680.o: src/game/core/func_004BE680_gcc_fallback.inc
+build/src/game/core/func_004BFAE0.o: src/game/core/func_004BFAE0_gcc_fallback.inc
+build/src/engine/core/func_00591410.o: src/engine/core/func_00591410_gcc_fallback.inc
+build/src/game/core/func_004EFE18.o: src/game/core/func_004EFE18_gcc_fallback.inc
+build/src/game/core/func_00519F38.o: src/game/core/func_00519F38_gcc_fallback.inc
+build/src/engine/core/func_006249C0.o: src/engine/core/func_006249C0_gcc_fallback.inc
+build/src/game/core/func_0055D7B0.o: src/game/core/func_0055D7B0_gcc_fallback.inc
+build/src/engine/core/func_006399DC.o: src/engine/core/func_006399DC_gcc_fallback.inc
+build/src/engine/core/func_00639B50.o: src/engine/core/func_00639B50_gcc_fallback.inc
+build/src/game/core/func_00493D3C.o: src/game/core/func_00493D3C_gcc_fallback.inc
+build/src/game/core/func_0050F9BC.o: src/game/core/func_0050F9BC_gcc_fallback.inc
+build/src/game/core/func_00527230.o: src/game/core/func_00527230_gcc_fallback.inc
+ARMCC41_BATCH10_OBJS := build/src/game/core/func_004BE680.o build/src/game/core/func_004BFAE0.o build/src/engine/core/func_00591410.o build/src/game/core/func_004EFE18.o build/src/game/core/func_00519F38.o build/src/engine/core/func_006249C0.o build/src/game/core/func_0055D7B0.o build/src/engine/core/func_006399DC.o build/src/engine/core/func_00639B50.o build/src/game/core/func_00493D3C.o build/src/game/core/func_0050F9BC.o build/src/game/core/func_00527230.o
+$(ARMCC41_BATCH10_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.1/b1049/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.1/b1049/bin/armcc.exe $(ARMFLAGS) $< -o $@; \
+	elif [ -f "tools/armcc/4.0/b821/bin/armcc.exe" ]; then \
+		$(ARMCC) $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# Bulk ARMCC 4.1 batch: chained and stack-slot wrapper clusters.
+build/src/game/core/func_004CA950.o: src/game/core/func_004CA950_gcc_fallback.inc
+build/src/game/core/func_004E49E0.o: src/game/core/func_004E49E0_gcc_fallback.inc
+build/src/game/core/func_00539104.o: src/game/core/func_00539104_gcc_fallback.inc
+build/src/game/core/func_00494D40.o: src/game/core/func_00494D40_gcc_fallback.inc
+build/src/game/core/func_004CCE20.o: src/game/core/func_004CCE20_gcc_fallback.inc
+build/src/game/core/func_004CCE58.o: src/game/core/func_004CCE58_gcc_fallback.inc
+ARMCC41_BATCH11_OBJS := build/src/game/core/func_004CA950.o build/src/game/core/func_004E49E0.o build/src/game/core/func_00539104.o build/src/game/core/func_00494D40.o build/src/game/core/func_004CCE20.o build/src/game/core/func_004CCE58.o
+$(ARMCC41_BATCH11_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.1/b1049/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.1/b1049/bin/armcc.exe $(ARMFLAGS) $< -o $@; \
+	elif [ -f "tools/armcc/4.0/b821/bin/armcc.exe" ]; then \
+		$(ARMCC) $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

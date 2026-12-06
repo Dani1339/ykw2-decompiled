@@ -910,6 +910,12 @@ convirtieron los miembros completos:
 | `0x001CF864` | 3 | 68 | familia `001B0678` | 0/1700 |
 | `0x001B9B50` | 4 | 64 | `func_001B9B50` (booleano) | 0/1600 |
 | `0x00465A98` | 3 | 48 | `func_00465A98` | 0/1200 |
+| `0x004BE680` | 3 | 36 | `func_004BE680` | 0/900 |
+| `0x004EFE18` | 3 | 20 | `func_004EFE18` | 0/500 |
+| `0x0055D7B0` | 3 | 32 | `func_0055D7B0` | 0/800 |
+| `0x00493D3C` | 3 | 36 | `func_00493D3C` | 0/900 |
+| `0x004CA950` | 3 | 36 | `func_004CA950` | 0/900 |
+| `0x00494D40` | 3 | 44 | `func_00494D40` | 0/1100 |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -919,10 +925,10 @@ Bloqueados por regalloc (probadas las 14 versiones de ARMCC): los clústeres
 de 37 (`001C0338`), 33 (`001B4ADC`), 16/10 (`0058C7xx`) y el condicional
 `00576BE0` (mezcla tail-call y llamada normal).
 
-Total: **89 funciones** convertidas por clústeres.
+Total: **107 funciones** convertidas por clústeres.
 
-Verificación: `18461 decompiled (C/C++), 3569 assembly stubs,
-0 regressed`; unión única `5.559.171 B`; 0 solapes de catálogo.
+Verificación: `18479 decompiled (C/C++), 3551 assembly stubs,
+0 regressed`; unión única `5.559.063 B`; 0 solapes de catálogo.
 
 ### Corrección de solapes y prefijos `a3`
 
@@ -944,7 +950,8 @@ otros wrappers: se validó `func_001B24E8` completo (scratch `gEwym`,
 
 Resultado: 38 funciones empiezan 12 B antes y cubren su guard; 7 stubs
 vecinos se recortaron 12 B (el guard pertenecía al wrapper siguiente).
-La unión recupera **380 B** y el catálogo queda sin solapes.
+La unión recupera **272 B netos** (380 B de guards, menos 108 B que
+pertenecían al vecino y se recortaron) y el catálogo queda sin solapes.
 
 
 ### Fusión de límites mal partidos

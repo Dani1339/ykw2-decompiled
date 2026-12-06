@@ -674,24 +674,6 @@ func_004CA8C8:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_004CA8C8, . - func_004CA8C8
-
-.global func_004CA950
-.type func_004CA950, %function
-func_004CA950:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE1A00002
-    .word 0xEB056ACE
-    .word 0xEBFD1E84
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAF120F8
-    .word 0xE3530003
-    .word 0x33A00000
-    .word 0x312FFF1E
-.size func_004CA950, . - func_004CA950
-
 .global func_004CA980
 .type func_004CA980, %function
 func_004CA980:

@@ -61,16 +61,3 @@ func_006399B0:
     .word 0x007F87A8
     .word 0xE3A00044
 .size func_006399B0, . - func_006399B0
-
-.global func_006399DC
-.type func_006399DC, %function
-func_006399DC:
-    .word 0xE92D4010
-    .word 0xEBF23052
-    .word 0xE3500000
-    .word 0x0A000002
-    .word 0xE8BD4010
-    .word 0xE3A01000
-    .word 0xEAF37914
-    .word 0xE8BD8010
-.size func_006399DC, . - func_006399DC
