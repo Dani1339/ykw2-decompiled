@@ -1728,32 +1728,6 @@ func_001D4088:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001D4088, . - func_001D4088
-
-.global func_001D40F0
-.type func_001D40F0, %function
-func_001D40F0:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE5910004
-    .word 0xE5904000
-    .word 0xE1A00002
-    .word 0xEB1144E4
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEB1274C0
-    .word 0xE3500000
-    .word 0x0A000004
-    .word 0xEB128573
-    .word 0xE1A01000
-    .word 0xE1A00005
-    .word 0xEBFCFAE0
-    .word 0xE3A00001
-    .word 0xE8BD8070
-    .word 0xE3530004
-    .word 0x33A00000
-    .word 0x312FFF1E
-.size func_001D40F0, . - func_001D40F0
-
 .global func_001D4140
 .type func_001D4140, %function
 func_001D4140:

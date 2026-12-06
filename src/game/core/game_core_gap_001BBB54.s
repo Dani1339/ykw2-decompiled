@@ -324,32 +324,6 @@ func_001BBEF4:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001BBEF4, . - func_001BBEF4
-
-.global func_001BC000
-.type func_001BC000, %function
-func_001BC000:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE5910004
-    .word 0xE5904000
-    .word 0xE1A00002
-    .word 0xEB11A520
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEB12D4CB
-    .word 0xE3500000
-    .word 0x0A000004
-    .word 0xEB11975D
-    .word 0xE3A01001
-    .word 0xE1A00005
-    .word 0xEBFD5B1C
-    .word 0xE3A00001
-    .word 0xE8BD8070
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_001BC000, . - func_001BC000
-
 .global func_001BC050
 .type func_001BC050, %function
 func_001BC050:
@@ -1192,32 +1166,6 @@ func_001BCB08:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001BCB08, . - func_001BCB08
-
-.global func_001BCC14
-.type func_001BCC14, %function
-func_001BCC14:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE5910004
-    .word 0xE5904000
-    .word 0xE1A00002
-    .word 0xEB11A21B
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEB12D1F7
-    .word 0xE3500000
-    .word 0x0A000004
-    .word 0xEB119691
-    .word 0xE3A01001
-    .word 0xE1A00005
-    .word 0xEBFD5817
-    .word 0xE3A00001
-    .word 0xE8BD8070
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_001BCC14, . - func_001BCC14
-
 .global func_001BCC64
 .type func_001BCC64, %function
 func_001BCC64:
@@ -1465,32 +1413,6 @@ func_001BCF84:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001BCF84, . - func_001BCF84
-
-.global func_001BCFE0
-.type func_001BCFE0, %function
-func_001BCFE0:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE5910004
-    .word 0xE5904000
-    .word 0xE1A00002
-    .word 0xEB11A128
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEB12D104
-    .word 0xE3500000
-    .word 0x0A000004
-    .word 0xEB016594
-    .word 0xE3A01001
-    .word 0xE1A00005
-    .word 0xEBFD5724
-    .word 0xE3A00001
-    .word 0xE8BD8070
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_001BCFE0, . - func_001BCFE0
-
 .global func_001BD030
 .type func_001BD030, %function
 func_001BD030:
