@@ -49,20 +49,6 @@ func_0032ECEC:
     .word 0x000005C4
     .word 0xE3A00F5B
 .size func_0032ECEC, . - func_0032ECEC
-
-.global func_0032ED1C
-.type func_0032ED1C, %function
-func_0032ED1C:
-    .word 0xE92D4010
-    .word 0xEB0046D8
-    .word 0xE3500000
-    .word 0x0A000001
-    .word 0xE8BD4010
-    .word 0xEA00C766
-    .word 0xE8BD8010
-    .word 0xE3A00090
-.size func_0032ED1C, . - func_0032ED1C
-
 .global func_0032ED3C
 .type func_0032ED3C, %function
 func_0032ED3C:

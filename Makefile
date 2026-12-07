@@ -1816,3 +1816,31 @@ $(ARMCC40771_BATCH41_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# ARMCC 4.0 b771 -O3 small wrappers (batch 42)
+build/src/ctr/nn_nex/func_0032ED1C.o: src/ctr/nn_nex/func_0032ED1C_gcc_fallback.inc
+build/src/ctr/nn_nex/func_0033A69C.o: src/ctr/nn_nex/func_0033A69C_gcc_fallback.inc
+build/src/ctr/nn_nex/func_0033A6DC.o: src/ctr/nn_nex/func_0033A6DC_gcc_fallback.inc
+build/src/game/core/func_003AAA08.o: src/game/core/func_003AAA08_gcc_fallback.inc
+build/src/game/core/func_003DC574.o: src/game/core/func_003DC574_gcc_fallback.inc
+ARMCC40771_BATCH42_OBJS := build/src/ctr/nn_nex/func_0032ED1C.o build/src/ctr/nn_nex/func_0033A69C.o build/src/ctr/nn_nex/func_0033A6DC.o build/src/game/core/func_003AAA08.o build/src/game/core/func_003DC574.o
+$(ARMCC40771_BATCH42_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# ARMCC 4.0 b771 -O3 small wrapper (batch 43)
+build/src/game/core/func_003F63CC.o: src/game/core/func_003F63CC_gcc_fallback.inc
+ARMCC40771_BATCH43_OBJS := build/src/game/core/func_003F63CC.o
+$(ARMCC40771_BATCH43_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
