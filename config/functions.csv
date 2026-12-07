@@ -3276,7 +3276,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001BBB6C,func_001BBB6C,148,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001BBC00,func_001BBC00,252,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001BBCFC,func_001BBCFC,328,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001BBE44,func_001BBE44,84,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001BBE44,func_001BBE44,72,game,core,7_complex_caller,matched,Conditional transform and setter wrapper (ARMCC 4.1)
 0x001BBE98,func_001BBE98,92,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001BBEF4,func_001BBEF4,268,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001BC000,func_001BC000,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
@@ -3295,7 +3295,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001BC780,func_001BC780,148,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001BC814,func_001BC814,252,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001BC910,func_001BC910,328,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001BCA58,func_001BCA58,84,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001BCA58,func_001BCA58,72,game,core,7_complex_caller,matched,Conditional transform and setter wrapper (ARMCC 4.1)
 0x001BCAAC,func_001BCAAC,92,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001BCB08,func_001BCB08,268,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001BCC14,func_001BCC14,68,game,core,7_complex_caller,matched,Virtual-wrapper setter (ARMCC 4.1)
