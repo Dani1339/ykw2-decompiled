@@ -452,16 +452,3 @@ func_00466048:
     .word 0x00000000
     .word 0x40A00000
 .size func_00466048, . - func_00466048
-
-.global func_00466740
-.type func_00466740, %function
-func_00466740:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xEB05B177
-    .word 0xE5D40571
-    .word 0xE3500000
-    .word 0x13A00000
-    .word 0x15C40571
-    .word 0xE8BD8010
-.size func_00466740, . - func_00466740

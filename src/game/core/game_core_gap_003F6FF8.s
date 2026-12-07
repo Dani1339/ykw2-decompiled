@@ -132,16 +132,3 @@ func_003F7048:
     .word 0x0086C634
     .word 0x007F3948
 .size func_003F7048, . - func_003F7048
-
-.global func_003F7240
-.type func_003F7240, %function
-func_003F7240:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE2800B01
-    .word 0xE2800F5D
-    .word 0xEBF572E6
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEA076ED0
-.size func_003F7240, . - func_003F7240

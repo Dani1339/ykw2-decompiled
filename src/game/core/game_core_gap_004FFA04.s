@@ -376,20 +376,6 @@ func_004FFEEC:
     .word 0xE8BD8010
     .word 0x008151CC
 .size func_004FFEEC, . - func_004FFEEC
-
-.global func_004FFF64
-.type func_004FFF64, %function
-func_004FFF64:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xEBFC4C7B
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAF04B75
-    .word 0xE59F1020
-.size func_004FFF64, . - func_004FFF64
-
 .global func_004FFF84
 .type func_004FFF84, %function
 func_004FFF84:

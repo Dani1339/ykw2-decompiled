@@ -979,6 +979,11 @@ convirtieron los miembros completos:
 | `0x003AAA08` | 1 | 32 | `func_003AAA08` | 0/800 (ARMCC 4.0 b771) |
 | `0x003DC574` | 1 | 32 | `func_003DC574` | 0/800 (ARMCC 4.0 b771) |
 | `0x003F63CC` | 1 | 32 | `func_003F63CC` | 0/800 (ARMCC 4.0 b771) |
+| `0x003F7240` | 1 | 32 | `func_003F7240` | 0/800 (ARMCC 4.0 b771) |
+| `0x00466740` | 1 | 32 | `func_00466740` | 0/800 (ARMCC 4.0 b771) |
+| `0x004BE3D4` | 1 | 32 | `func_004BE3D4` | 0/800 (ARMCC 4.0 b771) |
+| `0x004E8A34` | 1 | 32 | `func_004E8A34` | 0/800 (ARMCC 4.0 b771) |
+| `0x004FFF64` | 1 | 28 | `func_004FFF64` | 0/700 (ARMCC 4.0 b771) |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -993,10 +998,10 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **277 funciones** convertidas por clústeres.
+Total: **282 funciones** convertidas por clústeres.
 
-Verificación: `18653 decompiled (C/C++), 3377 assembly stubs,
-0 regressed`; unión única `5.557.851 B`; 0 solapes de catálogo.
+Verificación: `18658 decompiled (C/C++), 3372 assembly stubs,
+0 regressed`; unión única `5.557.847 B`; 0 solapes de catálogo.
 
 ### Corrección de solapes y prefijos `a3`
 
@@ -1118,7 +1123,8 @@ pequeños continuó con 4 singletons de 16–32 B (`0011F638`, `0011F6B8`,
 7 funciones (`00318BE8/08/28`, `0032EE14/34`, `0033A63C/67C`) con
 `ARMCC40771_BATCH41`. El lote siguiente añadió 6 más (`0032ED1C`,
 `0033A69C`, `0033A6DC`, `003AAA08`, `003DC574`, `003F63CC`) con
-`ARMCC40771_BATCH42/43`.
+`ARMCC40771_BATCH42/43`. El lote 44 añadió 5 más (`003F7240`,
+`00466740`, `004BE3D4`, `004E8A34`, `004FFF64`).
 
 Se añadió la regla `ARMCC504_BATCH22` y se alineó `ARMFLAGS` con los
 flags canónicos (`-Otime`). El resto de near-miss del barrido sigue sin
