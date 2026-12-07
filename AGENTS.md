@@ -13,6 +13,16 @@ This repository is dedicated to the **matching decompilation** of *Yo-kai Watch 
 
 ---
 
+## 📦 Cadencia de Commits (OBLIGATORIO)
+
+- Los commits de decompilación se agrupan cada **10–15 batches** (cada *batch* = una tanda de integración con su regla `ARMCC*_BATCHnn`).
+- No crear un commit por cada 2–3 batches: acumular el grupo acordado y publicar una sola vez.
+- Antes de cada commit del grupo: `make check` con **0 regresiones**, `make quality`, actualizar `README.md` (`make progress`) y sincronizar `memory.md` y `docs/modules/manifest_gaps.md`.
+- Si se alcanza un hito (por ejemplo 85 %, 86 %, 87 %), se puede cerrar el grupo antes, pero manteniendo la verificación completa y la documentación sincronizada.
+- Los cambios puramente de documentación o de herramientas pueden commitearse por separado cuando lo pida el desarrollador.
+
+---
+
 ## ⚠️ Política de Uso de IA y Metodología "Split & Replace" (CRÍTICO)
 
 ### 🤖 Rol de la IA y del Desarrollador
