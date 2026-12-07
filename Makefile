@@ -1719,3 +1719,15 @@ $(ARMCC40771_BATCH34_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC 4.0 b771 not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# ARMCC 4.0 b771 -O2: state-byte set + node byte return.
+build/src/engine/core/func_00596168.o: src/engine/core/func_00596168_gcc_fallback.inc
+ARMCC40771_BATCH35_OBJS := build/src/engine/core/func_00596168.o
+$(ARMCC40771_BATCH35_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O2 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC 4.0 b771 not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

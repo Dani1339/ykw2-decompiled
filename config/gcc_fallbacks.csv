@@ -378,3 +378,4 @@ func_0059645C,0x00596458,48,src/engine/core/func_0059645C.c,armcc_40771_o2_codeg
 func_0058C748,0x0058C744,48,src/engine/core/func_0058C748.c,armcc_40771_o2_codegen
 func_00595888,0x00595884,48,src/engine/core/func_00595888.c,armcc_40771_o2_codegen
 func_00596138,0x00596134,48,src/engine/core/func_00596138.c,armcc_40771_o2_codegen
+func_00596168,0x00596164,60,src/engine/core/func_00596168.c,armcc_40771_o2_codegen

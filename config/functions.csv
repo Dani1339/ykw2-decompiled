@@ -16636,7 +16636,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x005960B0,func_005960B0,52,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00596104,func_00596108,48,engine,core,7_complex_caller,matched,Global lookup and state-byte clear (ARMCC 4.0 b771 O2)
 0x00596134,func_00596138,48,engine,core,7_complex_caller,matched,Global lookup and state-byte set (ARMCC 4.0 b771 O2)
-0x00596168,func_00596168,56,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00596164,func_00596168,60,engine,core,7_complex_caller,matched,State-byte set and node byte return (ARMCC 4.0 b771 O2)
 0x005961A0,func_005961A0,52,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x005961FC,func_005961FC,216,engine,core,7_complex_caller,matched,Complex caller (9 calls
 0x005962D8,func_005962D8,100,engine,core,7_complex_caller,matched,Complex caller (5 calls
