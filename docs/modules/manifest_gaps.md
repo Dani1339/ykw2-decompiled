@@ -947,6 +947,8 @@ convirtieron los miembros completos:
 | `0x001C588C` | 2 | 92 | `func_001C588C` | 0/2500 (ARMCC 5.04) |
 | `0x001DAB04` | 3 | 92 | `func_001DAB04` | 0/2300 (ARMCC 5.04) |
 | `0x001DB1DC` | 3 | 88 | `func_001DB1DC` | 0/2200 (ARMCC 5.04) |
+| `0x001C0338` | 37 | 72 | `func_001C0338` | 0/1800 (ARMCC 5.04) |
+| `0x001D2D9C` | 6 | 72 | `func_001D2D9C` | 0/1800 (ARMCC 4.1 b713) |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -961,10 +963,10 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **172 funciones** convertidas por clústeres.
+Total: **215 funciones** convertidas por clústeres.
 
-Verificación: `18544 decompiled (C/C++), 3486 assembly stubs,
-0 regressed`; unión única `5.558.619 B`; 0 solapes de catálogo.
+Verificación: `18587 decompiled (C/C++), 3443 assembly stubs,
+0 regressed`; unión única `5.558.103 B`; 0 solapes de catálogo.
 
 ### Corrección de solapes y prefijos `a3`
 
@@ -1022,6 +1024,17 @@ se compiló con **ARMCC 5.04 b82**:
 | `001C588C` | 2 | 92 | 0/2500 con `armcc_504_82` |
 | `001DAB04` | 3 | 92 | 0/2300 con `armcc_504_82` |
 | `001DB1DC` | 3 | 88 | 0/2200 con `armcc_504_82` |
+| `001C0338` | 37 | 72 | 0/1800 con `armcc_504_82` |
+
+El clúster de 37 se desbloqueó con `s32 *s = self;` tras cargar `p`,
+que fuerza `self→r4` y `a1→r5`. También se encontró un subconjunto
+compilado con **ARMCC 4.1 b713**:
+
+| Clúster | Funciones | Bytes | Resultado |
+| :--- | ---: | ---: | :--- |
+| `001D2D9C` | 6 | 72 | 0/1800 con `armcc_41_713` |
+
+Se añadió `ARMCC41713_BATCH27` y el toolchain 4.1 b713 a `tools/armcc/`.
 
 Se añadió la regla `ARMCC504_BATCH22` y se alineó `ARMFLAGS` con los
 flags canónicos (`-Otime`). El resto de near-miss del barrido sigue sin

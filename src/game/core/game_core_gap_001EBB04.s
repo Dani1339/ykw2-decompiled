@@ -1084,59 +1084,6 @@ func_001EC95C:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001EC95C, . - func_001EC95C
-
-.global func_001ECA6C
-.type func_001ECA6C, %function
-func_001ECA6C:
-    .word 0xE92D4070
-    .word 0xE1A04000
-    .word 0xE1A05001
-    .word 0xE1A00002
-    .word 0xEB10E286
-    .word 0xE5951004
-    .word 0xE5912000
-    .word 0xE1A01000
-    .word 0xE1A00002
-    .word 0xEB12122F
-    .word 0xE3500000
-    .word 0x0A000004
-    .word 0xEB10EC18
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEBFC9880
-    .word 0xE3A00001
-    .word 0xE8BD8070
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_001ECA6C, . - func_001ECA6C
-
-.global func_001ECAC0
-.type func_001ECAC0, %function
-func_001ECAC0:
-    .word 0xE92D4070
-    .word 0xE1A04000
-    .word 0xE1A05001
-    .word 0xE1A00002
-    .word 0xEB10E271
-    .word 0xE5951004
-    .word 0xE5912000
-    .word 0xE1A01000
-    .word 0xE1A00002
-    .word 0xEB12121A
-    .word 0xE3500000
-    .word 0x0A000004
-    .word 0xEB10EC09
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEBFC986B
-    .word 0xE3A00001
-    .word 0xE8BD8070
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_001ECAC0, . - func_001ECAC0
-
 .global func_001ECB14
 .type func_001ECB14, %function
 func_001ECB14:
@@ -1714,59 +1661,6 @@ func_001ED208:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001ED208, . - func_001ED208
-
-.global func_001ED318
-.type func_001ED318, %function
-func_001ED318:
-    .word 0xE92D4070
-    .word 0xE1A04000
-    .word 0xE1A05001
-    .word 0xE1A00002
-    .word 0xEB10E05B
-    .word 0xE5951004
-    .word 0xE5912000
-    .word 0xE1A01000
-    .word 0xE1A00002
-    .word 0xEB121035
-    .word 0xE3500000
-    .word 0x0A000004
-    .word 0xEB10E9ED
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEBFC9655
-    .word 0xE3A00001
-    .word 0xE8BD8070
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_001ED318, . - func_001ED318
-
-.global func_001ED36C
-.type func_001ED36C, %function
-func_001ED36C:
-    .word 0xE92D4070
-    .word 0xE1A04000
-    .word 0xE1A05001
-    .word 0xE1A00002
-    .word 0xEB10E046
-    .word 0xE5951004
-    .word 0xE5912000
-    .word 0xE1A01000
-    .word 0xE1A00002
-    .word 0xEB121020
-    .word 0xE3500000
-    .word 0x0A000004
-    .word 0xEB10E9DE
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEBFC9640
-    .word 0xE3A00001
-    .word 0xE8BD8070
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_001ED36C, . - func_001ED36C
-
 .global func_001ED3C0
 .type func_001ED3C0, %function
 func_001ED3C0:

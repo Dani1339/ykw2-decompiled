@@ -1535,3 +1535,68 @@ $(ARMCC504_BATCH25_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC 5.04 not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# Bulk ARMCC 5.04 batch: resolve-transform-set family (37 members).
+build/src/game/core/func_001C0338.o: src/game/core/func_001C0338_gcc_fallback.inc
+build/src/game/core/func_001C0C68.o: src/game/core/func_001C0C68_gcc_fallback.inc
+build/src/game/core/func_001C12EC.o: src/game/core/func_001C12EC_gcc_fallback.inc
+build/src/game/core/func_001C1C78.o: src/game/core/func_001C1C78_gcc_fallback.inc
+build/src/game/core/func_001C60FC.o: src/game/core/func_001C60FC_gcc_fallback.inc
+build/src/game/core/func_001C958C.o: src/game/core/func_001C958C_gcc_fallback.inc
+build/src/game/core/func_001CEDDC.o: src/game/core/func_001CEDDC_gcc_fallback.inc
+build/src/game/core/func_001CEF48.o: src/game/core/func_001CEF48_gcc_fallback.inc
+build/src/game/core/func_001CF3F8.o: src/game/core/func_001CF3F8_gcc_fallback.inc
+build/src/game/core/func_001CF564.o: src/game/core/func_001CF564_gcc_fallback.inc
+build/src/game/core/func_001D2E44.o: src/game/core/func_001D2E44_gcc_fallback.inc
+build/src/game/core/func_001D2F98.o: src/game/core/func_001D2F98_gcc_fallback.inc
+build/src/game/core/func_001D30C8.o: src/game/core/func_001D30C8_gcc_fallback.inc
+build/src/game/core/func_001D3AA4.o: src/game/core/func_001D3AA4_gcc_fallback.inc
+build/src/game/core/func_001D3BF0.o: src/game/core/func_001D3BF0_gcc_fallback.inc
+build/src/game/core/func_001D3D20.o: src/game/core/func_001D3D20_gcc_fallback.inc
+build/src/game/core/func_001DA55C.o: src/game/core/func_001DA55C_gcc_fallback.inc
+build/src/game/core/func_001DB074.o: src/game/core/func_001DB074_gcc_fallback.inc
+build/src/game/core/func_001E3234.o: src/game/core/func_001E3234_gcc_fallback.inc
+build/src/game/core/func_001E3690.o: src/game/core/func_001E3690_gcc_fallback.inc
+build/src/game/core/func_001E36E4.o: src/game/core/func_001E36E4_gcc_fallback.inc
+build/src/game/core/func_001E3870.o: src/game/core/func_001E3870_gcc_fallback.inc
+build/src/game/core/func_001E3EE8.o: src/game/core/func_001E3EE8_gcc_fallback.inc
+build/src/game/core/func_001E3F3C.o: src/game/core/func_001E3F3C_gcc_fallback.inc
+build/src/game/core/func_001E3F90.o: src/game/core/func_001E3F90_gcc_fallback.inc
+build/src/game/core/func_001E3FE4.o: src/game/core/func_001E3FE4_gcc_fallback.inc
+build/src/game/core/func_001E4170.o: src/game/core/func_001E4170_gcc_fallback.inc
+build/src/game/core/func_001ECA6C.o: src/game/core/func_001ECA6C_gcc_fallback.inc
+build/src/game/core/func_001ECAC0.o: src/game/core/func_001ECAC0_gcc_fallback.inc
+build/src/game/core/func_001ED318.o: src/game/core/func_001ED318_gcc_fallback.inc
+build/src/game/core/func_001ED36C.o: src/game/core/func_001ED36C_gcc_fallback.inc
+build/src/game/core/func_001F5B18.o: src/game/core/func_001F5B18_gcc_fallback.inc
+build/src/game/core/func_001F5B6C.o: src/game/core/func_001F5B6C_gcc_fallback.inc
+build/src/game/core/func_001F65A4.o: src/game/core/func_001F65A4_gcc_fallback.inc
+build/src/game/core/func_001F65F8.o: src/game/core/func_001F65F8_gcc_fallback.inc
+build/src/game/core/func_001F7710.o: src/game/core/func_001F7710_gcc_fallback.inc
+build/src/game/core/func_001F77E4.o: src/game/core/func_001F77E4_gcc_fallback.inc
+ARMCC504_BATCH26_OBJS := build/src/game/core/func_001C0338.o build/src/game/core/func_001C0C68.o build/src/game/core/func_001C12EC.o build/src/game/core/func_001C1C78.o build/src/game/core/func_001C60FC.o build/src/game/core/func_001C958C.o build/src/game/core/func_001CEDDC.o build/src/game/core/func_001CEF48.o build/src/game/core/func_001CF3F8.o build/src/game/core/func_001CF564.o build/src/game/core/func_001D2E44.o build/src/game/core/func_001D2F98.o build/src/game/core/func_001D30C8.o build/src/game/core/func_001D3AA4.o build/src/game/core/func_001D3BF0.o build/src/game/core/func_001D3D20.o build/src/game/core/func_001DA55C.o build/src/game/core/func_001DB074.o build/src/game/core/func_001E3234.o build/src/game/core/func_001E3690.o build/src/game/core/func_001E36E4.o build/src/game/core/func_001E3870.o build/src/game/core/func_001E3EE8.o build/src/game/core/func_001E3F3C.o build/src/game/core/func_001E3F90.o build/src/game/core/func_001E3FE4.o build/src/game/core/func_001E4170.o build/src/game/core/func_001ECA6C.o build/src/game/core/func_001ECAC0.o build/src/game/core/func_001ED318.o build/src/game/core/func_001ED36C.o build/src/game/core/func_001F5B18.o build/src/game/core/func_001F5B6C.o build/src/game/core/func_001F65A4.o build/src/game/core/func_001F65F8.o build/src/game/core/func_001F7710.o build/src/game/core/func_001F77E4.o
+$(ARMCC504_BATCH26_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC 5.04 not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# Bulk ARMCC 4.1 b713 batch: resolve-transform-set-constant family.
+build/src/game/core/func_001D2D9C.o: src/game/core/func_001D2D9C_gcc_fallback.inc
+build/src/game/core/func_001D2DF0.o: src/game/core/func_001D2DF0_gcc_fallback.inc
+build/src/game/core/func_001D39FC.o: src/game/core/func_001D39FC_gcc_fallback.inc
+build/src/game/core/func_001D3A50.o: src/game/core/func_001D3A50_gcc_fallback.inc
+build/src/game/core/func_001E3934.o: src/game/core/func_001E3934_gcc_fallback.inc
+build/src/game/core/func_001E4234.o: src/game/core/func_001E4234_gcc_fallback.inc
+ARMCC41713_BATCH27_OBJS := build/src/game/core/func_001D2D9C.o build/src/game/core/func_001D2DF0.o build/src/game/core/func_001D39FC.o build/src/game/core/func_001D3A50.o build/src/game/core/func_001E3934.o build/src/game/core/func_001E4234.o
+$(ARMCC41713_BATCH27_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.1/b713/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.1/b713/bin/armcc.exe $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC 4.1 b713 not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
