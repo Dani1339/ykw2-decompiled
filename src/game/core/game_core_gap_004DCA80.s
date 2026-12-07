@@ -21,19 +21,6 @@ func_004DCA90:
     .word 0xEBF88418
     .word 0x008153D4
 .size func_004DCA90, . - func_004DCA90
-.global func_004DCB80
-.type func_004DCB80, %function
-func_004DCB80:
-    .word 0xE1A03000
-    .word 0xE1B00002
-    .word 0xE92D4010
-    .word 0x0A000003
-    .word 0xE1A02001
-    .word 0xE1A01003
-    .word 0xEBFED92B
-    .word 0xE3A00001
-    .word 0xE8BD8010
-.size func_004DCB80, . - func_004DCB80
 .global func_004DCC18
 .type func_004DCC18, %function
 func_004DCC18:

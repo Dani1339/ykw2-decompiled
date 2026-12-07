@@ -1039,10 +1039,20 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **518 funciones** convertidas por clústeres.
+Total: **569 funciones** convertidas por clústeres.
 
-Verificación: `18895 decompiled (C/C++), 3135 assembly stubs,
-0 regressed`; unión única `5.557.215 B`; 0 solapes de catálogo.
+Verificación: `18946 decompiled (C/C++), 3084 assembly stubs,
+0 regressed`; unión única `5.556.891 B`; 0 solapes de catálogo.
+
+### 11. Cierre del 86 %
+
+Los lotes 77–92 añadieron las 51 funciones restantes: wrappers de
+36–52 B (inicializadores, cadenas de llamadas, `bx` a punteros de
+función, setters VFP con `union`, tail-calls relajados, etc.), casi
+todos con **ARMCC 5.04 b82 -O3**. Se aplicaron correcciones de
+límite y de tamaño en varios (el catálogo incluía literales o
+instrucciones del vecino). Resultado final: **18.946 / 22.030 =
+86,00 %**, 3.084 stubs, 0 regresiones y unión `5.556.891 B`.
 
 ### 10. Relajación `nop`↔rama y wrappers de cola
 

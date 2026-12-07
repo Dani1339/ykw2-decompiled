@@ -558,23 +558,6 @@ func_004F2768:
     .word 0x3F800000
     .word 0xE59F1018
 .size func_004F2768, . - func_004F2768
-
-.global func_004F28FC
-.type func_004F28FC, %function
-func_004F28FC:
-    .word 0xE92D4010
-    .word 0xE5911000
-    .word 0xE2811B13
-    .word 0xE1D115D8
-    .word 0xEBF080E7
-    .word 0xE3A00001
-    .word 0xE8BD8010
-    .word 0x00815178
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_004F28FC, . - func_004F28FC
-
 .global func_004F2928
 .type func_004F2928, %function
 func_004F2928:

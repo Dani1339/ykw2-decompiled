@@ -44,21 +44,6 @@ func_00554C70:
     .word 0xE8BD8070
     .word 0x008151AC
 .size func_00554C70, . - func_00554C70
-
-.global func_00554D08
-.type func_00554D08, %function
-func_00554D08:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xEBFB01BB
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEBEEF80D
-    .word 0xE3A00001
-    .word 0xE8BD8010
-    .word 0xE3530000
-.size func_00554D08, . - func_00554D08
-
 .global func_00554D2C
 .type func_00554D2C, %function
 func_00554D2C:

@@ -831,23 +831,6 @@ func_00494360:
     .word 0x00815604
     .word 0x00000000
 .size func_00494360, . - func_00494360
-
-.global func_004943D8
-.type func_004943D8, %function
-func_004943D8:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xEBFDE77C
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEBF1FA59
-    .word 0xE3A00001
-    .word 0xE8BD8010
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_004943D8, . - func_004943D8
-
 .global func_00494404
 .type func_00494404, %function
 func_00494404:

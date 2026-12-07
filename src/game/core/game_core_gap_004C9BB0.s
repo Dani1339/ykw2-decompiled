@@ -147,19 +147,3 @@ func_004C9C9C:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_004C9C9C, . - func_004C9C9C
-
-.global func_004C9E1C
-.type func_004C9E1C, %function
-func_004C9E1C:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE1A00002
-    .word 0xEB06A5CC
-    .word 0xE1A01000
-    .word 0xE3A00001
-    .word 0xEB024EB9
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAF123C3
-.size func_004C9E1C, . - func_004C9E1C

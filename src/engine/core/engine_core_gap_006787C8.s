@@ -139,23 +139,6 @@ func_00678900:
     .word 0x0084206C
     .word 0xE59F0014
 .size func_00678900, . - func_00678900
-
-.global func_00678A14
-.type func_00678A14, %function
-func_00678A14:
-    .word 0xE92D4010
-    .word 0xEBEEDF0E
-    .word 0xE59F200C
-    .word 0xE59F100C
-    .word 0xE8BD4010
-    .word 0xEAF22823
-    .word 0x00867CF8
-    .word 0x00100000
-    .word 0x00230994
-    .word 0xE59F0040
-    .word 0xE3A01038
-.size func_00678A14, . - func_00678A14
-
 .global func_00678A40
 .type func_00678A40, %function
 func_00678A40:

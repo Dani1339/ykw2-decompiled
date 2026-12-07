@@ -150,21 +150,3 @@ func_001B6254:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001B6254, . - func_001B6254
-
-.global func_001B62BC
-.type func_001B62BC, %function
-func_001B62BC:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE5910004
-    .word 0xE5904000
-    .word 0xE1A00002
-    .word 0xEB12F419
-    .word 0xE2840E5D
-    .word 0xEBFDD9F2
-    .word 0xE1A01000
-    .word 0xE1A00005
-    .word 0xEBFD7271
-    .word 0xE3A00001
-    .word 0xE8BD8070
-.size func_001B62BC, . - func_001B62BC

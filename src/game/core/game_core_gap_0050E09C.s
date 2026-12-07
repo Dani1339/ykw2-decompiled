@@ -90,23 +90,6 @@ func_0050E148:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_0050E148, . - func_0050E148
-
-.global func_0050E1E8
-.type func_0050E1E8, %function
-func_0050E1E8:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE1A00002
-    .word 0xEB045CA8
-    .word 0xED9F0A03
-    .word 0xEB0139DE
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEA042C53
-    .word 0x00000000
-    .word 0xE59F102C
-.size func_0050E1E8, . - func_0050E1E8
-
 .global func_0050E214
 .type func_0050E214, %function
 func_0050E214:
