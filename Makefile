@@ -1442,3 +1442,22 @@ $(ARMCC41_BATCH19_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# Bulk ARMCC 4.1 batch: inverted-field setter family.
+build/src/game/core/func_001DACF8.o: src/game/core/func_001DACF8_gcc_fallback.inc
+build/src/game/core/func_001DB3C0.o: src/game/core/func_001DB3C0_gcc_fallback.inc
+build/src/game/core/func_001DAD4C.o: src/game/core/func_001DAD4C_gcc_fallback.inc
+build/src/game/core/func_001DB414.o: src/game/core/func_001DB414_gcc_fallback.inc
+build/src/game/core/func_001DADA0.o: src/game/core/func_001DADA0_gcc_fallback.inc
+build/src/game/core/func_001DB468.o: src/game/core/func_001DB468_gcc_fallback.inc
+ARMCC41_BATCH20_OBJS := build/src/game/core/func_001DACF8.o build/src/game/core/func_001DB3C0.o build/src/game/core/func_001DAD4C.o build/src/game/core/func_001DB414.o build/src/game/core/func_001DADA0.o build/src/game/core/func_001DB468.o
+$(ARMCC41_BATCH20_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.1/b1049/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.1/b1049/bin/armcc.exe $(ARMFLAGS) $< -o $@; \
+	elif [ -f "tools/armcc/4.0/b821/bin/armcc.exe" ]; then \
+		$(ARMCC) $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

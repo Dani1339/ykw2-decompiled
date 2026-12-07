@@ -3861,9 +3861,9 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001DABD4,func_001DABD4,104,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001DAC3C,func_001DAC3C,104,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001DACA4,func_001DACA4,84,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001DACF8,func_001DACF8,84,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001DAD4C,func_001DAD4C,84,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001DADA0,func_001DADA0,84,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001DACF8,func_001DACF8,72,game,core,7_complex_caller,matched,Conditional inverted-field setter wrapper (ARMCC 4.1)
+0x001DAD4C,func_001DAD4C,72,game,core,7_complex_caller,matched,Conditional inverted-field setter wrapper (ARMCC 4.1)
+0x001DADA0,func_001DADA0,72,game,core,7_complex_caller,matched,Conditional inverted-field setter wrapper (ARMCC 4.1)
 0x001DADF4,func_001DADF4,84,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001DAE48,func_001DAE48,92,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001DAEA4,func_001DAEA4,116,game,core,7_complex_caller,asm_stub,game/core gap function
@@ -3879,9 +3879,9 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001DB2A4,func_001DB2A4,100,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001DB308,func_001DB308,100,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001DB36C,func_001DB36C,84,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001DB3C0,func_001DB3C0,84,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001DB414,func_001DB414,84,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001DB468,func_001DB468,84,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001DB3C0,func_001DB3C0,72,game,core,7_complex_caller,matched,Conditional inverted-field setter wrapper (ARMCC 4.1)
+0x001DB414,func_001DB414,72,game,core,7_complex_caller,matched,Conditional inverted-field setter wrapper (ARMCC 4.1)
+0x001DB468,func_001DB468,72,game,core,7_complex_caller,matched,Conditional inverted-field setter wrapper (ARMCC 4.1)
 0x001DB4BC,func_001DB4BC,72,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001DB504,func_001DB504,40,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x001DB52C,func_001DB52C,40,game,core,7_complex_caller,matched,Complex caller (4 calls)
