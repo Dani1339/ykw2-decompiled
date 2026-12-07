@@ -52,21 +52,3 @@ func_004975C0:
     .word 0xB3A00000
     .word 0xB12FFF1E
 .size func_004975C0, . - func_004975C0
-
-.global func_00497610
-.type func_00497610, %function
-func_00497610:
-    .word 0xE92D4010
-    .word 0xE5901000
-    .word 0xED900A01
-    .word 0xE3510000
-    .word 0x0EB80AC0
-    .word 0xEEBC0AC0
-    .word 0xEE100A10
-    .word 0xEBFBEBE1
-    .word 0xE3A00001
-    .word 0xE8BD8010
-    .word 0xE3510001
-    .word 0xB3A00000
-    .word 0xB12FFF1E
-.size func_00497610, . - func_00497610

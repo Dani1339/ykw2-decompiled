@@ -125,19 +125,3 @@ func_004B00D0:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_004B00D0, . - func_004B00D0
-
-.global func_004B0170
-.type func_004B0170, %function
-func_004B0170:
-    .word 0xE92D4070
-    .word 0xE1A04000
-    .word 0xE1A00002
-    .word 0xEB070CF7
-    .word 0xEBFC188A
-    .word 0xE1A05000
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEBF18AC6
-    .word 0xE1A00005
-    .word 0xE8BD8070
-.size func_004B0170, . - func_004B0170

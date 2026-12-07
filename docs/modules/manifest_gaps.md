@@ -1039,10 +1039,34 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **569 funciones** convertidas por clústeres.
+Total: **614 funciones** convertidas por clústeres.
 
-Verificación: `18946 decompiled (C/C++), 3084 assembly stubs,
-0 regressed`; unión única `5.556.891 B`; 0 solapes de catálogo.
+Verificación: `18991 decompiled (C/C++), 3039 assembly stubs,
+0 regressed`; unión única `5.556.711 B`; 0 solapes nuevos.
+
+### 12. Del 86 % al 86,21 % (lotes 93–102)
+
+Los lotes 93–102 añadieron 45 wrappers y accesores de 16–52 B.
+Hallazgos técnicos de la tanda:
+
+- **ARMCC 5.04 con `--cpu=arm926ej-s`** reproduce los `nop` como
+  `mov r0,r0` (`E1A00000`) y conserva los frames que ARMCC emite
+  para ARMv6K como `e320f000`; esto permitió cerrar la familia
+  `002F5344`/`0030A808`/`0030AFCC` y varios wrappers con interlock.
+- `__schedule_barrier()` fuerza el orden de stores/loads que ARMCC
+  reordena (p. ej. `006237A8`, `00638188`).
+- Los `ldrd r2,[r2,#imm]` con `bl` + `pop` (`0017EAC4`, `0017EA00`,
+  `0017EA18`) siguen bloqueados: ARMCC convierte la llamada final
+  en tail-call y ninguna versión reproduce el frame.
+- La familia de writeback `str r1,[r0],#imm; sub r0,r0,#imm`
+  (`00340FC4`, `00341AC4`, `0034A110`, `005CF4F0`, `00565E20`)
+  sigue bloqueada: ARMCC fusiona las dos actualizaciones del puntero
+  o elimina el writeback.
+- Los stubs con `mrc 15,0,r4,cr13,cr0,{3}` + `svc 0x32` (TLS)
+  requieren ensamblador o intrínsecos no disponibles.
+
+Resultado: **18.991 / 22.030 = 86,21 %**, 3.039 stubs,
+0 regresiones y unión `5.556.711 B`.
 
 ### 11. Cierre del 86 %
 

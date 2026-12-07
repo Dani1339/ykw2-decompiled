@@ -706,7 +706,8 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   de las familias ARMCC 5.04 / GCC APCS-GNU (467 en total), más 18
   wrappers del CRT Thumb (485 en total), más 26 wrappers de cola
   y constructores (511 en total), más 7 wrappers (518 en total), más
-51 wrappers de cierre (569 en total). Reglas
+51 wrappers de cierre (569 en total), más 45 wrappers de los
+lotes 93–102 (614 en total). Reglas
   `ARMCC41_BATCH*`, `ARMCC41713_BATCH27/38`, `ARMCC40771_BATCH31..35`,
   `ARMCC40771_BATCH39..45/47/49`, `ARMCC40771_O0_BATCH48`,
   `ARMCC40771_BATCH50/51`, `ARMCC41713_BATCH52`,
@@ -750,6 +751,13 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   0 regresiones, unión `5.557.215 B`; faltan 51 para el 86 %.
   Tras los lotes 77–92: **18.946 / 22.030 = 86,00 %**, 3.084 stubs,
   0 regresiones, unión `5.556.891 B`. **Objetivo del 86 % cumplido.**
+  Tras los lotes 93–102: **18.991 / 22.030 = 86,21 %**, 3.039 stubs,
+  0 regresiones, unión `5.556.711 B`. Se añadió
+  `ARMCC504_BATCH93..102`; destacan `--cpu=arm926ej-s` para los
+  `nop` `E1A00000` y `__schedule_barrier()` para fijar el orden de
+  stores. Bloqueos nuevos: `ldrd`+`bl`+`pop` (`0017EAC4`,
+  `0017EA00`, `0017EA18`) y writeback `str [r0],#imm; sub`
+  (`00340FC4`, `00341AC4`, `0034A110`, `005CF4F0`, `00565E20`).
 - **decomp.me local + compiladores ARMCC**: instancia Docker en
   `/home/daniel/decompme-local` con 14 compiladores `n3ds`;
   `tools/decompme/local_validate.py --sweep` valida por HTTP directo y

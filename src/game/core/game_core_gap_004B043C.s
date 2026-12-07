@@ -33,24 +33,6 @@ func_004B0468:
     .word 0xEBF93595
     .word 0x008154FC
 .size func_004B0468, . - func_004B0468
-
-.global func_004B04D8
-.type func_004B04D8, %function
-func_004B04D8:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE59F0010
-    .word 0xEBFBF95B
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAF189ED
-    .word 0x008156D9
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_004B04D8, . - func_004B04D8
-
 .global func_004B0508
 .type func_004B0508, %function
 func_004B0508:

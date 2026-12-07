@@ -100,18 +100,3 @@ func_004E7604:
     .word 0xB3A00000
     .word 0xB12FFF1E
 .size func_004E7604, . - func_004E7604
-
-.global func_004E7684
-.type func_004E7684, %function
-func_004E7684:
-    .word 0xE92D4010
-    .word 0xE5901000
-    .word 0xED900A01
-    .word 0xE3510000
-    .word 0x0EB80AC0
-    .word 0xEEBC0AC0
-    .word 0xEE100A10
-    .word 0xEBFAABF6
-    .word 0xE3A00001
-    .word 0xE8BD8010
-.size func_004E7684, . - func_004E7684

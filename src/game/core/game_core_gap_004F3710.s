@@ -181,20 +181,3 @@ func_004F390C:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_004F390C, . - func_004F390C
-
-.global func_004F39B0
-.type func_004F39B0, %function
-func_004F39B0:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE1A00002
-    .word 0xEB05FEE7
-    .word 0xE1A01000
-    .word 0xE59F0010
-    .word 0xEBFAEC59
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xE3A01001
-    .word 0xEAF07CB4
-    .word 0x008156D9
-.size func_004F39B0, . - func_004F39B0

@@ -355,21 +355,3 @@ func_0053F9D8:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_0053F9D8, . - func_0053F9D8
-
-.global func_0053FAB0
-.type func_0053FAB0, %function
-func_0053FAB0:
-    .word 0xE92D4010
-    .word 0xE5914008
-    .word 0xE3540000
-    .word 0x03A00000
-    .word 0x0A000004
-    .word 0xEB037EA5
-    .word 0xE6FF1070
-    .word 0xE1A00004
-    .word 0xEB000140
-    .word 0xE3A00001
-    .word 0xE8BD8010
-    .word 0xE12FFF1E
-    .word 0xE12FFF1E
-.size func_0053FAB0, . - func_0053FAB0

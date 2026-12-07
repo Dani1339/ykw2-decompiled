@@ -132,24 +132,6 @@ func_0050F960:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_0050F960, . - func_0050F960
-.global func_0050FA18
-.type func_0050FA18, %function
-func_0050FA18:
-    .word 0xE92D4010
-    .word 0xE5900000
-    .word 0xE3500000
-    .word 0x0A000002
-    .word 0xE8BD4010
-    .word 0xE3A01001
-    .word 0xEAFB19A1
-    .word 0xE320F000
-    .word 0xEBF7B83B
-    .word 0x0081518C
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_0050FA18, . - func_0050FA18
-
 .global func_0050FA4C
 .type func_0050FA4C, %function
 func_0050FA4C:

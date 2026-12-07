@@ -37,21 +37,3 @@ func_00567838:
     .word 0x008151AC
     .word 0xE59F0028
 .size func_00567838, . - func_00567838
-
-.global func_005678B4
-.type func_005678B4, %function
-func_005678B4:
-    .word 0xE92D4010
-    .word 0xE5900000
-    .word 0xE3500000
-    .word 0x0A000004
-    .word 0xEB0385F8
-    .word 0xE3500000
-    .word 0x03A00007
-    .word 0x13A00006
-    .word 0xE8BD8010
-    .word 0xE320F000
-    .word 0xEBF65892
-    .word 0x008151AC
-    .word 0xE12FFF1E
-.size func_005678B4, . - func_005678B4

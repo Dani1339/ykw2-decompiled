@@ -268,20 +268,3 @@ func_00550B24:
     .word 0x008151AC
     .word 0xE59F1028
 .size func_00550B24, . - func_00550B24
-
-.global func_00550B8C
-.type func_00550B8C, %function
-func_00550B8C:
-    .word 0xE92D4010
-    .word 0xE5911000
-    .word 0xE3510000
-    .word 0x0A000004
-    .word 0xE5D1102F
-    .word 0xE8BD4010
-    .word 0xE3510000
-    .word 0x13A01001
-    .word 0xEAEF083F
-    .word 0xE320F000
-    .word 0xEBF6B3DC
-    .word 0x008151AC
-.size func_00550B8C, . - func_00550B8C
