@@ -422,3 +422,10 @@ func_003086B4,0x003086B4,24,src/ctr/nn_nex/func_003086B4.c,armcc_codegen
 func_003104C4,0x003104C4,24,src/ctr/nn_nex/func_003104C4.c,armcc_codegen
 func_003106EC,0x003106EC,24,src/ctr/nn_nex/func_003106EC.c,armcc_codegen
 func_003164B0,0x003164B0,24,src/ctr/nn_nex/func_003164B0.c,armcc_codegen
+func_00318218,0x00318218,24,src/ctr/nn_nex/func_00318218.c,armcc_40771_codegen
+func_00319524,0x00319524,24,src/ctr/nn_nex/func_00319524.c,armcc_40771_codegen
+func_00320B60,0x00320B60,24,src/ctr/nn_nex/func_00320B60.c,armcc_40771_codegen
+func_0038EBA4,0x0038EBA4,28,src/game/core/func_0038EBA4.c,armcc_40771_codegen
+func_003C2778,0x003C2778,24,src/game/core/func_003C2778.c,armcc_40771_codegen
+func_004029BC,0x004029BC,16,src/game/core/func_004029BC.c,armcc_40771_codegen
+func_0040ECF4,0x0040ECF4,24,src/game/core/func_0040ECF4.c,armcc_40771_codegen

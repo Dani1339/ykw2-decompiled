@@ -694,7 +694,9 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   1 de `006398C8`, 1 de `0065C97C`, 1 de `0068A6F4`, 1 de
   `006DCE54`, 1 de `001AF6AC`, 1 de `001B8C28`, 1 de `0023B288`,
   1 de `002653A8`, 1 de `003086B4`, 1 de `003104C4`, 1 de
-  `003106EC` y 1 de `003164B0` (297 en total). Reglas
+  `003106EC`, 1 de `003164B0`, 1 de `00318218`, 1 de `00319524`,
+  1 de `00320B60`, 1 de `0038EBA4`, 1 de `003C2778`, 1 de
+  `004029BC` y 1 de `0040ECF4` (304 en total). Reglas
   `ARMCC41_BATCH*`, `ARMCC41713_BATCH27/38`, `ARMCC40771_BATCH31..35`,
   `ARMCC40771_BATCH39..45/47/49`, `ARMCC40771_O0_BATCH48`,
   `ARMCC504_BATCH36/46`, `ARMCC504_BATCH*`,
@@ -706,8 +708,8 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   (r4/r5, 20/2200), `001BC1B4` (175/2000), `001B4A84` (375/1900),
   `001C0FDC` (325/2500), `001B9414` (340/2500), `001DA38C`
   (560/2600), `001DAEA4` (20/2600), `001D32F8` (340/2200) y
-  `001C104C` (535/2700). Verificación: `18673 decompiled (C/C++),
-  3357 assembly stubs, 0 regressed`; unión única `5.557.787 B`.
+  `001C104C` (535/2700). Verificación: `18680 decompiled (C/C++),
+  3350 assembly stubs, 0 regressed`; unión única `5.557.755 B`.
 - **decomp.me local + compiladores ARMCC**: instancia Docker en
   `/home/daniel/decompme-local` con 14 compiladores `n3ds`;
   `tools/decompme/local_validate.py --sweep` valida por HTTP directo y
