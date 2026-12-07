@@ -15744,7 +15744,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0054BC0C,func_0054BC0C,80,game,core,7_complex_caller,asm_stub,game/core gap function
 0x0054BC5C,func_0054BC5C,96,game,core,7_complex_caller,asm_stub,game/core gap function
 0x0054BCBC,func_0054BCBC,160,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054BD5C,func_0054BD5C,32,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054BD5C,func_0054BD5C,16,game,core,7_complex_caller,matched,Small wrapper (ARMCC)
 0x0054BD7C,func_0054BD7C,228,game,core,7_complex_caller,asm_stub,game/core gap function
 0x0054BE60,func_0054BE60,40,game,core,7_complex_caller,asm_stub,game/core gap function
 0x0054BE88,func_0054BE88,224,game,core,7_complex_caller,matched,Complex caller (16 calls)
@@ -15814,7 +15814,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00550FE4,func_00550FE4,308,game,core,7_complex_caller,matched,Complex caller (12 calls
 0x00551120,func_00551120,60,game,core,7_complex_caller,asm_stub,game/core gap function
 0x0055115C,func_0055115C,256,game,core,7_complex_caller,matched,Complex caller (22 calls)
-0x00551260,func_00551260,32,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00551260,func_00551260,32,game,core,7_complex_caller,matched,Small wrapper (ARMCC)
 0x00551280,func_00551280,128,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x0055130C,func_0055130C,76,game,core,7_complex_caller,asm_stub,game/core gap function
 0x00551358,func_00551358,204,game,core,7_complex_caller,asm_stub,game/core gap function
@@ -17380,7 +17380,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x005E509C,func_005E509C,40,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x005E50C4,func_005E50C4,16,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x005E50D4,func_005E50D4,72,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x005E5124,func_005E5124,32,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x005E5124,func_005E5124,28,engine,core,7_complex_caller,matched,Small wrapper (ARMCC)
 0x005E5144,func_005E5144,404,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x005E52D8,func_005E52D8,56,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x005E5324,func_005E5324,384,engine,core,7_complex_caller,matched,Complex caller (12 calls)
@@ -19202,7 +19202,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00639680,func_00639680,176,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x00639730,func_00639730,256,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x00639830,func_00639830,60,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x006398C8,func_006398C8,32,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006398C8,func_006398C8,28,engine,core,7_complex_caller,matched,Small wrapper (ARMCC)
 0x006398E8,func_006398E8,36,engine,core,7_complex_caller,matched,Conditional tail wrapper (ARMCC 4.1)
 0x0063990C,func_0063990C,36,engine,core,7_complex_caller,matched,Conditional tail wrapper (ARMCC 4.1)
 0x00639930,func_00639930,48,engine,core,7_complex_caller,asm_stub,engine/core gap function
@@ -20119,7 +20119,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0065C90C,func_0065C90C,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0065C92C,func_0065C92C,40,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x0065C954,func_0065C954,40,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0065C97C,func_0065C97C,32,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0065C97C,func_0065C97C,20,engine,core,7_complex_caller,matched,Small wrapper (ARMCC)
 0x0065C99C,func_0065C99C,28,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x0065C9B8,func_0065C9B8,32,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0065C9D8,func_0065C9D8,52,engine,core,7_complex_caller,asm_stub,engine/core gap function

@@ -31,20 +31,6 @@ func_0065C954:
     .word 0xE3A02003
     .word 0xE3A0100C
 .size func_0065C954, . - func_0065C954
-
-.global func_0065C97C
-.type func_0065C97C, %function
-func_0065C97C:
-    .word 0xE92D4010
-    .word 0xEB0005C7
-    .word 0xE3500000
-    .word 0x15900020
-    .word 0xE8BD8010
-    .word 0xE1A03001
-    .word 0xE3A02002
-    .word 0xE3A01008
-.size func_0065C97C, . - func_0065C97C
-
 .global func_0065C99C
 .type func_0065C99C, %function
 func_0065C99C:

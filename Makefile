@@ -1860,3 +1860,31 @@ $(ARMCC40771_BATCH44_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# ARMCC 4.0 b771 -O3 wrappers
+build/src/game/core/func_0054BD5C.o: src/game/core/func_0054BD5C_gcc_fallback.inc
+build/src/game/core/func_00551260.o: src/game/core/func_00551260_gcc_fallback.inc
+build/src/engine/core/func_006398C8.o: src/engine/core/func_006398C8_gcc_fallback.inc
+build/src/engine/core/func_0065C97C.o: src/engine/core/func_0065C97C_gcc_fallback.inc
+ARMCC40771_BATCH45_OBJS := build/src/game/core/func_0054BD5C.o build/src/game/core/func_00551260.o build/src/engine/core/func_006398C8.o build/src/engine/core/func_0065C97C.o
+$(ARMCC40771_BATCH45_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+
+# ARMCC 5.04 -O3 wrappers
+build/src/engine/core/func_005E5124.o: src/engine/core/func_005E5124_gcc_fallback.inc
+ARMCC504_BATCH46_OBJS := build/src/engine/core/func_005E5124.o
+$(ARMCC504_BATCH46_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

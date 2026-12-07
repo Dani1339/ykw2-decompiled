@@ -1,19 +1,6 @@
 .arm
 .syntax unified
 .section .text, "ax", %progbits
-
-.global func_006398C8
-.type func_006398C8, %function
-func_006398C8:
-    .word 0xE92D4010
-    .word 0xEBF23097
-    .word 0xE3500000
-    .word 0x0A000001
-    .word 0xE8BD4010
-    .word 0xEAF31A42
-    .word 0xE8BD8010
-    .word 0xE3A00044
-.size func_006398C8, . - func_006398C8
 .global func_00639930
 .type func_00639930, %function
 func_00639930:
