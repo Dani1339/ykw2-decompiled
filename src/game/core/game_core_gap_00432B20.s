@@ -882,15 +882,3 @@ func_004338A0:
     .word 0xE8BD8010
     .word 0xE2812A17
 .size func_004338A0, . - func_004338A0
-
-.global func_004338C4
-.type func_004338C4, %function
-func_004338C4:
-    .word 0xE92D4010
-    .word 0xE5901000
-    .word 0xE2822004
-    .word 0xE1A00002
-    .word 0xEBFFB8F2
-    .word 0xE3A00000
-    .word 0xE8BD8010
-.size func_004338C4, . - func_004338C4

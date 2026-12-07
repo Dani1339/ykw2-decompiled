@@ -203,15 +203,3 @@ func_00435A6C:
     .word 0x004419AC
     .word 0xE1A02000
 .size func_00435A6C, . - func_00435A6C
-
-.global func_00435D80
-.type func_00435D80, %function
-func_00435D80:
-    .word 0xE92D4010
-    .word 0xED920A00
-    .word 0xE1A00001
-    .word 0xEEB80A40
-    .word 0xEB000B20
-    .word 0xE3A00000
-    .word 0xE8BD8010
-.size func_00435D80, . - func_00435D80

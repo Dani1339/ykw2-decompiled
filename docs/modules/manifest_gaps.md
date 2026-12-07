@@ -1006,6 +1006,13 @@ convirtieron los miembros completos:
 | `0x003C2778` | 1 | 24 | `func_003C2778` | 0/600 (ARMCC 4.0 b771) |
 | `0x004029BC` | 1 | 16 | `func_004029BC` | 0/400 (ARMCC 4.0 b771) |
 | `0x0040ECF4` | 1 | 24 | `func_0040ECF4` | 0/600 (ARMCC 4.0 b771) |
+| `0x004338C4` | 1 | 28 | `func_004338C4` | 0/700 (ARMCC 4.0 b771) |
+| `0x00435D80` | 1 | 28 | `func_00435D80` | 0/700 (ARMCC 4.1 b713) |
+| `0x00452DA0` | 1 | 28 | `func_00452DA0` | 0/700 (ARMCC 4.0 b771) |
+| `0x00452F40` | 1 | 28 | `func_00452F40` | 0/700 (ARMCC 4.0 b771) |
+| `0x004A09AC` | 1 | 24 | `func_004A09AC` | 0/600 (ARMCC 4.0 b771) |
+| `0x004E3794` | 1 | 16 | `func_004E3794` | 0/400 (ARMCC 4.0 b771) |
+| `0x005EE620` | 1 | 24 | `func_005EE620` | 0/600 (ARMCC 4.0 b771) |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -1020,10 +1027,10 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **304 funciones** convertidas por clústeres.
+Total: **311 funciones** convertidas por clústeres.
 
-Verificación: `18680 decompiled (C/C++), 3350 assembly stubs,
-0 regressed`; unión única `5.557.755 B`; 0 solapes de catálogo.
+Verificación: `18687 decompiled (C/C++), 3343 assembly stubs,
+0 regressed`; unión única `5.557.735 B`; 0 solapes de catálogo.
 
 ### Corrección de solapes y prefijos `a3`
 
@@ -1155,6 +1162,8 @@ El lote 50 añadió `00318218`, `00319524`, `00320B60`, `0038EBA4`,
 `003C2778`, `004029BC` y `0040ECF4`. `003C5B30` queda como stub: su
 cuerpo real acaba en `pop {r4,lr}` + `nop`, una relajación del
 enlazador de un tail-call al vecino `003C5B4C` que ARMCC no reproduce.
+Los lotes 51/52 añadieron `004338C4`, `00435D80`, `00452DA0`,
+`00452F40`, `004A09AC`, `004E3794` y `005EE620`.
 
 Se añadió la regla `ARMCC504_BATCH22` y se alineó `ARMFLAGS` con los
 flags canónicos (`-Otime`). El resto de near-miss del barrido sigue sin

@@ -189,19 +189,6 @@ func_004E35A0:
     .word 0xEAF0BD47
     .word 0xE3A01000
 .size func_004E35A0, . - func_004E35A0
-
-.global func_004E3794
-.type func_004E3794, %function
-func_004E3794:
-    .word 0xE92D4010
-    .word 0xEBF0BD44
-    .word 0xE3A00001
-    .word 0xE8BD8010
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_004E3794, . - func_004E3794
-
 .global func_004E37B0
 .type func_004E37B0, %function
 func_004E37B0:

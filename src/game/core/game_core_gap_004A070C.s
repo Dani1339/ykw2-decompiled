@@ -174,15 +174,3 @@ func_004A0844:
     .word 0x3F000000
     .word 0x42C80000
 .size func_004A0844, . - func_004A0844
-
-.global func_004A09AC
-.type func_004A09AC, %function
-func_004A09AC:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xEBFFF429
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAFC9BE9
-    .word 0xEA05E92A
-.size func_004A09AC, . - func_004A09AC
