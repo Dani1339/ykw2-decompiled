@@ -1628,3 +1628,16 @@ $(ARMCC504_BATCH29_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC 5.04 not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# Bulk ARMCC 5.04 -O2 batch: call then vtable-slot dispatch pair.
+build/src/engine/lxp/func_0024914C.o: src/engine/lxp/func_0024914C_gcc_fallback.inc
+build/src/game/core/func_0026C624.o: src/game/core/func_0026C624_gcc_fallback.inc
+ARMCC504_O2_BATCH30_OBJS := build/src/engine/lxp/func_0024914C.o build/src/game/core/func_0026C624.o
+$(ARMCC504_O2_BATCH30_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu=mpcore -O2 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC 5.04 not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

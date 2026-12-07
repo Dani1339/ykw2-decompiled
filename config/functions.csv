@@ -5446,7 +5446,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0024866C,func_0024866C,1696,engine,lxp,7_complex_caller,matched,Complex caller (74 calls
 0x00248D48,func_00248D48,660,engine,lxp,7_complex_caller,matched,Complex caller (34 calls)
 0x00248FEC,func_00248FEC,344,engine,lxp,7_complex_caller,matched,Complex caller (6 calls
-0x0024914C,func_0024914C,36,engine,lxp,7_complex_caller,asm_stub,engine/lxp gap function
+0x0024914C,func_0024914C,36,engine,lxp,7_complex_caller,matched,Call then vtable slot 0x48 dispatch (ARMCC 5.04 O2)
 0x00249170,func_00249170,132,engine,lxp,7_complex_caller,asm_stub,engine/lxp gap function
 0x002491F4,func_002491F4,372,engine,lxp,7_complex_caller,matched,Complex caller (6 calls
 0x00249374,func_00249374,172,engine,lxp,7_complex_caller,matched,Complex caller (14 calls)
@@ -5905,7 +5905,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0026AE24,func_0026AE24,3168,game,core,7_complex_caller,matched,Complex caller (43 calls
 0x0026BB00,func_0026BB00,24,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0026BC20,func_0026BC20,2312,game,core,7_complex_caller,matched,Complex caller (55 calls
-0x0026C624,func_0026C624,36,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0026C624,func_0026C624,36,game,core,7_complex_caller,matched,Call then vtable slot 0x48 dispatch (ARMCC 5.04 O2)
 0x0026C648,func_0026C648,1564,game,core,7_complex_caller,matched,Complex caller (59 calls
 0x0026CC94,func_0026CC94,360,game,core,7_complex_caller,matched,Complex caller (14 calls)
 0x0026CE0C,func_0026CE0C,1084,game,core,7_complex_caller,matched,Complex caller (18 calls)
