@@ -678,26 +678,27 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   2 de `0021418C`, 2 de `001B1E2C`, 2 de `001C0CBC`, 2 de `001C6B28`,
   2 de `001AFC5C`, 2 de `001BBE44`, 2 de `001CF01C`, 2 de `001E9D28`,
   2 de `001BC6CC`, 2 de `001DACF8`, 2 de `001DAD4C`, 2 de `001DADA0`,
-  2 de `001E064C`, 2 de `001B4654`, 3 de `001C4E54` y 2 de
-  `001DACA4` (164 en total). Reglas `ARMCC41_BATCH*` y
-  `ARMCC504_BATCH22` en el Makefile. Bloqueados por regalloc: 37
+  2 de `001E064C`, 2 de `001B4654`, 3 de `001C4E54`, 2 de
+  `001DACA4` y 2 de `001C588C` (166 en total). Reglas `ARMCC41_BATCH*`
+  y `ARMCC504_BATCH*` en el Makefile. Bloqueados por regalloc: 37
   (`001C0338`), 33 (`001B4ADC`), 16/10 (`0058C7xx`), el condicional
   `00576BE0`, `0040D9D0` (r0/r1) y `001BE794` (r4/r5/r7). Near-miss
   del barrido de 14 versiones: `001BE794` (40/2500), `0032EE98`
   (60/1100), `002F5344` (160/700), `0024914C` (220/900), `0066D3B8`
   (700/1300), `001ED41C` (120/2000), `001C0E0C` (r4/r5, 20/2200),
-  `001C0E70`/`001B92F0` (r5/r6, 20/2100), `001BC1B4` (175/2000) y
-  `001B4A84` (375/1900). Los clústeres de 48/56 B
+  `001C0E70`/`001B92F0` (r5/r6, 20/2100), `001BC1B4` (175/2000),
+  `001B4A84` (375/1900), `001C0FDC` (325/2500) y `001B9414`
+  (355/2500). Los clústeres de 48/56 B
   (`00493D3C`/`004CA950`/`00494D40`) se recortaron a 36/44 B y los
   `0032EDxx` de 32 a 28 B porque incluían el prefijo del vecino.
-  Verificación: `18536 decompiled (C/C++), 3494 assembly stubs,
-  0 regressed`; unión única `5.558.715 B`.
+  Verificación: `18538 decompiled (C/C++), 3492 assembly stubs,
+  0 regressed`; unión única `5.558.691 B`.
 - **decomp.me local + ARMCC 5.04**: instancia Docker en
   `/home/daniel/decompme-local` con 14 compiladores `n3ds`;
   `tools/decompme/local_validate.py --sweep` valida por HTTP directo.
-  El barrido encontró que `001C4E54` (3) y `001DACA4` (2) casan con
-  `armcc_504_82`; se añadió `ARMCC504_BATCH22` y `ARMFLAGS` ahora
-  incluye `-Otime` (flags canónicos).
+  El barrido encontró que `001C4E54` (3), `001DACA4` (2) y `001C588C`
+  (2) casan con `armcc_504_82`; se añadió `ARMCC504_BATCH*` y
+  `ARMFLAGS` ahora incluye `-Otime` (flags canónicos).
 - **Límites y solapes**: se separaron los fall-through de `func_0013EC38`
   / `svcBreak` y `func_0013EC50` / `func_0013EC5C`, se eliminó el falso
   positivo `func_00392D40` (era el `pop` de `func_00392A88`, ahora 728 B)
