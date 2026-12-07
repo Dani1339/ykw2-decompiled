@@ -117,17 +117,3 @@ func_00454A58:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_00454A58, . - func_00454A58
-
-.global func_00454A90
-.type func_00454A90, %function
-func_00454A90:
-    .word 0xE92D4010
-    .word 0xE5911010
-    .word 0xE5914000
-    .word 0xEB072AAF
-    .word 0xE3500000
-    .word 0x13A00001
-    .word 0xE5C4017E
-    .word 0xE3A00001
-    .word 0xE8BD8010
-.size func_00454A90, . - func_00454A90

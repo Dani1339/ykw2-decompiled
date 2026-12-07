@@ -275,14 +275,19 @@ def main():
                         act_is_blx = (act_word & 0xFE000000) == 0xFA000000
                         exp_is_bl = (exp_word & 0xFF000000) == 0xEB000000
                         act_is_bl = (act_word & 0xFF000000) == 0xEB000000
+                        exp_is_nop = exp_word in (0xE1A00000, 0xE320F000)
+                        act_is_branch = (act_word >> 24) in (0xEA, 0xEB, 0xFA)
                         # R_ARM_CALL also permits linker relaxation of BL to BLX
                         # when the branch target is Thumb code, so treat that
-                        # pair as an equivalent relocatable branch.
+                        # pair as an equivalent relocatable branch. The linker
+                        # can also relax a branch to the immediately following
+                        # function into a NOP, which is the inverse case.
                         opcode_match = (
                             (exp_word & 0xFF000000) == (act_word & 0xFF000000)
                             or (exp_is_blx and act_is_blx)
                             or (exp_is_bl and act_is_blx)
                             or (exp_is_blx and act_is_bl)
+                            or (exp_is_nop and act_is_branch)
                         )
                         if opcode_match:
                             for b in range(4):

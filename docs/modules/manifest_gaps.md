@@ -1039,10 +1039,21 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **485 funciones** convertidas por clústeres.
+Total: **511 funciones** convertidas por clústeres.
 
-Verificación: `18862 decompiled (C/C++), 3168 assembly stubs,
-0 regressed`; unión única `5.557.379 B`; 0 solapes de catálogo.
+Verificación: `18888 decompiled (C/C++), 3142 assembly stubs,
+0 regressed`; unión única `5.557.235 B`; 0 solapes de catálogo.
+
+### 10. Relajación `nop`↔rama y wrappers de cola
+
+`check_match` acepta también la relajación inversa: un `nop` en el
+binario enlazado corresponde a una rama del objeto que el enlazador
+relajó a la función inmediatamente siguiente. Esto permitió cerrar
+`003C5B30`, `0016C888` y `004A0A90` recortando el tamaño al `pop`
+y haciendo tail-call a la función adyacente. Los lotes 68–74
+añadieron 26 wrappers más de 36–40 B (constructores de vtable,
+cadenas de llamadas, `bx` a punteros de función, etc.). Estado:
+**18.888 / 22.030 = 85,74 %**; faltan 58 para el 86 %.
 
 ### 9. Relajación `bl`/`blx` y wrappers del CRT Thumb
 
@@ -1237,8 +1248,9 @@ familia de registros fijos `r5`/`r6` con GCC APCS-GNU. Los lotes
 llamadas, 30 accesores noreturn con ARMCC 5.04, 4 recuperadas, 6
 thunks de 5 argumentos y 6 accesores/setters). Los lotes 64–67
 añadieron 18 wrappers del CRT Thumb gracias a la relajación
-`bl`↔`blx`. Estado: **18.862 / 22.030 = 85,62 %**; faltan 84 para
-el 86 %.
+`bl`↔`blx`. Los lotes 68–74 añadieron 26 wrappers de cola y
+constructores, usando también la relajación `nop`↔rama. Estado:
+**18.888 / 22.030 = 85,74 %**; faltan 58 para el 86 %.
 
 Se añadió la regla `ARMCC504_BATCH22` y se alineó `ARMFLAGS` con los
 flags canónicos (`-Otime`). El resto de near-miss del barrido sigue sin

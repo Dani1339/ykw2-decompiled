@@ -519,17 +519,3 @@ func_0033CA48:
     .word 0x67617373
     .word 0x00000065
 .size func_0033CA48, . - func_0033CA48
-
-.global func_0033CBC4
-.type func_0033CBC4, %function
-func_0033CBC4:
-    .word 0xE92D4010
-    .word 0xEB004589
-    .word 0xE59F2010
-    .word 0xE3A01000
-    .word 0xE5802000
-    .word 0xE1C01AB4
-    .word 0xE1C01AB6
-    .word 0xE8BD8010
-    .word 0x007F9524
-.size func_0033CBC4, . - func_0033CBC4
