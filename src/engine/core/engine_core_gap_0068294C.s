@@ -8050,16 +8050,3 @@ func_0068A650:
 .word 0xE59F0018
 .word 0xE59F1018
 .size func_0068A650, . - func_0068A650
-
-.global func_0068A6F4
-.type func_0068A6F4, %function
-func_0068A6F4:
-.word 0xE92D4010
-.word 0xEBEAC21B
-.word 0xE3A01000
-.word 0xE1C010B4
-.word 0xE1C010B6
-.word 0xE8BD8010
-.word 0x00814F68
-.word 0x0086037C
-.size func_0068A6F4, . - func_0068A6F4

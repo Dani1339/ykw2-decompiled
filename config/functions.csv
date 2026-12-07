@@ -20852,7 +20852,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0068A4F4,func_0068A4F4,116,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x0068A568,func_0068A568,232,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x0068A650,func_0068A650,164,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068A6F4,func_0068A6F4,32,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068A6F4,func_0068A6F4,24,engine,core,7_complex_caller,matched,Small wrapper (ARMCC 4.0 b771)
 0x0068A714,func_0068A714,1552,engine,core,7_complex_caller,matched,Complex caller (7 calls)
 0x0068AEEC,func_0068AEEC,140,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x0068AF78,func_0068AF78,448,engine,core,7_complex_caller,asm_stub,engine/core gap function
@@ -21694,7 +21694,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006DCAD0,func_006DCAD0,44,engine,core,7_complex_caller,matched,Complex caller (5 calls)
 0x006DCD64,func_006DCD64,32,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x006DCDA0,func_006DCDA0,32,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x006DCE54,func_006DCE54,32,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006DCE54,func_006DCE54,32,engine,core,7_complex_caller,matched,Small wrapper (ARMCC 4.0 b771)
 0x006DCE74,func_006DCE74,248,engine,core,7_complex_caller,matched,Complex caller (9 calls
 0x006DCF6C,func_006DCF6C,32,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x006DCFA8,func_006DCFA8,268,engine,core,7_complex_caller,matched,Complex caller (8 calls)

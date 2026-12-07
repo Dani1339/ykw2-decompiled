@@ -1888,3 +1888,16 @@ $(ARMCC504_BATCH46_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# ARMCC 4.0 b771 -O3 small wrappers (batch 47)
+build/src/engine/core/func_0068A6F4.o: src/engine/core/func_0068A6F4_gcc_fallback.inc
+build/src/engine/core/func_006DCE54.o: src/engine/core/func_006DCE54_gcc_fallback.inc
+ARMCC40771_BATCH47_OBJS := build/src/engine/core/func_0068A6F4.o build/src/engine/core/func_006DCE54.o
+$(ARMCC40771_BATCH47_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
