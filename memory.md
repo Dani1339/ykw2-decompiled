@@ -679,28 +679,29 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   2 de `001AFC5C`, 2 de `001BBE44`, 2 de `001CF01C`, 2 de `001E9D28`,
   2 de `001BC6CC`, 2 de `001DACF8`, 2 de `001DAD4C`, 2 de `001DADA0`,
   2 de `001E064C`, 2 de `001B4654`, 3 de `001C4E54`, 2 de
-  `001DACA4`, 2 de `001C588C` y 3 de `001DAB04` (169 en total). Reglas
-  `ARMCC41_BATCH*` y `ARMCC504_BATCH*` en el Makefile. Bloqueados por
-  regalloc: 37 (`001C0338`), 33 (`001B4ADC`), 16/10 (`0058C7xx`), el
-  condicional `00576BE0`, `0040D9D0` (r0/r1) y `001BE794` (r4/r5/r7).
-  Near-miss del barrido de 14 versiones: `001BE794` (40/2500),
-  `0032EE98` (60/1100), `002F5344` (160/700), `0024914C` (220/900),
-  `0066D3B8` (700/1300), `001ED41C` (120/2000), `001C0E0C` (r4/r5,
-  20/2200), `001C0E70`/`001B92F0` (r5/r6, 20/2100), `001BC1B4`
-  (175/2000), `001B4A84` (375/1900), `001C0FDC` (325/2500),
-  `001B9414` (355/2500) y `001DA38C` (25/2600, solo r5/r6). Los
-  clústeres de 48/56 B (`00493D3C`/`004CA950`/`00494D40`) se recortaron
-  a 36/44 B y los `0032EDxx` de 32 a 28 B porque incluían el prefijo del
-  vecino. Verificación: `18541 decompiled (C/C++), 3489 assembly stubs,
-  0 regressed`; unión única `5.558.655 B`.
+  `001DACA4`, 2 de `001C588C`, 3 de `001DAB04` y 3 de `001DB1DC`
+  (172 en total). Reglas `ARMCC41_BATCH*` y `ARMCC504_BATCH*` en el
+  Makefile. Bloqueados por regalloc: 37 (`001C0338`), 33
+  (`001B4ADC`), 16/10 (`0058C7xx`), el condicional `00576BE0`,
+  `0040D9D0` (r0/r1) y `001BE794` (r4/r5/r7). Near-miss del barrido de
+  14 versiones: `001BE794` (40/2500), `0032EE98` (60/1100), `002F5344`
+  (160/700), `0024914C` (220/900), `0066D3B8` (700/1300), `001ED41C`
+  (120/2000), `001C0E0C` (r4/r5, 20/2200), `001C0E70`/`001B92F0`
+  (r5/r6, 20/2100), `001BC1B4` (175/2000), `001B4A84` (375/1900),
+  `001C0FDC` (325/2500), `001B9414` (355/2500), `001DA38C`
+  (25/2600) y `001DAEA4` (20/2600). Los clústeres de 48/56 B
+  (`00493D3C`/`004CA950`/`00494D40`) se recortaron a 36/44 B y los
+  `0032EDxx` de 32 a 28 B porque incluían el prefijo del vecino.
+  Verificación: `18544 decompiled (C/C++), 3486 assembly stubs,
+  0 regressed`; unión única `5.558.619 B`.
 - **decomp.me local + ARMCC 5.04**: instancia Docker en
   `/home/daniel/decompme-local` con 14 compiladores `n3ds`;
   `tools/decompme/local_validate.py --sweep` valida por HTTP directo.
   El barrido encontró que `001C4E54` (3), `001DACA4` (2), `001C588C`
-  (2) y `001DAB04` (3) casan con `armcc_504_82`; se añadieron
-  `ARMCC504_BATCH22/23/24` y `ARMFLAGS` ahora incluye `-Otime` (flags
-  canónicos). El truco `s32 *p = a1[1]; s32 obj = *p;` fue clave para
-  forzar el reparto `r5`/`r6` de `001DAB04`.
+  (2), `001DAB04` (3) y `001DB1DC` (3) casan con `armcc_504_82`; se
+  añadieron `ARMCC504_BATCH22..25` y `ARMFLAGS` ahora incluye `-Otime`
+  (flags canónicos). El truco `s32 *p = a1[1]; s32 obj = *p;` fue clave
+  para forzar el reparto `r5`/`r6` de `001DAB04` y `001DB1DC`.
 - **Límites y solapes**: se separaron los fall-through de `func_0013EC38`
   / `svcBreak` y `func_0013EC50` / `func_0013EC5C`, se eliminó el falso
   positivo `func_00392D40` (era el `pop` de `func_00392A88`, ahora 728 B)

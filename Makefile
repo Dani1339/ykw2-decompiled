@@ -1521,3 +1521,17 @@ $(ARMCC504_BATCH24_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC 5.04 not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# Bulk ARMCC 5.04 batch: offset transform with 0xFF argument.
+build/src/game/core/func_001DB1DC.o: src/game/core/func_001DB1DC_gcc_fallback.inc
+build/src/game/core/func_001DB240.o: src/game/core/func_001DB240_gcc_fallback.inc
+build/src/game/core/func_001DB2A4.o: src/game/core/func_001DB2A4_gcc_fallback.inc
+ARMCC504_BATCH25_OBJS := build/src/game/core/func_001DB1DC.o build/src/game/core/func_001DB240.o build/src/game/core/func_001DB2A4.o
+$(ARMCC504_BATCH25_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC 5.04 not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

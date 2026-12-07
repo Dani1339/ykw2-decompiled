@@ -290,3 +290,6 @@ func_001C6D34,0x001C6D34,92,src/game/core/func_001C6D34.c,armcc_504_codegen
 func_001DAB04,0x001DAB04,92,src/game/core/func_001DAB04.c,armcc_504_codegen
 func_001DAB6C,0x001DAB6C,92,src/game/core/func_001DAB6C.c,armcc_504_codegen
 func_001DABD4,0x001DABD4,92,src/game/core/func_001DABD4.c,armcc_504_codegen
+func_001DB1DC,0x001DB1DC,88,src/game/core/func_001DB1DC.c,armcc_504_codegen
+func_001DB240,0x001DB240,88,src/game/core/func_001DB240.c,armcc_504_codegen
+func_001DB2A4,0x001DB2A4,88,src/game/core/func_001DB2A4.c,armcc_504_codegen
