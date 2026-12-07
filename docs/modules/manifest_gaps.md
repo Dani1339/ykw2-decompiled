@@ -966,6 +966,13 @@ convirtieron los miembros completos:
 | `0x0011F6B8` | 1 | 32 | `func_0011F6B8` | 0/800 (ARMCC 4.0 b771) |
 | `0x001B2904` | 1 | 16 | `func_001B2904` | 0/400 (ARMCC 4.0 b771) |
 | `0x001B6B00` | 1 | 32 | `func_001B6B00` | 0/800 (ARMCC 4.0 b771) |
+| `0x00318BE8` | 1 | 24 | `func_00318BE8` | 0/600 (ARMCC 4.0 b771) |
+| `0x00318C08` | 1 | 24 | `func_00318C08` | 0/600 (ARMCC 4.0 b771) |
+| `0x00318C28` | 1 | 24 | `func_00318C28` | 0/600 (ARMCC 4.0 b771) |
+| `0x0032EE14` | 1 | 28 | `func_0032EE14` | 0/700 (ARMCC 4.0 b771) |
+| `0x0032EE34` | 1 | 28 | `func_0032EE34` | 0/700 (ARMCC 4.0 b771) |
+| `0x0033A63C` | 1 | 28 | `func_0033A63C` | 0/700 (ARMCC 4.0 b771) |
+| `0x0033A67C` | 1 | 28 | `func_0033A67C` | 0/700 (ARMCC 4.0 b771) |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -980,10 +987,10 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **264 funciones** convertidas por clústeres.
+Total: **271 funciones** convertidas por clústeres.
 
-Verificación: `18636 decompiled (C/C++), 3394 assembly stubs,
-0 regressed`; unión única `5.557.923 B`; 0 solapes de catálogo.
+Verificación: `18647 decompiled (C/C++), 3383 assembly stubs,
+0 regressed`; unión única `5.557.863 B`; 0 solapes de catálogo.
 
 ### Corrección de solapes y prefijos `a3`
 
@@ -1101,7 +1108,9 @@ común y por `strbne rX,[r0,#0x1D]` encontró **3 setters simples más**
 `ARMCC504_BATCH36` y `ARMCC40771_O3_BATCH37`. El minado de wrappers
 pequeños continuó con 4 singletons de 16–32 B (`0011F638`, `0011F6B8`,
 `001B2904`, `001B6B00`), reglas `ARMCC41713_BATCH38` y
-`ARMCC40771_BATCH39`.
+`ARMCC40771_BATCH39`. El siguiente lote de wrappers de 32 B añadió
+7 funciones (`00318BE8/08/28`, `0032EE14/34`, `0033A63C/67C`) con
+`ARMCC40771_BATCH41`.
 
 Se añadió la regla `ARMCC504_BATCH22` y se alineó `ARMFLAGS` con los
 flags canónicos (`-Otime`). El resto de near-miss del barrido sigue sin

@@ -1783,3 +1783,36 @@ $(ARMCC40771_BATCH39_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# ARMCC 4.0 b771 -O3 small wrappers
+build/src/engine/lxp/func_0025EDDC.o: src/engine/lxp/func_0025EDDC_gcc_fallback.inc
+build/src/ctr/nn_nex/func_0030F9A4.o: src/ctr/nn_nex/func_0030F9A4_gcc_fallback.inc
+build/src/ctr/nn_nex/func_003181D8.o: src/ctr/nn_nex/func_003181D8_gcc_fallback.inc
+build/src/ctr/nn_nex/func_003181F8.o: src/ctr/nn_nex/func_003181F8_gcc_fallback.inc
+ARMCC40771_BATCH40_OBJS := build/src/engine/lxp/func_0025EDDC.o build/src/ctr/nn_nex/func_0030F9A4.o build/src/ctr/nn_nex/func_003181D8.o build/src/ctr/nn_nex/func_003181F8.o
+$(ARMCC40771_BATCH40_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# ARMCC 4.0 b771 -O3 small wrappers (batch 41)
+build/src/ctr/nn_nex/func_00318BE8.o: src/ctr/nn_nex/func_00318BE8_gcc_fallback.inc
+build/src/ctr/nn_nex/func_00318C08.o: src/ctr/nn_nex/func_00318C08_gcc_fallback.inc
+build/src/ctr/nn_nex/func_00318C28.o: src/ctr/nn_nex/func_00318C28_gcc_fallback.inc
+build/src/ctr/nn_nex/func_0032EE14.o: src/ctr/nn_nex/func_0032EE14_gcc_fallback.inc
+build/src/ctr/nn_nex/func_0032EE34.o: src/ctr/nn_nex/func_0032EE34_gcc_fallback.inc
+build/src/ctr/nn_nex/func_0033A63C.o: src/ctr/nn_nex/func_0033A63C_gcc_fallback.inc
+build/src/ctr/nn_nex/func_0033A67C.o: src/ctr/nn_nex/func_0033A67C_gcc_fallback.inc
+ARMCC40771_BATCH41_OBJS := build/src/ctr/nn_nex/func_00318BE8.o build/src/ctr/nn_nex/func_00318C08.o build/src/ctr/nn_nex/func_00318C28.o build/src/ctr/nn_nex/func_0032EE14.o build/src/ctr/nn_nex/func_0032EE34.o build/src/ctr/nn_nex/func_0033A63C.o build/src/ctr/nn_nex/func_0033A67C.o
+$(ARMCC40771_BATCH41_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
