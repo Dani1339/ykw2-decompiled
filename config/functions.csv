@@ -3856,9 +3856,9 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001DA99C,func_001DA99C,128,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001DAA1C,func_001DAA1C,92,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001DAA78,func_001DAA78,140,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001DAB04,func_001DAB04,104,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001DAB6C,func_001DAB6C,104,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001DABD4,func_001DABD4,104,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001DAB04,func_001DAB04,92,game,core,7_complex_caller,matched,Offset transform with literal argument and setter (ARMCC 5.04)
+0x001DAB6C,func_001DAB6C,92,game,core,7_complex_caller,matched,Offset transform with literal argument and setter (ARMCC 5.04)
+0x001DABD4,func_001DABD4,92,game,core,7_complex_caller,matched,Offset transform with literal argument and setter (ARMCC 5.04)
 0x001DAC3C,func_001DAC3C,104,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001DACA4,func_001DACA4,72,game,core,7_complex_caller,matched,Conditional boolean-field setter wrapper (ARMCC 5.04)
 0x001DACF8,func_001DACF8,72,game,core,7_complex_caller,matched,Conditional inverted-field setter wrapper (ARMCC 4.1)
