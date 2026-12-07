@@ -2018,3 +2018,20 @@ $(ARMCC40771_BATCH55_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# ARMCC 4.0 b771 -O3 small wrappers (batch 56)
+build/src/game/core/func_003C27B4.o: src/game/core/func_003C27B4_gcc_fallback.inc
+build/src/game/core/func_003F875C.o: src/game/core/func_003F875C_gcc_fallback.inc
+build/src/game/core/func_003F8D64.o: src/game/core/func_003F8D64_gcc_fallback.inc
+build/src/game/core/func_004542C8.o: src/game/core/func_004542C8_gcc_fallback.inc
+build/src/game/core/func_004CC708.o: src/game/core/func_004CC708_gcc_fallback.inc
+build/src/engine/core/func_005E8994.o: src/engine/core/func_005E8994_gcc_fallback.inc
+ARMCC40771_BATCH56_OBJS := build/src/game/core/func_003C27B4.o build/src/game/core/func_003F875C.o build/src/game/core/func_003F8D64.o build/src/game/core/func_004542C8.o build/src/game/core/func_004CC708.o build/src/engine/core/func_005E8994.o
+$(ARMCC40771_BATCH56_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

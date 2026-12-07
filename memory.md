@@ -699,11 +699,13 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   1 de `0040ECF4`, 1 de `004338C4`, 1 de `00435D80`, 1 de `00452DA0`,
   1 de `00452F40`, 1 de `004A09AC`, 1 de `004E3794`, 1 de
   `005EE620`, 1 de `001B19CC`, 1 de `003202B4`, 1 de `00337728`,
-  1 de `006761F0`, 1 de `0068C680` y 1 de `00691E64` (317 en total). Reglas
+  1 de `006761F0`, 1 de `0068C680`, 1 de `00691E64`, 1 de
+  `003C27B4`, 1 de `003F875C`, 1 de `003F8D64`, 1 de `004542C8`,
+  1 de `004CC708` y 1 de `005E8994` (323 en total). Reglas
   `ARMCC41_BATCH*`, `ARMCC41713_BATCH27/38`, `ARMCC40771_BATCH31..35`,
   `ARMCC40771_BATCH39..45/47/49`, `ARMCC40771_O0_BATCH48`,
   `ARMCC40771_BATCH50/51`, `ARMCC41713_BATCH52`,
-  `ARMCC40771_O0_BATCH53`, `ARMCC40771_BATCH54/55`,
+  `ARMCC40771_O0_BATCH53`, `ARMCC40771_BATCH54/55/56`,
   `ARMCC504_BATCH36/46`, `ARMCC504_BATCH*`,
   `ARMCC504_O1_BATCH28` y `ARMCC504_O2_BATCH30`. Bloqueados por
   regalloc: 33 (`001B4ADC`), el condicional `00576BE0` (mejor 870/1200
@@ -713,8 +715,8 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   (r4/r5, 20/2200), `001BC1B4` (175/2000), `001B4A84` (375/1900),
   `001C0FDC` (325/2500), `001B9414` (340/2500), `001DA38C`
   (560/2600), `001DAEA4` (20/2600), `001D32F8` (340/2200) y
-  `001C104C` (535/2700). Verificación: `18693 decompiled (C/C++),
-  3337 assembly stubs, 0 regressed`; unión única `5.557.731 B`.
+  `001C104C` (535/2700). Verificación: `18699 decompiled (C/C++),
+  3331 assembly stubs, 0 regressed`; unión única `5.557.723 B`.
 - **decomp.me local + compiladores ARMCC**: instancia Docker en
   `/home/daniel/decompme-local` con 14 compiladores `n3ds`;
   `tools/decompme/local_validate.py --sweep` valida por HTTP directo y

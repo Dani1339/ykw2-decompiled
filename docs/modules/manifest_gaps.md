@@ -1019,6 +1019,12 @@ convirtieron los miembros completos:
 | `0x006761F0` | 1 | 28 | `func_006761F0` | 0/700 (ARMCC 4.0 b771) |
 | `0x0068C680` | 1 | 32 | `func_0068C680` | 0/800 (ARMCC 4.0 b771, límite −4 B) |
 | `0x00691E64` | 1 | 44 | `func_00691E64` | 0/1100 (ARMCC 4.0 b771, límite −16 B) |
+| `0x003C27B4` | 1 | 24 | `func_003C27B4` | 0/600 (ARMCC 4.0 b771) |
+| `0x003F875C` | 1 | 24 | `func_003F875C` | 0/600 (ARMCC 4.0 b771) |
+| `0x003F8D64` | 1 | 24 | `func_003F8D64` | 0/600 (ARMCC 4.0 b771) |
+| `0x004542C8` | 1 | 24 | `func_004542C8` | 0/600 (ARMCC 4.0 b771) |
+| `0x004CC708` | 1 | 24 | `func_004CC708` | 0/600 (ARMCC 4.0 b771) |
+| `0x005E8994` | 1 | 16 | `func_005E8994` | 0/400 (ARMCC 4.0 b771) |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -1033,10 +1039,10 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **317 funciones** convertidas por clústeres.
+Total: **323 funciones** convertidas por clústeres.
 
-Verificación: `18693 decompiled (C/C++), 3337 assembly stubs,
-0 regressed`; unión única `5.557.731 B`; 0 solapes de catálogo.
+Verificación: `18699 decompiled (C/C++), 3331 assembly stubs,
+0 regressed`; unión única `5.557.723 B`; 0 solapes de catálogo.
 
 ### Corrección de solapes y prefijos `a3`
 
@@ -1171,7 +1177,9 @@ enlazador de un tail-call al vecino `003C5B4C` que ARMCC no reproduce.
 Los lotes 51/52 añadieron `004338C4`, `00435D80`, `00452DA0`,
 `00452F40`, `004A09AC`, `004E3794` y `005EE620`. Los lotes 53/54
 añadieron `001B19CC`, `003202B4`, `00337728`, `006761F0` y, con
-corrección de límite, `0068C680` (−4 B) y `00691E64` (−16 B).
+corrección de límite, `0068C680` (−4 B) y `00691E64` (−16 B). El
+lote 56 añadió `003C27B4`, `003F875C`, `003F8D64`, `004542C8`,
+`004CC708` y `005E8994`.
 
 Se añadió la regla `ARMCC504_BATCH22` y se alineó `ARMFLAGS` con los
 flags canónicos (`-Otime`). El resto de near-miss del barrido sigue sin
