@@ -103,26 +103,3 @@ func_005B464C:
     .word 0x008151BC
     .word 0xE59F003C
 .size func_005B464C, . - func_005B464C
-
-.global func_005B47D0
-.type func_005B47D0, %function
-func_005B47D0:
-    .word 0xE92D4010
-    .word 0xE1A04001
-    .word 0xE5900000
-    .word 0xEBEDA87E
-    .word 0xE3500000
-    .word 0x0A000003
-    .word 0xE5900008
-    .word 0xE2401C03
-    .word 0xE25110F2
-    .word 0x0A000001
-    .word 0xE3A00000
-    .word 0xE8BD8010
-    .word 0xE3A00007
-    .word 0xE5C40009
-    .word 0xE3A00001
-    .word 0xE8BD8010
-    .word 0x00815178
-    .word 0xE12FFF1E
-.size func_005B47D0, . - func_005B47D0

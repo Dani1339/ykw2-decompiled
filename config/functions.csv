@@ -16811,7 +16811,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x005ACE94,func_005ACE94,568,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x005AD0CC,func_005AD0CC,176,engine,core,7_complex_caller,matched,Complex caller (12 calls)
 0x005AD188,func_005AD188,184,engine,core,7_complex_caller,matched,Complex caller (17 calls)
-0x005AD4B4,func_005AD4B4,72,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x005AD4B4,func_005AD4B4,64,engine,core,7_complex_caller,matched,Conditional field getter/setter with 0x3F2 check (ARMCC 5.04 O1)
 0x005AD4FC,func_005AD4FC,108,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x005AD66C,func_005AD66C,112,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x005AD6DC,func_005AD6DC,800,engine,core,7_complex_caller,matched,Complex caller (33 calls)
@@ -16836,7 +16836,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x005B4528,func_005B4528,100,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x005B458C,func_005B458C,176,engine,core,7_complex_caller,matched,Complex caller (12 calls)
 0x005B464C,func_005B464C,388,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x005B47D0,func_005B47D0,72,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x005B47D0,func_005B47D0,64,engine,core,7_complex_caller,matched,Conditional field getter/setter with 0x3F2 check (ARMCC 5.04 O1)
 0x005B4818,func_005B4818,72,engine,core,7_complex_caller,matched,Complex caller (7 calls)
 0x005B4870,func_005B4870,104,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x005B48D8,func_005B48D8,284,engine,core,7_complex_caller,matched,Complex caller (12 calls)

@@ -680,26 +680,27 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   2 de `001BC6CC`, 2 de `001DACF8`, 2 de `001DAD4C`, 2 de `001DADA0`,
   2 de `001E064C`, 2 de `001B4654`, 3 de `001C4E54`, 2 de
   `001DACA4`, 2 de `001C588C`, 3 de `001DAB04`, 3 de `001DB1DC`,
-  37 de `001C0338` y 6 de `001D2D9C` (215 en total). Reglas
-  `ARMCC41_BATCH*`, `ARMCC41713_BATCH27` y `ARMCC504_BATCH*` en el
-  Makefile. Bloqueados por regalloc: 33 (`001B4ADC`), 16/10
-  (`0058C7xx`), el condicional `00576BE0`, `0040D9D0` (r0/r1) y
-  `001BE794` (r4/r5/r7). Near-miss del barrido: `001BE794` (40/2500),
-  `0032EE98` (60/1100), `002F5344` (160/700), `0024914C` (220/900),
-  `0066D3B8` (700/1300), `001ED41C` (120/2000), `001C0E0C` (r4/r5,
-  20/2200), `001C0E70`/`001B92F0` (r5/r6, 20/2100), `001BC1B4`
-  (175/2000), `001B4A84` (375/1900), `001C0FDC` (325/2500),
-  `001B9414` (355/2500), `001DA38C` (25/2600) y `001DAEA4`
-  (20/2600). Verificación: `18587 decompiled (C/C++), 3443 assembly
-  stubs, 0 regressed`; unión única `5.558.103 B`.
-- **decomp.me local + ARMCC 5.04**: instancia Docker en
+  37 de `001C0338`, 6 de `001D2D9C` y 2 de `005AD4B4` (217 en total).
+  Reglas `ARMCC41_BATCH*`, `ARMCC41713_BATCH27`, `ARMCC504_BATCH*` y
+  `ARMCC504_O1_BATCH28` en el Makefile. Bloqueados por regalloc: 33
+  (`001B4ADC`), 16/10 (`0058C7xx`), el condicional `00576BE0`,
+  `0040D9D0` (r0/r1) y `001BE794` (r4/r5/r7). Near-miss del barrido:
+  `001BE794` (40/2500), `0032EE98` (60/1100), `002F5344` (160/700),
+  `0024914C` (220/900), `0066D3B8` (700/1300), `001ED41C` (120/2000),
+  `001C0E0C` (r4/r5, 20/2200), `001C0E70`/`001B92F0` (r5/r6,
+  20/2100), `001BC1B4` (175/2000), `001B4A84` (375/1900),
+  `001C0FDC` (325/2500), `001B9414` (355/2500), `001DA38C`
+  (25/2600) y `001DAEA4` (20/2600). Verificación:
+  `18589 decompiled (C/C++), 3441 assembly stubs, 0 regressed`; unión
+  única `5.558.087 B`.
+- **decomp.me local + ARMCC 5.04/4.1 b713**: instancia Docker en
   `/home/daniel/decompme-local` con 14 compiladores `n3ds`;
   `tools/decompme/local_validate.py --sweep` valida por HTTP directo.
   El barrido encontró que `001C4E54` (3), `001DACA4` (2), `001C588C`
-  (2), `001DAB04` (3), `001DB1DC` (3), `001C0338` (37) y
-  `001D2D9C` (6, con **4.1 b713**) casan con versiones concretas; se
-  añadieron `ARMCC504_BATCH22..26` y `ARMCC41713_BATCH27`, y `ARMFLAGS`
-  ahora incluye `-Otime`. Los trucos `s32 *s = self;` y
+  (2), `001DAB04` (3), `001DB1DC` (3) y `001C0338` (37) casan con
+  5.04; `001D2D9C` (6) con 4.1 b713; y `005AD4B4` (2) con 5.04 `-O1`.
+  Se añadieron `ARMCC504_BATCH22..28`, `ARMCC41713_BATCH27` y
+  `ARMFLAGS` ahora incluye `-Otime`. Los trucos `s32 *s = self;` y
   `s32 *p = a1[1]; s32 obj = *p;` fueron clave para forzar `r4`/`r5`.
 - **Límites y solapes**: se separaron los fall-through de `func_0013EC38`
   / `svcBreak` y `func_0013EC50` / `func_0013EC5C`, se eliminó el falso

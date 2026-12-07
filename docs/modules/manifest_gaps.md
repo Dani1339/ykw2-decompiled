@@ -949,6 +949,7 @@ convirtieron los miembros completos:
 | `0x001DB1DC` | 3 | 88 | `func_001DB1DC` | 0/2200 (ARMCC 5.04) |
 | `0x001C0338` | 37 | 72 | `func_001C0338` | 0/1800 (ARMCC 5.04) |
 | `0x001D2D9C` | 6 | 72 | `func_001D2D9C` | 0/1800 (ARMCC 4.1 b713) |
+| `0x005AD4B4` | 2 | 64 | `func_005AD4B4` | 0/1600 (ARMCC 5.04 O1) |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -963,10 +964,10 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **215 funciones** convertidas por clústeres.
+Total: **217 funciones** convertidas por clústeres.
 
-Verificación: `18587 decompiled (C/C++), 3443 assembly stubs,
-0 regressed`; unión única `5.558.103 B`; 0 solapes de catálogo.
+Verificación: `18589 decompiled (C/C++), 3441 assembly stubs,
+0 regressed`; unión única `5.558.087 B`; 0 solapes de catálogo.
 
 ### Corrección de solapes y prefijos `a3`
 
@@ -1035,6 +1036,15 @@ compilado con **ARMCC 4.1 b713**:
 | `001D2D9C` | 6 | 72 | 0/1800 con `armcc_41_713` |
 
 Se añadió `ARMCC41713_BATCH27` y el toolchain 4.1 b713 a `tools/armcc/`.
+
+El barrido de niveles de optimización encontró un par que solo casa con
+**ARMCC 5.04 `-O1`**:
+
+| Clúster | Funciones | Bytes | Resultado |
+| :--- | ---: | ---: | :--- |
+| `005AD4B4` | 2 | 64 | 0/1600 con `armcc_504_82 -O1` |
+
+Se añadió `ARMCC504_O1_BATCH28` con flags `--cpu=mpcore -O1 --gnu`.
 
 Se añadió la regla `ARMCC504_BATCH22` y se alineó `ARMFLAGS` con los
 flags canónicos (`-Otime`). El resto de near-miss del barrido sigue sin

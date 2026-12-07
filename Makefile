@@ -1600,3 +1600,16 @@ $(ARMCC41713_BATCH27_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC 4.1 b713 not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# Bulk ARMCC 5.04 -O1 batch: conditional field getter/setter pair.
+build/src/engine/core/func_005AD4B4.o: src/engine/core/func_005AD4B4_gcc_fallback.inc
+build/src/engine/core/func_005B47D0.o: src/engine/core/func_005B47D0_gcc_fallback.inc
+ARMCC504_O1_BATCH28_OBJS := build/src/engine/core/func_005AD4B4.o build/src/engine/core/func_005B47D0.o
+$(ARMCC504_O1_BATCH28_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu=mpcore -O1 --gnu -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC 5.04 not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
