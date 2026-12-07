@@ -375,3 +375,6 @@ func_00595944,0x00595940,48,src/engine/core/func_00595944.c,armcc_40771_o2_codeg
 func_00595ADC,0x00595AD8,48,src/engine/core/func_00595ADC.c,armcc_40771_o2_codegen
 func_00595C1C,0x00595C18,48,src/engine/core/func_00595C1C.c,armcc_40771_o2_codegen
 func_0059645C,0x00596458,48,src/engine/core/func_0059645C.c,armcc_40771_o2_codegen
+func_0058C748,0x0058C744,48,src/engine/core/func_0058C748.c,armcc_40771_o2_codegen
+func_00595888,0x00595884,48,src/engine/core/func_00595888.c,armcc_40771_o2_codegen
+func_00596138,0x00596134,48,src/engine/core/func_00596138.c,armcc_40771_o2_codegen

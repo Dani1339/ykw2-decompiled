@@ -1,4 +1,3 @@
 address_a,symbol_a,size_a,address_b,symbol_b,size_b,overlap_bytes,relation
-0x0058C748,func_0058C748,76,0x0058C790,func_0058C794,48,4,partial
 0x005958BC,func_005958BC,88,0x00595910,func_00595914,48,4,partial
 0x00595FD4,func_00595FD4,116,0x00596044,func_00596048,48,4,partial

@@ -1705,3 +1705,17 @@ $(ARMCC40771_BATCH33_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC 4.0 b771 not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# Bulk ARMCC 4.0 b771 -O2 batch: remaining simple state-byte setters (3).
+build/src/engine/core/func_0058C748.o: src/engine/core/func_0058C748_gcc_fallback.inc
+build/src/engine/core/func_00595888.o: src/engine/core/func_00595888_gcc_fallback.inc
+build/src/engine/core/func_00596138.o: src/engine/core/func_00596138_gcc_fallback.inc
+ARMCC40771_BATCH34_OBJS := build/src/engine/core/func_0058C748.o build/src/engine/core/func_00595888.o build/src/engine/core/func_00596138.o
+$(ARMCC40771_BATCH34_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O2 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC 4.0 b771 not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

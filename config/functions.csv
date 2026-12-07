@@ -16450,7 +16450,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0058C58C,func_0058C58C,152,engine,core,7_complex_caller,matched,Complex caller (6 calls)
 0x0058C62C,func_0058C62C,216,engine,core,7_complex_caller,matched,Complex caller (15 calls
 0x0058C70C,func_0058C70C,24,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x0058C748,func_0058C748,76,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0058C744,func_0058C748,48,engine,core,7_complex_caller,matched,Global lookup and state-byte set (ARMCC 4.0 b771 O2)
 0x0058C790,func_0058C794,48,engine,core,7_complex_caller,matched,Global lookup and state-byte clear (ARMCC 4.0 b771 O2)
 0x0058C7C0,func_0058C7C4,48,engine,core,7_complex_caller,matched,Global lookup and state-byte set (ARMCC 4.0 b771 O2)
 0x0058C7FC,func_0058C7FC,52,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -16608,7 +16608,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x005954E8,func_005954E8,176,engine,core,7_complex_caller,matched,Complex caller (4 calls
 0x0059559C,func_0059559C,328,engine,core,7_complex_caller,matched,Complex caller (14 calls
 0x00595704,func_00595704,348,engine,core,7_complex_caller,matched,Complex caller (16 calls
-0x00595888,func_00595888,52,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00595884,func_00595888,48,engine,core,7_complex_caller,matched,Global lookup and state-byte set (ARMCC 4.0 b771 O2)
 0x005958BC,func_005958BC,88,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x00595910,func_00595914,48,engine,core,7_complex_caller,matched,Global lookup and state-byte clear (ARMCC 4.0 b771 O2)
 0x00595940,func_00595944,48,engine,core,7_complex_caller,matched,Global lookup and state-byte set (ARMCC 4.0 b771 O2)
@@ -16635,7 +16635,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00596074,func_00596078,48,engine,core,7_complex_caller,matched,Global lookup and state-byte set (ARMCC 4.0 b771 O2)
 0x005960B0,func_005960B0,52,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00596104,func_00596108,48,engine,core,7_complex_caller,matched,Global lookup and state-byte clear (ARMCC 4.0 b771 O2)
-0x00596138,func_00596138,48,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00596134,func_00596138,48,engine,core,7_complex_caller,matched,Global lookup and state-byte set (ARMCC 4.0 b771 O2)
 0x00596168,func_00596168,56,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x005961A0,func_005961A0,52,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x005961FC,func_005961FC,216,engine,core,7_complex_caller,matched,Complex caller (9 calls

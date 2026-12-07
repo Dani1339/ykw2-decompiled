@@ -6315,6 +6315,23 @@
       }
     },
     {
+      "name": "engine/core/func_0058C748",
+      "target_path": "expected/func_0058C748.o",
+      "base_path": "build/src/engine/core/func_0058C748.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/engine/core/func_0058C748.c",
+        "progress_categories": [
+          "engine"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "engine/core/func_0058C794",
       "target_path": "expected/func_0058C794.o",
       "base_path": "build/src/engine/core/func_0058C794.o",
@@ -6672,6 +6689,23 @@
       }
     },
     {
+      "name": "engine/core/func_00595888",
+      "target_path": "expected/func_00595888.o",
+      "base_path": "build/src/engine/core/func_00595888.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/engine/core/func_00595888.c",
+        "progress_categories": [
+          "engine"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "engine/core/func_00595914",
       "target_path": "expected/func_00595914.o",
       "base_path": "build/src/engine/core/func_00595914.o",
@@ -6831,6 +6865,23 @@
       "metadata": {
         "complete": true,
         "source_path": "src/engine/core/func_00596108.c",
+        "progress_categories": [
+          "engine"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "engine/core/func_00596138",
+      "target_path": "expected/func_00596138.o",
+      "base_path": "build/src/engine/core/func_00596138.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/engine/core/func_00596138.c",
         "progress_categories": [
           "engine"
         ]
