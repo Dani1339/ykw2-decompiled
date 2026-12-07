@@ -319,17 +319,3 @@ func_0068D544:
     .word 0x0082C724
     .word 0xE59F0014
 .size func_0068D544, . - func_0068D544
-
-.global func_0068D588
-.type func_0068D588, %function
-func_0068D588:
-    .word 0xE92D4010
-    .word 0xFAE9D897
-    .word 0xE59F200C
-    .word 0xE59F100C
-    .word 0xE8BD4010
-    .word 0xEAF1D546
-    .word 0x0082CFFE
-    .word 0x00100000
-    .word 0x00103B01
-.size func_0068D588, . - func_0068D588

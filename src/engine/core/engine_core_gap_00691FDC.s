@@ -3848,22 +3848,6 @@ func_006959BC:
 .word 0x00340D18
 .word 0xE59F0014
 .size func_006959BC, . - func_006959BC
-
-.global func_006959E4
-.type func_006959E4, %function
-func_006959E4:
-.word 0xE92D4010
-.word 0xFAE9B780
-.word 0xE59F200C
-.word 0xE59F100C
-.word 0xE8BD4010
-.word 0xEAF1B42F
-.word 0x0082C6D4
-.word 0x00100000
-.word 0x00103B01
-.word 0xE28F0028
-.size func_006959E4, . - func_006959E4
-
 .global func_00695A0C
 .type func_00695A0C, %function
 func_00695A0C:

@@ -208,23 +208,6 @@ func_00678A40:
     .word 0xE3A03014
     .word 0xE3A02008
 .size func_00678A40, . - func_00678A40
-
-.global func_00678B00
-.type func_00678B00, %function
-func_00678B00:
-    .word 0xE92D4010
-    .word 0xFAEA1DEE
-    .word 0xE3A01000
-    .word 0xE28030A0
-    .word 0xE1A02001
-    .word 0xE8830006
-    .word 0xE58010A8
-    .word 0xE8BD8010
-    .word 0x0088DA70
-    .word 0x001AA838
-    .word 0xE28F0064
-.size func_00678B00, . - func_00678B00
-
 .global func_00678B2C
 .type func_00678B2C, %function
 func_00678B2C:

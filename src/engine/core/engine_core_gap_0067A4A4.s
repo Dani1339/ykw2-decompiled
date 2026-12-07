@@ -8469,37 +8469,3 @@ func_00681620:
 .word 0x00815614
 .word 0xE59F0014
 .size func_00681620, . - func_00681620
-
-.global func_006828C0
-.type func_006828C0, %function
-func_006828C0:
-.word 0xE92D4010
-.word 0xFAEA03C9
-.word 0xE59F200C
-.word 0xE59F100C
-.word 0xE8BD4010
-.word 0xEAF20078
-.word 0x0083ED00
-.word 0x00100000
-.word 0x00103B01
-.word 0xE59F0014
-.size func_006828C0, . - func_006828C0
-
-.global func_006828E8
-.type func_006828E8, %function
-func_006828E8:
-.word 0xE92D4010
-.word 0xFAEA03BF
-.word 0xE59F200C
-.word 0xE59F100C
-.word 0xE8BD4010
-.word 0xEAF2006E
-.word 0x0082CFFD
-.word 0x00100000
-.word 0x00103B01
-.word 0xE59F0008
-.word 0xE3A01000
-.word 0xE5801000
-.word 0xE12FFF1E
-.word 0x0082CEC0
-.size func_006828E8, . - func_006828E8

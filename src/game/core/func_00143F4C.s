@@ -13,5 +13,4 @@ func_00143F4C:
     .word 0xEB06F2DF
     .word 0xE1A00004
     .word 0xE8BD8010
-    .word 0x00158CF4
 .size func_00143F4C, . - func_00143F4C

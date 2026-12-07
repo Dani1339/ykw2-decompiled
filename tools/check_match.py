@@ -271,15 +271,32 @@ def main():
                     ):
                         exp_word = struct.unpack_from("<I", expected_slice, rel_off)[0]
                         act_word = struct.unpack_from("<I", actual_slice, rel_off)[0]
-                        # Verify branch condition and opcode prefix match (top 8 bits, or top 7 bits for BLX with H bit)
-                        if (exp_word & 0xFF000000) == (act_word & 0xFF000000) or \
-                           ((exp_word & 0xFE000000) == 0xFA000000 and (act_word & 0xFE000000) == 0xFA000000):
+                        exp_is_blx = (exp_word & 0xFE000000) == 0xFA000000
+                        act_is_blx = (act_word & 0xFE000000) == 0xFA000000
+                        exp_is_bl = (exp_word & 0xFF000000) == 0xEB000000
+                        act_is_bl = (act_word & 0xFF000000) == 0xEB000000
+                        # R_ARM_CALL also permits linker relaxation of BL to BLX
+                        # when the branch target is Thumb code, so treat that
+                        # pair as an equivalent relocatable branch.
+                        opcode_match = (
+                            (exp_word & 0xFF000000) == (act_word & 0xFF000000)
+                            or (exp_is_blx and act_is_blx)
+                            or (exp_is_bl and act_is_blx)
+                            or (exp_is_blx and act_is_bl)
+                        )
+                        if opcode_match:
                             for b in range(4):
                                 reloc_byte_indices.add(rel_off + b)
                             imm24 = exp_word & 0x00FFFFFF
                             if imm24 & 0x800000:
                                 imm24 -= 0x1000000
-                            target_addr = addr + rel_off + 8 + imm24 * 4
+                            if exp_is_blx:
+                                h_bit = (exp_word >> 24) & 1
+                                target_addr = (
+                                    addr + rel_off + 8 + imm24 * 4 + h_bit * 2
+                                )
+                            else:
+                                target_addr = addr + rel_off + 8 + imm24 * 4
                             reloc_details.append(
                                 f"{r['symbol']} -> 0x{target_addr:08X}"
                             )

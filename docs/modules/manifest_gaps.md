@@ -1039,10 +1039,21 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **467 funciones** convertidas por clústeres.
+Total: **485 funciones** convertidas por clústeres.
 
-Verificación: `18844 decompiled (C/C++), 3186 assembly stubs,
-0 regressed`; unión única `5.557.499 B`; 0 solapes de catálogo.
+Verificación: `18862 decompiled (C/C++), 3168 assembly stubs,
+0 regressed`; unión única `5.557.379 B`; 0 solapes de catálogo.
+
+### 9. Relajación `bl`/`blx` y wrappers del CRT Thumb
+
+`tools/check_match.py` acepta ahora la equivalencia `bl`↔`blx` para
+`R_ARM_CALL`, que es la relajación estándar del enlazador cuando el
+destino es código Thumb. Esto desbloqueó 18 wrappers que llaman a
+`func_001002C4`, `func_00100738`, `func_001037F0` y `func_00100100`
+(CRT Thumb): 4 wrappers triviales, 11 wrappers de inicialización,
+`005D13A8`, `00114098` (`"%d.%02d.%02d"`) y 4 duplicados de 40 B con
+corrección de límite −4 B (`006828BC`, `006828E4`, `0068D584`,
+`006959E0`).
 
 ### 8. Familias ARMCC 5.04 y GCC APCS-GNU (86 % push)
 
@@ -1224,8 +1235,10 @@ lote 56 añadió `003C27B4`, `003F875C`, `003F8D64`, `004542C8`,
 familia de registros fijos `r5`/`r6` con GCC APCS-GNU. Los lotes
 58–63 añadieron 99 funciones más (36 con ajuste `fp`, 15 de dos
 llamadas, 30 accesores noreturn con ARMCC 5.04, 4 recuperadas, 6
-thunks de 5 argumentos y 6 accesores/setters). Estado: **18.844 /
-22.030 = 85,54 %**; faltan 102 para el 86 %.
+thunks de 5 argumentos y 6 accesores/setters). Los lotes 64–67
+añadieron 18 wrappers del CRT Thumb gracias a la relajación
+`bl`↔`blx`. Estado: **18.862 / 22.030 = 85,62 %**; faltan 84 para
+el 86 %.
 
 Se añadió la regla `ARMCC504_BATCH22` y se alineó `ARMFLAGS` con los
 flags canónicos (`-Otime`). El resto de near-miss del barrido sigue sin
