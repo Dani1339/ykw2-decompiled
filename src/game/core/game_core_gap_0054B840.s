@@ -82,18 +82,3 @@ func_0054B8BC:
     .word 0x00000393
     .word 0xE59F1020
 .size func_0054B8BC, . - func_0054B8BC
-
-.global func_0054B968
-.type func_0054B968, %function
-func_0054B968:
-    .word 0xE92D4010
-    .word 0xE5911000
-    .word 0xE3510000
-    .word 0x0A000002
-    .word 0xE1D112D2
-    .word 0xE8BD4010
-    .word 0xEAEF1CCA
-    .word 0xE320F000
-    .word 0xEBF6C867
-    .word 0x008151AC
-.size func_0054B968, . - func_0054B968

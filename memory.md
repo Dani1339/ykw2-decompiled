@@ -705,7 +705,7 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   de la familia de registros fijos `r5`/`r6` (368 en total), más 99
   de las familias ARMCC 5.04 / GCC APCS-GNU (467 en total), más 18
   wrappers del CRT Thumb (485 en total), más 26 wrappers de cola
-  y constructores (511 en total). Reglas
+  y constructores (511 en total), más 7 wrappers (518 en total). Reglas
   `ARMCC41_BATCH*`, `ARMCC41713_BATCH27/38`, `ARMCC40771_BATCH31..35`,
   `ARMCC40771_BATCH39..45/47/49`, `ARMCC40771_O0_BATCH48`,
   `ARMCC40771_BATCH50/51`, `ARMCC41713_BATCH52`,
@@ -745,6 +745,8 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   extrajo y descomprimió (coincide con `code.raw.bin`), pero no
   contiene la cadena de versión de ARMCC; la única versión es
   `1.2.7.f-NINTENDO-CTR-SDK-v1`.
+  Tras los lotes 75–76: **18.895 / 22.030 = 85,77 %**, 3.135 stubs,
+  0 regresiones, unión `5.557.215 B`; faltan 51 para el 86 %.
 - **decomp.me local + compiladores ARMCC**: instancia Docker en
   `/home/daniel/decompme-local` con 14 compiladores `n3ds`;
   `tools/decompme/local_validate.py --sweep` valida por HTTP directo y

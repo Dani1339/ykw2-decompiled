@@ -169,17 +169,3 @@ func_004E413C:
     .word 0xEAF0BAC6
     .word 0x008156D9
 .size func_004E413C, . - func_004E413C
-
-.global func_004E4198
-.type func_004E4198, %function
-func_004E4198:
-    .word 0xE92D4070
-    .word 0xE1A04001
-    .word 0xE1A05000
-    .word 0xEBFCAFE0
-    .word 0xE1A02000
-    .word 0xE1A01004
-    .word 0xE1A00005
-    .word 0xE8BD4070
-    .word 0xEAF480B5
-.size func_004E4198, . - func_004E4198

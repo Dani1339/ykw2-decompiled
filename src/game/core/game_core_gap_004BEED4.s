@@ -70,21 +70,6 @@ func_004BF068:
     .word 0xEBF8FAA4
     .word 0x0081527C
 .size func_004BF068, . - func_004BF068
-
-.global func_004BF09C
-.type func_004BF09C, %function
-func_004BF09C:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE59F0010
-    .word 0xEBFD4F96
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEA03DDE3
-    .word 0xB3E9494F
-.size func_004BF09C, . - func_004BF09C
-
 .global func_004BF0C0
 .type func_004BF0C0, %function
 func_004BF0C0:

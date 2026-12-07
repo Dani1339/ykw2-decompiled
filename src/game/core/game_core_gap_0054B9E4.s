@@ -305,18 +305,3 @@ func_0054BD7C:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_0054BD7C, . - func_0054BD7C
-
-.global func_0054BE60
-.type func_0054BE60, %function
-func_0054BE60:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE1A00002
-    .word 0xEB036609
-    .word 0xE20000FF
-    .word 0xEBF9A0D8
-    .word 0xE1A00004
-    .word 0xEB033536
-    .word 0xE3A00001
-    .word 0xE8BD8010
-.size func_0054BE60, . - func_0054BE60

@@ -1039,10 +1039,10 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **511 funciones** convertidas por clústeres.
+Total: **518 funciones** convertidas por clústeres.
 
-Verificación: `18888 decompiled (C/C++), 3142 assembly stubs,
-0 regressed`; unión única `5.557.235 B`; 0 solapes de catálogo.
+Verificación: `18895 decompiled (C/C++), 3135 assembly stubs,
+0 regressed`; unión única `5.557.215 B`; 0 solapes de catálogo.
 
 ### 10. Relajación `nop`↔rama y wrappers de cola
 
@@ -1249,8 +1249,9 @@ llamadas, 30 accesores noreturn con ARMCC 5.04, 4 recuperadas, 6
 thunks de 5 argumentos y 6 accesores/setters). Los lotes 64–67
 añadieron 18 wrappers del CRT Thumb gracias a la relajación
 `bl`↔`blx`. Los lotes 68–74 añadieron 26 wrappers de cola y
-constructores, usando también la relajación `nop`↔rama. Estado:
-**18.888 / 22.030 = 85,74 %**; faltan 58 para el 86 %.
+constructores, usando también la relajación `nop`↔rama. Los lotes
+75–76 añadieron 7 wrappers más. Estado:
+**18.895 / 22.030 = 85,77 %**; faltan 51 para el 86 %.
 
 Se añadió la regla `ARMCC504_BATCH22` y se alineó `ARMFLAGS` con los
 flags canónicos (`-Otime`). El resto de near-miss del barrido sigue sin
