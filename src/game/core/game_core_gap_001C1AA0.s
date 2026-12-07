@@ -157,31 +157,6 @@ func_001C1C78:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001C1C78, . - func_001C1C78
-
-.global func_001C1CCC
-.type func_001C1CCC, %function
-func_001C1CCC:
-    .word 0xE92D4070
-    .word 0xE1A06000
-    .word 0xE5910004
-    .word 0xE1A04001
-    .word 0xE5905000
-    .word 0xE1A00002
-    .word 0xEB118DEC
-    .word 0xE1A01000
-    .word 0xE1A00005
-    .word 0xEB113FED
-    .word 0xE1A02000
-    .word 0xE1A01004
-    .word 0xE1A00006
-    .word 0xEB0109E3
-    .word 0xE3A00001
-    .word 0xE8BD8070
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_001C1CCC, . - func_001C1CCC
-
 .global func_001C1D18
 .type func_001C1D18, %function
 func_001C1D18:

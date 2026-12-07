@@ -929,6 +929,10 @@ convirtieron los miembros completos:
 | `0x00548334` | 2 | 48 | `func_00548334` | 0/1200 |
 | `0x00595CB0` | 2 | 44 | `func_00595CB0` | 0/1000 |
 | `0x0021418C` | 2 | 64 | `func_0021418C` | 0/1600 |
+| `0x001B1E2C` | 2 | 56 | `func_001B1E2C` | 0/1400 |
+| `0x001C0CBC` | 2 | 64 | `func_001C0CBC` | 0/1600 |
+| `0x001C6B28` | 2 | 68 | `func_001C6B28` | 0/1700 |
+| `0x001AFC5C` | 2 | 76 | `func_001AFC5C` | 0/1900 |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -943,10 +947,10 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **133 funciones** convertidas por clústeres.
+Total: **141 funciones** convertidas por clústeres.
 
-Verificación: `18505 decompiled (C/C++), 3525 assembly stubs,
-0 regressed`; unión única `5.559.039 B`; 0 solapes de catálogo.
+Verificación: `18513 decompiled (C/C++), 3517 assembly stubs,
+0 regressed`; unión única `5.558.967 B`; 0 solapes de catálogo.
 
 ### Corrección de solapes y prefijos `a3`
 

@@ -1374,3 +1374,24 @@ $(ARMCC41_BATCH15_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# Bulk ARMCC 4.1 batch: guard-trimmed transform wrappers (game/core).
+build/src/game/core/func_001B1E2C.o: src/game/core/func_001B1E2C_gcc_fallback.inc
+build/src/game/core/func_001B2634.o: src/game/core/func_001B2634_gcc_fallback.inc
+build/src/game/core/func_001C0CBC.o: src/game/core/func_001C0CBC_gcc_fallback.inc
+build/src/game/core/func_001C1CCC.o: src/game/core/func_001C1CCC_gcc_fallback.inc
+build/src/game/core/func_001C6B28.o: src/game/core/func_001C6B28_gcc_fallback.inc
+build/src/game/core/func_001EA134.o: src/game/core/func_001EA134_gcc_fallback.inc
+build/src/game/core/func_001AFC5C.o: src/game/core/func_001AFC5C_gcc_fallback.inc
+build/src/game/core/func_001C3404.o: src/game/core/func_001C3404_gcc_fallback.inc
+ARMCC41_BATCH16_OBJS := build/src/game/core/func_001B1E2C.o build/src/game/core/func_001B2634.o build/src/game/core/func_001C0CBC.o build/src/game/core/func_001C1CCC.o build/src/game/core/func_001C6B28.o build/src/game/core/func_001EA134.o build/src/game/core/func_001AFC5C.o build/src/game/core/func_001C3404.o
+$(ARMCC41_BATCH16_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.1/b1049/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.1/b1049/bin/armcc.exe $(ARMFLAGS) $< -o $@; \
+	elif [ -f "tools/armcc/4.0/b821/bin/armcc.exe" ]; then \
+		$(ARMCC) $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
