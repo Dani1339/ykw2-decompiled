@@ -702,7 +702,8 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   1 de `006761F0`, 1 de `0068C680`, 1 de `00691E64`, 1 de
   `003C27B4`, 1 de `003F875C`, 1 de `003F8D64`, 1 de `004542C8`,
   1 de `004CC708` y 1 de `005E8994` (323 en total), más 45 comandos
-  de la familia de registros fijos `r5`/`r6` (368 en total). Reglas
+  de la familia de registros fijos `r5`/`r6` (368 en total), más 99
+  de las familias ARMCC 5.04 / GCC APCS-GNU (467 en total). Reglas
   `ARMCC41_BATCH*`, `ARMCC41713_BATCH27/38`, `ARMCC40771_BATCH31..35`,
   `ARMCC40771_BATCH39..45/47/49`, `ARMCC40771_O0_BATCH48`,
   `ARMCC40771_BATCH50/51`, `ARMCC41713_BATCH52`,
@@ -722,6 +723,13 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   Cierre de objetivo: **18.744 / 22.030 = 85,08 %** con 3.286 stubs,
   0 regresiones y unión `5.557.723 B`; `tools/check_match.py` acepta
   `R_ARM_PC24` como rama relocalizable.
+  Estado tras los lotes 58–63: **18.844 / 22.030 = 85,54 %** con
+  3.186 stubs, 0 regresiones y unión `5.557.499 B`. Faltan 102
+  funciones para el 86 % (18.946). Bloqueos: clúster C++ de 92 B
+  (33 miembros, asignación descendente de registros no reproducible
+  por ARMCC 4.0/4.1/5.04), bloques de 164 B que concatenan varias
+  funciones, 3 comandos con `r5=r6=16` (GCC colapsa los `mov`) y
+  llamadas `blx` a Thumb que el enlazador relaja desde `bl`.
 - **decomp.me local + compiladores ARMCC**: instancia Docker en
   `/home/daniel/decompme-local` con 14 compiladores `n3ds`;
   `tools/decompme/local_validate.py --sweep` valida por HTTP directo y

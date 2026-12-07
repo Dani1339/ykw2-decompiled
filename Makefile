@@ -2084,3 +2084,106 @@ build/src/game/core/func_001A5580.o: CFLAGS += -mabi=apcs-gnu -O1
 build/src/game/core/func_001A5678.o: CFLAGS += -mabi=apcs-gnu -O1
 build/src/game/core/func_001A568C.o: CFLAGS += -mabi=apcs-gnu -O1
 build/src/game/core/func_001A589C.o: CFLAGS += -mabi=apcs-gnu -O1
+
+# GCC APCS-GNU register-VM command family (batch 58)
+build/src/game/core/func_00198084.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019809C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001981A8.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001981C0.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001982CC.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001983D8.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001983F0.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_00198630.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019874C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_00198764.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_00198994.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_00198AA0.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019E684.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019E69C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019E7A8.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019E7C0.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019E8CC.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019E9D8.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019E9F0.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019EC30.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019ED4C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019ED64.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019EF94.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019F0A0.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4C84.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4C9C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4DA8.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4DC0.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4ECC.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4FD8.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4FF0.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A5230.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A534C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A5364.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A5594.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A56A0.o: CFLAGS += -mabi=apcs-gnu -O1
+
+# GCC APCS-GNU register-VM two-call family (batch 58b)
+build/src/game/core/func_00197820.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_00197838.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_00197850.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_00197880.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019DE20.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019DE38.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019DE50.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019DE80.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4420.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4438.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4450.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4480.o: CFLAGS += -mabi=apcs-gnu -O1
+
+# ARMCC 5.04 b82 -O3 null-checked accessor family (batch 59)
+ARMCC504_BATCH59_OBJS := build/src/game/core/func_003ADF44.o build/src/game/core/func_003ADF7C.o build/src/game/core/func_003AE0AC.o build/src/game/core/func_003AE0E4.o build/src/game/core/func_003AE2C0.o build/src/game/core/func_003AE47C.o build/src/game/core/func_003AEA24.o build/src/game/core/func_003AEBDC.o build/src/game/core/func_003AF314.o build/src/game/core/func_003AF388.o build/src/game/core/func_0052FF6C.o build/src/game/core/func_0055D0D8.o build/src/game/core/func_0055D480.o build/src/game/core/func_00576BE0.o build/src/game/core/func_00576C18.o build/src/game/core/func_00576C50.o build/src/game/core/func_00576C88.o build/src/game/core/func_00576D20.o build/src/game/core/func_00576E34.o build/src/game/core/func_00576E6C.o build/src/game/core/func_00576EA4.o build/src/game/core/func_005770C4.o build/src/game/core/func_0057713C.o build/src/game/core/func_00577414.o build/src/game/core/func_0057744C.o build/src/engine/core/func_0065E5EC.o build/src/engine/core/func_0065E624.o build/src/engine/core/func_0066D3B8.o build/src/engine/core/func_0066D3F0.o build/src/engine/core/func_0066D428.o
+$(ARMCC504_BATCH59_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# ARMCC 4.0 b771 -O3 recovered matches (batch 60)
+ARMCC40771_BATCH60_OBJS := build/src/engine/core/func_0062F93C.o build/src/engine/core/func_0065C99C.o build/src/ctr/nn_nex/func_003310D4.o build/src/ctr/nn_nex/func_0033CBF8.o
+$(ARMCC40771_BATCH60_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# GCC APCS-GNU fp-switch tail family (batch 61)
+build/src/game/core/func_00197898.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001978B4.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019DE98.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019DEB4.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4498.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A44B4.o: CFLAGS += -mabi=apcs-gnu -O1
+
+# ARMCC 5.04 b82 -O3 thunks (batch 62)
+$(ARMCC504_BATCH62_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# ARMCC 5.04 b82 -O3 accessors (batch 63)
+ARMCC504_BATCH63_OBJS := build/src/game/core/func_003AF798.o build/src/game/core/func_00418960.o build/src/game/core/func_004140AC.o build/src/game/core/func_0041C4C0.o build/src/game/core/func_003B5388.o build/src/ctr/nn_cecd/func_002D94B4.o
+$(ARMCC504_BATCH63_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

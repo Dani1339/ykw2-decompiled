@@ -533,13 +533,3 @@ func_0033CBC4:
     .word 0xE8BD8010
     .word 0x007F9524
 .size func_0033CBC4, . - func_0033CBC4
-.global func_0033CBF8
-.type func_0033CBF8, %function
-func_0033CBF8:
-    .word 0xE92D4010
-    .word 0xEB005393
-    .word 0xE59F1004
-    .word 0xE5801000
-    .word 0xE8BD8010
-    .word 0x007F9574
-.size func_0033CBF8, . - func_0033CBF8

@@ -127,22 +127,3 @@ func_0052FE74:
     .word 0x008156D9
     .word 0xE59F0030
 .size func_0052FE74, . - func_0052FE74
-
-.global func_0052FF6C
-.type func_0052FF6C, %function
-func_0052FF6C:
-    .word 0xE92D4010
-    .word 0xE5900000
-    .word 0xE3500000
-    .word 0x0A000006
-    .word 0xE5900010
-    .word 0xE3500000
-    .word 0x0A000002
-    .word 0xE2801F51
-    .word 0xEBFA00AE
-    .word 0xE3A00001
-    .word 0xE8BD8010
-    .word 0xE320F000
-    .word 0xEBF736E2
-    .word 0x0081521C
-.size func_0052FF6C, . - func_0052FF6C

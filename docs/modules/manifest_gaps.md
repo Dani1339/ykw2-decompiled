@@ -1039,10 +1039,30 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **368 funciones** convertidas por clústeres.
+Total: **467 funciones** convertidas por clústeres.
 
-Verificación: `18744 decompiled (C/C++), 3286 assembly stubs,
-0 regressed`; unión única `5.557.723 B`; 0 solapes de catálogo.
+Verificación: `18844 decompiled (C/C++), 3186 assembly stubs,
+0 regressed`; unión única `5.557.499 B`; 0 solapes de catálogo.
+
+### 8. Familias ARMCC 5.04 y GCC APCS-GNU (86 % push)
+
+Tras el 85 % se añadieron 99 funciones más:
+
+- 36 comandos con ajuste de banco `fp` (`g_fp += N; call; g_fp -= N`)
+  y 15 comandos de dos llamadas `r5`/`r6`, todos con GCC APCS-GNU.
+- 6 comandos con tres llamadas y ajuste `fp` (variante 28 B).
+- 30 accesores con doble comprobación de nulo (`assert` noreturn) y
+  cola `b`/`bl`: requieren **ARMCC 5.04 b82 -O3**.
+- 4 coincidencias recuperadas de barridos previos (`0062F93C`,
+  `0065C99C`, `003310D4`, `0033CBF8`).
+- 6 thunks de 5 argumentos con `ip` (`push {r3,lr}; ldr ip,[sp,#8];
+  str ip,[sp]; bl; pop`), también con 5.04.
+- 6 accesores/setters condicionales (`if (q) *(u8*)q = v`) y
+  `002D94B4`/`003B5388`.
+
+Tres funciones de 24 B con dos constantes iguales (`16`/`16`) siguen
+bloqueadas: GCC colapsa `mov r5,#16; mov r6,#16` en `mov r6,r5`, y
+ninguna versión de ARMCC reproduce el par de `mov` inmediatos.
 
 ### 7. Familia de comandos con registros fijos `r5`/`r6` (GCC APCS-GNU)
 
@@ -1201,7 +1221,11 @@ añadieron `001B19CC`, `003202B4`, `00337728`, `006761F0` y, con
 corrección de límite, `0068C680` (−4 B) y `00691E64` (−16 B). El
 lote 56 añadió `003C27B4`, `003F875C`, `003F8D64`, `004542C8`,
 `004CC708` y `005E8994`. El lote 57 convirtió 45 comandos de la
-familia de registros fijos `r5`/`r6` con GCC APCS-GNU.
+familia de registros fijos `r5`/`r6` con GCC APCS-GNU. Los lotes
+58–63 añadieron 99 funciones más (36 con ajuste `fp`, 15 de dos
+llamadas, 30 accesores noreturn con ARMCC 5.04, 4 recuperadas, 6
+thunks de 5 argumentos y 6 accesores/setters). Estado: **18.844 /
+22.030 = 85,54 %**; faltan 102 para el 86 %.
 
 Se añadió la regla `ARMCC504_BATCH22` y se alineó `ARMFLAGS` con los
 flags canónicos (`-Otime`). El resto de near-miss del barrido sigue sin

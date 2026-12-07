@@ -14,18 +14,6 @@ func_0067618C:
     .word 0xE8BD4010
     .word 0xEAEB7710
 .size func_0067618C, . - func_0067618C
-
-.global func_006761AC
-.type func_006761AC, %function
-func_006761AC:
-    .word 0xE92D4010
-    .word 0xE240406C
-    .word 0xEBEB770D
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAEBF06D
-.size func_006761AC, . - func_006761AC
-
 .global func_006761C4
 .type func_006761C4, %function
 func_006761C4:
