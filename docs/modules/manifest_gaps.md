@@ -1013,6 +1013,12 @@ convirtieron los miembros completos:
 | `0x004A09AC` | 1 | 24 | `func_004A09AC` | 0/600 (ARMCC 4.0 b771) |
 | `0x004E3794` | 1 | 16 | `func_004E3794` | 0/400 (ARMCC 4.0 b771) |
 | `0x005EE620` | 1 | 24 | `func_005EE620` | 0/600 (ARMCC 4.0 b771) |
+| `0x001B19CC` | 1 | 24 | `func_001B19CC` | 0/600 (ARMCC 4.0 b771 -O0) |
+| `0x003202B4` | 1 | 20 | `func_003202B4` | 0/500 (ARMCC 4.0 b771) |
+| `0x00337728` | 1 | 20 | `func_00337728` | 0/500 (ARMCC 4.0 b771) |
+| `0x006761F0` | 1 | 28 | `func_006761F0` | 0/700 (ARMCC 4.0 b771) |
+| `0x0068C680` | 1 | 32 | `func_0068C680` | 0/800 (ARMCC 4.0 b771, límite −4 B) |
+| `0x00691E64` | 1 | 44 | `func_00691E64` | 0/1100 (ARMCC 4.0 b771, límite −16 B) |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -1027,10 +1033,10 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **311 funciones** convertidas por clústeres.
+Total: **317 funciones** convertidas por clústeres.
 
-Verificación: `18687 decompiled (C/C++), 3343 assembly stubs,
-0 regressed`; unión única `5.557.735 B`; 0 solapes de catálogo.
+Verificación: `18693 decompiled (C/C++), 3337 assembly stubs,
+0 regressed`; unión única `5.557.731 B`; 0 solapes de catálogo.
 
 ### Corrección de solapes y prefijos `a3`
 
@@ -1163,7 +1169,9 @@ El lote 50 añadió `00318218`, `00319524`, `00320B60`, `0038EBA4`,
 cuerpo real acaba en `pop {r4,lr}` + `nop`, una relajación del
 enlazador de un tail-call al vecino `003C5B4C` que ARMCC no reproduce.
 Los lotes 51/52 añadieron `004338C4`, `00435D80`, `00452DA0`,
-`00452F40`, `004A09AC`, `004E3794` y `005EE620`.
+`00452F40`, `004A09AC`, `004E3794` y `005EE620`. Los lotes 53/54
+añadieron `001B19CC`, `003202B4`, `00337728`, `006761F0` y, con
+corrección de límite, `0068C680` (−4 B) y `00691E64` (−16 B).
 
 Se añadió la regla `ARMCC504_BATCH22` y se alineó `ARMFLAGS` con los
 flags canónicos (`-Otime`). El resto de near-miss del barrido sigue sin

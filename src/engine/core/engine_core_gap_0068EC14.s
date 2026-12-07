@@ -3415,15 +3415,3 @@ func_00691C68:
 .word 0xE3A0200A
 .word 0xE3A01007
 .size func_00691C68, . - func_00691C68
-
-.global func_00691E74
-.type func_00691E74, %function
-func_00691E74:
-.word 0xE92D4010
-.word 0xEBF5F3E3
-.word 0xE59F1008
-.word 0xE5810000
-.word 0xE8BD8010
-.word 0x000007DE
-.word 0x00815AF8
-.size func_00691E74, . - func_00691E74

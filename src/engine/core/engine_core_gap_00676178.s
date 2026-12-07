@@ -41,15 +41,3 @@ func_006761C4:
     .word 0xE8BD4010
     .word 0xEAEB76FF
 .size func_006761C4, . - func_006761C4
-
-.global func_006761F0
-.type func_006761F0, %function
-func_006761F0:
-    .word 0xE92D4010
-    .word 0xE2404074
-    .word 0xE1A00004
-    .word 0xEBEC09A0
-    .word 0xE2840074
-    .word 0xE8BD4010
-    .word 0xEAEB76F8
-.size func_006761F0, . - func_006761F0

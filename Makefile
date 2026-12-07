@@ -1979,3 +1979,42 @@ $(ARMCC41713_BATCH52_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# ARMCC 4.0 b771 -O0 wrappers
+build/src/game/core/func_001B19CC.o: src/game/core/func_001B19CC_gcc_fallback.inc
+ARMCC40771_O0_BATCH53_OBJS := build/src/game/core/func_001B19CC.o
+$(ARMCC40771_O0_BATCH53_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore --gnu -O0 -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+
+# ARMCC 4.0 b771 -O3 wrappers
+build/src/engine/core/func_006761F0.o: src/engine/core/func_006761F0_gcc_fallback.inc
+build/src/ctr/nn_nex/func_003202B4.o: src/ctr/nn_nex/func_003202B4_gcc_fallback.inc
+build/src/ctr/nn_nex/func_00337728.o: src/ctr/nn_nex/func_00337728_gcc_fallback.inc
+$(ARMCC40771_BATCH54_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore --gnu -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# ARMCC 4.0 b771 -O3 boundary-corrected wrappers (batch 55)
+build/src/engine/core/func_0068C680.o: src/engine/core/func_0068C680_gcc_fallback.inc
+build/src/engine/core/func_00691E64.o: src/engine/core/func_00691E64_gcc_fallback.inc
+ARMCC40771_BATCH55_OBJS := build/src/engine/core/func_0068C680.o build/src/engine/core/func_00691E64.o
+$(ARMCC40771_BATCH55_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
