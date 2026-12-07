@@ -1731,3 +1731,28 @@ $(ARMCC40771_BATCH35_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC 4.0 b771 not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# ARMCC 5.04 singleton
+build/src/engine/core/func_00140044.o: src/engine/core/func_00140044_gcc_fallback.inc
+ARMCC504_BATCH36_OBJS := build/src/engine/core/func_00140044.o
+$(ARMCC504_BATCH36_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+
+# ARMCC 4.0 b771 -O3 singleton
+build/src/ctr/nn_nex/func_00307478.o: src/ctr/nn_nex/func_00307478_gcc_fallback.inc
+ARMCC40771_O3_BATCH37_OBJS := build/src/ctr/nn_nex/func_00307478.o
+$(ARMCC40771_O3_BATCH37_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

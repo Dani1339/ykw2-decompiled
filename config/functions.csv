@@ -1187,7 +1187,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0013FEB8,func_0013FEB8,220,engine,core,7_complex_caller,matched,Complex caller (8 calls)
 0x0013FF98,func_0013FF98,76,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0013FFE8,func_0013FFE8,84,engine,core,4_complex_leaf,matched,Large leaf algorithm
-0x00140044,func_00140044,24,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00140044,func_00140044,24,engine,core,7_complex_caller,matched,Singleton wrapper (validated ARMCC)
 0x0014005C,func_0014005C,20,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x00140074,func_00140074,104,engine,core,7_complex_caller,asm_stub,engine/core gap function
 0x001400DC,func_001400DC,20,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -7697,7 +7697,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00306F20,func_00306F20,1224,ctr,nn_nex,7_complex_caller,matched,Complex caller (152 calls
 0x003073F4,func_003073F4,76,ctr,nn_nex,7_complex_caller,matched,Complex caller (3 calls
 0x00307444,func_00307444,52,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x00307478,func_00307478,24,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00307478,func_00307478,24,ctr,nn_nex,7_complex_caller,matched,Singleton wrapper (validated ARMCC)
 0x00307490,func_00307490,108,ctr,nn_nex,7_complex_caller,matched,Complex caller (37 calls)
 0x003074FC,func_003074FC,248,ctr,nn_nex,7_complex_caller,matched,Complex caller (24 calls)
 0x003075F4,func_003075F4,264,ctr,nn_nex,7_complex_caller,matched,Complex caller (22 calls)

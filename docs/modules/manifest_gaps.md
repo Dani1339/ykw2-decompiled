@@ -960,6 +960,8 @@ convirtieron los miembros completos:
 | `0x00595888` | 1 | 48 | `func_00595888` | 0/1200 (ARMCC 4.0 b771 O2) |
 | `0x00596138` | 1 | 48 | `func_00596138` | 0/1200 (ARMCC 4.0 b771 O2) |
 | `0x00596168` | 1 | 60 | `func_00596168` | 0/1200 (ARMCC 4.0 b771 O2) |
+| `0x00140044` | 1 | 24 | `func_00140044` | 0/600 (ARMCC 5.04) |
+| `0x00307478` | 1 | 24 | `func_00307478` | 0/600 (ARMCC 4.0 b771 O3) |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -974,9 +976,9 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **258 funciones** convertidas por clústeres.
+Total: **260 funciones** convertidas por clústeres.
 
-Verificación: `18630 decompiled (C/C++), 3400 assembly stubs,
+Verificación: `18632 decompiled (C/C++), 3398 assembly stubs,
 0 regressed`; unión única `5.557.943 B`; 0 solapes de catálogo.
 
 ### Corrección de solapes y prefijos `a3`
@@ -1090,7 +1092,9 @@ Se añadieron `ARMCC40771_BATCH31/32/33` y se corrigieron las direcciones
 común y por `strbne rX,[r0,#0x1D]` encontró **3 setters simples más**
 (`0058C748`, `00595888`, `00596138`), convertidos con
 `ARMCC40771_BATCH34`, y `00596168` (setter + retorno de byte) con
-`ARMCC40771_BATCH35`.
+`ARMCC40771_BATCH35`. También se convirtieron dos singletons triviales:
+`00140044` (5.04) y `00307478` (4.0 b771 O3), reglas
+`ARMCC504_BATCH36` y `ARMCC40771_O3_BATCH37`.
 
 Se añadió la regla `ARMCC504_BATCH22` y se alineó `ARMFLAGS` con los
 flags canónicos (`-Otime`). El resto de near-miss del barrido sigue sin

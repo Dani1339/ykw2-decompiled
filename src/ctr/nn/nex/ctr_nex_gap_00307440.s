@@ -19,14 +19,3 @@ func_00307444:
     .word 0x007F7DB8
     .word 0xE3A01001
 .size func_00307444, . - func_00307444
-
-.global func_00307478
-.type func_00307478, %function
-func_00307478:
-    .word 0xE92D4010
-    .word 0xEBFF7A59
-    .word 0xE59F1004
-    .word 0xE5801000
-    .word 0xE8BD8010
-    .word 0x007F7DE4
-.size func_00307478, . - func_00307478
