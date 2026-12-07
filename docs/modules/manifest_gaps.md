@@ -953,6 +953,9 @@ convirtieron los miembros completos:
 | `0x001C0E70` | 2 | 84 | `func_001C0E70` | 0/2100 (ARMCC 5.04) |
 | `0x001B92F0` | 2 | 84 | `func_001B92F0` | 0/2100 (ARMCC 5.04) |
 | `0x0024914C` | 2 | 36 | `func_0024914C` | 0/900 (ARMCC 5.04 O2) |
+| `0x0058C794` | 16 | 48 | `func_0058C794` | 0/1200 (ARMCC 4.0 b771 O2) |
+| `0x0058C7C4` | 10 | 48 | `func_0058C7C4` | 0/1200 (ARMCC 4.0 b771 O2) |
+| `0x005952B8` | 5 | 48 | `func_005952B8` | 0/1200 (ARMCC 4.0 b771 O2) |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -967,10 +970,10 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **223 funciones** convertidas por clústeres.
+Total: **254 funciones** convertidas por clústeres.
 
-Verificación: `18595 decompiled (C/C++), 3435 assembly stubs,
-0 regressed`; unión única `5.558.039 B`; 0 solapes de catálogo.
+Verificación: `18626 decompiled (C/C++), 3404 assembly stubs,
+0 regressed`; unión única `5.557.967 B`; 0 solapes de catálogo.
 
 ### Corrección de solapes y prefijos `a3`
 
@@ -1062,6 +1065,24 @@ Y con 5.04 `-O2`:
 | Clúster | Funciones | Bytes | Resultado |
 | :--- | ---: | ---: | :--- |
 | `0024914C` | 2 | 36 | 0/900 con `armcc_504_82 -O2` |
+
+### Setters de byte de estado (4.0 b771)
+
+La familia más numerosa restante estaba **desplazada 4 B**: el cuerpo real
+empieza con `ldr r0,[pc,#...]` antes del `push`, y el catálogo arrancaba en
+el `push`. Además, ARMCC 4.0 b771 `-O2 -Otime` reproduce el orden de
+literales y el `mov r4,#N` si el puntero global se declara como
+`s32 *base = (s32 *)0x00815178;` y el byte se guarda desde un local
+`u8 one/zero`.
+
+| Clúster | Funciones | Bytes | Resultado |
+| :--- | ---: | ---: | :--- |
+| `0058C794` | 16 | 48 | 0/1200 con `armcc_40_771 O2-time` |
+| `0058C7C4` | 10 | 48 | 0/1200 con `armcc_40_771 O2-time` |
+| `005952B8` | 5 | 48 | 0/1200 con `armcc_40_771 O2-time` |
+
+Se añadieron `ARMCC40771_BATCH31/32/33` y se corrigieron las direcciones
+(−4 B) y tamaños (48 B) de las 31 funciones.
 
 Se añadió la regla `ARMCC504_BATCH22` y se alineó `ARMFLAGS` con los
 flags canónicos (`-Otime`). El resto de near-miss del barrido sigue sin

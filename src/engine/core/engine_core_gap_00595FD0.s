@@ -35,39 +35,3 @@ func_00595FD4:
     .word 0xE12FFF1E
     .word 0xE59F0020
 .size func_00595FD4, . - func_00595FD4
-
-.global func_00596048
-.type func_00596048, %function
-func_00596048:
-    .word 0xE92D4010
-    .word 0xE59F101C
-    .word 0xE3A04000
-    .word 0xE5900000
-    .word 0xE2800D86
-    .word 0xEB02698A
-    .word 0xE3500000
-    .word 0x15C0401D
-    .word 0xE8BD8010
-    .word 0x00815178
-    .word 0x00000406
-    .word 0xE59F0020
-.size func_00596048, . - func_00596048
-
-.global func_00596078
-.type func_00596078, %function
-func_00596078:
-    .word 0xE92D4010
-    .word 0xE59F101C
-    .word 0xE3A04001
-    .word 0xE5900000
-    .word 0xE2800D86
-    .word 0xEB02697E
-    .word 0xE3500000
-    .word 0x15C0401D
-    .word 0xE8BD8010
-    .word 0x00815178
-    .word 0x00000406
-    .word 0xE5910000
-    .word 0xE5D00004
-    .word 0xE12FFF1E
-.size func_00596078, . - func_00596078

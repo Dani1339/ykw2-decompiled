@@ -1641,3 +1641,67 @@ $(ARMCC504_O2_BATCH30_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC 5.04 not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# Bulk ARMCC 4.0 b771 -O2 batch: global lookup/state-byte clear family (16).
+build/src/engine/core/func_0058C794.o: src/engine/core/func_0058C794_gcc_fallback.inc
+build/src/engine/core/func_0058C860.o: src/engine/core/func_0058C860_gcc_fallback.inc
+build/src/engine/core/func_0058C920.o: src/engine/core/func_0058C920_gcc_fallback.inc
+build/src/engine/core/func_0058C9E0.o: src/engine/core/func_0058C9E0_gcc_fallback.inc
+build/src/engine/core/func_0058CAA0.o: src/engine/core/func_0058CAA0_gcc_fallback.inc
+build/src/engine/core/func_005944D4.o: src/engine/core/func_005944D4_gcc_fallback.inc
+build/src/engine/core/func_00594594.o: src/engine/core/func_00594594_gcc_fallback.inc
+build/src/engine/core/func_00594A4C.o: src/engine/core/func_00594A4C_gcc_fallback.inc
+build/src/engine/core/func_00595288.o: src/engine/core/func_00595288_gcc_fallback.inc
+build/src/engine/core/func_00595914.o: src/engine/core/func_00595914_gcc_fallback.inc
+build/src/engine/core/func_00595AAC.o: src/engine/core/func_00595AAC_gcc_fallback.inc
+build/src/engine/core/func_00595BEC.o: src/engine/core/func_00595BEC_gcc_fallback.inc
+build/src/engine/core/func_00596048.o: src/engine/core/func_00596048_gcc_fallback.inc
+build/src/engine/core/func_00596108.o: src/engine/core/func_00596108_gcc_fallback.inc
+build/src/engine/core/func_0059634C.o: src/engine/core/func_0059634C_gcc_fallback.inc
+build/src/engine/core/func_0059642C.o: src/engine/core/func_0059642C_gcc_fallback.inc
+ARMCC40771_BATCH31_OBJS := build/src/engine/core/func_0058C794.o build/src/engine/core/func_0058C860.o build/src/engine/core/func_0058C920.o build/src/engine/core/func_0058C9E0.o build/src/engine/core/func_0058CAA0.o build/src/engine/core/func_005944D4.o build/src/engine/core/func_00594594.o build/src/engine/core/func_00594A4C.o build/src/engine/core/func_00595288.o build/src/engine/core/func_00595914.o build/src/engine/core/func_00595AAC.o build/src/engine/core/func_00595BEC.o build/src/engine/core/func_00596048.o build/src/engine/core/func_00596108.o build/src/engine/core/func_0059634C.o build/src/engine/core/func_0059642C.o
+$(ARMCC40771_BATCH31_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O2 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC 4.0 b771 not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# Bulk ARMCC 4.0 b771 -O2 batch: global lookup/state-byte set family (10).
+build/src/engine/core/func_0058C7C4.o: src/engine/core/func_0058C7C4_gcc_fallback.inc
+build/src/engine/core/func_0058C890.o: src/engine/core/func_0058C890_gcc_fallback.inc
+build/src/engine/core/func_0058C950.o: src/engine/core/func_0058C950_gcc_fallback.inc
+build/src/engine/core/func_0058CA10.o: src/engine/core/func_0058CA10_gcc_fallback.inc
+build/src/engine/core/func_0058CAD0.o: src/engine/core/func_0058CAD0_gcc_fallback.inc
+build/src/engine/core/func_00594504.o: src/engine/core/func_00594504_gcc_fallback.inc
+build/src/engine/core/func_005945C4.o: src/engine/core/func_005945C4_gcc_fallback.inc
+build/src/engine/core/func_00594A7C.o: src/engine/core/func_00594A7C_gcc_fallback.inc
+build/src/engine/core/func_00596078.o: src/engine/core/func_00596078_gcc_fallback.inc
+build/src/engine/core/func_0059637C.o: src/engine/core/func_0059637C_gcc_fallback.inc
+ARMCC40771_BATCH32_OBJS := build/src/engine/core/func_0058C7C4.o build/src/engine/core/func_0058C890.o build/src/engine/core/func_0058C950.o build/src/engine/core/func_0058CA10.o build/src/engine/core/func_0058CAD0.o build/src/engine/core/func_00594504.o build/src/engine/core/func_005945C4.o build/src/engine/core/func_00594A7C.o build/src/engine/core/func_00596078.o build/src/engine/core/func_0059637C.o
+$(ARMCC40771_BATCH32_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O2 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC 4.0 b771 not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# Bulk ARMCC 4.0 b771 -O2 batch: global lookup/state-byte set family (5).
+build/src/engine/core/func_005952B8.o: src/engine/core/func_005952B8_gcc_fallback.inc
+build/src/engine/core/func_00595944.o: src/engine/core/func_00595944_gcc_fallback.inc
+build/src/engine/core/func_00595ADC.o: src/engine/core/func_00595ADC_gcc_fallback.inc
+build/src/engine/core/func_00595C1C.o: src/engine/core/func_00595C1C_gcc_fallback.inc
+build/src/engine/core/func_0059645C.o: src/engine/core/func_0059645C_gcc_fallback.inc
+ARMCC40771_BATCH33_OBJS := build/src/engine/core/func_005952B8.o build/src/engine/core/func_00595944.o build/src/engine/core/func_00595ADC.o build/src/engine/core/func_00595C1C.o build/src/engine/core/func_0059645C.o
+$(ARMCC40771_BATCH33_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O2 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC 4.0 b771 not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

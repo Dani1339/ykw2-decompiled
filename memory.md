@@ -681,30 +681,30 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   2 de `001E064C`, 2 de `001B4654`, 3 de `001C4E54`, 2 de
   `001DACA4`, 2 de `001C588C`, 3 de `001DAB04`, 3 de `001DB1DC`,
   37 de `001C0338`, 6 de `001D2D9C`, 2 de `005AD4B4`, 2 de
-  `001C0E70`, 2 de `001B92F0` y 2 de `0024914C` (223 en total). Reglas
-  `ARMCC41_BATCH*`, `ARMCC41713_BATCH27`, `ARMCC504_BATCH*`,
-  `ARMCC504_O1_BATCH28` y `ARMCC504_O2_BATCH30` en el Makefile.
-  Bloqueados por regalloc: 33 (`001B4ADC`), 16/10 (`0058C7xx`), el
-  condicional `00576BE0`, `0040D9D0` (r0/r1) y `001BE794` (r4/r5/r7).
-  Near-miss del barrido: `001BE794` (40/2500), `0032EE98` (60/1100),
-  `002F5344` (160/700), `0066D3B8` (700/1300), `001ED41C` (65/2000),
-  `001C0E0C` (r4/r5, 20/2200), `001BC1B4` (175/2000), `001B4A84`
-  (375/1900), `001C0FDC` (325/2500), `001B9414` (340/2500),
-  `001DA38C` (560/2600), `001DAEA4` (20/2600) y `001D32F8`
-  (340/2200). Verificación: `18595 decompiled (C/C++), 3435 assembly
-  stubs, 0 regressed`; unión única `5.558.039 B`.
-- **decomp.me local + ARMCC 5.04/4.1 b713**: instancia Docker en
+  `001C0E70`, 2 de `001B92F0`, 2 de `0024914C`, 16 de `0058C794`,
+  10 de `0058C7C4` y 5 de `005952B8` (254 en total). Reglas
+  `ARMCC41_BATCH*`, `ARMCC41713_BATCH27`, `ARMCC40771_BATCH31/32/33`,
+  `ARMCC504_BATCH*`, `ARMCC504_O1_BATCH28` y `ARMCC504_O2_BATCH30`.
+  Bloqueados por regalloc: 33 (`001B4ADC`), el condicional `00576BE0`,
+  `0040D9D0` (r0/r1) y `001BE794` (r4/r5/r7). Near-miss del barrido:
+  `001BE794` (40/2500), `0032EE98` (60/1100), `002F5344` (160/700),
+  `0066D3B8` (700/1300), `001ED41C` (65/2000), `001C0E0C` (r4/r5,
+  20/2200), `001BC1B4` (175/2000), `001B4A84` (375/1900), `001C0FDC`
+  (325/2500), `001B9414` (340/2500), `001DA38C` (560/2600),
+  `001DAEA4` (20/2600) y `001D32F8` (340/2200). Verificación:
+  `18626 decompiled (C/C++), 3404 assembly stubs, 0 regressed`; unión
+  única `5.557.967 B`.
+- **decomp.me local + compiladores ARMCC**: instancia Docker en
   `/home/daniel/decompme-local` con 14 compiladores `n3ds`;
   `tools/decompme/local_validate.py --sweep` valida por HTTP directo y
   el barrido completo cruza compilador × optimización. Casan con 5.04:
   `001C4E54` (3), `001DACA4` (2), `001C588C` (2), `001DAB04` (3),
   `001DB1DC` (3), `001C0338` (37), `001C0E70` (2) y `001B92F0` (2);
-  con 4.1 b713: `001D2D9C` (6); con 5.04 `-O1`: `005AD4B4` (2); con
-  5.04 `-O2`: `0024914C` (2). Se añadieron `ARMCC504_BATCH22..29`,
-  `ARMCC504_O1_BATCH28`, `ARMCC504_O2_BATCH30` y
-  `ARMCC41713_BATCH27`; `ARMFLAGS` incluye `-Otime`. Los trucos
-  `s32 *s = self;` y `s32 *p = a1[1]; s32 obj = *p;` fueron clave para
-  forzar `r4`/`r5`.
+  con 4.1 b713: `001D2D9C` (6); con 4.0 b771 O2: `0058C794` (16),
+  `0058C7C4` (10) y `005952B8` (5); con 5.04 `-O1`: `005AD4B4` (2);
+  con 5.04 `-O2`: `0024914C` (2). Los trucos `s32 *s = self;`,
+  `s32 *p = a1[1]; s32 obj = *p;` y `s32 *base = (s32 *)0x...;`
+  fueron clave para forzar registros y literales.
 - **Límites y solapes**: se separaron los fall-through de `func_0013EC38`
   / `svcBreak` y `func_0013EC50` / `func_0013EC5C`, se eliminó el falso
   positivo `func_00392D40` (era el `pop` de `func_00392A88`, ahora 728 B)
