@@ -626,17 +626,3 @@ func_004F2928:
     .word 0xE8BD8070
     .word 0x008154FC
 .size func_004F2928, . - func_004F2928
-
-.global func_004F29E4
-.type func_004F29E4, %function
-func_004F29E4:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE59F0010
-    .word 0xEBFAF06C
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAF080AA
-    .word 0x008156D9
-.size func_004F29E4, . - func_004F29E4

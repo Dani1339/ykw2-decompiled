@@ -921,6 +921,10 @@ convirtieron los miembros completos:
 | `0x0032EE78` | 2 | 28 | `func_0032EE78` | 0/700 |
 | `0x001DC97C` | 2 | 36 | `func_001DC97C` | 0/900 |
 | `0x002BE994` | 2 | 32 | `func_002BE994` | 0/800 |
+| `0x00593218` | 2 | 24 | `func_00593218` | 0/600 |
+| `0x003C2758` | 2 | 32 | `func_003C2758` | 0/700 |
+| `0x004BFD88` | 2 | 36 | `func_004BFD88` | 0/900 |
+| `0x001D43BC` | 2 | 56 | `func_001D43BC` | 0/1400 |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -930,9 +934,9 @@ Bloqueados por regalloc (probadas las 14 versiones de ARMCC): los clústeres
 de 37 (`001C0338`), 33 (`001B4ADC`), 16/10 (`0058C7xx`) y el condicional
 `00576BE0` (mezcla tail-call y llamada normal).
 
-Total: **117 funciones** convertidas por clústeres.
+Total: **125 funciones** convertidas por clústeres.
 
-Verificación: `18489 decompiled (C/C++), 3541 assembly stubs,
+Verificación: `18497 decompiled (C/C++), 3533 assembly stubs,
 0 regressed`; unión única `5.559.039 B`; 0 solapes de catálogo.
 
 ### Corrección de solapes y prefijos `a3`

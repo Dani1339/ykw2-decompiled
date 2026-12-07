@@ -73,14 +73,3 @@ func_0059339C:
     .word 0x008151AC
     .word 0x0083ECF0
 .size func_0059339C, . - func_0059339C
-
-.global func_005934A8
-.type func_005934A8, %function
-func_005934A8:
-    .word 0xE92D4008
-    .word 0xE3A030A0
-    .word 0xE58D3000
-    .word 0xE3A03005
-    .word 0xEBFFFDB8
-    .word 0xE8BD8008
-.size func_005934A8, . - func_005934A8

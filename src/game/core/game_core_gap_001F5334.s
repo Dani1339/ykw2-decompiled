@@ -46,22 +46,3 @@ func_001F5340:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001F5340, . - func_001F5340
-
-.global func_001F53E0
-.type func_001F53E0, %function
-func_001F53E0:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE5910004
-    .word 0xE5904000
-    .word 0xE1A00002
-    .word 0xEB10C0A7
-    .word 0xE6AF1070
-    .word 0xE2840E5D
-    .word 0xEB11FBD1
-    .word 0xE1A01000
-    .word 0xE1A00005
-    .word 0xEBFC7627
-    .word 0xE3A00001
-    .word 0xE8BD8070
-.size func_001F53E0, . - func_001F53E0
