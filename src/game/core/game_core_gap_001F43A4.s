@@ -87,26 +87,3 @@ func_001F4474:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001F4474, . - func_001F4474
-
-.global func_001F44D4
-.type func_001F44D4, %function
-func_001F44D4:
-    .word 0xE92D4070
-    .word 0xE1A04000
-    .word 0xE1A05001
-    .word 0xE1A00002
-    .word 0xEB10C3EC
-    .word 0xE5951004
-    .word 0xE5912000
-    .word 0xE1A01000
-    .word 0xE1A00002
-    .word 0xEB11F3C6
-    .word 0xE3500000
-    .word 0x0A000004
-    .word 0xEB008396
-    .word 0xE3A01001
-    .word 0xE1A00004
-    .word 0xEBFC79E6
-    .word 0xE3A00001
-    .word 0xE8BD8070
-.size func_001F44D4, . - func_001F44D4

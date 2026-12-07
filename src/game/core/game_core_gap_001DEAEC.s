@@ -1922,26 +1922,3 @@ func_001E05CC:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001E05CC, . - func_001E05CC
-
-.global func_001E064C
-.type func_001E064C, %function
-func_001E064C:
-    .word 0xE92D4070
-    .word 0xE1A04000
-    .word 0xE1A05001
-    .word 0xE1A00002
-    .word 0xEB11138E
-    .word 0xE5951004
-    .word 0xE5912000
-    .word 0xE1A01000
-    .word 0xE1A00002
-    .word 0xEB124368
-    .word 0xE3500000
-    .word 0x0A000004
-    .word 0xEB00CD70
-    .word 0xE3A01001
-    .word 0xE1A00004
-    .word 0xEBFCC988
-    .word 0xE3A00001
-    .word 0xE8BD8070
-.size func_001E064C, . - func_001E064C

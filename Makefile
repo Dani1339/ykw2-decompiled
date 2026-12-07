@@ -1461,3 +1461,20 @@ $(ARMCC41_BATCH20_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# Bulk ARMCC 4.1 batch: conditional direct/triple transform pairs.
+build/src/game/core/func_001E064C.o: src/game/core/func_001E064C_gcc_fallback.inc
+build/src/game/core/func_001F44D4.o: src/game/core/func_001F44D4_gcc_fallback.inc
+build/src/game/core/func_001B4654.o: src/game/core/func_001B4654_gcc_fallback.inc
+build/src/game/core/func_001B5134.o: src/game/core/func_001B5134_gcc_fallback.inc
+ARMCC41_BATCH21_OBJS := build/src/game/core/func_001E064C.o build/src/game/core/func_001F44D4.o build/src/game/core/func_001B4654.o build/src/game/core/func_001B5134.o
+$(ARMCC41_BATCH21_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.1/b1049/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.1/b1049/bin/armcc.exe $(ARMFLAGS) $< -o $@; \
+	elif [ -f "tools/armcc/4.0/b821/bin/armcc.exe" ]; then \
+		$(ARMCC) $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

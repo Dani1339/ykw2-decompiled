@@ -940,6 +940,8 @@ convirtieron los miembros completos:
 | `0x001DACF8` | 2 | 72 | `func_001DACF8` | 0/1800 |
 | `0x001DAD4C` | 2 | 72 | `func_001DAD4C` | 0/1800 |
 | `0x001DADA0` | 2 | 72 | `func_001DADA0` | 0/1800 |
+| `0x001E064C` | 2 | 72 | `func_001E064C` | 0/1800 |
+| `0x001B4654` | 2 | 76 | `func_001B4654` | 0/1900 |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -954,10 +956,10 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **155 funciones** convertidas por clústeres.
+Total: **159 funciones** convertidas por clústeres.
 
-Verificación: `18527 decompiled (C/C++), 3503 assembly stubs,
-0 regressed`; unión única `5.558.799 B`; 0 solapes de catálogo.
+Verificación: `18531 decompiled (C/C++), 3499 assembly stubs,
+0 regressed`; unión única `5.558.775 B`; 0 solapes de catálogo.
 
 ### Corrección de solapes y prefijos `a3`
 
