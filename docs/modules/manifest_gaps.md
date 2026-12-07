@@ -1039,10 +1039,31 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **614 funciones** convertidas por clústeres.
+Total: **654 funciones** convertidas por clústeres.
 
-Verificación: `18991 decompiled (C/C++), 3039 assembly stubs,
-0 regressed`; unión única `5.556.711 B`; 0 solapes nuevos.
+Verificación: `19031 decompiled (C/C++), 2999 assembly stubs,
+0 regressed`; unión única `5.556.303 B`; 0 solapes nuevos.
+
+### 13. Del 86,21 % al 86,39 % (lotes 103–112)
+
+Los lotes 103–112 añadieron 40 wrappers y accesores de 16–68 B.
+Hallazgos de la tanda:
+
+- Los `push {r3,r4,r5,lr}` con quinto argumento en pila se
+  reproducen declarando el parámetro extra y pasándolo como
+  variable local (`001C3000`, `001CDA7C`).
+- `do { ... } while (0)` fuerza el `mov r0,#0` compartido antes del
+  `pop` en los retornos nulos (`003AE240`).
+- Las copias de estructuras de tres palabras usan `ldm`/`stm`
+  cuando se asigna un `struct` completo (`0022F7AC`).
+- Los wrappers con `ldr r1,[r0]; ldr r2,[r1]` exigen precargar el
+  puntero antes de la llamada (`001B6214`, `001B6FEC`, `001D4A30`).
+- Los `blx` a métodos virtuales siguen bloqueados cuando ARMCC
+  elige `ip` en lugar del registro esperado (`004DCA90`), y las
+  familias de writeback `str [r0],#imm; sub` siguen sin match.
+
+Resultado: **19.031 / 22.030 = 86,39 %**, 2.999 stubs,
+0 regresiones y unión `5.556.303 B`.
 
 ### 12. Del 86 % al 86,21 % (lotes 93–102)
 

@@ -72,25 +72,3 @@ func_006393B8:
     .word 0x00000000
     .word 0xE3A000A0
 .size func_006393B8, . - func_006393B8
-
-.global func_00639460
-.type func_00639460, %function
-func_00639460:
-    .word 0xE92D4010
-    .word 0xEBF231B1
-    .word 0xE3500000
-    .word 0x0A000001
-    .word 0xE8BD4010
-    .word 0xEAF2DA58
-    .word 0xE8BD8010
-    .word 0xE590101C
-    .word 0xE5902018
-    .word 0xE0411002
-    .word 0xE5902024
-    .word 0xE1510002
-    .word 0x25900028
-    .word 0x21500001
-    .word 0x33A00000
-    .word 0x23A00001
-    .word 0xE12FFF1E
-.size func_00639460, . - func_00639460

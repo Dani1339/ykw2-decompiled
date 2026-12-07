@@ -91,23 +91,3 @@ func_005342B8:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_005342B8, . - func_005342B8
-
-.global func_0053431C
-.type func_0053431C, %function
-func_0053431C:
-    .word 0xE92D4070
-    .word 0xE1A04000
-    .word 0xE5910004
-    .word 0xE5900000
-    .word 0xE2805D0D
-    .word 0xE1A00002
-    .word 0xEB03C4D7
-    .word 0xE6AF1070
-    .word 0xE2850010
-    .word 0xEB050719
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEBEF7A57
-    .word 0xE3A00001
-    .word 0xE8BD8070
-.size func_0053431C, . - func_0053431C

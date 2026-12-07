@@ -37,27 +37,6 @@ func_0022F730:
     .word 0x4D52465F
     .word 0x00000000
 .size func_0022F730, . - func_0022F730
-
-.global func_0022F7AC
-.type func_0022F7AC, %function
-func_0022F7AC:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xEBFC3EB7
-    .word 0xE28F101C
-    .word 0xEBFC33E3
-    .word 0xE3500000
-    .word 0x0A000003
-    .word 0xE8900007
-    .word 0xE2844F56
-    .word 0xE8840007
-    .word 0xE3A00001
-    .word 0xE8BD8010
-    .word 0x58494623
-    .word 0x5450435F
-    .word 0x00000000
-.size func_0022F7AC, . - func_0022F7AC
-
 .global func_0022F7E8
 .type func_0022F7E8, %function
 func_0022F7E8:

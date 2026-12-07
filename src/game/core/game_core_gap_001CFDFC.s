@@ -75,22 +75,3 @@ func_001CFE88:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001CFE88, . - func_001CFE88
-
-.global func_001CFF08
-.type func_001CFF08, %function
-func_001CFF08:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE5910004
-    .word 0xE5904000
-    .word 0xE1A00002
-    .word 0xEB128D44
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEB111A18
-    .word 0xE3A01001
-    .word 0xE1A00005
-    .word 0xEBFD0B5D
-    .word 0xE3A00001
-    .word 0xE8BD8070
-.size func_001CFF08, . - func_001CFF08

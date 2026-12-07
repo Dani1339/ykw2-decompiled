@@ -50,25 +50,3 @@ func_0047C790:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_0047C790, . - func_0047C790
-
-.global func_0047C840
-.type func_0047C840, %function
-func_0047C840:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE1A00002
-    .word 0xEB06A391
-    .word 0xE1A01000
-    .word 0xE59F0024
-    .word 0xEBFCC5AA
-    .word 0xE3500000
-    .word 0x0A000005
-    .word 0xE5900058
-    .word 0xE1A00780
-    .word 0xE1A01EA0
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAF25936
-    .word 0xE8BD8010
-    .word 0x008156D8
-.size func_0047C840, . - func_0047C840

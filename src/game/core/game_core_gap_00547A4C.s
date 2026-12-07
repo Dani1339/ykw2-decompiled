@@ -220,25 +220,6 @@ func_00547D18:
     .word 0xE8BD8010
     .word 0x008151CC
 .size func_00547D18, . - func_00547D18
-.global func_00547DB8
-.type func_00547DB8, %function
-func_00547DB8:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE3A04000
-    .word 0xE1A00002
-    .word 0xEB04ADE4
-    .word 0xE1A01000
-    .word 0xE59F0018
-    .word 0xEB026FFF
-    .word 0xE3500000
-    .word 0x15904000
-    .word 0xE1A00005
-    .word 0xE1A01004
-    .word 0xE8BD4070
-    .word 0xEAEF2BD9
-    .word 0x008156DA
-.size func_00547DB8, . - func_00547DB8
 .global func_00547E1C
 .type func_00547E1C, %function
 func_00547E1C:

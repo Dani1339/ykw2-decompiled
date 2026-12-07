@@ -50,27 +50,6 @@ func_00528FAC:
     .word 0xB3A00000
     .word 0xB12FFF1E
 .size func_00528FAC, . - func_00528FAC
-
-.global func_00528FFC
-.type func_00528FFC, %function
-func_00528FFC:
-    .word 0xE92D4010
-    .word 0xE5901000
-    .word 0xED900A01
-    .word 0xE3510000
-    .word 0x0EB80AC0
-    .word 0xEEBC0AC0
-    .word 0xEE100A10
-    .word 0xEBF9A39E
-    .word 0xE3A00001
-    .word 0xE8BD8010
-    .word 0xE5901000
-    .word 0xE5911010
-    .word 0xE3510000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_00528FFC, . - func_00528FFC
-
 .global func_00529038
 .type func_00529038, %function
 func_00529038:

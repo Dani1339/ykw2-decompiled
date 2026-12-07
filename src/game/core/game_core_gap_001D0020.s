@@ -44,25 +44,3 @@ func_001D00A0:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001D00A0, . - func_001D00A0
-
-.global func_001D0138
-.type func_001D0138, %function
-func_001D0138:
-    .word 0xE92D4070
-    .word 0xE1A06000
-    .word 0xE5910004
-    .word 0xE1A04001
-    .word 0xE5905004
-    .word 0xE1A00002
-    .word 0xEB115550
-    .word 0xE1A02000
-    .word 0xE3A01000
-    .word 0xE1A00005
-    .word 0xEB128E31
-    .word 0xE1A02000
-    .word 0xE1A01004
-    .word 0xE1A00006
-    .word 0xEB00D0E2
-    .word 0xE3A00001
-    .word 0xE8BD8070
-.size func_001D0138, . - func_001D0138
