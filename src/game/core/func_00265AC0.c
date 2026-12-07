@@ -8,7 +8,7 @@
  */
 #include <types.h>
 
-s32 func_001676FC(s32 value);
+s32 func_001676FC(s32 *value);
 
 s32 func_00265AC0(s32 *self)
 {
