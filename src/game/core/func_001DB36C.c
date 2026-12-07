@@ -1,0 +1,31 @@
+/**
+ * @file func_001DB36C.c
+ * @brief Conditional boolean-field setter wrapper.
+ * @address 0x001DB36C
+ *
+ * Validated with ARMCC 5.04 b82 (decomp.me compiler armcc_504_82).
+ * Trimmed to 72 B; the following 12 B are the next function's guard.
+ */
+#include <types.h>
+
+#ifdef __ARMCC_VERSION
+s32 func_0062549C(s32 v);
+s32 func_00671418(s32 obj, s32 x);
+void func_00112CB0(s32 *self, s32 v);
+
+s32 func_001DB36C(s32 *self, s32 **a1, s32 a2)
+{
+    s32 obj = *((s32 *)a1[1]);
+    s32 p = func_00671418(obj, func_0062549C(a2));
+
+    if (p != 0) {
+        func_00112CB0(self, *(s32 *)((u8 *)p + 0x1DC) != 0);
+        return 1;
+    }
+    return 0;
+}
+#endif
+
+#ifndef __ARMCC_VERSION
+#include "func_001DB36C_gcc_fallback.inc"
+#endif

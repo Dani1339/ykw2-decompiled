@@ -1,7 +1,58 @@
 # decomp.me validation
 
-Scripts to validate that a C implementation produced by ARMCC 4.0 b821 matches
-the retail bytes, using the decomp.me API from a real (non-headless) browser.
+Scripts to validate that a C implementation produced by ARMCC matches the
+retail bytes, either against the public decomp.me API from a real browser or
+against a local Docker instance.
+
+## Local Docker instance (recommended for batches)
+
+A local instance avoids Cloudflare, the public rate limit and the browser
+round-trip. It still uses the official decomp.me backend and cromper sandbox
+images. ARMCC 4.0 b821 and 4.1 b1049 are part of the `n3ds` compiler set.
+
+```bash
+git clone --depth 1 https://github.com/decompme/decomp.me.git ~/decompme-local
+cd ~/decompme-local
+```
+
+For a development instance without sudo/AppArmor setup, disable the nsjail
+sandbox in `cromper/docker.dev.env` and unconfine AppArmor in
+`docker-compose.yaml`:
+
+```text
+# cromper/docker.dev.env
+USE_SANDBOX_JAIL=0
+```
+
+```yaml
+# docker-compose.yaml, cromper.security_opt
+- apparmor=unconfined
+```
+
+Remove the `/dev/kvm` device entry from the `cromper` service if Docker cannot
+see it; it is only needed by nsjail. Then start the stack and download only the
+3DS compilers:
+
+```bash
+docker compose up -d --build
+docker compose exec -T cromper uv run python compilers/download.py --platforms n3ds
+docker compose restart cromper   # cromper only scans compilers at startup
+```
+
+The web UI is at <http://localhost/> and the API at <http://localhost/api>.
+
+```bash
+python3 tools/decompme/local_validate.py jobs.json
+python3 tools/decompme/local_validate.py jobs.json --compiler armcc_40_821
+```
+
+The script creates one scratch per job and calls `/compile` directly, so it is
+not subject to the public rate limit. A score of `0` is an exact match.
+
+## Public instance (browser)
+
+The scripts below validate against the public decomp.me instance. Use them when
+a local instance is not available.
 
 ## Why a non-headless browser
 

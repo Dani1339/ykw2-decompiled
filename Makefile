@@ -243,7 +243,7 @@ build/src/game/core/func_004DCBDC.o: src/game/core/func_004DCBDC_gcc_fallback.in
 
 WIBO     := tools/wibo
 ARMCC    := $(WIBO) tools/armcc/4.0/b821/bin/armcc.exe
-ARMFLAGS := --cpu=mpcore -O3 --gnu -c -I . -I include
+ARMFLAGS := --cpu=mpcore -O3 --gnu -Otime -c -I . -I include
 build/src/ctr/nn/nex/qResult.o: ARMFLAGS += -Otime
 build/src/ctr/nn/applet/applet.o: ARMFLAGS += --split_sections
 build/src/ctr/nn/dsp/dsp_DSP.o: ARMFLAGS += --split_sections
@@ -1476,5 +1476,21 @@ $(ARMCC41_BATCH21_OBJS): build/src/%.o: src/%.c
 		$(ARMCC) $(ARMFLAGS) $< -o $@; \
 	else \
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# Bulk ARMCC 5.04 batch: functions whose retail TU was built with 5.04 b82.
+build/src/game/core/func_001C4E54.o: src/game/core/func_001C4E54_gcc_fallback.inc
+build/src/game/core/func_001C5ACC.o: src/game/core/func_001C5ACC_gcc_fallback.inc
+build/src/game/core/func_001C8380.o: src/game/core/func_001C8380_gcc_fallback.inc
+build/src/game/core/func_001DACA4.o: src/game/core/func_001DACA4_gcc_fallback.inc
+build/src/game/core/func_001DB36C.o: src/game/core/func_001DB36C_gcc_fallback.inc
+ARMCC504_BATCH22_OBJS := build/src/game/core/func_001C4E54.o build/src/game/core/func_001C5ACC.o build/src/game/core/func_001C8380.o build/src/game/core/func_001DACA4.o build/src/game/core/func_001DB36C.o
+$(ARMCC504_BATCH22_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC 5.04 not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi

@@ -942,6 +942,8 @@ convirtieron los miembros completos:
 | `0x001DADA0` | 2 | 72 | `func_001DADA0` | 0/1800 |
 | `0x001E064C` | 2 | 72 | `func_001E064C` | 0/1800 |
 | `0x001B4654` | 2 | 76 | `func_001B4654` | 0/1900 |
+| `0x001C4E54` | 3 | 92 | `func_001C4E54` | 0/2300 (ARMCC 5.04) |
+| `0x001DACA4` | 2 | 72 | `func_001DACA4` | 0/1800 (ARMCC 5.04) |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -956,10 +958,10 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **159 funciones** convertidas por clústeres.
+Total: **164 funciones** convertidas por clústeres.
 
-Verificación: `18531 decompiled (C/C++), 3499 assembly stubs,
-0 regressed`; unión única `5.558.775 B`; 0 solapes de catálogo.
+Verificación: `18536 decompiled (C/C++), 3494 assembly stubs,
+0 regressed`; unión única `5.558.715 B`; 0 solapes de catálogo.
 
 ### Corrección de solapes y prefijos `a3`
 
@@ -998,6 +1000,28 @@ destino de una rama condicional:
 
 Las ramas `bcs` a `0x4F852C` y `0x4F8668` demostraron que esos bloques
 pertenecen a la misma función. Se eliminaron los dos stubs falsos.
+
+### Docker local y ARMCC 5.04
+
+Para acelerar la validación se levantó una instancia local de decomp.me
+(Docker + cromper) en `/home/daniel/decompme-local`, con los 14
+compiladores de `n3ds`. El nuevo `tools/decompme/local_validate.py`
+valida por HTTP directo (sin navegador ni rate limit) y su opción
+`--sweep` prueba las 14 versiones de ARMCC.
+
+El barrido reveló que dos clústeres no casaban con 4.0/4.1 porque su TU
+se compiló con **ARMCC 5.04 b82**:
+
+| Clúster | Funciones | Bytes | Resultado |
+| :--- | ---: | ---: | :--- |
+| `001C4E54` | 3 | 92 | 0/2300 con `armcc_504_82` |
+| `001DACA4` | 2 | 72 | 0/1800 con `armcc_504_82` |
+
+Se añadió la regla `ARMCC504_BATCH22` y se alineó `ARMFLAGS` con los
+flags canónicos (`-Otime`). El resto de near-miss del barrido sigue sin
+match: `001BE794` (40/2500), `0032EE98` (60/1100), `002F5344`
+(160/700), `0024914C` (220/900), `0066D3B8` (700/1300) y `001ED41C`
+(120/2000).
 
 ## Candidatos restantes
 
