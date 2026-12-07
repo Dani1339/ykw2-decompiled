@@ -116,17 +116,3 @@ func_0052034C:
     .word 0xE8BD80F0
     .word 0x008151CC
 .size func_0052034C, . - func_0052034C
-
-.global func_0052040C
-.type func_0052040C, %function
-func_0052040C:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE5910004
-    .word 0xE5900000
-    .word 0xEB03A29B
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAEFCA1F
-.size func_0052040C, . - func_0052040C

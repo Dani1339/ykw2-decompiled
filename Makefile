@@ -1296,3 +1296,26 @@ $(ARMCC41_BATCH11_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# Bulk ARMCC 4.1 batch: two-member wrapper clusters (NEX, CECD, game/core).
+build/src/ctr/nn_nex/func_0032ED88.o: src/ctr/nn_nex/func_0032ED88_gcc_fallback.inc
+build/src/ctr/nn_nex/func_0033A65C.o: src/ctr/nn_nex/func_0033A65C_gcc_fallback.inc
+build/src/ctr/nn_nex/func_0032EDF4.o: src/ctr/nn_nex/func_0032EDF4_gcc_fallback.inc
+build/src/ctr/nn_nex/func_0033A6BC.o: src/ctr/nn_nex/func_0033A6BC_gcc_fallback.inc
+build/src/ctr/nn_nex/func_0032EE78.o: src/ctr/nn_nex/func_0032EE78_gcc_fallback.inc
+build/src/ctr/nn_nex/func_0033A6FC.o: src/ctr/nn_nex/func_0033A6FC_gcc_fallback.inc
+build/src/game/core/func_001DC97C.o: src/game/core/func_001DC97C_gcc_fallback.inc
+build/src/game/core/func_0052040C.o: src/game/core/func_0052040C_gcc_fallback.inc
+build/src/ctr/nn_cecd/func_002BE994.o: src/ctr/nn_cecd/func_002BE994_gcc_fallback.inc
+build/src/engine/core/func_00635E0C.o: src/engine/core/func_00635E0C_gcc_fallback.inc
+ARMCC41_BATCH12_OBJS := build/src/ctr/nn_nex/func_0032ED88.o build/src/ctr/nn_nex/func_0033A65C.o build/src/ctr/nn_nex/func_0032EDF4.o build/src/ctr/nn_nex/func_0033A6BC.o build/src/ctr/nn_nex/func_0032EE78.o build/src/ctr/nn_nex/func_0033A6FC.o build/src/game/core/func_001DC97C.o build/src/game/core/func_0052040C.o build/src/ctr/nn_cecd/func_002BE994.o build/src/engine/core/func_00635E0C.o
+$(ARMCC41_BATCH12_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.1/b1049/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.1/b1049/bin/armcc.exe $(ARMFLAGS) $< -o $@; \
+	elif [ -f "tools/armcc/4.0/b821/bin/armcc.exe" ]; then \
+		$(ARMCC) $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

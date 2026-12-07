@@ -228,3 +228,13 @@ func_00539104,0x00539104,36,src/game/core/func_00539104.c,armcc_only_codegen
 func_00494D40,0x00494D40,44,src/game/core/func_00494D40.c,armcc_only_codegen
 func_004CCE20,0x004CCE20,44,src/game/core/func_004CCE20.c,armcc_only_codegen
 func_004CCE58,0x004CCE58,44,src/game/core/func_004CCE58.c,armcc_only_codegen
+func_0032ED88,0x0032ED88,28,src/ctr/nn_nex/func_0032ED88.c,armcc_only_codegen
+func_0033A65C,0x0033A65C,28,src/ctr/nn_nex/func_0033A65C.c,armcc_only_codegen
+func_0032EDF4,0x0032EDF4,28,src/ctr/nn_nex/func_0032EDF4.c,armcc_only_codegen
+func_0033A6BC,0x0033A6BC,28,src/ctr/nn_nex/func_0033A6BC.c,armcc_only_codegen
+func_0032EE78,0x0032EE78,28,src/ctr/nn_nex/func_0032EE78.c,armcc_only_codegen
+func_0033A6FC,0x0033A6FC,28,src/ctr/nn_nex/func_0033A6FC.c,armcc_only_codegen
+func_001DC97C,0x001DC97C,36,src/game/core/func_001DC97C.c,armcc_only_codegen
+func_0052040C,0x0052040C,36,src/game/core/func_0052040C.c,armcc_only_codegen
+func_002BE994,0x002BE994,32,src/ctr/nn_cecd/func_002BE994.c,armcc_only_codegen
+func_00635E0C,0x00635E0C,32,src/engine/core/func_00635E0C.c,armcc_only_codegen

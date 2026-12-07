@@ -671,14 +671,16 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   `003D6F44`, 5 de `001B1DE8`, 5 de `003E35B4`, 4 de `0032EEC8`, 4 de
   `00639344`, 3 de `001BC000`, 3 de `001CF864`, 4 de `001B9B50` y 3 de
   `00465A98`, 3 de `004BE680`, 3 de `004EFE18`, 3 de `0055D7B0`,
-  3 de `00493D3C`, 3 de `004CA950` y 3 de `00494D40` (107 en total).
-  Reglas `ARMCC41_BATCH*` en el Makefile. Bloqueados por regalloc: 37
-  (`001C0338`), 33 (`001B4ADC`), 16/10 (`0058C7xx`), el condicional
-  `00576BE0` y `0040D9D0` (r0/r1). Los clústeres de 48/56 B
-  (`00493D3C`/`004CA950`/`00494D40`) se recortaron a 36/44 B porque
-  incluían el guard del vecino. Verificación:
-  `18479 decompiled (C/C++), 3551 assembly stubs, 0 regressed`;
-  unión única `5.559.063 B`.
+  3 de `00493D3C`, 3 de `004CA950`, 3 de `00494D40`, 2 de
+  `0032ED88`, 2 de `0032EDF4`, 2 de `0032EE78`, 2 de `001DC97C` y 2 de
+  `002BE994` (117 en total). Reglas `ARMCC41_BATCH*` en el Makefile.
+  Bloqueados por regalloc: 37 (`001C0338`), 33 (`001B4ADC`), 16/10
+  (`0058C7xx`), el condicional `00576BE0`, `0040D9D0` (r0/r1),
+  `001BE794` y `001C4E54` (asignación de r4/r5/r7). Los clústeres de
+  48/56 B (`00493D3C`/`004CA950`/`00494D40`) se recortaron a 36/44 B y
+  los `0032EDxx` de 32 a 28 B porque incluían el prefijo del vecino.
+  Verificación: `18489 decompiled (C/C++), 3541 assembly stubs,
+  0 regressed`; unión única `5.559.039 B`.
 - **Límites y solapes**: se separaron los fall-through de `func_0013EC38`
   / `svcBreak` y `func_0013EC50` / `func_0013EC5C`, se eliminó el falso
   positivo `func_00392D40` (era el `pop` de `func_00392A88`, ahora 728 B)
