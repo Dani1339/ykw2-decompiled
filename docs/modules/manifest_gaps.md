@@ -991,6 +991,14 @@ convirtieron los miembros completos:
 | `0x0065C97C` | 1 | 20 | `func_0065C97C` | 0/500 (ARMCC 4.0 b771) |
 | `0x0068A6F4` | 1 | 24 | `func_0068A6F4` | 0/600 (ARMCC 4.0 b771) |
 | `0x006DCE54` | 1 | 32 | `func_006DCE54` | 0/800 (ARMCC 4.0 b771) |
+| `0x001AF6AC` | 1 | 28 | `func_001AF6AC` | 0/700 (ARMCC 4.0 b771 -O0) |
+| `0x001B8C28` | 1 | 28 | `func_001B8C28` | 0/700 (ARMCC 4.0 b771 -O0) |
+| `0x0023B288` | 1 | 28 | `func_0023B288` | 0/700 (ARMCC 4.0 b771 -O0) |
+| `0x002653A8` | 1 | 28 | `func_002653A8` | 0/700 (ARMCC 4.0 b771) |
+| `0x003086B4` | 1 | 24 | `func_003086B4` | 0/600 (ARMCC 4.0 b771) |
+| `0x003104C4` | 1 | 24 | `func_003104C4` | 0/600 (ARMCC 4.0 b771) |
+| `0x003106EC` | 1 | 24 | `func_003106EC` | 0/600 (ARMCC 4.0 b771) |
+| `0x003164B0` | 1 | 24 | `func_003164B0` | 0/600 (ARMCC 4.0 b771) |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -1005,10 +1013,10 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **289 funciones** convertidas por clústeres.
+Total: **297 funciones** convertidas por clústeres.
 
-Verificación: `18665 decompiled (C/C++), 3365 assembly stubs,
-0 regressed`; unión única `5.557.803 B`; 0 solapes de catálogo.
+Verificación: `18673 decompiled (C/C++), 3357 assembly stubs,
+0 regressed`; unión única `5.557.787 B`; 0 solapes de catálogo.
 
 ### Corrección de solapes y prefijos `a3`
 
@@ -1133,7 +1141,9 @@ pequeños continuó con 4 singletons de 16–32 B (`0011F638`, `0011F6B8`,
 `ARMCC40771_BATCH42/43`. El lote 44 añadió 5 más (`003F7240`,
 `00466740`, `004BE3D4`, `004E8A34`, `004FFF64`). Los lotes 45/46
 añadieron `0054BD5C`, `00551260`, `005E5124`, `006398C8` y
-`0065C97C`. El lote 47 añadió `0068A6F4` y `006DCE54`.
+`0065C97C`. El lote 47 añadió `0068A6F4` y `006DCE54`. Los lotes
+48/49 añadieron `001AF6AC`, `001B8C28`, `0023B288` (compiladas a
+`-O0`) y `002653A8`, `003086B4`, `003104C4`, `003106EC`, `003164B0`.
 
 Se añadió la regla `ARMCC504_BATCH22` y se alineó `ARMFLAGS` con los
 flags canónicos (`-Otime`). El resto de near-miss del barrido sigue sin
