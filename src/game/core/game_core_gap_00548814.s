@@ -132,20 +132,3 @@ func_00548964:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_00548964, . - func_00548964
-
-.global func_005489F4
-.type func_005489F4, %function
-func_005489F4:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE1A00002
-    .word 0xEB04AAD6
-    .word 0xE1A01000
-    .word 0xE59F0010
-    .word 0xEBF998BD
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAEF28A3
-    .word 0x008156D9
-.size func_005489F4, . - func_005489F4

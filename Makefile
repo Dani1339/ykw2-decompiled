@@ -1340,3 +1340,37 @@ $(ARMCC41_BATCH13_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# Bulk ARMCC 4.1 batch: aligned/float/literal two-member clusters.
+build/src/engine/lxp/func_00253FE8.o: src/engine/lxp/func_00253FE8_gcc_fallback.inc
+build/src/engine/lxp/func_0025F048.o: src/engine/lxp/func_0025F048_gcc_fallback.inc
+build/src/game/core/func_00548334.o: src/game/core/func_00548334_gcc_fallback.inc
+build/src/game/core/func_005489F4.o: src/game/core/func_005489F4_gcc_fallback.inc
+build/src/engine/core/func_00595CB0.o: src/engine/core/func_00595CB0_gcc_fallback.inc
+build/src/engine/core/func_005964F0.o: src/engine/core/func_005964F0_gcc_fallback.inc
+ARMCC41_BATCH14_OBJS := build/src/engine/lxp/func_00253FE8.o build/src/engine/lxp/func_0025F048.o build/src/game/core/func_00548334.o build/src/game/core/func_005489F4.o build/src/engine/core/func_00595CB0.o build/src/engine/core/func_005964F0.o
+$(ARMCC41_BATCH14_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.1/b1049/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.1/b1049/bin/armcc.exe $(ARMFLAGS) $< -o $@; \
+	elif [ -f "tools/armcc/4.0/b821/bin/armcc.exe" ]; then \
+		$(ARMCC) $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# Bulk ARMCC 4.1 batch: state-byte guarded field transform pair.
+build/src/engine/lxp/func_0021418C.o: src/engine/lxp/func_0021418C_gcc_fallback.inc
+build/src/engine/lxp/func_002141CC.o: src/engine/lxp/func_002141CC_gcc_fallback.inc
+ARMCC41_BATCH15_OBJS := build/src/engine/lxp/func_0021418C.o build/src/engine/lxp/func_002141CC.o
+$(ARMCC41_BATCH15_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.1/b1049/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.1/b1049/bin/armcc.exe $(ARMFLAGS) $< -o $@; \
+	elif [ -f "tools/armcc/4.0/b821/bin/armcc.exe" ]; then \
+		$(ARMCC) $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

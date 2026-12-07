@@ -925,6 +925,10 @@ convirtieron los miembros completos:
 | `0x003C2758` | 2 | 32 | `func_003C2758` | 0/700 |
 | `0x004BFD88` | 2 | 36 | `func_004BFD88` | 0/900 |
 | `0x001D43BC` | 2 | 56 | `func_001D43BC` | 0/1400 |
+| `0x00253FE8` | 2 | 32 | `func_00253FE8` | 0/800 |
+| `0x00548334` | 2 | 48 | `func_00548334` | 0/1200 |
+| `0x00595CB0` | 2 | 44 | `func_00595CB0` | 0/1000 |
+| `0x0021418C` | 2 | 64 | `func_0021418C` | 0/1600 |
 
 Los clústeres de 68/28 B se recortaron de 80/40 B (los 12 B siguientes son
 el prólogo real de la función vecina); de ahí la bajada de 420 B en la
@@ -932,11 +936,16 @@ unión. Se añadieron reglas estáticas `ARMCC41_BATCH*` al Makefile.
 
 Bloqueados por regalloc (probadas las 14 versiones de ARMCC): los clústeres
 de 37 (`001C0338`), 33 (`001B4ADC`), 16/10 (`0058C7xx`) y el condicional
-`00576BE0` (mezcla tail-call y llamada normal).
+`00576BE0` (mezcla tail-call y llamada normal). Otros near-miss de esta
+tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
+(orden de stores, 60/1100), `002F5344` (scheduling `pop`/`sub`,
+160/700), `0024914C` (vtable en `r1`, 220/900) y la familia
+`0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
+tail-call; 700/1300).
 
-Total: **125 funciones** convertidas por clústeres.
+Total: **133 funciones** convertidas por clústeres.
 
-Verificación: `18497 decompiled (C/C++), 3533 assembly stubs,
+Verificación: `18505 decompiled (C/C++), 3525 assembly stubs,
 0 regressed`; unión única `5.559.039 B`; 0 solapes de catálogo.
 
 ### Corrección de solapes y prefijos `a3`
