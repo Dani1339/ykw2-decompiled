@@ -866,25 +866,3 @@ func_001DB308:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001DB308, . - func_001DB308
-.global func_001DB4BC
-.type func_001DB4BC, %function
-func_001DB4BC:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE5910004
-    .word 0xE5904000
-    .word 0xE1A00002
-    .word 0xEB1127F1
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEB1257CD
-    .word 0xE3500000
-    .word 0x0A000005
-    .word 0xE590017C
-    .word 0xE3A01001
-    .word 0xE1C11000
-    .word 0xE1A00005
-    .word 0xEBFCDDEC
-    .word 0xE3A00001
-    .word 0xE8BD8070
-.size func_001DB4BC, . - func_001DB4BC

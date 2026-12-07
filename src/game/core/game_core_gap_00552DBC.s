@@ -89,25 +89,3 @@ func_00552EA8:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_00552EA8, . - func_00552EA8
-
-.global func_00552EF8
-.type func_00552EF8, %function
-func_00552EF8:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE1A00002
-    .word 0xEB04814A
-    .word 0xE1A01000
-    .word 0xE59F0024
-    .word 0xE5900000
-    .word 0xE3500000
-    .word 0x0A000004
-    .word 0xEBFDBF45
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xE3A01001
-    .word 0xEAEEFF5F
-    .word 0xE320F000
-    .word 0xEBF6AAFC
-    .word 0x008151EC
-.size func_00552EF8, . - func_00552EF8

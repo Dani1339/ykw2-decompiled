@@ -708,7 +708,8 @@ Las 82 funciones que solo matcheaban con ARMCC y 7 casos especiales (3 alias `C1
   y constructores (511 en total), más 7 wrappers (518 en total), más
 51 wrappers de cierre (569 en total), más 45 wrappers de los
 lotes 93–102 (614 en total), más 40 wrappers de los lotes
-103–112 (654 en total). Reglas
+103–112 (654 en total), más 60 wrappers de los lotes
+113–124 (714 en total). Reglas
   `ARMCC41_BATCH*`, `ARMCC41713_BATCH27/38`, `ARMCC40771_BATCH31..35`,
   `ARMCC40771_BATCH39..45/47/49`, `ARMCC40771_O0_BATCH48`,
   `ARMCC40771_BATCH50/51`, `ARMCC41713_BATCH52`,
@@ -764,6 +765,11 @@ lotes 93–102 (614 en total), más 40 wrappers de los lotes
   `ARMCC504_BATCH103..112`; se corrigieron límites en ~20 entradas
   y se usó `do { } while (0)` para forzar el `mov r0,#0` de los
   retornos nulos.
+  Tras los lotes 113–124: **19.091 / 22.030 = 86,66 %**, 2.939
+  stubs, 0 regresiones, unión `5.555.711 B`. Se añadió
+  `ARMCC504_BATCH113..124`; se usó `__svc(0x23)` de `ctr/svc.h`
+  para los cierres de handle y se consolidaron las familias de
+  accesores con carga diferida del puntero.
 - **decomp.me local + compiladores ARMCC**: instancia Docker en
   `/home/daniel/decompme-local` con 14 compiladores `n3ds`;
   `tools/decompme/local_validate.py --sweep` valida por HTTP directo y

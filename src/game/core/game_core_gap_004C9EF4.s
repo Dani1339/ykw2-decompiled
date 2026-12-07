@@ -1198,55 +1198,6 @@ func_004CAF20:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_004CAF20, . - func_004CAF20
-
-.global func_004CB128
-.type func_004CB128, %function
-func_004CB128:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE1A04001
-    .word 0xE1A00002
-    .word 0xEB06A108
-    .word 0xEBFD31E2
-    .word 0xE3500000
-    .word 0x0A000007
-    .word 0xE28F201C
-    .word 0xE3A01000
-    .word 0xEB0687FD
-    .word 0xE1A02000
-    .word 0xE1A01004
-    .word 0xE1A00005
-    .word 0xEBF4E4CB
-    .word 0xE3A00001
-    .word 0xE8BD8070
-    .word 0x00000000
-    .word 0xE59F1038
-.size func_004CB128, . - func_004CB128
-
-.global func_004CB174
-.type func_004CB174, %function
-func_004CB174:
-    .word 0xE92D4010
-    .word 0xE5911000
-    .word 0xE3510000
-    .word 0x0A000007
-    .word 0xE5911010
-    .word 0xE3510000
-    .word 0x03A00000
-    .word 0x0A000005
-    .word 0xE2811B09
-    .word 0xE1D119BC
-    .word 0xE8BD4010
-    .word 0xEAF11EC2
-    .word 0xE320F000
-    .word 0xEBF8CA5F
-    .word 0xE8BD8010
-    .word 0x0081527C
-    .word 0xE3530002
-    .word 0x33A00000
-    .word 0x312FFF1E
-.size func_004CB174, . - func_004CB174
-
 .global func_004CB1C0
 .type func_004CB1C0, %function
 func_004CB1C0:

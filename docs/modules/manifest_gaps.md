@@ -1039,10 +1039,32 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **654 funciones** convertidas por clústeres.
+Total: **714 funciones** convertidas por clústeres.
 
-Verificación: `19031 decompiled (C/C++), 2999 assembly stubs,
-0 regressed`; unión única `5.556.303 B`; 0 solapes nuevos.
+Verificación: `19091 decompiled (C/C++), 2939 assembly stubs,
+0 regressed`; unión única `5.555.711 B`; 0 solapes nuevos.
+
+### 14. Del 86,39 % al 86,66 % (lotes 113–124)
+
+Los lotes 113–124 añadieron 60 wrappers y accesores de 16–88 B.
+Hallazgos de la tanda:
+
+- La familia de accesores `bl 0x62549C` + `bl 0x671xxx` +
+  `mov r1,r0` se reproduce declarando `s32 *s = self;` y
+  difiriendo la carga del puntero hasta después de la llamada.
+- Los wrappers de `svcCloseHandle` (`svc 0x23`) se compilan con
+  `__svc(0x23) svcCloseHandle_inline`, disponible en
+  `include/ctr/svc.h`; se cerró `0036C6F4` salvo el reparto de
+  registros del segundo handle.
+- Las copias de tres palabras usan `ldm`/`stm` al asignar un
+  `struct` completo; los getters de bits usan `uxth` + `lsr`/`and`.
+- Los thunks con `ip` como argumento implícito (`add r1,ip,#12`)
+  siguen bloqueados: no hay forma de fijar `ip` desde C.
+- Los `str [r0],#imm` con dos `sub` posteriores y los `ldrd` +
+  `bl` + `pop` siguen sin match por scheduling/regalloc.
+
+Resultado: **19.091 / 22.030 = 86,66 %**, 2.939 stubs,
+0 regresiones y unión `5.555.711 B`.
 
 ### 13. Del 86,21 % al 86,39 % (lotes 103–112)
 

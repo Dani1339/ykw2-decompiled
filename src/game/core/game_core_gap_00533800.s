@@ -217,31 +217,6 @@ func_00533AE0:
     .word 0x0081521C
     .word 0xE59F1038
 .size func_00533AE0, . - func_00533AE0
-
-.global func_00533B2C
-.type func_00533B2C, %function
-func_00533B2C:
-    .word 0xE92D4010
-    .word 0xE5911000
-    .word 0xE3510000
-    .word 0x0A000007
-    .word 0xE5911010
-    .word 0xE3510000
-    .word 0x03A00000
-    .word 0x0A000005
-    .word 0xE2811A02
-    .word 0xE5D11491
-    .word 0xE8BD4010
-    .word 0xEAEF7C7E
-    .word 0xE320F000
-    .word 0xEBF727F1
-    .word 0xE8BD8010
-    .word 0x0081527C
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_00533B2C, . - func_00533B2C
-
 .global func_00533B78
 .type func_00533B78, %function
 func_00533B78:
@@ -349,31 +324,6 @@ func_00533BE8:
     .word 0x008153A4
     .word 0xE59F1038
 .size func_00533BE8, . - func_00533BE8
-
-.global func_00533D00
-.type func_00533D00, %function
-func_00533D00:
-    .word 0xE92D4010
-    .word 0xE5911000
-    .word 0xE3510000
-    .word 0x0A000005
-    .word 0xE5911010
-    .word 0xE3510000
-    .word 0x0A000004
-    .word 0xE5911160
-    .word 0xE8BD4010
-    .word 0xEAEF7C0B
-    .word 0xE320F000
-    .word 0xEBF7277E
-    .word 0xE8BD4010
-    .word 0xE3A01000
-    .word 0xEAEF7C06
-    .word 0x0081521C
-    .word 0xE3530000
-    .word 0x03A00000
-    .word 0x012FFF1E
-.size func_00533D00, . - func_00533D00
-
 .global func_00533D4C
 .type func_00533D4C, %function
 func_00533D4C:
