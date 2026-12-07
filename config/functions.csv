@@ -3218,7 +3218,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001B918C,func_001B918C,68,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001B91D0,func_001B91D0,188,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001B928C,func_001B928C,100,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001B92F0,func_001B92F0,96,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001B92F0,func_001B92F0,84,game,core,7_complex_caller,matched,Offset sign-extended transform and setter wrapper (ARMCC 5.04)
 0x001B9350,func_001B9350,196,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001B9414,func_001B9414,112,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001B9484,func_001B9484,76,game,core,7_complex_caller,asm_stub,game/core gap function
@@ -3228,7 +3228,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001B9610,func_001B9610,132,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001B9694,func_001B9694,116,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x001B9714,func_001B9714,100,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001B9778,func_001B9778,96,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001B9778,func_001B9778,84,game,core,7_complex_caller,matched,Offset sign-extended transform and setter wrapper (ARMCC 5.04)
 0x001B97D8,func_001B97D8,196,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001B989C,func_001B989C,112,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001B990C,func_001B990C,76,game,core,7_complex_caller,asm_stub,game/core gap function
@@ -3383,7 +3383,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001C0D08,func_001C0D08,68,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001C0D4C,func_001C0D4C,192,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001C0E0C,func_001C0E0C,100,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001C0E70,func_001C0E70,96,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C0E70,func_001C0E70,84,game,core,7_complex_caller,matched,Offset sign-extended transform and setter wrapper (ARMCC 5.04)
 0x001C0ED0,func_001C0ED0,160,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001C0F70,func_001C0F70,108,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001C0FDC,func_001C0FDC,112,game,core,7_complex_caller,asm_stub,game/core gap function
@@ -3406,7 +3406,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x001C1C78,func_001C1C78,72,game,core,7_complex_caller,matched,Resolve-transform-set wrapper (ARMCC 5.04)
 0x001C1CCC,func_001C1CCC,64,game,core,7_complex_caller,matched,Transform and forward three-argument wrapper (ARMCC 4.1)
 0x001C1D18,func_001C1D18,100,game,core,7_complex_caller,asm_stub,game/core gap function
-0x001C1D7C,func_001C1D7C,96,game,core,7_complex_caller,asm_stub,game/core gap function
+0x001C1D7C,func_001C1D7C,84,game,core,7_complex_caller,matched,Offset sign-extended transform and setter wrapper (ARMCC 5.04)
 0x001C1DDC,func_001C1DDC,152,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001C1E74,func_001C1E74,104,game,core,7_complex_caller,asm_stub,game/core gap function
 0x001C1EDC,func_001C1EDC,112,game,core,7_complex_caller,asm_stub,game/core gap function

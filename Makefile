@@ -1613,3 +1613,18 @@ $(ARMCC504_O1_BATCH28_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC 5.04 not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# Bulk ARMCC 5.04 batch: offset sign-extended transform/setter pairs.
+build/src/game/core/func_001C0E70.o: src/game/core/func_001C0E70_gcc_fallback.inc
+build/src/game/core/func_001C1D7C.o: src/game/core/func_001C1D7C_gcc_fallback.inc
+build/src/game/core/func_001B92F0.o: src/game/core/func_001B92F0_gcc_fallback.inc
+build/src/game/core/func_001B9778.o: src/game/core/func_001B9778_gcc_fallback.inc
+ARMCC504_BATCH29_OBJS := build/src/game/core/func_001C0E70.o build/src/game/core/func_001C1D7C.o build/src/game/core/func_001B92F0.o build/src/game/core/func_001B9778.o
+$(ARMCC504_BATCH29_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe $(ARMFLAGS) $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC 5.04 not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
