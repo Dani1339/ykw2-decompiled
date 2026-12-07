@@ -2035,3 +2035,52 @@ $(ARMCC40771_BATCH56_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# GCC APCS-GNU register-VM command family (batch 57)
+
+# GCC APCS-GNU register-VM command family (batch 57)
+build/src/game/core/func_00198048.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019805C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_00198070.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_00198194.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001982B8.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001983B0.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001983C4.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019861C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_00198710.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_00198724.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_00198738.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_00198980.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_00198A78.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_00198A8C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_00198C9C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019E648.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019E65C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019E670.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019E794.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019E8B8.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019E9B0.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019E9C4.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019EC1C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019ED10.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019ED24.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019ED38.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019EF80.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019F078.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019F08C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_0019F29C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4C48.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4C5C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4C70.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4D94.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4EB8.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4FB0.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A4FC4.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A521C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A5310.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A5324.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A5338.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A5580.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A5678.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A568C.o: CFLAGS += -mabi=apcs-gnu -O1
+build/src/game/core/func_001A589C.o: CFLAGS += -mabi=apcs-gnu -O1

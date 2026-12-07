@@ -1039,10 +1039,31 @@ tanda: `001BE794` (55/2500), `001C4E54` (45/2300), `0032EE98`
 `0066D3B8`/`0055D0D8` (ARMCC omite el frame `push {r4,lr}` y hace
 tail-call; 700/1300).
 
-Total: **323 funciones** convertidas por clústeres.
+Total: **368 funciones** convertidas por clústeres.
 
-Verificación: `18699 decompiled (C/C++), 3331 assembly stubs,
+Verificación: `18744 decompiled (C/C++), 3286 assembly stubs,
 0 regressed`; unión única `5.557.723 B`; 0 solapes de catálogo.
+
+### 7. Familia de comandos con registros fijos `r5`/`r6` (GCC APCS-GNU)
+
+45 funciones de 20 B con el patrón:
+
+```arm
+push {lr}
+mov  r5, #<const>
+mov  r6, #<const>
+bl   <helper>
+pop  {pc}
+```
+
+Se compilan con **GCC `-mabi=apcs-gnu -O1`** y variables de registro
+globales (`register int g_r5 asm("r5")`). ARMCC mapea `__global_reg`
+a `r(n+3)` pero siempre convierte la llamada final en tail-call; GCC
+con ABI APCS-GNU conserva el frame de 4 B y emite `bl` + `pop {pc}`.
+Rangos: `0x00198048`–`0x00199418`, `0x0019E648`–`0x0019FA18`,
+`0x001A4C48`–`0x001A6018`. Además, `tools/check_match.py` ahora
+reconoce `R_ARM_PC24` (nombre legado de GCC APCS para `bl`) como
+relocación de rama equivalente a `R_ARM_CALL`.
 
 ### Corrección de solapes y prefijos `a3`
 
@@ -1179,7 +1200,8 @@ Los lotes 51/52 añadieron `004338C4`, `00435D80`, `00452DA0`,
 añadieron `001B19CC`, `003202B4`, `00337728`, `006761F0` y, con
 corrección de límite, `0068C680` (−4 B) y `00691E64` (−16 B). El
 lote 56 añadió `003C27B4`, `003F875C`, `003F8D64`, `004542C8`,
-`004CC708` y `005E8994`.
+`004CC708` y `005E8994`. El lote 57 convirtió 45 comandos de la
+familia de registros fijos `r5`/`r6` con GCC APCS-GNU.
 
 Se añadió la regla `ARMCC504_BATCH22` y se alineó `ARMFLAGS` con los
 flags canónicos (`-Otime`). El resto de near-miss del barrido sigue sin

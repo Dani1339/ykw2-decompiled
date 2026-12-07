@@ -265,7 +265,7 @@ def main():
                         reloc_details.append(f"{r['symbol']} -> 0x{target_addr:08X}")
                     else:
                         reloc_details.append(r["symbol"])
-                elif r["type"] in ("R_ARM_CALL", "R_ARM_JUMP24"):
+                elif r["type"] in ("R_ARM_CALL", "R_ARM_JUMP24", "R_ARM_PC24"):
                     if rel_off + 4 <= len(expected_slice) and rel_off + 4 <= len(
                         actual_slice
                     ):
