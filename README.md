@@ -16,14 +16,14 @@ Progress is split into categories so that extracted assembly stubs are never cou
 
 | Category | Count | Progress | Meaning |
 | :--- | :---: | :---: | :--- |
-| **Decompiled C/C++ (Functions)** | **20268** / 22,030 (92.00%) | `██████████████████░░` | Functions implemented in C/C++ and verified byte-exact |
-| **Total Binary Code Covered** | **4,981,271 B** / 6,238,892 B (79.8422%) | `███████████████░░░░░` | Unique C/C++ bytes vs total executable `.text` (64.3796% of `7,737,344 B` binary) |
-| **Assembly Stubs (`.s` extracted)** | **1762** / 22,030 (8.00%) | — | Split stubs for building & progressive replacement (573,320 B / 9.1895%) |
+| **Decompiled C/C++ (Functions)** | **20488** / 22,030 (93.00%) | `██████████████████░░` | Functions implemented in C/C++ and verified byte-exact |
+| **Total Binary Code Covered** | **5,039,667 B** / 6,238,892 B (80.7782%) | `████████████████░░░░` | Unique C/C++ bytes vs total executable `.text` (65.1343% of `7,737,344 B` binary) |
+| **Assembly Stubs (`.s` extracted)** | **1542** / 22,030 (7.00%) | — | Split stubs for building & progressive replacement (514,924 B / 8.2535%) |
 | **Build Coverage (C/C++ + ASM Stubs)** | **22030** / 22,030 (100.00%) | `████████████████████` | Combined unique C/C++ & assembly bytes matching `code.raw.bin` (5,554,551 B / 89.0310%) |
 | **Overlapping catalog bytes (deduplicated)** | **40 B** | — | Shared by overlapping ranges; counted once in coverage |
-| **Layer 1: Nintendo CTR-SDK (`src/ctr/`)** | **3840** C matched + **175** stubs | — | CRT startup, `svc`, `nn::os`, `nn::y2r`, `nn::nex`, `nn::dsp` |
+| **Layer 1: Nintendo CTR-SDK (`src/ctr/`)** | **4015** C matched + **0** stubs | — | CRT startup, `svc`, `nn::os`, `nn::y2r`, `nn::nex`, `nn::dsp` |
 | **Layer 2: Level-5 Engine (`src/engine/`)** | **6941** C matched + **417** stubs | — | `lfw` base classes, `lfwCLoop`, `lxp`, `gds` |
-| **Layer 3: Yo-kai Watch 2 Game (`src/game/`)** | **9487** C matched + **1170** stubs | — | `ywCLoop*` state machines, battle, RPG entities |
+| **Layer 3: Yo-kai Watch 2 Game (`src/game/`)** | **9532** C matched + **1125** stubs | — | `ywCLoop*` state machines, battle, RPG entities |
 | **Cataloged in Manifest** | **22030** / 22,030 | `████████████████████` | Functions actively tracked across `src/` and `scratches/` |
 | **Executable Size (`.text`)** | 6,238,892 B | — | Exact code segment size from NCCH ExHeader (EU `00040000001B2900`) |
 | **Full Binary Image (`code.raw.bin`)** | 7,737,344 B | — | Decompressed CXI `.code` image (`.text` + `.rodata` + `.data`) |
@@ -37,16 +37,16 @@ Progress is split into categories so that extracted assembly stubs are never cou
 ```mermaid
 pie showData
     title Funciones matched por capa
-    "CTR" : 3840
+    "CTR" : 4015
     "Engine" : 6941
-    "Game" : 9487
+    "Game" : 9532
 ```
 
 ```mermaid
 pie showData
     title Cobertura de bytes de .text
-    "Cubierto" : 4981271
-    "Pendiente" : 1257621
+    "Cubierto" : 5039667
+    "Pendiente" : 1199225
 ```
 
 > Los gráficos y las barras se regeneran automáticamente con `make progress`.

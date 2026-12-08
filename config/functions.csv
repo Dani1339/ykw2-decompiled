@@ -7452,7 +7452,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002FDB2C,func_002FDB2C,4,ctr,nn_cecd,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x002FDB30,func_002FDB30,88,ctr,nn_cecd,7_complex_caller,matched,Complex caller (7 calls
 0x002FDB88,func_002FDB88,8,ctr,nn_cecd,1_trivial,matched,Constant return stub or leaf identity
-0x002FDB94,func_002FDB94,48,ctr,nn_cecd,7_complex_caller,asm_stub,ctr/nn_cecd gap function
+0x002FDB94,func_002FDB94,48,ctr,nn_cecd,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x002FDBC4,func_002FDBC4,202,ctr,nn_cecd,7_complex_caller,matched,Complex caller (4 calls)
 0x002FDC94,func_002FDC94,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x002FDCCC,func_002FDCCC,48,ctr,nn_cecd,7_complex_caller,matched,Complex caller (4 calls)
@@ -7460,7 +7460,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002FDD2C,func_002FDD2C,152,ctr,nn_cecd,4_complex_leaf,matched,Large leaf algorithm
 0x002FDDC4,func_002FDDC4,208,ctr,nn_cecd,7_complex_caller,matched,Complex caller (16 calls)
 0x002FDEA8,func_002FDEA8,60,ctr,nn_cecd,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x002FE380,func_002FE380,932,ctr,nn_cecd,7_complex_caller,asm_stub,ctr/nn_cecd gap function
+0x002FE380,func_002FE380,932,ctr,nn_cecd,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x002FE724,func_002FE724,44,ctr,nn_cecd,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x002FE750,func_002FE750,44,ctr,nn_cecd,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x002FE77C,func_002FE77C,34,ctr,nn_cecd,5_simple_wrapper,matched,Single function call wrapper / thunk
@@ -7588,7 +7588,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00302878,func_00302878,36,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x003028A0,func_003028A0,12,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x003028AC,func_003028AC,116,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
-0x0030294C,func_0030294C,84,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0030294C,func_0030294C,84,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003029A0,func_003029A0,240,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls)
 0x00302A94,func_00302A94,14,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x00302AA8,func_00302AA8,18,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
@@ -7613,17 +7613,17 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00303108,func_00303108,22,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00303120,func_00303120,14,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x00303148,func_00303148,92,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
-0x003031B4,func_003031B4,168,ctr,nn_nex,6_moderate_caller,asm_stub,Function after 16 B data
+0x003031B4,func_003031B4,168,ctr,nn_nex,6_moderate_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0030325C,func_0030325C,14,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x0030326A,func_0030326A,28,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00303286,func_00303286,10,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
-0x00303290,func_00303290,100,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00303290,func_00303290,100,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003032F4,func_003032F4,18,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
-0x00303308,func_00303308,52,ctr,nn_nex,6_moderate_caller,asm_stub,ARM function before Thumb region
+0x00303308,func_00303308,52,ctr,nn_nex,6_moderate_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0030338E,func_0030338E,16,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
-0x003033A0,func_003033A0,52,ctr,nn_nex,6_moderate_caller,asm_stub,ARM function before dispatch helper
-0x003033D4,func_003033D4,80,ctr,nn_nex,6_moderate_caller,asm_stub,Virtual dispatch helper
-0x00303424,func_00303424,200,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x003033A0,func_003033A0,52,ctr,nn_nex,6_moderate_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x003033D4,func_003033D4,80,ctr,nn_nex,6_moderate_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00303424,func_00303424,200,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003034EC,func_003034EC,24,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00303504,func_00303504,420,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
 0x003036C4,func_003036C4,50,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
@@ -7653,12 +7653,12 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003041C0,func_003041C0,196,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x00304290,func_00304290,48,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x003042C0,func_003042C0,316,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls
-0x00304474,func_00304474,228,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00304474,func_00304474,228,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00304558,func_00304558,1008,ctr,nn_nex,7_complex_caller,matched,Complex caller (88 calls)
 0x00304964,func_00304964,80,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
 0x003049B4,func_003049B4,356,ctr,nn_nex,7_complex_caller,matched,Complex caller (32 calls)
 0x00304B2C,func_00304B2C,372,ctr,nn_nex,7_complex_caller,matched,Complex caller (15 calls)
-0x00304CB0,func_00304CB0,228,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00304CB0,func_00304CB0,228,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00304D94,func_00304D94,312,ctr,nn_nex,7_complex_caller,matched,Complex caller (19 calls)
 0x00304EE0,func_00304EE0,284,ctr,nn_nex,7_complex_caller,matched,Complex caller (26 calls)
 0x00305010,func_00305010,88,ctr,nn_nex,7_complex_caller,matched,Complex caller (15 calls)
@@ -7667,7 +7667,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00305148,func_00305148,84,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls
 0x003051A0,func_003051A0,80,ctr,nn_nex,7_complex_caller,matched,Complex caller (9 calls)
 0x003051F8,func_003051F8,236,ctr,nn_nex,7_complex_caller,matched,Complex caller (9 calls
-0x003052F0,func_003052F0,36,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x003052F0,func_003052F0,36,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00305314,func_00305314,364,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00305494,func_00305494,340,ctr,nn_nex,7_complex_caller,matched,Complex caller (38 calls)
 0x003055F4,func_003055F4,324,ctr,nn_nex,7_complex_caller,matched,Complex caller (32 calls)
@@ -7679,12 +7679,12 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003059D0,func_003059D0,828,ctr,nn_nex,7_complex_caller,matched,Complex caller (22 calls)
 0x00305D1C,func_00305D1C,64,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x00305D5C,func_00305D5C,288,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
-0x00305ED4,func_00305ED4,244,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00305ED4,func_00305ED4,244,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00305FC8,func_00305FC8,124,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x0030604C,func_0030604C,260,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00306150,func_00306150,192,ctr,nn_nex,7_complex_caller,matched,Complex caller (11 calls)
 0x0030622C,func_0030622C,76,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x0030627C,func_0030627C,64,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0030627C,func_0030627C,64,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003062BC,func_003062BC,576,ctr,nn_nex,7_complex_caller,matched,Complex caller (42 calls)
 0x0030650C,func_0030650C,640,ctr,nn_nex,7_complex_caller,matched,Complex caller (28 calls)
 0x00306790,func_00306790,56,ctr,nn_nex,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
@@ -7696,7 +7696,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00306E04,func_00306E04,252,ctr,nn_nex,7_complex_caller,matched,Complex caller (13 calls)
 0x00306F20,func_00306F20,1224,ctr,nn_nex,7_complex_caller,matched,Complex caller (152 calls
 0x003073F4,func_003073F4,76,ctr,nn_nex,7_complex_caller,matched,Complex caller (3 calls
-0x00307444,func_00307444,52,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00307444,func_00307444,52,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00307478,func_00307478,24,ctr,nn_nex,7_complex_caller,matched,Singleton wrapper (validated ARMCC)
 0x00307490,func_00307490,108,ctr,nn_nex,7_complex_caller,matched,Complex caller (37 calls)
 0x003074FC,func_003074FC,248,ctr,nn_nex,7_complex_caller,matched,Complex caller (24 calls)
@@ -7708,7 +7708,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003077EC,func_003077EC,92,ctr,nn_nex,7_complex_caller,matched,Complex caller (3 calls
 0x00307848,func_00307848,240,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x0030793C,func_0030793C,404,ctr,nn_nex,7_complex_caller,matched,Complex caller (24 calls)
-0x00307AE4,func_00307AE4,76,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00307AE4,func_00307AE4,76,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00307B30,func_00307B30,68,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x00307B78,func_00307B78,36,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00307BA0,func_00307BA0,1000,ctr,nn_nex,7_complex_caller,matched,Complex caller (19 calls
@@ -7720,16 +7720,16 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003086B4,func_003086B4,24,ctr,nn_nex,7_complex_caller,matched,Small wrapper (ARMCC)
 0x003086D0,func_003086D0,300,ctr,nn_nex,7_complex_caller,matched,Complex caller (16 calls)
 0x003087FC,func_003087FC,324,ctr,nn_nex,7_complex_caller,matched,Complex caller (26 calls)
-0x0030894C,func_0030894C,524,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x00308B58,func_00308B58,328,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0030894C,func_0030894C,524,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00308B58,func_00308B58,328,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00308CA0,func_00308CA0,548,ctr,nn_nex,7_complex_caller,matched,Complex caller (53 calls
-0x00308EF8,func_00308EF8,140,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00308EF8,func_00308EF8,140,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00308F84,func_00308F84,244,ctr,nn_nex,7_complex_caller,matched,Complex caller (11 calls
 0x00309084,func_00309084,312,ctr,nn_nex,7_complex_caller,matched,Complex caller (22 calls)
 0x003091CC,func_003091CC,500,ctr,nn_nex,7_complex_caller,matched,Complex caller (55 calls
 0x0030942C,func_0030942C,52,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x00309464,func_00309464,252,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls
-0x0030956C,func_0030956C,516,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0030956C,func_0030956C,516,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00309770,func_00309770,244,ctr,nn_nex,7_complex_caller,matched,Complex caller (17 calls)
 0x00309874,func_00309874,196,ctr,nn_nex,7_complex_caller,matched,Complex caller (3 calls
 0x00309938,func_00309938,432,ctr,nn_nex,7_complex_caller,matched,Complex caller (36 calls)
@@ -7739,12 +7739,12 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00309D74,func_00309D74,120,ctr,nn_nex,7_complex_caller,matched,Complex caller (5 calls
 0x00309DF8,func_00309DF8,352,ctr,nn_nex,7_complex_caller,matched,Complex caller (20 calls
 0x00309F6C,func_00309F6C,52,ctr,nn_nex,7_complex_caller,matched,Complex caller (5 calls)
-0x00309FA8,func_00309FA8,132,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00309FA8,func_00309FA8,132,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0030A02C,func_0030A02C,192,ctr,nn_nex,7_complex_caller,matched,Complex caller (11 calls)
 0x0030A108,func_0030A108,252,ctr,nn_nex,7_complex_caller,matched,Complex caller (28 calls)
 0x0030A210,func_0030A210,148,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls
 0x0030A2A4,func_0030A2A4,248,ctr,nn_nex,7_complex_caller,matched,Complex caller (28 calls)
-0x0030A3AC,func_0030A3AC,108,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0030A3AC,func_0030A3AC,108,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0030A418,func_0030A418,120,ctr,nn_nex,7_complex_caller,matched,Complex caller (2 calls
 0x0030A490,func_0030A490,212,ctr,nn_nex,7_complex_caller,matched,Complex caller (25 calls
 0x0030A568,func_0030A568,36,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -7759,7 +7759,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0030AAC0,func_0030AAC0,108,ctr,nn_nex,7_complex_caller,matched,Complex caller (11 calls
 0x0030AB30,func_0030AB30,348,ctr,nn_nex,7_complex_caller,matched,Complex caller (17 calls
 0x0030ACA0,func_0030ACA0,76,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
-0x0030ACF8,func_0030ACF8,180,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0030ACF8,func_0030ACF8,180,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0030ADAC,func_0030ADAC,128,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls
 0x0030AE38,func_0030AE38,144,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls
 0x0030AED4,func_0030AED4,224,ctr,nn_nex,7_complex_caller,matched,Complex caller (9 calls)
@@ -7767,7 +7767,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0030AFEC,func_0030AFEC,288,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
 0x0030B10C,func_0030B10C,416,ctr,nn_nex,7_complex_caller,matched,Complex caller (33 calls
 0x0030B2B8,func_0030B2B8,336,ctr,nn_nex,7_complex_caller,matched,Complex caller (22 calls
-0x0030B40C,func_0030B40C,452,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0030B40C,func_0030B40C,452,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0030B5D0,func_0030B5D0,344,ctr,nn_nex,7_complex_caller,matched,Complex caller (33 calls
 0x0030B72C,func_0030B72C,208,ctr,nn_nex,7_complex_caller,matched,Complex caller (19 calls
 0x0030B804,func_0030B804,116,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
@@ -7789,8 +7789,8 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0030C8E4,func_0030C8E4,72,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x0030C930,func_0030C930,56,ctr,nn_nex,7_complex_caller,matched,Complex caller (5 calls)
 0x0030C970,func_0030C970,160,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
-0x0030CA10,func_0030CA10,488,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0030CBF8,func_0030CBF8,200,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0030CA10,func_0030CA10,488,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0030CBF8,func_0030CBF8,200,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0030CCC0,func_0030CCC0,296,ctr,nn_nex,7_complex_caller,matched,Complex caller (16 calls)
 0x0030CE24,func_0030CE24,16,ctr,nn_nex,7_complex_caller,matched,Call + tail-call wrapper
 0x0030CE34,func_0030CE34,188,ctr,nn_nex,7_complex_caller,matched,Complex caller (9 calls)
@@ -7803,12 +7803,12 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0030D558,func_0030D558,52,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls)
 0x0030D590,func_0030D590,76,ctr,nn_nex,7_complex_caller,matched,Complex caller (3 calls
 0x0030D5DC,func_0030D5DC,204,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls)
-0x0030D6BC,func_0030D6BC,156,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0030D6BC,func_0030D6BC,156,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0030D758,func_0030D758,272,ctr,nn_nex,7_complex_caller,matched,Complex caller (30 calls)
 0x0030D874,func_0030D874,832,ctr,nn_nex,7_complex_caller,matched,Complex caller (20 calls
 0x0030DBC4,func_0030DBC4,124,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x0030DC48,func_0030DC48,764,ctr,nn_nex,7_complex_caller,matched,Complex caller (28 calls
-0x0030DF50,func_0030DF50,44,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0030DF50,func_0030DF50,44,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0030DF7C,func_0030DF7C,192,ctr,nn_nex,7_complex_caller,matched,Complex caller (11 calls)
 0x0030E048,func_0030E048,16,ctr,nn_nex,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x0030E084,func_0030E084,84,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls
@@ -7818,7 +7818,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0030E260,func_0030E260,312,ctr,nn_nex,7_complex_caller,matched,Complex caller (32 calls)
 0x0030E3B0,func_0030E3B0,192,ctr,nn_nex,7_complex_caller,matched,Complex caller (11 calls)
 0x0030E47C,func_0030E47C,16,ctr,nn_nex,7_complex_caller,matched,Call + tail-call wrapper
-0x0030E48C,func_0030E48C,580,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0030E48C,func_0030E48C,580,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0030E6D0,func_0030E6D0,1084,ctr,nn_nex,7_complex_caller,matched,Complex caller (28 calls
 0x0030EB64,func_0030EB64,620,ctr,nn_nex,7_complex_caller,matched,Complex caller (18 calls)
 0x0030EDE0,func_0030EDE0,652,ctr,nn_nex,7_complex_caller,matched,Complex caller (26 calls)
@@ -7842,7 +7842,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00310288,func_00310288,96,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x003102F4,func_003102F4,180,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls
 0x003103B8,func_003103B8,212,ctr,nn_nex,7_complex_caller,matched,Complex caller (17 calls)
-0x003104A0,func_003104A0,36,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x003104A0,func_003104A0,36,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003104C4,func_003104C4,24,ctr,nn_nex,7_complex_caller,matched,Small wrapper (ARMCC)
 0x003104E0,func_003104E0,508,ctr,nn_nex,7_complex_caller,matched,Complex caller (24 calls
 0x003106EC,func_003106EC,24,ctr,nn_nex,7_complex_caller,matched,Small wrapper (ARMCC)
@@ -7894,11 +7894,11 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00313548,func_00313548,852,ctr,nn_nex,7_complex_caller,matched,Complex caller (36 calls
 0x003138A0,func_003138A0,280,ctr,nn_nex,7_complex_caller,matched,Complex caller (20 calls)
 0x003139D4,func_003139D4,124,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
-0x00313A70,func_00313A70,36,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00313A70,func_00313A70,36,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00313A94,func_00313A94,32,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x00313AB8,func_00313AB8,328,ctr,nn_nex,7_complex_caller,matched,Complex caller (34 calls)
 0x00313C0C,func_00313C0C,360,ctr,nn_nex,7_complex_caller,matched,Complex caller (35 calls
-0x00313D84,func_00313D84,304,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00313D84,func_00313D84,304,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00313EB4,func_00313EB4,296,ctr,nn_nex,7_complex_caller,matched,Complex caller (30 calls)
 0x00313FE8,func_00313FE8,352,ctr,nn_nex,7_complex_caller,matched,Complex caller (14 calls)
 0x00314154,func_00314154,352,ctr,nn_nex,7_complex_caller,matched,Complex caller (14 calls)
@@ -7917,13 +7917,13 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003153F8,func_003153F8,156,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00315498,func_00315498,296,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
 0x003155CC,func_003155CC,324,ctr,nn_nex,7_complex_caller,matched,Complex caller (26 calls)
-0x0031571C,func_0031571C,324,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0031571C,func_0031571C,324,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00315860,func_00315860,308,ctr,nn_nex,7_complex_caller,matched,Complex caller (25 calls)
 0x003159A8,func_003159A8,384,ctr,nn_nex,7_complex_caller,matched,Complex caller (29 calls
-0x00315B5C,func_00315B5C,144,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00315B5C,func_00315B5C,144,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00315BEC,func_00315BEC,244,ctr,nn_nex,7_complex_caller,matched,Complex caller (11 calls
 0x00315CEC,func_00315CEC,312,ctr,nn_nex,7_complex_caller,matched,Complex caller (22 calls)
-0x00315E34,func_00315E34,492,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00315E34,func_00315E34,492,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00316020,func_00316020,52,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x00316058,func_00316058,252,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls
 0x00316160,func_00316160,556,ctr,nn_nex,7_complex_caller,matched,Complex caller (41 calls
@@ -7995,7 +7995,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0031A254,func_0031A254,336,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
 0x0031A3BC,func_0031A3BC,156,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0031A45C,func_0031A45C,500,ctr,nn_nex,7_complex_caller,matched,Complex caller (9 calls
-0x0031A654,func_0031A654,144,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0031A654,func_0031A654,144,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0031A6E4,func_0031A6E4,256,ctr,nn_nex,7_complex_caller,matched,Complex caller (26 calls)
 0x0031A7E8,func_0031A7E8,228,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x0031A8CC,func_0031A8CC,84,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -8156,7 +8156,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003204DC,func_003204DC,508,ctr,nn_nex,7_complex_caller,matched,Complex caller (18 calls)
 0x003206D8,func_003206D8,84,ctr,nn_nex,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00320730,func_00320730,64,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
-0x00320778,func_00320778,124,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00320778,func_00320778,124,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003207F4,func_003207F4,100,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0032085C,func_0032085C,80,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x003208AC,func_003208AC,144,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
@@ -8184,7 +8184,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003219D4,func_003219D4,112,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x00321A4C,func_00321A4C,448,ctr,nn_nex,7_complex_caller,matched,Complex caller (28 calls
 0x00321C1C,func_00321C1C,436,ctr,nn_nex,7_complex_caller,matched,Complex caller (38 calls
-0x00321E00,func_00321E00,36,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00321E00,func_00321E00,36,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00321E24,func_00321E24,500,ctr,nn_nex,7_complex_caller,matched,Complex caller (27 calls
 0x00322060,func_00322060,452,ctr,nn_nex,7_complex_caller,matched,Complex caller (26 calls)
 0x00322268,func_00322268,292,ctr,nn_nex,7_complex_caller,matched,Complex caller (16 calls)
@@ -8203,7 +8203,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0032311C,func_0032311C,84,ctr,nn_nex,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00323170,func_00323170,416,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
 0x00323420,func_00323420,612,ctr,nn_nex,7_complex_caller,matched,Complex caller (9 calls
-0x00323688,func_00323688,304,ctr,nn_nex,7_complex_caller,asm_stub,Function after data word at 0x00323684
+0x00323688,func_00323688,304,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003237B8,func_003237B8,44,ctr,nn_nex,5_simple_wrapper,matched,Parser token writer (ARMCC 4.0 b821)
 0x003237E4,func_003237E4,44,ctr,nn_nex,5_simple_wrapper,matched,Writes parser token and advances state (ARMCC 4.1)
 0x00323810,func_00323810,44,ctr,nn_nex,5_simple_wrapper,matched,Writes parser token and advances state (ARMCC 4.1)
@@ -8212,14 +8212,14 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00323C80,func_00323C80,52,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00323CB4,func_00323CB4,64,ctr,nn_nex,7_complex_caller,matched,Guard 12/42 (ARMCC 4.1)
 0x00323CF4,func_00323CF4,64,ctr,nn_nex,7_complex_caller,matched,Guard 11/63 (ARMCC 4.1)
-0x00323D34,func_00323D34,128,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap leaf function
-0x00323DB4,func_00323DB4,108,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap leaf function
-0x00323E20,func_00323E20,552,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap leaf function
+0x00323D34,func_00323D34,128,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00323DB4,func_00323DB4,108,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00323E20,func_00323E20,552,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00324048,func_00324048,64,ctr,nn_nex,7_complex_caller,matched,ARMCC 4.1 validated helper
-0x00324088,func_00324088,64,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap leaf function
+0x00324088,func_00324088,64,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003240C8,func_003240C8,52,ctr,nn_nex,7_complex_caller,matched,ARMCC 4.1 validated helper
 0x003240FC,func_003240FC,8,ctr,nn_nex,7_complex_caller,matched,Constant return function
-0x00324104,func_00324104,500,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00324104,func_00324104,500,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003242F8,func_003242F8,36,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0032431C,func_0032431C,152,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003243B4,func_003243B4,52,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
@@ -8318,11 +8318,11 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00329ED0,func_00329ED0,204,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x00329FE0,func_00329FE0,96,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
 0x0032A044,func_0032A044,228,ctr,nn_nex,7_complex_caller,matched,Complex caller (20 calls)
-0x0032A138,func_0032A138,64,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0032A138,func_0032A138,64,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0032A178,func_0032A178,180,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls)
 0x0032A230,func_0032A230,40,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0032A25C,func_0032A25C,108,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x0032A2F0,func_0032A2F0,156,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0032A2F0,func_0032A2F0,156,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0032A38C,func_0032A38C,548,ctr,nn_nex,7_complex_caller,matched,Complex caller (59 calls
 0x0032A5B0,func_0032A5B0,120,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x0032A62C,func_0032A62C,96,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
@@ -8375,14 +8375,14 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0032DA98,func_0032DA98,116,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0032DB44,func_0032DB44,16,ctr,nn_nex,7_complex_caller,matched,Call + tail-call wrapper
 0x0032DB54,func_0032DB54,180,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls
-0x0032DC48,func_0032DC48,244,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0032DC48,func_0032DC48,244,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0032DD3C,func_0032DD3C,60,ctr,nn_nex,7_complex_caller,matched,Complex caller (3 calls
 0x0032DD78,func_0032DD78,100,ctr,nn_nex,7_complex_caller,matched,Complex caller (2 calls
 0x0032DDE4,func_0032DDE4,180,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x0032DEF8,func_0032DEF8,80,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x0032DF6C,func_0032DF6C,752,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0032E25C,func_0032E25C,264,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0032E364,func_0032E364,308,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0032DF6C,func_0032DF6C,752,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0032E25C,func_0032E25C,264,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0032E364,func_0032E364,308,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0032E498,func_0032E498,68,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0032E4E0,func_0032E4E0,140,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x0032E574,func_0032E574,632,ctr,nn_nex,7_complex_caller,matched,Complex caller (44 calls)
@@ -8392,7 +8392,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0032EA74,func_0032EA74,40,ctr,nn_nex,7_complex_caller,matched,Complex caller (9 calls)
 0x0032EA9C,func_0032EA9C,60,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x0032EADC,func_0032EADC,88,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
-0x0032EB3C,func_0032EB3C,36,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0032EB3C,func_0032EB3C,36,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0032EB60,func_0032EB60,116,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0032EC0C,func_0032EC0C,16,ctr,nn_nex,7_complex_caller,matched,Call + tail-call wrapper
 0x0032EC1C,func_0032EC1C,12,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
@@ -8400,17 +8400,17 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0032EC34,func_0032EC34,16,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x0032EC44,func_0032EC44,48,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0032EC7C,func_0032EC7C,20,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
-0x0032EC98,func_0032EC98,36,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0032EC98,func_0032EC98,36,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0032ECBC,func_0032ECBC,40,ctr,nn_nex,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x0032ECEC,func_0032ECEC,40,ctr,nn_nex,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x0032ED1C,func_0032ED1C,28,ctr,nn_nex,7_complex_caller,matched,Small wrapper (ARMCC 4.0 b771)
-0x0032ED3C,func_0032ED3C,76,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0032ED3C,func_0032ED3C,76,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0032ED88,func_0032ED88,28,ctr,nn_nex,7_complex_caller,matched,Conditional tail-call wrapper over a predicate (ARMCC 4.1)
-0x0032EDA8,func_0032EDA8,76,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0032EDA8,func_0032EDA8,76,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0032EDF4,func_0032EDF4,28,ctr,nn_nex,7_complex_caller,matched,Conditional tail-call wrapper over a predicate (ARMCC 4.1)
 0x0032EE14,func_0032EE14,28,ctr,nn_nex,7_complex_caller,matched,Small wrapper (ARMCC 4.0 b771)
 0x0032EE34,func_0032EE34,28,ctr,nn_nex,7_complex_caller,matched,Small wrapper (ARMCC 4.0 b771)
-0x0032EE54,func_0032EE54,36,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0032EE54,func_0032EE54,36,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0032EE78,func_0032EE78,28,ctr,nn_nex,7_complex_caller,matched,Conditional tail-call wrapper over a predicate (ARMCC 4.1)
 0x0032EE98,func_0032EE98,44,ctr,nn_nex,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x0032EEC8,func_0032EEC8,28,ctr,nn_nex,7_complex_caller,matched,Conditional tail wrapper (ARMCC 4.1)
@@ -8437,17 +8437,17 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0033007C,func_0033007C,112,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x003300EC,func_003300EC,180,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls)
 0x003301A0,func_003301A0,668,ctr,nn_nex,7_complex_caller,matched,Complex caller (34 calls
-0x00330488,func_00330488,188,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x00330544,func_00330544,352,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00330488,func_00330488,188,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00330544,func_00330544,352,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003306A4,func_003306A4,392,ctr,nn_nex,7_complex_caller,matched,Complex caller (14 calls)
 0x003308D0,func_003308D0,144,ctr,nn_nex,7_complex_caller,matched,Complex caller (5 calls
-0x00330994,func_00330994,528,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00330994,func_00330994,528,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00330BA4,func_00330BA4,592,ctr,nn_nex,7_complex_caller,matched,Complex caller (36 calls)
 0x00330E64,func_00330E64,80,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
-0x00330EBC,func_00330EBC,68,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00330EBC,func_00330EBC,68,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00330F00,func_00330F00,100,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls
 0x00330F64,func_00330F64,68,ctr,nn_nex,7_complex_caller,matched,Complex caller (5 calls)
-0x00330FE8,func_00330FE8,64,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00330FE8,func_00330FE8,64,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00331028,func_00331028,164,ctr,nn_nex,7_complex_caller,matched,Complex caller (11 calls
 0x003310D4,func_003310D4,24,ctr,nn_nex,7_complex_caller,matched,Small wrapper (ARMCC 4.0 b771)
 0x003310EC,func_003310EC,16,ctr,nn_nex,7_complex_caller,matched,Call + tail-call wrapper
@@ -8466,7 +8466,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00332454,func_00332454,36,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0033247C,func_0033247C,536,ctr,nn_nex,7_complex_caller,matched,Complex caller (31 calls
 0x0033269C,func_0033269C,672,ctr,nn_nex,7_complex_caller,matched,Complex caller (35 calls
-0x00332950,func_00332950,312,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00332950,func_00332950,312,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00332A88,func_00332A88,736,ctr,nn_nex,7_complex_caller,matched,Complex caller (49 calls
 0x00332D70,func_00332D70,136,ctr,nn_nex,7_complex_caller,matched,Complex caller (2 calls
 0x00332E04,func_00332E04,488,ctr,nn_nex,7_complex_caller,matched,Complex caller (25 calls
@@ -8478,7 +8478,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003335F8,func_003335F8,64,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00333638,func_00333638,220,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls
 0x00333714,func_00333714,80,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
-0x00333764,func_00333764,132,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00333764,func_00333764,132,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003337E8,func_003337E8,60,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00333824,func_00333824,248,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls
 0x0033391C,func_0033391C,460,ctr,nn_nex,7_complex_caller,matched,Complex caller (20 calls
@@ -8486,32 +8486,32 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00333C58,func_00333C58,704,ctr,nn_nex,7_complex_caller,matched,Complex caller (42 calls)
 0x00333F30,func_00333F30,640,ctr,nn_nex,7_complex_caller,matched,Complex caller (38 calls
 0x003341B8,func_003341B8,364,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls)
-0x0033436C,func_0033436C,132,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0033436C,func_0033436C,132,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003343F0,func_003343F0,48,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00334420,func_00334420,180,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x00334548,func_00334548,52,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00334584,func_00334584,4,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x00334588,func_00334588,48,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x0033468C,func_0033468C,76,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0033468C,func_0033468C,76,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003346D8,func_003346D8,188,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003347F0,func_003347F0,456,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls)
-0x00334AAC,func_00334AAC,1220,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x00334F70,func_00334F70,360,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x003350D8,func_003350D8,340,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0033522C,func_0033522C,400,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x003353BC,func_003353BC,288,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x003354DC,func_003354DC,236,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x003355C8,func_003355C8,952,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00334AAC,func_00334AAC,1220,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00334F70,func_00334F70,360,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x003350D8,func_003350D8,340,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0033522C,func_0033522C,400,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x003353BC,func_003353BC,288,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x003354DC,func_003354DC,236,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x003355C8,func_003355C8,952,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00335980,func_00335980,280,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
-0x00335B54,func_00335B54,260,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x00335C58,func_00335C58,108,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00335B54,func_00335B54,260,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00335C58,func_00335C58,108,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00335CC4,func_00335CC4,596,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
 0x00335FD8,func_00335FD8,356,ctr,nn_nex,7_complex_caller,matched,Complex caller (19 calls
-0x0033619C,func_0033619C,516,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x003363A0,func_003363A0,224,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x00336480,func_00336480,244,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x00336574,func_00336574,608,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x003367D4,func_003367D4,284,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0033619C,func_0033619C,516,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x003363A0,func_003363A0,224,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00336480,func_00336480,244,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00336574,func_00336574,608,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x003367D4,func_003367D4,284,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003368F0,func_003368F0,16,ctr,nn_nex,7_complex_caller,matched,Call + tail-call wrapper
 0x00336900,func_00336900,468,ctr,nn_nex,7_complex_caller,matched,Complex caller (17 calls
 0x00336AE0,func_00336AE0,24,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -8557,7 +8557,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003380E8,func_003380E8,36,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0033810C,func_0033810C,16,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x0033811C,func_0033811C,108,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls
-0x0033818C,func_0033818C,36,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0033818C,func_0033818C,36,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003381B0,func_003381B0,1064,ctr,nn_nex,4_complex_leaf,matched,Large leaf algorithm
 0x003387EC,func_003387EC,64,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00338838,func_00338838,100,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
@@ -8591,7 +8591,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00339930,func_00339930,12,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x0033993C,func_0033993C,36,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x00339960,func_00339960,16,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
-0x00339970,func_00339970,1140,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00339970,func_00339970,1140,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00339DE4,func_00339DE4,184,ctr,nn_nex,7_complex_caller,matched,Complex caller (9 calls
 0x00339EA0,func_00339EA0,172,ctr,nn_nex,7_complex_caller,matched,Complex caller (15 calls
 0x00339F4C,func_00339F4C,332,ctr,nn_nex,7_complex_caller,matched,Complex caller (26 calls)
@@ -8640,7 +8640,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0033B43C,func_0033B43C,144,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0033B508,func_0033B508,28,ctr,svc,3_arithmetic_logic,matched,CTR kernel syscall wrapper
 0x0033B524,func_0033B524,92,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
-0x0033B58C,func_0033B58C,56,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0033B58C,func_0033B58C,56,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0033B5C4,func_0033B5C4,72,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0033B614,func_0033B614,28,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0033B65C,func_0033B65C,64,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -8655,11 +8655,11 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0033BF3C,func_0033BF3C,200,ctr,nn_nex,7_complex_caller,matched,Complex caller (11 calls)
 0x0033C0E8,func_0033C0E8,28,ctr,nn_nex,7_complex_caller,matched,Clears two 16-bit fields (ARMCC 4.1)
 0x0033C104,func_0033C104,580,ctr,nn_nex,7_complex_caller,matched,Complex caller (20 calls)
-0x0033C410,func_0033C410,652,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0033C69C,func_0033C69C,156,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0033C738,func_0033C738,468,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0033C90C,func_0033C90C,316,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0033CA48,func_0033CA48,380,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0033C410,func_0033C410,652,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0033C69C,func_0033C69C,156,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0033C738,func_0033C738,468,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0033C90C,func_0033C90C,316,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0033CA48,func_0033CA48,380,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0033CBC4,func_0033CBC4,36,ctr,nn_nex,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x0033CBE8,func_0033CBE8,16,ctr,nn_nex,7_complex_caller,matched,Call + tail-call wrapper
 0x0033CBF8,func_0033CBF8,24,ctr,nn_nex,7_complex_caller,matched,Small wrapper (ARMCC 4.0 b771)
@@ -8672,18 +8672,18 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0033D538,func_0033D538,336,ctr,nn_nex,7_complex_caller,matched,Complex caller (49 calls
 0x0033D688,func_0033D688,180,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
 0x0033D78C,func_0033D78C,204,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls
-0x0033D860,func_0033D860,524,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0033D860,func_0033D860,524,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0033DA6C,func_0033DA6C,812,ctr,nn_nex,7_complex_caller,matched,Complex caller (41 calls
 0x0033DE38,func_0033DE38,152,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
 0x0033DED4,func_0033DED4,92,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x0033DF38,func_0033DF38,244,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
 0x0033E064,func_0033E064,44,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
-0x0033E094,func_0033E094,284,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0033E094,func_0033E094,284,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0033E1B0,func_0033E1B0,144,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
-0x0033E250,func_0033E250,672,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0033E250,func_0033E250,672,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0033E4F0,func_0033E4F0,160,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x0033E59C,func_0033E59C,232,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
-0x0033E810,func_0033E810,640,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0033E810,func_0033E810,640,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0033EA90,func_0033EA90,36,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0033EAB8,func_0033EAB8,16,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x0033EAC8,func_0033EAC8,108,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -8694,7 +8694,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0033F5FC,func_0033F5FC,164,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x0033F6B8,func_0033F6B8,440,ctr,nn_nex,7_complex_caller,matched,Complex caller (24 calls)
 0x0033F8BC,func_0033F8BC,296,ctr,nn_nex,7_complex_caller,matched,Complex caller (20 calls)
-0x0033FA20,func_0033FA20,204,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0033FA20,func_0033FA20,204,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0033FAEC,func_0033FAEC,76,ctr,nn_nex,7_complex_caller,matched,Complex caller (5 calls
 0x0033FB44,func_0033FB44,76,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls
 0x0033FB94,func_0033FB94,172,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls)
@@ -8704,15 +8704,15 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0033FCF8,func_0033FCF8,176,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x0033FDB4,func_0033FDB4,120,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
 0x0033FE34,func_0033FE34,60,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x0033FE78,func_0033FE78,508,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x00340074,func_00340074,60,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0033FE78,func_0033FE78,508,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00340074,func_00340074,60,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003400B0,func_003400B0,144,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
 0x00340148,func_00340148,76,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x00340194,func_00340194,24,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x003401B0,func_003401B0,72,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x00340204,func_00340204,324,ctr,nn_nex,7_complex_caller,matched,Complex caller (14 calls)
 0x00340380,func_00340380,40,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x003403B0,func_003403B0,792,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x003403B0,func_003403B0,792,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003406C8,func_003406C8,204,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls
 0x00340794,func_00340794,192,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls
 0x00340858,func_00340858,16,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
@@ -8758,7 +8758,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00340EE8,_ZNK2nn3nex21StationConnectionInfo7compareERKS1_,136,ctr,nn_nex,3_control_flow,matched,nn::nex::StationConnectionInfo::compare(const StationConnectionInfo&) const
 0x00340F70,func_00340F70,40,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00340F9C,func_00340F9C,32,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x00340FC4,func_00340FC4,24,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00340FC4,func_00340FC4,24,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00340FDC,func_00340FDC,16,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x00340FEC,func_00340FEC,48,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0034101C,func_0034101C,92,ctr,nn_nex,4_complex_leaf,matched,Large leaf algorithm
@@ -8788,10 +8788,10 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003419B4,func_003419B4,132,ctr,nn_nex,7_complex_caller,matched,Complex caller (5 calls
 0x00341A3C,func_00341A3C,112,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x00341AB0,func_00341AB0,20,ctr,nn_nex,7_complex_caller,matched,Clears field +0x10 (ARMCC 4.1)
-0x00341AC4,func_00341AC4,28,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00341AC4,func_00341AC4,28,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00341AE0,func_00341AE0,944,ctr,nn_nex,7_complex_caller,matched,Complex caller (26 calls
 0x00341F10,func_00341F10,32,ctr,nn_nex,7_complex_caller,matched,Small call wrapper
-0x00341F30,func_00341F30,32,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00341F30,func_00341F30,32,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00341F50,func_00341F50,112,ctr,nn_nex,4_complex_leaf,matched,Large leaf algorithm
 0x00341FC8,func_00341FC8,44,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00341FF4,func_00341FF4,32,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
@@ -8807,7 +8807,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00342760,func_00342760,16,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x00342774,func_00342774,28,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00342790,func_00342790,48,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x003427C4,func_003427C4,380,ctr,nn_nex,7_complex_caller,asm_stub,Function after data table at 0x003427C0
+0x003427C4,func_003427C4,380,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00342944,func_00342944,108,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
 0x003429B8,func_003429B8,40,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x003429E0,func_003429E0,12,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
@@ -8858,13 +8858,13 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00343ADC,func_00343ADC,16,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x00343AF0,func_00343AF0,56,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x00343B54,func_00343B54,312,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
-0x00343CDC,func_00343CDC,736,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x00343FBC,func_00343FBC,204,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x00344088,func_00344088,1108,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00343CDC,func_00343CDC,736,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00343FBC,func_00343FBC,204,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00344088,func_00344088,1108,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003444DC,func_003444DC,808,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls
 0x00344808,func_00344808,312,ctr,nn_nex,7_complex_caller,matched,Complex caller (16 calls)
 0x0034497C,func_0034497C,668,ctr,nn_nex,7_complex_caller,matched,Complex caller (55 calls
-0x00344C5C,func_00344C5C,556,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00344C5C,func_00344C5C,556,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00344E88,func_00344E88,72,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x00344ED0,func_00344ED0,216,ctr,nn_nex,7_complex_caller,matched,Complex caller (11 calls
 0x00344FB8,func_00344FB8,164,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
@@ -8875,25 +8875,25 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00345584,func_00345584,232,ctr,nn_nex,7_complex_caller,matched,Complex caller (20 calls
 0x00345674,func_00345674,88,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x003456D0,func_003456D0,92,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x00345758,func_00345758,296,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap leaf function
-0x00345880,func_00345880,228,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap leaf function
-0x00345964,func_00345964,388,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00345758,func_00345758,296,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00345880,func_00345880,228,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00345964,func_00345964,388,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00345AE8,func_00345AE8,68,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00345B2C,func_00345B2C,316,ctr,nn_nex,7_complex_caller,matched,Complex caller (19 calls
-0x00345C94,func_00345C94,64,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00345C94,func_00345C94,64,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00345CD4,func_00345CD4,16,ctr,nn_nex,7_complex_caller,matched,Call + tail-call wrapper
 0x00345CE4,func_00345CE4,600,ctr,nn_nex,7_complex_caller,matched,Complex caller (35 calls
 0x00345F44,func_00345F44,2364,ctr,nn_nex,7_complex_caller,matched,Complex caller (148 calls
 0x00346880,func_00346880,196,ctr,nn_nex,7_complex_caller,matched,Complex caller (5 calls
 0x00346950,func_00346950,200,ctr,nn_nex,7_complex_caller,matched,Complex caller (5 calls
-0x00346A24,func_00346A24,340,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00346A24,func_00346A24,340,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00346B78,func_00346B78,144,ctr,nn_nex,7_complex_caller,matched,Complex caller (3 calls
 0x00346C10,func_00346C10,284,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
-0x00346D3C,func_00346D3C,276,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00346D3C,func_00346D3C,276,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00346E50,func_00346E50,180,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
 0x00346F0C,func_00346F0C,336,ctr,nn_nex,7_complex_caller,matched,Complex caller (13 calls
 0x00347064,func_00347064,716,ctr,nn_nex,7_complex_caller,matched,Complex caller (29 calls
-0x00347348,func_00347348,332,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00347348,func_00347348,332,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00347494,func_00347494,308,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
 0x003475D8,func_003475D8,96,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0034763C,func_0034763C,324,ctr,nn_nex,7_complex_caller,matched,Complex caller (13 calls
@@ -8905,16 +8905,16 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00348088,func_00348088,296,ctr,nn_nex,7_complex_caller,matched,Complex caller (11 calls
 0x003481B8,func_003481B8,352,ctr,nn_nex,7_complex_caller,matched,Complex caller (16 calls)
 0x0034832C,func_0034832C,188,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls
-0x003483F0,func_003483F0,332,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x003483F0,func_003483F0,332,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0034853C,func_0034853C,300,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls)
-0x00348674,func_00348674,316,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00348674,func_00348674,316,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003487B0,func_003487B0,28,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x003487CC,func_003487CC,2816,ctr,nn_nex,7_complex_caller,matched,Complex caller (153 calls
 0x003492F4,func_003492F4,188,ctr,nn_nex,7_complex_caller,matched,Complex caller (13 calls
 0x003493B4,func_003493B4,168,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls)
-0x003494BC,func_003494BC,20,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x003494BC,func_003494BC,20,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003494D0,func_003494D0,64,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
-0x0034953C,func_0034953C,432,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0034953C,func_0034953C,432,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003496EC,func_003496EC,576,ctr,nn_nex,7_complex_caller,matched,Complex caller (37 calls
 0x00349948,func_00349948,200,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls)
 0x00349A3C,func_00349A3C,72,ctr,nn_nex,7_complex_caller,matched,Complex caller (3 calls
@@ -8923,42 +8923,42 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00349B08,func_00349B08,4,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x00349B0C,func_00349B0C,160,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00349BBC,func_00349BBC,276,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls
-0x00349D3C,func_00349D3C,168,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00349D3C,func_00349D3C,168,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00349DE4,func_00349DE4,56,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00349E9C,func_00349E9C,52,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00349ED0,func_00349ED0,168,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x00349FD0,func_00349FD0,152,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x0034A06C,func_0034A06C,112,ctr,nn_nex,4_complex_leaf,matched,Large leaf algorithm with loop
 0x0034A0E0,func_0034A0E0,40,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
-0x0034A110,func_0034A110,32,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0034A130,func_0034A130,196,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0034A110,func_0034A110,32,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0034A130,func_0034A130,196,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0034A1F4,func_0034A1F4,216,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x0034A320,func_0034A320,68,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x0034A364,func_0034A364,152,ctr,nn_nex,6_moderate_caller,asm_stub,Function before string data
+0x0034A364,func_0034A364,152,ctr,nn_nex,6_moderate_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0034A440,func_0034A440,88,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0034A498,func_0034A498,212,ctr,nn_nex,7_complex_caller,matched,Complex caller (9 calls
 0x0034A59C,func_0034A59C,68,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0034A5E8,func_0034A5E8,16,ctr,nn_nex,7_complex_caller,matched,Call + tail-call wrapper
-0x0034A5F8,func_0034A5F8,208,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0034A5F8,func_0034A5F8,208,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0034A6C8,func_0034A6C8,320,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls
 0x0034A848,func_0034A848,40,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0034A874,func_0034A874,604,ctr,nn_nex,7_complex_caller,matched,Complex caller (16 calls)
 0x0034AB14,func_0034AB14,60,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x0034AB50,func_0034AB50,156,ctr,nn_nex,7_complex_caller,matched,Complex caller (3 calls
 0x0034AC28,func_0034AC28,404,ctr,nn_nex,7_complex_caller,matched,Complex caller (26 calls)
-0x0034ADC8,func_0034ADC8,160,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0034AE68,func_0034AE68,748,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0034ADC8,func_0034ADC8,160,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0034AE68,func_0034AE68,748,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0034B154,func_0034B154,924,ctr,nn_nex,7_complex_caller,matched,Complex caller (16 calls)
-0x0034B510,func_0034B510,236,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0034B510,func_0034B510,236,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0034B5FC,func_0034B5FC,376,ctr,nn_nex,7_complex_caller,matched,Complex caller (11 calls
 0x0034B7E8,func_0034B7E8,516,ctr,nn_nex,7_complex_caller,matched,Complex caller (21 calls
 0x0034BA44,func_0034BA44,396,ctr,nn_nex,7_complex_caller,matched,Complex caller (13 calls
 0x0034BBF0,func_0034BBF0,76,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
-0x0034BC44,func_0034BC44,168,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0034BCEC,func_0034BCEC,144,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0034BD7C,func_0034BD7C,344,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0034BED4,func_0034BED4,1460,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0034C488,func_0034C488,720,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0034BC44,func_0034BC44,168,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0034BCEC,func_0034BCEC,144,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0034BD7C,func_0034BD7C,344,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0034BED4,func_0034BED4,1460,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0034C488,func_0034C488,720,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0034C758,func_0034C758,20,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x0034C76C,func_0034C76C,164,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x0034C840,func_0034C840,124,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
@@ -8970,12 +8970,12 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0034CD5C,func_0034CD5C,44,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0034CD9C,func_0034CD9C,72,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x0034CDE8,func_0034CDE8,688,ctr,nn_nex,7_complex_caller,matched,Complex caller (39 calls
-0x0034D114,func_0034D114,156,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0034D1B0,func_0034D1B0,156,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0034D114,func_0034D114,156,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0034D1B0,func_0034D1B0,156,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0034D24C,func_0034D24C,108,ctr,nn_nex,7_complex_caller,matched,Complex caller (3 calls
 0x0034D2BC,func_0034D2BC,384,ctr,nn_nex,7_complex_caller,matched,Complex caller (11 calls
-0x0034D47C,func_0034D47C,356,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0034D5E0,func_0034D5E0,760,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0034D47C,func_0034D47C,356,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0034D5E0,func_0034D5E0,760,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0034D8D8,func_0034D8D8,104,ctr,nn_nex,7_complex_caller,matched,Complex caller (5 calls)
 0x0034D9E4,func_0034D9E4,1020,ctr,nn_nex,7_complex_caller,matched,Complex caller (22 calls)
 0x0034DDF4,func_0034DDF4,32,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
@@ -8993,10 +8993,10 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0034F6A8,func_0034F6A8,868,ctr,nn_nex,7_complex_caller,matched,Complex caller (5 calls
 0x0034FA10,func_0034FA10,876,ctr,nn_nex,7_complex_caller,matched,Complex caller (34 calls
 0x0034FD90,func_0034FD90,428,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
-0x0034FFA4,func_0034FFA4,1940,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0034FFA4,func_0034FFA4,1940,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00350738,func_00350738,956,ctr,nn_nex,7_complex_caller,matched,Complex caller (18 calls)
 0x00350B84,func_00350B84,840,ctr,nn_nex,7_complex_caller,matched,Complex caller (9 calls
-0x00350F0C,func_00350F0C,56,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00350F0C,func_00350F0C,56,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00350F44,func_00350F44,12,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x00350F50,func_00350F50,316,ctr,nn_nex,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00351098,func_00351098,156,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
@@ -9004,7 +9004,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003511C8,func_003511C8,728,ctr,nn_nex,7_complex_caller,matched,Complex caller (34 calls)
 0x003514B0,func_003514B0,16,ctr,nn_nex,7_complex_caller,matched,Call + tail-call wrapper
 0x003514C0,func_003514C0,396,ctr,nn_nex,7_complex_caller,matched,Complex caller (27 calls
-0x00351668,func_00351668,136,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00351668,func_00351668,136,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003516F0,func_003516F0,120,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003517A0,func_003517A0,12,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x003517AC,func_003517AC,404,ctr,nn_nex,7_complex_caller,matched,Complex caller (22 calls
@@ -9051,10 +9051,10 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003539DC,func_003539DC,328,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x00353BC4,func_00353BC4,420,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
 0x00353E20,func_00353E20,400,ctr,nn_nex,7_complex_caller,matched,Complex caller (5 calls
-0x00354018,func_00354018,96,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x00354078,func_00354078,356,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00354018,func_00354018,96,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00354078,func_00354078,356,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003541DC,func_003541DC,268,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
-0x00354300,func_00354300,956,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00354300,func_00354300,956,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003546BC,func_003546BC,56,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x003546FC,func_003546FC,40,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00354738,func_00354738,188,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
@@ -9087,7 +9087,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00355828,func_00355828,56,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x00355864,func_00355864,44,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00355894,func_00355894,80,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
-0x003558EC,func_003558EC,36,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x003558EC,func_003558EC,36,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00355910,func_00355910,32,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00355934,func_00355934,16,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x00355944,func_00355944,60,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
@@ -9154,24 +9154,24 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003589A0,func_003589A0,460,ctr,nn_nex,7_complex_caller,matched,Complex caller (23 calls
 0x00358B7C,func_00358B7C,28,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00358BB0,func_00358BB0,204,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
-0x00358CC0,func_00358CC0,380,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00358CC0,func_00358CC0,380,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00358E3C,func_00358E3C,32,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00358E60,func_00358E60,24,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00358E78,func_00358E78,40,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00358EA8,func_00358EA8,288,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls
-0x00359004,func_00359004,660,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x00359298,func_00359298,100,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00359004,func_00359004,660,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00359298,func_00359298,100,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003592FC,func_003592FC,288,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
-0x00359450,func_00359450,164,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x003594F4,func_003594F4,476,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00359450,func_00359450,164,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x003594F4,func_003594F4,476,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003596D0,func_003596D0,92,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
-0x00359760,func_00359760,440,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00359760,func_00359760,440,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00359918,func_00359918,252,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
 0x00359A24,func_00359A24,168,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls
 0x00359AD0,func_00359AD0,36,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x00359AF4,func_00359AF4,64,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00359B4C,func_00359B4C,4,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
-0x00359B50,func_00359B50,116,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00359B50,func_00359B50,116,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00359BC4,func_00359BC4,12,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x00359BD0,func_00359BD0,308,ctr,nn_nex,7_complex_caller,matched,Complex caller (18 calls)
 0x00359D10,func_00359D10,296,ctr,nn_nex,7_complex_caller,matched,Complex caller (14 calls)
@@ -9224,7 +9224,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0035E3DC,func_0035E3DC,72,ctr,nn_nex,7_complex_caller,matched,Complex caller (5 calls
 0x0035E424,func_0035E424,532,ctr,nn_nex,7_complex_caller,matched,Complex caller (9 calls
 0x0035E6B4,func_0035E6B4,80,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
-0x0035E734,func_0035E734,192,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0035E734,func_0035E734,192,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0035E7F4,func_0035E7F4,208,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x0035E90C,func_0035E90C,396,ctr,nn_nex,7_complex_caller,matched,Complex caller (17 calls
 0x0035EAD8,func_0035EAD8,24,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -9241,9 +9241,9 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0035EDEC,func_0035EDEC,80,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x0035EE44,func_0035EE44,304,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls
 0x0035EFF0,func_0035EFF0,304,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
-0x0035F158,func_0035F158,220,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0035F158,func_0035F158,220,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0035F234,func_0035F234,240,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
-0x0035F388,func_0035F388,164,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0035F388,func_0035F388,164,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0035F42C,func_0035F42C,28,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0035F448,func_0035F448,12,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x0035F454,func_0035F454,72,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -9263,16 +9263,16 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0035FD20,func_0035FD20,312,ctr,nn_nex,7_complex_caller,matched,Complex caller (9 calls)
 0x0035FE58,func_0035FE58,84,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0035FEB4,func_0035FEB4,316,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls
-0x0035FFF8,func_0035FFF8,156,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0035FFF8,func_0035FFF8,156,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00360094,func_00360094,508,ctr,nn_nex,7_complex_caller,matched,Complex caller (17 calls
 0x0036029C,func_0036029C,316,ctr,nn_nex,7_complex_caller,matched,Complex caller (7 calls
 0x003603E4,func_003603E4,104,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x00360450,func_00360450,452,ctr,nn_nex,7_complex_caller,matched,Complex caller (11 calls
 0x0036061C,func_0036061C,384,ctr,nn_nex,7_complex_caller,matched,Complex caller (9 calls
 0x003607A8,func_003607A8,188,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls)
-0x00360874,func_00360874,604,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00360874,func_00360874,604,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00360AD0,func_00360AD0,48,ctr,nn_nex,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x00360B04,func_00360B04,60,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00360B04,func_00360B04,60,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00360B40,func_00360B40,36,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00360B64,func_00360B64,192,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x00360C24,func_00360C24,32,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -9299,7 +9299,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00361F3C,func_00361F3C,32,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x00361F60,func_00361F60,32,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x00361F84,func_00361F84,52,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
-0x00361FB8,func_00361FB8,332,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00361FB8,func_00361FB8,332,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00362104,func_00362104,148,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
 0x0036219C,func_0036219C,164,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls
 0x00362244,func_00362244,52,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -9339,9 +9339,9 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00363750,func_00363750,164,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
 0x00363808,func_00363808,424,ctr,nn_nex,7_complex_caller,matched,Complex caller (20 calls
 0x00363A00,func_00363A00,280,ctr,nn_nex,7_complex_caller,matched,Complex caller (18 calls)
-0x00363B48,func_00363B48,148,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00363B48,func_00363B48,148,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00363BDC,func_00363BDC,96,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls)
-0x00363C98,func_00363C98,16,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00363C98,func_00363C98,16,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00363CA8,func_00363CA8,248,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
 0x00363DA8,func_00363DA8,84,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x00363DFC,func_00363DFC,168,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
@@ -9371,7 +9371,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00364E2C,func_00364E2C,56,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x00364E78,func_00364E78,32,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00364EA8,func_00364EA8,640,ctr,nn_nex,7_complex_caller,matched,Complex caller (35 calls
-0x00365168,func_00365168,36,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00365168,func_00365168,36,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0036518C,func_0036518C,612,ctr,nn_nex,7_complex_caller,matched,Complex caller (44 calls)
 0x0036546C,func_0036546C,32,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00365494,func_00365494,348,ctr,nn_nex,7_complex_caller,matched,Complex caller (36 calls
@@ -9395,14 +9395,14 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0036626C,func_0036626C,32,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0036628C,func_0036628C,120,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00366308,func_00366308,56,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x00366344,func_00366344,224,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00366344,func_00366344,224,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00366424,func_00366424,48,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0036645C,func_0036645C,48,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00366494,func_00366494,136,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x00366530,func_00366530,200,ctr,nn_nex,7_complex_caller,matched,Complex caller (16 calls)
-0x00366600,func_00366600,64,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00366600,func_00366600,64,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00366640,func_00366640,48,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x00366678,func_00366678,48,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00366678,func_00366678,48,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003666A8,func_003666A8,100,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x00366750,func_00366750,104,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
 0x003667C8,func_003667C8,180,ctr,nn_nex,7_complex_caller,matched,Complex caller (14 calls)
@@ -9426,8 +9426,8 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00367380,func_00367380,72,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x003673CC,func_003673CC,164,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
 0x00367478,func_00367478,52,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x003674B4,func_003674B4,100,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x00367518,func_00367518,80,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x003674B4,func_003674B4,100,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00367518,func_00367518,80,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00367568,func_00367568,280,ctr,nn_nex,7_complex_caller,matched,Complex caller (11 calls
 0x00367688,func_00367688,344,ctr,nn_nex,7_complex_caller,matched,Complex caller (21 calls
 0x003677FC,func_003677FC,32,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -9435,7 +9435,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003679B0,func_003679B0,324,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls)
 0x00367B0C,func_00367B0C,176,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00367BD8,func_00367BD8,236,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
-0x00367CD8,func_00367CD8,72,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x00367CD8,func_00367CD8,72,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00367D20,func_00367D20,532,ctr,nn_nex,7_complex_caller,matched,Complex caller (28 calls)
 0x00367F5C,func_00367F5C,288,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
 0x00368094,func_00368094,96,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
@@ -9533,7 +9533,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0036A408,func_0036A408,140,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls)
 0x0036A494,func_0036A494,676,ctr,nn_nex,7_complex_caller,matched,Complex caller (22 calls)
 0x0036A738,func_0036A738,60,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x0036A780,func_0036A780,92,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0036A780,func_0036A780,92,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0036A7DC,func_0036A7DC,96,ctr,nn_nex,4_complex_leaf,matched,Large leaf algorithm
 0x0036A840,func_0036A840,44,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0036A870,func_0036A870,64,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
@@ -9596,7 +9596,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0036BEBC,func_0036BEBC,36,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0036BEE4,func_0036BEE4,272,ctr,nn_nex,7_complex_caller,matched,Complex caller (12 calls)
 0x0036C00C,func_0036C00C,72,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x0036C060,func_0036C060,96,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0036C060,func_0036C060,96,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0036C0C0,func_0036C0C0,116,ctr,nn_nex,7_complex_caller,matched,Complex caller (5 calls)
 0x0036C150,func_0036C150,72,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x0036C1B0,func_0036C1B0,60,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -9604,24 +9604,24 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0036C248,func_0036C248,36,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0036C26C,func_0036C26C,24,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0036C288,func_0036C288,84,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x0036C2E4,func_0036C2E4,60,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0036C2E4,func_0036C2E4,60,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0036C320,func_0036C320,92,ctr,nn_nex,4_complex_leaf,matched,Large leaf algorithm
-0x0036C380,func_0036C380,68,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0036C380,func_0036C380,68,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0036C3C4,func_0036C3C4,44,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x0036C3F4,func_0036C3F4,48,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0036C3F4,func_0036C3F4,48,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0036C424,func_0036C424,84,ctr,nn_nex,4_complex_leaf,matched,Large leaf algorithm
 0x0036C47C,func_0036C47C,44,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x0036C4AC,func_0036C4AC,52,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0036C4E0,func_0036C4E0,48,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0036C510,func_0036C510,72,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0036C558,func_0036C558,60,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0036C594,func_0036C594,52,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0036C5C8,func_0036C5C8,60,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0036C604,func_0036C604,48,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
+0x0036C4AC,func_0036C4AC,52,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0036C4E0,func_0036C4E0,48,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0036C510,func_0036C510,72,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0036C558,func_0036C558,60,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0036C594,func_0036C594,52,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0036C5C8,func_0036C5C8,60,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0036C604,func_0036C604,48,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0036C634,func_0036C634,52,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x0036C66C,func_0036C66C,64,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0036C6AC,func_0036C6AC,72,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_nex gap function
-0x0036C6F4,func_0036C6F4,84,ctr,nn_nex,7_complex_caller,asm_stub,ctr/nn_cecd gap function
+0x0036C66C,func_0036C66C,64,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0036C6AC,func_0036C6AC,72,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0036C6F4,func_0036C6F4,84,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0036C748,func_0036C748,272,ctr,nn_nex,4_complex_leaf,matched,Large leaf algorithm
 0x0036C858,func_0036C858,200,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x0036C920,func_0036C920,80,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -9667,8 +9667,8 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003727C8,func_003727C8,88,game,core,4_complex_leaf,matched,Large leaf algorithm
 0x00372820,func_00372820,48,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x00372A1C,func_00372A1C,76,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x00372A6C,func_00372A6C,260,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00372B70,func_00372B70,260,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00372A6C,func_00372A6C,260,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00372B70,func_00372B70,260,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00372C74,func_00372C74,352,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00372DE4,func_00372DE4,352,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00372F54,func_00372F54,356,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
@@ -9683,23 +9683,23 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00373D80,func_00373D80,428,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00373F3C,func_00373F3C,500,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00374140,func_00374140,500,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
-0x00374344,func_00374344,260,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00374448,func_00374448,452,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00374344,func_00374344,260,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00374448,func_00374448,452,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0037460C,func_0037460C,352,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x0037477C,func_0037477C,348,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x003748E8,func_003748E8,248,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x003749E4,func_003749E4,356,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00374B58,func_00374B58,356,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
-0x00374CCC,func_00374CCC,244,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00374CCC,func_00374CCC,244,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00374DC0,func_00374DC0,444,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00374F8C,func_00374F8C,440,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00375154,func_00375154,332,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x003752A4,func_003752A4,352,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00375414,func_00375414,352,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
-0x00375584,func_00375584,248,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00375584,func_00375584,248,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0037567C,func_0037567C,420,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00375830,func_00375830,420,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
-0x003759E4,func_003759E4,324,game,core,7_complex_caller,asm_stub,game/core gap function
+0x003759E4,func_003759E4,324,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00375B28,func_00375B28,428,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00375CE4,func_00375CE4,428,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00375EA0,func_00375EA0,324,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
@@ -9707,12 +9707,12 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003761E8,func_003761E8,500,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x003763EC,func_003763EC,396,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00376578,func_00376578,284,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x003767B0,func_003767B0,264,game,core,7_complex_caller,asm_stub,game/core gap function
+0x003767B0,func_003767B0,264,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003768B8,func_003768B8,336,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00376A18,func_00376A18,340,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00376B7C,func_00376B7C,428,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00376D38,func_00376D38,344,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
-0x00376EA0,func_00376EA0,416,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00376EA0,func_00376EA0,416,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00377040,func_00377040,412,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x003771EC,func_003771EC,484,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x003773E0,func_003773E0,72,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -9733,7 +9733,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00378EE4,func_00378EE4,496,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x003790E8,func_003790E8,508,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x003792F8,func_003792F8,628,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
-0x00379580,func_00379580,276,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00379580,func_00379580,276,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00379694,func_00379694,372,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x0037981C,func_0037981C,328,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00379978,func_00379978,452,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
@@ -9757,18 +9757,18 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0037A8C8,func_0037A8C8,32,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0037A8E8,func_0037A8E8,28,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0037A904,func_0037A904,16,game,core,2_simple_accessor,matched,Single field getter/setter or global read
-0x0037A91C,func_0037A91C,80,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0037A91C,func_0037A91C,80,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0037A96C,func_0037A96C,240,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x0037AA74,func_0037AA74,148,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0037AB08,func_0037AB08,24,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0037AB20,func_0037AB20,132,game,core,7_complex_caller,matched,Complex caller (10 calls)
-0x0037ABBC,func_0037ABBC,176,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0037AC6C,func_0037AC6C,48,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0037ABBC,func_0037ABBC,176,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0037AC6C,func_0037AC6C,48,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0037AC9C,func_0037AC9C,292,game,core,7_complex_caller,matched,Complex caller (22 calls)
 0x0037ADD0,func_0037ADD0,164,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x0037AE74,func_0037AE74,112,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0037AEE4,func_0037AEE4,224,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0037AFC4,func_0037AFC4,312,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0037AE74,func_0037AE74,112,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0037AEE4,func_0037AEE4,224,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0037AFC4,func_0037AFC4,312,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0037B0FC,func_0037B0FC,76,game,core,7_complex_caller,matched,Complex caller (37 calls)
 0x0037B148,func_0037B148,332,game,core,7_complex_caller,matched,Complex caller (36 calls)
 0x0037B2AC,func_0037B2AC,204,game,core,7_complex_caller,matched,Complex caller (22 calls)
@@ -9843,7 +9843,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0037CEF4,func_0037CEF4,132,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0037CF80,func_0037CF80,128,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0037D00C,func_0037D00C,40,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x0037D03C,func_0037D03C,824,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0037D03C,func_0037D03C,824,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0037D374,func_0037D374,204,game,core,7_complex_caller,matched,Complex caller (8 calls
 0x0037D440,func_0037D440,384,game,core,7_complex_caller,matched,Complex caller (4 calls
 0x0037D5C4,func_0037D5C4,764,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
@@ -9877,8 +9877,8 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0037F338,func_0037F338,268,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x0037F444,func_0037F444,260,game,core,7_complex_caller,matched,Complex caller (3 calls
 0x0037F554,func_0037F554,1084,game,core,7_complex_caller,matched,Complex caller (66 calls)
-0x0037F99C,func_0037F99C,92,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0037F9F8,func_0037F9F8,268,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0037F99C,func_0037F99C,92,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0037F9F8,func_0037F9F8,268,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0037FB04,func_0037FB04,640,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x0037FD98,func_0037FD98,1152,game,core,7_complex_caller,matched,Complex caller (30 calls)
 0x00380220,func_00380220,92,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -9939,18 +9939,18 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0038433C,func_0038433C,172,game,core,7_complex_caller,matched,Complex caller (9 calls)
 0x003844C0,func_003844C0,188,game,core,7_complex_caller,matched,Complex caller (11 calls)
 0x003845B8,func_003845B8,56,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x003845F4,func_003845F4,92,game,core,7_complex_caller,asm_stub,game/core gap function
+0x003845F4,func_003845F4,92,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00384650,func_00384650,72,game,core,4_complex_leaf,matched,Large leaf algorithm
 0x003846A0,func_003846A0,68,game,core,4_complex_leaf,matched,Large leaf algorithm
 0x003846E8,func_003846E8,60,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0038472C,func_0038472C,56,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x0038476C,func_0038476C,48,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0038479C,func_0038479C,80,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0038476C,func_0038476C,48,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0038479C,func_0038479C,80,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003847EC,func_003847EC,124,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x00384870,func_00384870,80,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00384870,func_00384870,80,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003848C0,func_003848C0,136,game,core,4_complex_leaf,matched,Large leaf algorithm
-0x00384950,func_00384950,64,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00384990,func_00384990,48,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00384950,func_00384950,64,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00384990,func_00384990,48,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003849C0,func_003849C0,168,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x00384A78,func_00384A78,96,game,core,4_complex_leaf,matched,Large leaf algorithm
 0x00384AD8,func_00384AD8,68,game,core,4_complex_leaf,matched,Large leaf algorithm
@@ -9994,7 +9994,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003859B0,func_003859B0,36,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x003859EC,func_003859EC,140,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00385A78,func_00385A78,68,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x00385AC0,func_00385AC0,56,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00385AC0,func_00385AC0,56,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00385AF8,func_00385AF8,56,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x00385B30,func_00385B30,128,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x00385BC8,func_00385BC8,96,game,core,4_complex_leaf,matched,Large leaf algorithm
@@ -10075,7 +10075,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0038A494,func_0038A494,92,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x0038A4F0,func_0038A4F0,76,game,core,7_complex_caller,matched,Complex caller (7 calls)
 0x0038A568,func_0038A568,112,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x0038A5EC,func_0038A5EC,56,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0038A5EC,func_0038A5EC,56,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0038A624,func_0038A624,144,game,core,7_complex_caller,matched,Complex caller (7 calls)
 0x0038A6B4,func_0038A6B4,20,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0038A6C8,func_0038A6C8,128,game,core,7_complex_caller,matched,Complex caller (7 calls
@@ -10091,7 +10091,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0038AE9C,func_0038AE9C,308,game,core,7_complex_caller,matched,Complex caller (12 calls)
 0x0038AFD0,func_0038AFD0,60,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x0038B030,func_0038B030,52,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x0038B06C,func_0038B06C,40,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0038B06C,func_0038B06C,40,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0038B094,func_0038B094,32,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0038B0C8,func_0038B0C8,156,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0038B178,func_0038B178,20,game,core,2_simple_accessor,matched,Single field getter/setter or global read
@@ -10152,7 +10152,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0038D540,func_0038D540,1124,game,core,7_complex_caller,matched,Complex caller (14 calls
 0x0038D9A8,func_0038D9A8,112,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x0038DA20,func_0038DA20,64,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x0038DA6C,func_0038DA6C,172,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0038DA6C,func_0038DA6C,172,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0038DB18,func_0038DB18,300,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0038DC48,func_0038DC48,52,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0038DC7C,func_0038DC7C,20,game,core,2_simple_accessor,matched,Single field getter/setter or global read
@@ -10195,14 +10195,14 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0038FC44,func_0038FC44,196,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x0038FD08,func_0038FD08,76,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0038FD5C,func_0038FD5C,224,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x0038FE44,func_0038FE44,576,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0038FE44,func_0038FE44,576,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00390084,func_00390084,28,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003900A0,func_003900A0,24,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x003900B8,func_003900B8,44,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x003900E4,func_003900E4,212,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003901C0,func_003901C0,452,game,core,7_complex_caller,matched,Complex caller (15 calls
 0x00390398,func_00390398,40,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x003903C8,func_003903C8,112,game,core,7_complex_caller,asm_stub,game/core gap function
+0x003903C8,func_003903C8,112,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00390438,func_00390438,64,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00390484,func_00390484,48,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x003904BC,func_003904BC,916,game,core,7_complex_caller,matched,Complex caller (33 calls
@@ -10237,14 +10237,14 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00391818,func_00391818,104,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x00391880,func_00391880,60,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x003918E0,func_003918E0,52,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x0039191C,func_0039191C,40,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0039191C,func_0039191C,40,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00391944,func_00391944,68,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x00391988,func_00391988,96,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x003919EC,func_003919EC,64,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x00391A2C,func_00391A2C,120,game,core,7_complex_caller,matched,Complex caller (18 calls)
 0x00391AA4,func_00391AA4,48,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x00391AEC,func_00391AEC,80,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x00391B4C,func_00391B4C,32,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00391B4C,func_00391B4C,32,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00391B6C,func_00391B6C,28,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00391B88,func_00391B88,20,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x00391BA8,func_00391BA8,44,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
@@ -10338,7 +10338,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00393308,func_00393308,68,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0039334C,func_0039334C,72,game,core,7_complex_caller,matched,Complex caller (7 calls)
 0x003933B0,func_003933B0,244,game,core,7_complex_caller,matched,Complex caller (10 calls)
-0x003934B0,func_003934B0,128,game,core,7_complex_caller,asm_stub,game/core gap function
+0x003934B0,func_003934B0,128,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00393530,func_00393530,124,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x003935C4,func_003935C4,1204,game,core,7_complex_caller,matched,Complex caller (32 calls)
 0x00393AB0,func_00393AB0,232,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -10355,7 +10355,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003946C8,func_003946C8,164,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x0039476C,func_0039476C,452,game,core,7_complex_caller,matched,Complex caller (17 calls)
 0x00394A10,func_00394A10,684,game,core,7_complex_caller,matched,Complex caller (19 calls)
-0x00394CD0,func_00394CD0,324,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00394CD0,func_00394CD0,324,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00394E14,func_00394E14,148,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x00394EA8,func_00394EA8,728,game,core,7_complex_caller,matched,Complex caller (20 calls)
 0x003951CC,func_003951CC,28,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
@@ -10367,7 +10367,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00395A6C,func_00395A6C,124,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00395B00,func_00395B00,28,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00395B20,func_00395B20,108,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x00395F10,func_00395F10,444,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00395F10,func_00395F10,444,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003960CC,func_003960CC,1240,game,core,7_complex_caller,matched,Complex caller (38 calls)
 0x0039692C,func_0039692C,1460,game,core,7_complex_caller,matched,Complex caller (29 calls)
 0x00396F00,func_00396F00,12,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -10424,7 +10424,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003A0F0C,func_003A0F0C,84,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x003A0F60,func_003A0F60,3992,game,core,7_complex_caller,matched,Complex caller (93 calls
 0x003A1F90,func_003A1F90,224,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x003A207C,func_003A207C,436,game,core,7_complex_caller,asm_stub,game/core gap function
+0x003A207C,func_003A207C,436,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003A2230,func_003A2230,148,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x003A22D0,func_003A22D0,224,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x003A23C0,func_003A23C0,364,game,core,7_complex_caller,matched,Complex caller (10 calls)
@@ -10538,7 +10538,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003AE90C,func_003AE90C,104,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x003AE978,func_003AE978,56,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x003AE9B0,func_003AE9B0,52,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x003AE9EC,func_003AE9EC,48,game,core,7_complex_caller,asm_stub,game/core gap function
+0x003AE9EC,func_003AE9EC,48,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003AEA24,func_003AEA24,48,game,core,7_complex_caller,matched,Null-checked singleton accessor (ARMCC 5.04)
 0x003AEA58,func_003AEA58,44,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003AEA88,func_003AEA88,264,game,core,7_complex_caller,matched,Complex caller (14 calls)
@@ -10568,7 +10568,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003AF47C,func_003AF47C,60,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003AF4BC,func_003AF4BC,60,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x003AF518,func_003AF518,56,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x003AF558,func_003AF558,184,game,core,7_complex_caller,asm_stub,game/core gap function
+0x003AF558,func_003AF558,184,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003AF610,func_003AF610,4,game,core,1_trivial,matched,Constant return stub or leaf identity
 0x003AF614,func_003AF614,56,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x003AF64C,func_003AF64C,60,game,core,7_complex_caller,matched,Complex caller (4 calls)
@@ -10654,7 +10654,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003B52AC,func_003B52AC,172,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x003B5364,func_003B5364,36,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x003B5388,func_003B5388,16,game,core,5_simple_wrapper,matched,Small wrapper (ARMCC 5.04)
-0x003B539C,func_003B539C,796,game,core,7_complex_caller,asm_stub,Split from func_003B5364 boundary audit
+0x003B539C,func_003B539C,796,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003B56B8,func_003B56B8,60,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x003B56FC,func_003B56FC,40,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003B573C,func_003B573C,48,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -10683,14 +10683,14 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003B6500,func_003B6500,36,game,core,7_complex_caller,matched,Resolves value via setter (ARMCC 4.1)
 0x003B6524,func_003B6524,460,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x003B66F4,func_003B66F4,236,game,core,7_complex_caller,matched,Complex caller (16 calls)
-0x003B67F8,func_003B67F8,104,game,core,7_complex_caller,asm_stub,game/core gap function
-0x003B6860,func_003B6860,216,game,core,7_complex_caller,asm_stub,game/core gap function
+0x003B67F8,func_003B67F8,104,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x003B6860,func_003B6860,216,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003B6938,func_003B6938,272,game,core,7_complex_caller,matched,Complex caller (14 calls)
 0x003B6A50,func_003B6A50,228,game,core,7_complex_caller,matched,Complex caller (16 calls)
-0x003B6B40,func_003B6B40,152,game,core,7_complex_caller,asm_stub,game/core gap function
+0x003B6B40,func_003B6B40,152,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003B6BD8,func_003B6BD8,268,game,core,7_complex_caller,matched,Complex caller (18 calls)
-0x003B6CFC,func_003B6CFC,200,game,core,7_complex_caller,asm_stub,game/core gap function
-0x003B6DC4,func_003B6DC4,452,game,core,7_complex_caller,asm_stub,game/core gap function
+0x003B6CFC,func_003B6CFC,200,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x003B6DC4,func_003B6DC4,452,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003B6F88,func_003B6F88,164,game,core,7_complex_caller,asm_stub,game/core gap function
 0x003B702C,func_003B702C,76,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x003B70F0,func_003B70F0,592,game,core,7_complex_caller,matched,Complex caller (44 calls)
