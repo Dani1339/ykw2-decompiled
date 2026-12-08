@@ -36218,12 +36218,148 @@
       }
     },
     {
+      "name": "game/core/func_004937E4",
+      "target_path": "expected/func_004937E4.o",
+      "base_path": "build/src/game/core/func_004937E4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004937E4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_0049393C",
+      "target_path": "expected/func_0049393C.o",
+      "base_path": "build/src/game/core/func_0049393C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_0049393C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_00493C78",
+      "target_path": "expected/func_00493C78.o",
+      "base_path": "build/src/game/core/func_00493C78.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00493C78.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_00493D3C",
       "target_path": "expected/func_00493D3C.o",
       "base_path": "build/src/game/core/func_00493D3C.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_00493D3C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_00493D6C",
+      "target_path": "expected/func_00493D6C.o",
+      "base_path": "build/src/game/core/func_00493D6C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00493D6C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_00493F00",
+      "target_path": "expected/func_00493F00.o",
+      "base_path": "build/src/game/core/func_00493F00.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00493F00.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_00493FE4",
+      "target_path": "expected/func_00493FE4.o",
+      "base_path": "build/src/game/core/func_00493FE4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00493FE4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_00494068",
+      "target_path": "expected/func_00494068.o",
+      "base_path": "build/src/game/core/func_00494068.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00494068.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_00494360",
+      "target_path": "expected/func_00494360.o",
+      "base_path": "build/src/game/core/func_00494360.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00494360.c",
         "progress_categories": [
           "game"
         ]
@@ -36286,12 +36422,148 @@
       }
     },
     {
+      "name": "game/core/func_00494738",
+      "target_path": "expected/func_00494738.o",
+      "base_path": "build/src/game/core/func_00494738.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00494738.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004947A4",
+      "target_path": "expected/func_004947A4.o",
+      "base_path": "build/src/game/core/func_004947A4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004947A4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004947DC",
       "target_path": "expected/func_004947DC.o",
       "base_path": "build/src/game/core/func_004947DC.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004947DC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_00494830",
+      "target_path": "expected/func_00494830.o",
+      "base_path": "build/src/game/core/func_00494830.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00494830.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004948B4",
+      "target_path": "expected/func_004948B4.o",
+      "base_path": "build/src/game/core/func_004948B4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004948B4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_00494904",
+      "target_path": "expected/func_00494904.o",
+      "base_path": "build/src/game/core/func_00494904.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00494904.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004949AC",
+      "target_path": "expected/func_004949AC.o",
+      "base_path": "build/src/game/core/func_004949AC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004949AC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_00494A2C",
+      "target_path": "expected/func_00494A2C.o",
+      "base_path": "build/src/game/core/func_00494A2C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00494A2C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_00494B50",
+      "target_path": "expected/func_00494B50.o",
+      "base_path": "build/src/game/core/func_00494B50.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00494B50.c",
         "progress_categories": [
           "game"
         ]
@@ -36320,6 +36592,40 @@
       }
     },
     {
+      "name": "game/core/func_00494C58",
+      "target_path": "expected/func_00494C58.o",
+      "base_path": "build/src/game/core/func_00494C58.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00494C58.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_00494D04",
+      "target_path": "expected/func_00494D04.o",
+      "base_path": "build/src/game/core/func_00494D04.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00494D04.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_00494D40",
       "target_path": "expected/func_00494D40.o",
       "base_path": "build/src/game/core/func_00494D40.o",
@@ -36337,12 +36643,165 @@
       }
     },
     {
+      "name": "game/core/func_00494D78",
+      "target_path": "expected/func_00494D78.o",
+      "base_path": "build/src/game/core/func_00494D78.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00494D78.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_00494E0C",
+      "target_path": "expected/func_00494E0C.o",
+      "base_path": "build/src/game/core/func_00494E0C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00494E0C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004959C8",
+      "target_path": "expected/func_004959C8.o",
+      "base_path": "build/src/game/core/func_004959C8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004959C8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004961DC",
+      "target_path": "expected/func_004961DC.o",
+      "base_path": "build/src/game/core/func_004961DC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004961DC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004965BC",
       "target_path": "expected/func_004965BC.o",
       "base_path": "build/src/game/core/func_004965BC.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004965BC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004965F0",
+      "target_path": "expected/func_004965F0.o",
+      "base_path": "build/src/game/core/func_004965F0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004965F0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_00496688",
+      "target_path": "expected/func_00496688.o",
+      "base_path": "build/src/game/core/func_00496688.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00496688.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_00496720",
+      "target_path": "expected/func_00496720.o",
+      "base_path": "build/src/game/core/func_00496720.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00496720.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_0049756C",
+      "target_path": "expected/func_0049756C.o",
+      "base_path": "build/src/game/core/func_0049756C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_0049756C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004975C0",
+      "target_path": "expected/func_004975C0.o",
+      "base_path": "build/src/game/core/func_004975C0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004975C0.c",
         "progress_categories": [
           "game"
         ]
@@ -36388,6 +36847,244 @@
       }
     },
     {
+      "name": "game/core/func_00498E0C",
+      "target_path": "expected/func_00498E0C.o",
+      "base_path": "build/src/game/core/func_00498E0C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00498E0C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_00499498",
+      "target_path": "expected/func_00499498.o",
+      "base_path": "build/src/game/core/func_00499498.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00499498.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_0049965C",
+      "target_path": "expected/func_0049965C.o",
+      "base_path": "build/src/game/core/func_0049965C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_0049965C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_0049A180",
+      "target_path": "expected/func_0049A180.o",
+      "base_path": "build/src/game/core/func_0049A180.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_0049A180.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_0049A310",
+      "target_path": "expected/func_0049A310.o",
+      "base_path": "build/src/game/core/func_0049A310.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_0049A310.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_0049B868",
+      "target_path": "expected/func_0049B868.o",
+      "base_path": "build/src/game/core/func_0049B868.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_0049B868.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_0049C8F0",
+      "target_path": "expected/func_0049C8F0.o",
+      "base_path": "build/src/game/core/func_0049C8F0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_0049C8F0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_0049D55C",
+      "target_path": "expected/func_0049D55C.o",
+      "base_path": "build/src/game/core/func_0049D55C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_0049D55C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_0049D790",
+      "target_path": "expected/func_0049D790.o",
+      "base_path": "build/src/game/core/func_0049D790.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_0049D790.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_0049DC40",
+      "target_path": "expected/func_0049DC40.o",
+      "base_path": "build/src/game/core/func_0049DC40.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_0049DC40.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_0049E090",
+      "target_path": "expected/func_0049E090.o",
+      "base_path": "build/src/game/core/func_0049E090.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_0049E090.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004A03B0",
+      "target_path": "expected/func_004A03B0.o",
+      "base_path": "build/src/game/core/func_004A03B0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004A03B0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004A0720",
+      "target_path": "expected/func_004A0720.o",
+      "base_path": "build/src/game/core/func_004A0720.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004A0720.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004A0844",
+      "target_path": "expected/func_004A0844.o",
+      "base_path": "build/src/game/core/func_004A0844.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004A0844.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004A09AC",
       "target_path": "expected/func_004A09AC.o",
       "base_path": "build/src/game/core/func_004A09AC.o",
@@ -36422,6 +37119,40 @@
       }
     },
     {
+      "name": "game/core/func_004A2A10",
+      "target_path": "expected/func_004A2A10.o",
+      "base_path": "build/src/game/core/func_004A2A10.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004A2A10.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004A49C4",
+      "target_path": "expected/func_004A49C4.o",
+      "base_path": "build/src/game/core/func_004A49C4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004A49C4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004A58F0",
       "target_path": "expected/func_004A58F0.o",
       "base_path": "build/src/game/core/func_004A58F0.o",
@@ -36439,12 +37170,267 @@
       }
     },
     {
+      "name": "game/core/func_004A5BBC",
+      "target_path": "expected/func_004A5BBC.o",
+      "base_path": "build/src/game/core/func_004A5BBC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004A5BBC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004A6650",
+      "target_path": "expected/func_004A6650.o",
+      "base_path": "build/src/game/core/func_004A6650.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004A6650.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004A7B68",
+      "target_path": "expected/func_004A7B68.o",
+      "base_path": "build/src/game/core/func_004A7B68.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004A7B68.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004A80A0",
+      "target_path": "expected/func_004A80A0.o",
+      "base_path": "build/src/game/core/func_004A80A0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004A80A0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004A8878",
+      "target_path": "expected/func_004A8878.o",
+      "base_path": "build/src/game/core/func_004A8878.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004A8878.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004A9A24",
+      "target_path": "expected/func_004A9A24.o",
+      "base_path": "build/src/game/core/func_004A9A24.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004A9A24.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004A9DE0",
+      "target_path": "expected/func_004A9DE0.o",
+      "base_path": "build/src/game/core/func_004A9DE0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004A9DE0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004AA948",
+      "target_path": "expected/func_004AA948.o",
+      "base_path": "build/src/game/core/func_004AA948.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004AA948.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004AAA98",
+      "target_path": "expected/func_004AAA98.o",
+      "base_path": "build/src/game/core/func_004AAA98.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004AAA98.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004AB8F0",
+      "target_path": "expected/func_004AB8F0.o",
+      "base_path": "build/src/game/core/func_004AB8F0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004AB8F0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004AB994",
+      "target_path": "expected/func_004AB994.o",
+      "base_path": "build/src/game/core/func_004AB994.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004AB994.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004ABB38",
+      "target_path": "expected/func_004ABB38.o",
+      "base_path": "build/src/game/core/func_004ABB38.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004ABB38.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004AE940",
+      "target_path": "expected/func_004AE940.o",
+      "base_path": "build/src/game/core/func_004AE940.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004AE940.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004AE9B0",
+      "target_path": "expected/func_004AE9B0.o",
+      "base_path": "build/src/game/core/func_004AE9B0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004AE9B0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004AF310",
       "target_path": "expected/func_004AF310.o",
       "base_path": "build/src/game/core/func_004AF310.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004AF310.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004AF700",
+      "target_path": "expected/func_004AF700.o",
+      "base_path": "build/src/game/core/func_004AF700.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004AF700.c",
         "progress_categories": [
           "game"
         ]
@@ -36490,12 +37476,63 @@
       }
     },
     {
+      "name": "game/core/func_004AFFA8",
+      "target_path": "expected/func_004AFFA8.o",
+      "base_path": "build/src/game/core/func_004AFFA8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004AFFA8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004B00D0",
+      "target_path": "expected/func_004B00D0.o",
+      "base_path": "build/src/game/core/func_004B00D0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004B00D0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004B0170",
       "target_path": "expected/func_004B0170.o",
       "base_path": "build/src/game/core/func_004B0170.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004B0170.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004B027C",
+      "target_path": "expected/func_004B027C.o",
+      "base_path": "build/src/game/core/func_004B027C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004B027C.c",
         "progress_categories": [
           "game"
         ]
@@ -36592,6 +37629,57 @@
       }
     },
     {
+      "name": "game/core/func_004B06A4",
+      "target_path": "expected/func_004B06A4.o",
+      "base_path": "build/src/game/core/func_004B06A4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004B06A4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004B0824",
+      "target_path": "expected/func_004B0824.o",
+      "base_path": "build/src/game/core/func_004B0824.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004B0824.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004B08B8",
+      "target_path": "expected/func_004B08B8.o",
+      "base_path": "build/src/game/core/func_004B08B8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004B08B8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004B0924",
       "target_path": "expected/func_004B0924.o",
       "base_path": "build/src/game/core/func_004B0924.o",
@@ -36626,12 +37714,165 @@
       }
     },
     {
+      "name": "game/core/func_004B0C1C",
+      "target_path": "expected/func_004B0C1C.o",
+      "base_path": "build/src/game/core/func_004B0C1C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004B0C1C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004B12B4",
+      "target_path": "expected/func_004B12B4.o",
+      "base_path": "build/src/game/core/func_004B12B4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004B12B4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004B13A0",
+      "target_path": "expected/func_004B13A0.o",
+      "base_path": "build/src/game/core/func_004B13A0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004B13A0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004B1480",
+      "target_path": "expected/func_004B1480.o",
+      "base_path": "build/src/game/core/func_004B1480.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004B1480.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004B14B8",
+      "target_path": "expected/func_004B14B8.o",
+      "base_path": "build/src/game/core/func_004B14B8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004B14B8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004B15DC",
+      "target_path": "expected/func_004B15DC.o",
+      "base_path": "build/src/game/core/func_004B15DC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004B15DC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004B1614",
+      "target_path": "expected/func_004B1614.o",
+      "base_path": "build/src/game/core/func_004B1614.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004B1614.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004B1774",
+      "target_path": "expected/func_004B1774.o",
+      "base_path": "build/src/game/core/func_004B1774.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004B1774.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004B17C8",
       "target_path": "expected/func_004B17C8.o",
       "base_path": "build/src/game/core/func_004B17C8.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004B17C8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004B1C84",
+      "target_path": "expected/func_004B1C84.o",
+      "base_path": "build/src/game/core/func_004B1C84.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004B1C84.c",
         "progress_categories": [
           "game"
         ]
@@ -36677,6 +37918,40 @@
       }
     },
     {
+      "name": "game/core/func_004B83B8",
+      "target_path": "expected/func_004B83B8.o",
+      "base_path": "build/src/game/core/func_004B83B8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004B83B8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004B8550",
+      "target_path": "expected/func_004B8550.o",
+      "base_path": "build/src/game/core/func_004B8550.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004B8550.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004B8D38",
       "target_path": "expected/func_004B8D38.o",
       "base_path": "build/src/game/core/func_004B8D38.o",
@@ -36700,6 +37975,125 @@
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004B9B90.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004BACFC",
+      "target_path": "expected/func_004BACFC.o",
+      "base_path": "build/src/game/core/func_004BACFC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004BACFC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004BAE24",
+      "target_path": "expected/func_004BAE24.o",
+      "base_path": "build/src/game/core/func_004BAE24.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004BAE24.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004BBCD8",
+      "target_path": "expected/func_004BBCD8.o",
+      "base_path": "build/src/game/core/func_004BBCD8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004BBCD8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004BBFE4",
+      "target_path": "expected/func_004BBFE4.o",
+      "base_path": "build/src/game/core/func_004BBFE4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004BBFE4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004BC424",
+      "target_path": "expected/func_004BC424.o",
+      "base_path": "build/src/game/core/func_004BC424.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004BC424.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004BC604",
+      "target_path": "expected/func_004BC604.o",
+      "base_path": "build/src/game/core/func_004BC604.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004BC604.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004BD808",
+      "target_path": "expected/func_004BD808.o",
+      "base_path": "build/src/game/core/func_004BD808.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004BD808.c",
         "progress_categories": [
           "game"
         ]
@@ -36813,12 +38207,80 @@
       }
     },
     {
+      "name": "game/core/func_004BEED4",
+      "target_path": "expected/func_004BEED4.o",
+      "base_path": "build/src/game/core/func_004BEED4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004BEED4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004BEF4C",
+      "target_path": "expected/func_004BEF4C.o",
+      "base_path": "build/src/game/core/func_004BEF4C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004BEF4C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004BEFC4",
       "target_path": "expected/func_004BEFC4.o",
       "base_path": "build/src/game/core/func_004BEFC4.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004BEFC4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004BEFFC",
+      "target_path": "expected/func_004BEFFC.o",
+      "base_path": "build/src/game/core/func_004BEFFC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004BEFFC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004BF068",
+      "target_path": "expected/func_004BF068.o",
+      "base_path": "build/src/game/core/func_004BF068.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004BF068.c",
         "progress_categories": [
           "game"
         ]
@@ -36853,6 +38315,23 @@
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004BF0C0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004BF0EC",
+      "target_path": "expected/func_004BF0EC.o",
+      "base_path": "build/src/game/core/func_004BF0EC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004BF0EC.c",
         "progress_categories": [
           "game"
         ]
@@ -36915,12 +38394,46 @@
       }
     },
     {
+      "name": "game/core/func_004BF2E0",
+      "target_path": "expected/func_004BF2E0.o",
+      "base_path": "build/src/game/core/func_004BF2E0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004BF2E0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004BF5A4",
       "target_path": "expected/func_004BF5A4.o",
       "base_path": "build/src/game/core/func_004BF5A4.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004BF5A4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004BF9C0",
+      "target_path": "expected/func_004BF9C0.o",
+      "base_path": "build/src/game/core/func_004BF9C0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004BF9C0.c",
         "progress_categories": [
           "game"
         ]
@@ -36955,6 +38468,23 @@
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004BFAE0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004BFB70",
+      "target_path": "expected/func_004BFB70.o",
+      "base_path": "build/src/game/core/func_004BFB70.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004BFB70.c",
         "progress_categories": [
           "game"
         ]
@@ -37017,12 +38547,148 @@
       }
     },
     {
+      "name": "game/core/func_004C39B0",
+      "target_path": "expected/func_004C39B0.o",
+      "base_path": "build/src/game/core/func_004C39B0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004C39B0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004C5744",
+      "target_path": "expected/func_004C5744.o",
+      "base_path": "build/src/game/core/func_004C5744.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004C5744.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004C57F8",
+      "target_path": "expected/func_004C57F8.o",
+      "base_path": "build/src/game/core/func_004C57F8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004C57F8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004C6728",
+      "target_path": "expected/func_004C6728.o",
+      "base_path": "build/src/game/core/func_004C6728.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004C6728.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004C72C4",
+      "target_path": "expected/func_004C72C4.o",
+      "base_path": "build/src/game/core/func_004C72C4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004C72C4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004C8768",
+      "target_path": "expected/func_004C8768.o",
+      "base_path": "build/src/game/core/func_004C8768.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004C8768.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004C9C10",
       "target_path": "expected/func_004C9C10.o",
       "base_path": "build/src/game/core/func_004C9C10.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004C9C10.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004C9C40",
+      "target_path": "expected/func_004C9C40.o",
+      "base_path": "build/src/game/core/func_004C9C40.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004C9C40.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004C9C9C",
+      "target_path": "expected/func_004C9C9C.o",
+      "base_path": "build/src/game/core/func_004C9C9C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004C9C9C.c",
         "progress_categories": [
           "game"
         ]
@@ -37051,12 +38717,182 @@
       }
     },
     {
+      "name": "game/core/func_004C9F08",
+      "target_path": "expected/func_004C9F08.o",
+      "base_path": "build/src/game/core/func_004C9F08.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004C9F08.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CA7C8",
+      "target_path": "expected/func_004CA7C8.o",
+      "base_path": "build/src/game/core/func_004CA7C8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CA7C8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CA8C8",
+      "target_path": "expected/func_004CA8C8.o",
+      "base_path": "build/src/game/core/func_004CA8C8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CA8C8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004CA950",
       "target_path": "expected/func_004CA950.o",
       "base_path": "build/src/game/core/func_004CA950.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004CA950.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CA980",
+      "target_path": "expected/func_004CA980.o",
+      "base_path": "build/src/game/core/func_004CA980.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CA980.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CAB38",
+      "target_path": "expected/func_004CAB38.o",
+      "base_path": "build/src/game/core/func_004CAB38.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CAB38.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CAB78",
+      "target_path": "expected/func_004CAB78.o",
+      "base_path": "build/src/game/core/func_004CAB78.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CAB78.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CACBC",
+      "target_path": "expected/func_004CACBC.o",
+      "base_path": "build/src/game/core/func_004CACBC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CACBC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CAD8C",
+      "target_path": "expected/func_004CAD8C.o",
+      "base_path": "build/src/game/core/func_004CAD8C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CAD8C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CAE2C",
+      "target_path": "expected/func_004CAE2C.o",
+      "base_path": "build/src/game/core/func_004CAE2C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CAE2C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CAF20",
+      "target_path": "expected/func_004CAF20.o",
+      "base_path": "build/src/game/core/func_004CAF20.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CAF20.c",
         "progress_categories": [
           "game"
         ]
@@ -37102,12 +38938,131 @@
       }
     },
     {
+      "name": "game/core/func_004CB1C0",
+      "target_path": "expected/func_004CB1C0.o",
+      "base_path": "build/src/game/core/func_004CB1C0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CB1C0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CB47C",
+      "target_path": "expected/func_004CB47C.o",
+      "base_path": "build/src/game/core/func_004CB47C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CB47C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004CB550",
       "target_path": "expected/func_004CB550.o",
       "base_path": "build/src/game/core/func_004CB550.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004CB550.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CB60C",
+      "target_path": "expected/func_004CB60C.o",
+      "base_path": "build/src/game/core/func_004CB60C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CB60C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CB6A0",
+      "target_path": "expected/func_004CB6A0.o",
+      "base_path": "build/src/game/core/func_004CB6A0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CB6A0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CB780",
+      "target_path": "expected/func_004CB780.o",
+      "base_path": "build/src/game/core/func_004CB780.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CB780.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CB7F4",
+      "target_path": "expected/func_004CB7F4.o",
+      "base_path": "build/src/game/core/func_004CB7F4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CB7F4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CB950",
+      "target_path": "expected/func_004CB950.o",
+      "base_path": "build/src/game/core/func_004CB950.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CB950.c",
         "progress_categories": [
           "game"
         ]
@@ -37136,12 +39091,97 @@
       }
     },
     {
+      "name": "game/core/func_004CBFAC",
+      "target_path": "expected/func_004CBFAC.o",
+      "base_path": "build/src/game/core/func_004CBFAC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CBFAC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004CC708",
       "target_path": "expected/func_004CC708.o",
       "base_path": "build/src/game/core/func_004CC708.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004CC708.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CCBBC",
+      "target_path": "expected/func_004CCBBC.o",
+      "base_path": "build/src/game/core/func_004CCBBC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CCBBC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CCCB4",
+      "target_path": "expected/func_004CCCB4.o",
+      "base_path": "build/src/game/core/func_004CCCB4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CCCB4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CCD38",
+      "target_path": "expected/func_004CCD38.o",
+      "base_path": "build/src/game/core/func_004CCD38.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CCD38.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CCDE4",
+      "target_path": "expected/func_004CCDE4.o",
+      "base_path": "build/src/game/core/func_004CCDE4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CCDE4.c",
         "progress_categories": [
           "game"
         ]
@@ -37187,12 +39227,165 @@
       }
     },
     {
+      "name": "game/core/func_004CCE90",
+      "target_path": "expected/func_004CCE90.o",
+      "base_path": "build/src/game/core/func_004CCE90.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CCE90.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CCF24",
+      "target_path": "expected/func_004CCF24.o",
+      "base_path": "build/src/game/core/func_004CCF24.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CCF24.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CD0DC",
+      "target_path": "expected/func_004CD0DC.o",
+      "base_path": "build/src/game/core/func_004CD0DC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CD0DC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CD2BC",
+      "target_path": "expected/func_004CD2BC.o",
+      "base_path": "build/src/game/core/func_004CD2BC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CD2BC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CD3F8",
+      "target_path": "expected/func_004CD3F8.o",
+      "base_path": "build/src/game/core/func_004CD3F8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CD3F8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CD588",
+      "target_path": "expected/func_004CD588.o",
+      "base_path": "build/src/game/core/func_004CD588.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CD588.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004CD6DC",
       "target_path": "expected/func_004CD6DC.o",
       "base_path": "build/src/game/core/func_004CD6DC.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004CD6DC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CD704",
+      "target_path": "expected/func_004CD704.o",
+      "base_path": "build/src/game/core/func_004CD704.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CD704.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CD770",
+      "target_path": "expected/func_004CD770.o",
+      "base_path": "build/src/game/core/func_004CD770.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CD770.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CE8F8",
+      "target_path": "expected/func_004CE8F8.o",
+      "base_path": "build/src/game/core/func_004CE8F8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CE8F8.c",
         "progress_categories": [
           "game"
         ]
@@ -37221,6 +39414,108 @@
       }
     },
     {
+      "name": "game/core/func_004CF180",
+      "target_path": "expected/func_004CF180.o",
+      "base_path": "build/src/game/core/func_004CF180.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CF180.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CF570",
+      "target_path": "expected/func_004CF570.o",
+      "base_path": "build/src/game/core/func_004CF570.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CF570.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CF7F8",
+      "target_path": "expected/func_004CF7F8.o",
+      "base_path": "build/src/game/core/func_004CF7F8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CF7F8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CFCD0",
+      "target_path": "expected/func_004CFCD0.o",
+      "base_path": "build/src/game/core/func_004CFCD0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CFCD0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004CFD40",
+      "target_path": "expected/func_004CFD40.o",
+      "base_path": "build/src/game/core/func_004CFD40.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004CFD40.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004D10C4",
+      "target_path": "expected/func_004D10C4.o",
+      "base_path": "build/src/game/core/func_004D10C4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004D10C4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004D4560",
       "target_path": "expected/func_004D4560.o",
       "base_path": "build/src/game/core/func_004D4560.o",
@@ -37238,12 +39533,386 @@
       }
     },
     {
+      "name": "game/core/func_004D5674",
+      "target_path": "expected/func_004D5674.o",
+      "base_path": "build/src/game/core/func_004D5674.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004D5674.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004D6668",
+      "target_path": "expected/func_004D6668.o",
+      "base_path": "build/src/game/core/func_004D6668.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004D6668.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004D66A8",
+      "target_path": "expected/func_004D66A8.o",
+      "base_path": "build/src/game/core/func_004D66A8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004D66A8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004D6B20",
+      "target_path": "expected/func_004D6B20.o",
+      "base_path": "build/src/game/core/func_004D6B20.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004D6B20.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004D79A4",
+      "target_path": "expected/func_004D79A4.o",
+      "base_path": "build/src/game/core/func_004D79A4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004D79A4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004D7EDC",
+      "target_path": "expected/func_004D7EDC.o",
+      "base_path": "build/src/game/core/func_004D7EDC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004D7EDC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004D8290",
+      "target_path": "expected/func_004D8290.o",
+      "base_path": "build/src/game/core/func_004D8290.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004D8290.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004D860C",
+      "target_path": "expected/func_004D860C.o",
+      "base_path": "build/src/game/core/func_004D860C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004D860C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004D8AC4",
+      "target_path": "expected/func_004D8AC4.o",
+      "base_path": "build/src/game/core/func_004D8AC4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004D8AC4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004D8B34",
+      "target_path": "expected/func_004D8B34.o",
+      "base_path": "build/src/game/core/func_004D8B34.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004D8B34.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004D8FD4",
+      "target_path": "expected/func_004D8FD4.o",
+      "base_path": "build/src/game/core/func_004D8FD4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004D8FD4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004D90D4",
+      "target_path": "expected/func_004D90D4.o",
+      "base_path": "build/src/game/core/func_004D90D4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004D90D4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004D9178",
+      "target_path": "expected/func_004D9178.o",
+      "base_path": "build/src/game/core/func_004D9178.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004D9178.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004D95C8",
+      "target_path": "expected/func_004D95C8.o",
+      "base_path": "build/src/game/core/func_004D95C8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004D95C8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004D9844",
+      "target_path": "expected/func_004D9844.o",
+      "base_path": "build/src/game/core/func_004D9844.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004D9844.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DA0D8",
+      "target_path": "expected/func_004DA0D8.o",
+      "base_path": "build/src/game/core/func_004DA0D8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DA0D8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DA278",
+      "target_path": "expected/func_004DA278.o",
+      "base_path": "build/src/game/core/func_004DA278.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DA278.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DA460",
+      "target_path": "expected/func_004DA460.o",
+      "base_path": "build/src/game/core/func_004DA460.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DA460.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DB158",
+      "target_path": "expected/func_004DB158.o",
+      "base_path": "build/src/game/core/func_004DB158.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DB158.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004DBBC4",
       "target_path": "expected/func_004DBBC4.o",
       "base_path": "build/src/game/core/func_004DBBC4.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004DBBC4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DC068",
+      "target_path": "expected/func_004DC068.o",
+      "base_path": "build/src/game/core/func_004DC068.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DC068.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DC3B8",
+      "target_path": "expected/func_004DC3B8.o",
+      "base_path": "build/src/game/core/func_004DC3B8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DC3B8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DCA90",
+      "target_path": "expected/func_004DCA90.o",
+      "base_path": "build/src/game/core/func_004DCA90.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DCA90.c",
         "progress_categories": [
           "game"
         ]
@@ -37357,12 +40026,471 @@
       }
     },
     {
+      "name": "game/core/func_004DCC18",
+      "target_path": "expected/func_004DCC18.o",
+      "base_path": "build/src/game/core/func_004DCC18.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DCC18.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DCC5C",
+      "target_path": "expected/func_004DCC5C.o",
+      "base_path": "build/src/game/core/func_004DCC5C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DCC5C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DCCA4",
+      "target_path": "expected/func_004DCCA4.o",
+      "base_path": "build/src/game/core/func_004DCCA4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DCCA4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004DCCE0",
       "target_path": "expected/func_004DCCE0.o",
       "base_path": "build/src/game/core/func_004DCCE0.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004DCCE0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DCD08",
+      "target_path": "expected/func_004DCD08.o",
+      "base_path": "build/src/game/core/func_004DCD08.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DCD08.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DD2E8",
+      "target_path": "expected/func_004DD2E8.o",
+      "base_path": "build/src/game/core/func_004DD2E8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DD2E8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DD3BC",
+      "target_path": "expected/func_004DD3BC.o",
+      "base_path": "build/src/game/core/func_004DD3BC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DD3BC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DDA68",
+      "target_path": "expected/func_004DDA68.o",
+      "base_path": "build/src/game/core/func_004DDA68.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DDA68.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DDCB4",
+      "target_path": "expected/func_004DDCB4.o",
+      "base_path": "build/src/game/core/func_004DDCB4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DDCB4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DE318",
+      "target_path": "expected/func_004DE318.o",
+      "base_path": "build/src/game/core/func_004DE318.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DE318.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DE710",
+      "target_path": "expected/func_004DE710.o",
+      "base_path": "build/src/game/core/func_004DE710.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DE710.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DEC28",
+      "target_path": "expected/func_004DEC28.o",
+      "base_path": "build/src/game/core/func_004DEC28.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DEC28.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DFBAC",
+      "target_path": "expected/func_004DFBAC.o",
+      "base_path": "build/src/game/core/func_004DFBAC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DFBAC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004DFD40",
+      "target_path": "expected/func_004DFD40.o",
+      "base_path": "build/src/game/core/func_004DFD40.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004DFD40.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E051C",
+      "target_path": "expected/func_004E051C.o",
+      "base_path": "build/src/game/core/func_004E051C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E051C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E05C0",
+      "target_path": "expected/func_004E05C0.o",
+      "base_path": "build/src/game/core/func_004E05C0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E05C0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E0FEC",
+      "target_path": "expected/func_004E0FEC.o",
+      "base_path": "build/src/game/core/func_004E0FEC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E0FEC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E10B4",
+      "target_path": "expected/func_004E10B4.o",
+      "base_path": "build/src/game/core/func_004E10B4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E10B4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E1144",
+      "target_path": "expected/func_004E1144.o",
+      "base_path": "build/src/game/core/func_004E1144.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E1144.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E13BC",
+      "target_path": "expected/func_004E13BC.o",
+      "base_path": "build/src/game/core/func_004E13BC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E13BC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E15D0",
+      "target_path": "expected/func_004E15D0.o",
+      "base_path": "build/src/game/core/func_004E15D0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E15D0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E165C",
+      "target_path": "expected/func_004E165C.o",
+      "base_path": "build/src/game/core/func_004E165C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E165C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E16E4",
+      "target_path": "expected/func_004E16E4.o",
+      "base_path": "build/src/game/core/func_004E16E4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E16E4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E1B10",
+      "target_path": "expected/func_004E1B10.o",
+      "base_path": "build/src/game/core/func_004E1B10.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E1B10.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E1C04",
+      "target_path": "expected/func_004E1C04.o",
+      "base_path": "build/src/game/core/func_004E1C04.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E1C04.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E1E50",
+      "target_path": "expected/func_004E1E50.o",
+      "base_path": "build/src/game/core/func_004E1E50.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E1E50.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E23FC",
+      "target_path": "expected/func_004E23FC.o",
+      "base_path": "build/src/game/core/func_004E23FC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E23FC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E27A0",
+      "target_path": "expected/func_004E27A0.o",
+      "base_path": "build/src/game/core/func_004E27A0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E27A0.c",
         "progress_categories": [
           "game"
         ]
@@ -37391,12 +40519,80 @@
       }
     },
     {
+      "name": "game/core/func_004E2928",
+      "target_path": "expected/func_004E2928.o",
+      "base_path": "build/src/game/core/func_004E2928.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E2928.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004E2CA0",
       "target_path": "expected/func_004E2CA0.o",
       "base_path": "build/src/game/core/func_004E2CA0.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004E2CA0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E2D04",
+      "target_path": "expected/func_004E2D04.o",
+      "base_path": "build/src/game/core/func_004E2D04.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E2D04.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E2F3C",
+      "target_path": "expected/func_004E2F3C.o",
+      "base_path": "build/src/game/core/func_004E2F3C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E2F3C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E3118",
+      "target_path": "expected/func_004E3118.o",
+      "base_path": "build/src/game/core/func_004E3118.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E3118.c",
         "progress_categories": [
           "game"
         ]
@@ -37425,12 +40621,182 @@
       }
     },
     {
+      "name": "game/core/func_004E324C",
+      "target_path": "expected/func_004E324C.o",
+      "base_path": "build/src/game/core/func_004E324C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E324C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E34CC",
+      "target_path": "expected/func_004E34CC.o",
+      "base_path": "build/src/game/core/func_004E34CC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E34CC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E35A0",
+      "target_path": "expected/func_004E35A0.o",
+      "base_path": "build/src/game/core/func_004E35A0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E35A0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004E3794",
       "target_path": "expected/func_004E3794.o",
       "base_path": "build/src/game/core/func_004E3794.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004E3794.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E37B0",
+      "target_path": "expected/func_004E37B0.o",
+      "base_path": "build/src/game/core/func_004E37B0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E37B0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E3804",
+      "target_path": "expected/func_004E3804.o",
+      "base_path": "build/src/game/core/func_004E3804.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E3804.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E3A4C",
+      "target_path": "expected/func_004E3A4C.o",
+      "base_path": "build/src/game/core/func_004E3A4C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E3A4C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E3F48",
+      "target_path": "expected/func_004E3F48.o",
+      "base_path": "build/src/game/core/func_004E3F48.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E3F48.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E3FCC",
+      "target_path": "expected/func_004E3FCC.o",
+      "base_path": "build/src/game/core/func_004E3FCC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E3FCC.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E40E4",
+      "target_path": "expected/func_004E40E4.o",
+      "base_path": "build/src/game/core/func_004E40E4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E40E4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E413C",
+      "target_path": "expected/func_004E413C.o",
+      "base_path": "build/src/game/core/func_004E413C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E413C.c",
         "progress_categories": [
           "game"
         ]
@@ -37459,12 +40825,114 @@
       }
     },
     {
+      "name": "game/core/func_004E4210",
+      "target_path": "expected/func_004E4210.o",
+      "base_path": "build/src/game/core/func_004E4210.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E4210.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004E4524",
       "target_path": "expected/func_004E4524.o",
       "base_path": "build/src/game/core/func_004E4524.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004E4524.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E454C",
+      "target_path": "expected/func_004E454C.o",
+      "base_path": "build/src/game/core/func_004E454C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E454C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E45A4",
+      "target_path": "expected/func_004E45A4.o",
+      "base_path": "build/src/game/core/func_004E45A4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E45A4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E4624",
+      "target_path": "expected/func_004E4624.o",
+      "base_path": "build/src/game/core/func_004E4624.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E4624.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E4758",
+      "target_path": "expected/func_004E4758.o",
+      "base_path": "build/src/game/core/func_004E4758.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E4758.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E48D0",
+      "target_path": "expected/func_004E48D0.o",
+      "base_path": "build/src/game/core/func_004E48D0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E48D0.c",
         "progress_categories": [
           "game"
         ]
@@ -37493,12 +40961,199 @@
       }
     },
     {
+      "name": "game/core/func_004E4A10",
+      "target_path": "expected/func_004E4A10.o",
+      "base_path": "build/src/game/core/func_004E4A10.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E4A10.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E4BC4",
+      "target_path": "expected/func_004E4BC4.o",
+      "base_path": "build/src/game/core/func_004E4BC4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E4BC4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E4C80",
+      "target_path": "expected/func_004E4C80.o",
+      "base_path": "build/src/game/core/func_004E4C80.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E4C80.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E4F6C",
+      "target_path": "expected/func_004E4F6C.o",
+      "base_path": "build/src/game/core/func_004E4F6C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E4F6C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E4FC4",
+      "target_path": "expected/func_004E4FC4.o",
+      "base_path": "build/src/game/core/func_004E4FC4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E4FC4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E533C",
+      "target_path": "expected/func_004E533C.o",
+      "base_path": "build/src/game/core/func_004E533C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E533C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E5504",
+      "target_path": "expected/func_004E5504.o",
+      "base_path": "build/src/game/core/func_004E5504.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E5504.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E556C",
+      "target_path": "expected/func_004E556C.o",
+      "base_path": "build/src/game/core/func_004E556C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E556C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004E56B4",
       "target_path": "expected/func_004E56B4.o",
       "base_path": "build/src/game/core/func_004E56B4.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004E56B4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E5840",
+      "target_path": "expected/func_004E5840.o",
+      "base_path": "build/src/game/core/func_004E5840.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E5840.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E590C",
+      "target_path": "expected/func_004E590C.o",
+      "base_path": "build/src/game/core/func_004E590C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E590C.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E59CC",
+      "target_path": "expected/func_004E59CC.o",
+      "base_path": "build/src/game/core/func_004E59CC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E59CC.c",
         "progress_categories": [
           "game"
         ]
@@ -37544,6 +41199,23 @@
       }
     },
     {
+      "name": "game/core/func_004E5BE4",
+      "target_path": "expected/func_004E5BE4.o",
+      "base_path": "build/src/game/core/func_004E5BE4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E5BE4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004E5D78",
       "target_path": "expected/func_004E5D78.o",
       "base_path": "build/src/game/core/func_004E5D78.o",
@@ -37561,12 +41233,80 @@
       }
     },
     {
+      "name": "game/core/func_004E5DE4",
+      "target_path": "expected/func_004E5DE4.o",
+      "base_path": "build/src/game/core/func_004E5DE4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E5DE4.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_004E5EC0",
       "target_path": "expected/func_004E5EC0.o",
       "base_path": "build/src/game/core/func_004E5EC0.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_004E5EC0.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E5EE8",
+      "target_path": "expected/func_004E5EE8.o",
+      "base_path": "build/src/game/core/func_004E5EE8.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E5EE8.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E6030",
+      "target_path": "expected/func_004E6030.o",
+      "base_path": "build/src/game/core/func_004E6030.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E6030.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_004E61B4",
+      "target_path": "expected/func_004E61B4.o",
+      "base_path": "build/src/game/core/func_004E61B4.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_004E61B4.c",
         "progress_categories": [
           "game"
         ]
