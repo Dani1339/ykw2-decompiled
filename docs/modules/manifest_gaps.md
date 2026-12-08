@@ -1515,11 +1515,11 @@ El CSV resultante tiene: `address`, `gap_start`, `gap_size`, `pattern`,
 
 Con el catálogo cerrado al 100 % (22.030/22.030), arranca la Fase 2: sustituir los streams `__asm__` (`.word` con anotación `@ 0xADDRESS:`) por C reconstruido y verificado byte-exacto. La métrica honesta se añadió a `tools/audit_progress.py` y al README:
 
-- **C real:** 2.768 funciones (118.880 B) — 12,56 %.
-- **Streams `__asm__`:** 19.262 funciones (5.435.799 B) — 87,44 %.
+- **C real:** 2.776 funciones (119.072 B) — 12,60 %.
+- **Streams `__asm__`:** 19.254 funciones (5.435.607 B) — 87,40 %.
 - `make check`: 22.030 decompiled, 0 assembly stubs, 0 regressed.
 
-### Batches 137–153 (575 funciones)
+### Batches 137–154 (583 funciones)
 
 | Batch | Funciones | Patrón dominante |
 | :---: | ---: | :--- |
@@ -1540,6 +1540,7 @@ Con el catálogo cerrado al 100 % (22.030/22.030), arranca la Fase 2: sustituir 
 | 151 | 9 | limpieza virtual en dos etapas + destructor base (104 B) |
 | 152 | 22 | liberación recursiva de un subárbol rojo-negro en la lista libre del pool (60 B) |
 | 153 | 9 | constructores con limpieza de campos e instalación de vtable (68 B con literal) |
+| 154 | 8 | comparador unsigned de tres vías contra la clave en +0x0C (24 B) |
 
 ### Hallazgos
 
@@ -1550,11 +1551,12 @@ Con el catálogo cerrado al 100 % (22.030/22.030), arranca la Fase 2: sustituir 
 - Se resolvieron además los dispatchers virtuales de 48 B (`ldr r1,[r0,#-8]!`), los destructores de dos vtables, la doble comprobación global con `__nop()` y la familia de 169 limpiadores de 204 B. Las 169 funciones comparten exactamente el mismo cuerpo (mismas palabras salvo ramas) y las 5 llamadas van a `func_001310B0`; un solo C con dos `__schedule_barrier()` reproduce las 169.
 - El `__schedule_barrier()` se usa solo para conservar el orden `strh fC` / `ldr f14` / `ldr f10`; no emite código y queda documentado en los archivos.
 - La familia de 104 B (9 funciones) es una limpieza virtual en dos etapas: asigna `vt1`, libera/inicializa si `ptr == 0`, asigna `vt2`, libera si `ptr != 0`, y llama al destructor base. Las vtables y la función de liberación varían por miembro; el resto del cuerpo es idéntico.
+- La familia de 8×24 B (`0x0012D4DC`) es un comparador unsigned de tres vías contra la clave en +0x0C. La clave para el matching es el orden de las condiciones: `==` (0), `<` (-1), resto (1) hace que ARMCC 4.1+/5.04 emita exactamente `movhi/mvncc/moveq`; con `>`/`<`/0 el orden se invierte. Encaja con 5.04 b82.
 - La familia de 8×68 B (`0x001D1D28`) busca un `u16` en una tabla global y devuelve el índice como `s8` (-1 si falta). El literal de la tabla vive en +0x40 (size real 68). La mejor reconstrucción (copia de la struct + `goto found` con un solo índice) compila a 68 B con ARMCC 4.0 b771 y difiere en solo 4 palabras del prólogo: el original ordena `ldr/uxth/mov/ldm` y la variante `ldr/ldm/uxth/mov`. Usar `count` como local separado dispara la ruta de wrap del bucle (160 B), así que la forma correcta debe mantener el `do/while` con el campo de la struct.
 - La familia de 9×68 B (`0x004787D0`) son constructores de nodo: guardan el argumento en +0 y +8, limpian `u16`/`u32`/`u8` en orden y escriben la vtable en +4. El literal de la vtable vive en +0x40, fuera del `size` original de 64 B; el manifiesto se amplió a 68 B. ARMCC 4.0 b771 reproduce el cuerpo si la vtable se carga en un local `void *vt`; 5.04 fusiona los dos primeros stores en `stm`.
 - La familia de 22×60 B (`0x6C5584`) es `_Rb_tree::_M_erase` con reciclado de nodos: recursión por `right` (+0xC), el nodo se enlaza en la lista libre del pool (`pool+4`) reutilizando `right`, y la iteración continúa por `left` (+8). Encaja byte-exacto con **ARMCC 4.0 b771 -O3**; ARMCC 5.04 reordena los dos `mov` iniciales. El `bl` recursivo queda como `R_ARM_CALL` local y `make check` lo resuelve al propio símbolo.
 - Se consolidó el toolchain en `tools/destream.py` + `tools/integrate_destream.py`. Los probes se escriben en `$TMPDIR/yw2_destream`, no en `build/`, para que `make check` no escanee objetos temporales.
-- Siguen sin C reproducible las familias con `mov r1,r0; ldrb r0,[r1,#off]`, los wrappers `mov r4,r0; mov r0,r4`, los `mov pc,lr`, el comparador unsigned de 24 B (orden `movhi/mvncc/moveq`), el inicializador de cuatro campos con `push {r4-r6,lr}`, el inicializador de 64 B con vtable (el compilador coloca la carga de la vtable en otro punto) y el destructor de 84 B con llamada virtual (el original usa `r1` para el objeto y `r0` para la vtable; ARMCC 5.04 los intercambia). Parecen ensamblador manual o código compilado con flags no disponibles.
+- Siguen sin C reproducible las familias con `mov r1,r0; ldrb r0,[r1,#off]`, los wrappers `mov r4,r0; mov r0,r4`, los `mov pc,lr`, el inicializador de cuatro campos con `push {r4-r6,lr}`, el inicializador de 64 B con vtable (el compilador coloca la carga de la vtable en otro punto) y el destructor de 84 B con llamada virtual (el original usa `r1` para el objeto y `r0` para la vtable; ARMCC 5.04 los intercambia). Parecen ensamblador manual o código compilado con flags no disponibles.
 - También se probaron sin éxito los wrappers de 52 B con `svc 0x32` (IPC de CECD/NEX), el merge recursivo de listas de 60 B (orden de `mov`/`ldr` y `movs`) y el `vector::erase` de 252 B (13×, `0x6B2314`): el original usa solo `r4/r5` y un bucle de compactación desempaquetado, mientras que ARMCC 5.04 usa `r4-r8` y otra estructura de búsqueda. Requieren intrínsecos de TLS o un scheduling que ARMCC 5.04 no reproduce.
 - La familia de 41×320 B (`0x5D85BC`) **no es una función C normal**: es el *guard* que genera el compilador para statics locales thread-safe (operator new de 16 B, vtable, runtime Thumb `blx`, nops de alineación y mutex global en `0x8154CC`). No se puede reproducir escribiendo el cuerpo en C; haría falta reconstruir los statics locales C++ originales y su orden de sección. Queda descartada por ahora.
 - La familia de 16×352 B (`0x0012D5D4`) es un borrado+inserción de contenedores: busca un puntero en un array con contador `u16` (+8 cuenta, +10 capacidad, +12 datos, +20 cuenta), compacta el hueco con un bucle desenrollado x2 y lo inserta en un anillo con sobrescritura (`+32` filas, `+36` cabeza, `+38` usado; índice `(cabeza+usado) mod filas`; al llenarse, escribe en la cabeza y avanza). Sin llamadas. ARMCC 4.0 b771 produce exactamente 352 B, pero el prólogo no coincide: el original materializa `&array` en `r4` y usa `r6` para el elemento, mientras que 4.0/4.1/5.04 asignan `r5`/`r6` de otra forma. Es la familia grande más cercana tras la de 60 B; queda pendiente de una asignación de registros equivalente.

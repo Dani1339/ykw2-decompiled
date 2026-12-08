@@ -12222,95 +12222,11 @@ __asm__(
     ".size func_006A8EF4, . - func_006A8EF4\n");
 
 /* 0x006A9190 — Local arithmetic/bitwise computation (size 24 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006A9190\n"
-    ".type func_006A9190, %function\n"
-    "func_006A9190:\n"
-    "    ldr r1, [r1, #12]\n"
-    "    cmp r0, r1\n"
-    "    movhi r0, #1\n"
-    "    mvncc r0, #0\n"
-    "    moveq r0, #0\n"
-    "    bx lr\n"
-    ".size func_006A9190, . - func_006A9190\n");
-
 /* 0x006A91A8 — Local arithmetic/bitwise computation (size 24 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006A91A8\n"
-    ".type func_006A91A8, %function\n"
-    "func_006A91A8:\n"
-    "    ldr r1, [r1, #12]\n"
-    "    cmp r0, r1\n"
-    "    movhi r0, #1\n"
-    "    mvncc r0, #0\n"
-    "    moveq r0, #0\n"
-    "    bx lr\n"
-    ".size func_006A91A8, . - func_006A91A8\n");
-
 /* 0x006A91D8 — Local arithmetic/bitwise computation (size 24 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006A91D8\n"
-    ".type func_006A91D8, %function\n"
-    "func_006A91D8:\n"
-    "    ldr r1, [r1, #12]\n"
-    "    cmp r0, r1\n"
-    "    movhi r0, #1\n"
-    "    mvncc r0, #0\n"
-    "    moveq r0, #0\n"
-    "    bx lr\n"
-    ".size func_006A91D8, . - func_006A91D8\n");
-
 /* 0x006A91F0 — Local arithmetic/bitwise computation (size 24 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006A91F0\n"
-    ".type func_006A91F0, %function\n"
-    "func_006A91F0:\n"
-    "    ldr r1, [r1, #12]\n"
-    "    cmp r0, r1\n"
-    "    movhi r0, #1\n"
-    "    mvncc r0, #0\n"
-    "    moveq r0, #0\n"
-    "    bx lr\n"
-    ".size func_006A91F0, . - func_006A91F0\n");
-
 /* 0x006A9208 — Local arithmetic/bitwise computation (size 24 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006A9208\n"
-    ".type func_006A9208, %function\n"
-    "func_006A9208:\n"
-    "    ldr r1, [r1, #12]\n"
-    "    cmp r0, r1\n"
-    "    movhi r0, #1\n"
-    "    mvncc r0, #0\n"
-    "    moveq r0, #0\n"
-    "    bx lr\n"
-    ".size func_006A9208, . - func_006A9208\n");
-
 /* 0x006A9250 — Local arithmetic/bitwise computation (size 24 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006A9250\n"
-    ".type func_006A9250, %function\n"
-    "func_006A9250:\n"
-    "    ldr r1, [r1, #12]\n"
-    "    cmp r0, r1\n"
-    "    movhi r0, #1\n"
-    "    mvncc r0, #0\n"
-    "    moveq r0, #0\n"
-    "    bx lr\n"
-    ".size func_006A9250, . - func_006A9250\n");
-
 /* 0x006A92A0 — Local arithmetic/bitwise computation (size 24 B) */
 __asm__(
     ".text\n"

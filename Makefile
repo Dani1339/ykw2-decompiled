@@ -3206,3 +3206,14 @@ $(ARMCC400_BATCH153_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# ARMCC 5.04 b82 -O3 unsigned three-way comparators (batch 154)
+ARMCC504_BATCH154_OBJS := build/src/engine/lxp/func_0012D4DC.o build/src/engine/core/func_0013D00C.o build/src/engine/core/func_006A9190.o build/src/engine/core/func_006A91A8.o build/src/engine/core/func_006A91D8.o build/src/engine/core/func_006A91F0.o build/src/engine/core/func_006A9208.o build/src/engine/core/func_006A9250.o
+$(ARMCC504_BATCH154_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

@@ -3158,20 +3158,6 @@ __asm__(
     ".size func_0012D3A8, . - func_0012D3A8\n");
 
 /* 0x0012D4DC — Local arithmetic/bitwise computation (size 24 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0012D4DC\n"
-    ".type func_0012D4DC, %function\n"
-    "func_0012D4DC:\n"
-    "    ldr r1, [r1, #12]\n"
-    "    cmp r0, r1\n"
-    "    movhi r0, #1\n"
-    "    mvncc r0, #0\n"
-    "    moveq r0, #0\n"
-    "    bx lr\n"
-    ".size func_0012D4DC, . - func_0012D4DC\n");
-
 /* 0x0012D4F4 — Large leaf algorithm with loop (size 112 B) */
 __asm__(
     ".text\n"
@@ -16142,20 +16128,6 @@ __asm__(
     ".size func_0013CFA0, . - func_0013CFA0\n");
 
 /* 0x0013D00C — Local arithmetic/bitwise computation (size 24 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0013D00C\n"
-    ".type func_0013D00C, %function\n"
-    "func_0013D00C:\n"
-    "    ldr r1, [r1, #12]\n"
-    "    cmp r0, r1\n"
-    "    movhi r0, #1\n"
-    "    mvncc r0, #0\n"
-    "    moveq r0, #0\n"
-    "    bx lr\n"
-    ".size func_0013D00C, . - func_0013D00C\n");
-
 /* 0x0013D03C — Local arithmetic/bitwise computation (size 28 B) */
 __asm__(
     ".text\n"

@@ -16,15 +16,15 @@ Progress is split into categories so that extracted assembly stubs are never cou
 
 | Category | Count | Progress | Meaning |
 | :--- | :---: | :---: | :--- |
-| **Hand-written C/C++ (byte-exact)** | **2768** / 22,030 (12.56%) | `██░░░░░░░░░░░░░░░░░░` | Functions reconstructed as real C/C++ and verified byte-exact (118,880 B) |
-| **Exact byte streams (`__asm__` fallback)** | **19262** / 22,030 (87.44%) | `█████████████████░░░` | Functions preserved as exact `.word` streams when no available compiler reproduces their codegen (5,435,799 B) |
+| **Hand-written C/C++ (byte-exact)** | **2776** / 22,030 (12.60%) | `██░░░░░░░░░░░░░░░░░░` | Functions reconstructed as real C/C++ and verified byte-exact (119,072 B) |
+| **Exact byte streams (`__asm__` fallback)** | **19254** / 22,030 (87.40%) | `█████████████████░░░` | Functions preserved as exact `.word` streams when no available compiler reproduces their codegen (5,435,607 B) |
 | **Catalog matched (real C + streams)** | **22030** / 22,030 (100.00%) | `████████████████████` | Manifest coverage; includes byte-exact stream fallbacks |
 | **Total Binary Code Covered** | **5,554,639 B** / 6,238,892 B (89.0325%) | `█████████████████░░░` | Unique matched bytes vs total executable `.text` (71.7900% of `7,737,344 B` binary) |
 | **Assembly Stubs (`.s` extracted)** | **0** / 22,030 (0.00%) | — | Split stubs for building & progressive replacement (0 B / 0.0000%) |
 | **Build Coverage (real C + streams)** | **22030** / 22,030 (100.00%) | `████████████████████` | Combined unique C/C++ & stream bytes matching `code.raw.bin` (5,554,639 B / 89.0325%) |
 | **Overlapping catalog bytes (deduplicated)** | **40 B** | — | Shared by overlapping ranges; counted once in coverage |
 | **Layer 1: Nintendo CTR-SDK (`src/ctr/`)** | **493** C real + **3522** streams | — | CRT startup, `svc`, `nn::os`, `nn::y2r`, `nn::nex`, `nn::dsp` |
-| **Layer 2: Level-5 Engine (`src/engine/`)** | **1009** C real + **6349** streams | — | `lfw` base classes, `lfwCLoop`, `lxp`, `gds` |
+| **Layer 2: Level-5 Engine (`src/engine/`)** | **1017** C real + **6341** streams | — | `lfw` base classes, `lfwCLoop`, `lxp`, `gds` |
 | **Layer 3: Yo-kai Watch 2 Game (`src/game/`)** | **1266** C real + **9391** streams | — | `ywCLoop*` state machines, battle, RPG entities |
 | **Cataloged in Manifest** | **22030** / 22,030 | `████████████████████` | Functions actively tracked across `src/` and `scratches/` |
 | **Executable Size (`.text`)** | 6,238,892 B | — | Exact code segment size from NCCH ExHeader (EU `00040000001B2900`) |
@@ -47,8 +47,8 @@ pie showData
 ```mermaid
 pie showData
     title Composición del catálogo
-    "C real" : 2768
-    "Streams __asm__" : 19262
+    "C real" : 2776
+    "Streams __asm__" : 19254
 ```
 
 ```mermaid

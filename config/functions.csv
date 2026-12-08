@@ -836,7 +836,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0012D0E8,func_0012D0E8,180,engine,lxp,4_complex_leaf,matched,Large leaf algorithm with loop
 0x0012D19C,func_0012D19C,524,engine,lxp,4_complex_leaf,matched,Large leaf algorithm with loop
 0x0012D3A8,func_0012D3A8,308,engine,lxp,4_complex_leaf,matched,Large leaf algorithm with loop
-0x0012D4DC,func_0012D4DC,24,engine,lxp,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x0012D4DC,func_0012D4DC,24,engine,lxp,3_arithmetic_logic,matched,Unsigned three-way comparator against the key at +0x0C
 0x0012D4F4,func_0012D4F4,112,engine,lxp,4_complex_leaf,matched,Large leaf algorithm with loop
 0x0012D564,func_0012D564,112,engine,lxp,4_complex_leaf,matched,Large leaf algorithm with loop
 0x0012D5D4,func_0012D5D4,352,engine,lxp,4_complex_leaf,matched,Large leaf algorithm with loop
@@ -1136,7 +1136,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0013CE88,func_0013CE88,132,engine,core,4_complex_leaf,matched,Large leaf algorithm
 0x0013CF18,func_0013CF18,132,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0013CFA0,func_0013CFA0,64,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x0013D00C,func_0013D00C,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x0013D00C,func_0013D00C,24,engine,core,3_arithmetic_logic,matched,Unsigned three-way comparator against the key at +0x0C
 0x0013D03C,func_0013D03C,28,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0013D058,func_0013D058,28,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0013D074,func_0013D074,352,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
@@ -21127,12 +21127,12 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006A8EAC,func_006A8EAC,12,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x006A8EC4,func_006A8EC4,12,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x006A8EF4,func_006A8EF4,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x006A9190,func_006A9190,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x006A91A8,func_006A91A8,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x006A91D8,func_006A91D8,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x006A91F0,func_006A91F0,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x006A9208,func_006A9208,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x006A9250,func_006A9250,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x006A9190,func_006A9190,24,engine,core,3_arithmetic_logic,matched,Unsigned three-way comparator against the key at +0x0C
+0x006A91A8,func_006A91A8,24,engine,core,3_arithmetic_logic,matched,Unsigned three-way comparator against the key at +0x0C
+0x006A91D8,func_006A91D8,24,engine,core,3_arithmetic_logic,matched,Unsigned three-way comparator against the key at +0x0C
+0x006A91F0,func_006A91F0,24,engine,core,3_arithmetic_logic,matched,Unsigned three-way comparator against the key at +0x0C
+0x006A9208,func_006A9208,24,engine,core,3_arithmetic_logic,matched,Unsigned three-way comparator against the key at +0x0C
+0x006A9250,func_006A9250,24,engine,core,3_arithmetic_logic,matched,Unsigned three-way comparator against the key at +0x0C
 0x006A92A0,func_006A92A0,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x006A93FC,func_006A93FC,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x006A9444,func_006A9444,212,engine,core,7_complex_caller,matched,Complex caller (16 calls)

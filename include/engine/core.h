@@ -331,6 +331,16 @@ void func_006D9574(EngineRbNodePool *pool, EngineRbNode *node);
 void func_006D9D4C(EngineRbNodePool *pool, EngineRbNode *node);
 void func_006DA3E8(EngineRbNodePool *pool, EngineRbNode *node);
 void func_006DAE00(EngineRbNodePool *pool, EngineRbNode *node);
+
+/* Unsigned three-way key comparators (0x0012D4DC family). */
+int func_0012D4DC(u32 value, EngineKeyedNode12 *node);
+int func_0013D00C(u32 value, EngineKeyedNode12 *node);
+int func_006A9190(u32 value, EngineKeyedNode12 *node);
+int func_006A91A8(u32 value, EngineKeyedNode12 *node);
+int func_006A91D8(u32 value, EngineKeyedNode12 *node);
+int func_006A91F0(u32 value, EngineKeyedNode12 *node);
+int func_006A9208(u32 value, EngineKeyedNode12 *node);
+int func_006A9250(u32 value, EngineKeyedNode12 *node);
 #ifdef __cplusplus
 }
 #endif

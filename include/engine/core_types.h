@@ -323,3 +323,13 @@ typedef struct EngineRbNodePool
     u32 field_00;                  /* +0x00 */
     EngineRbNode *freeList;        /* +0x04 */
 } EngineRbNodePool;
+
+/* ========================================================================
+ * Keyed node for the unsigned comparator family (0x0012D4DC)
+ * ======================================================================== */
+
+typedef struct EngineKeyedNode12
+{
+    u32 pad_00[3];
+    u32 key_0C; /* +0x0C */
+} EngineKeyedNode12;
