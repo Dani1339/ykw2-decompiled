@@ -329,3 +329,22 @@ typedef struct GameVtableNode
     u32 field_28;     /* +0x28 */
     u32 field_2C;     /* +0x2C */
 } GameVtableNode;
+
+/* ========================================================================
+ * Float-zero initializer with vtable (family 0x00541B60)
+ * ======================================================================== */
+
+typedef struct GameFloatNode
+{
+    void *vtable;    /* +0x00 */
+    void *field_04;  /* +0x04 */
+    float field_08;  /* +0x08 */
+    float field_0C;  /* +0x0C */
+    u16 field_10;    /* +0x10 */
+    u16 field_12;    /* +0x12 */
+    u32 field_14;    /* +0x14 */
+    u32 field_18;    /* +0x18 */
+    u32 field_1C;    /* +0x1C */
+    u32 field_20;    /* +0x20 */
+    u32 field_24;    /* +0x24 */
+} GameFloatNode;

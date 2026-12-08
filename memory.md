@@ -2,7 +2,7 @@
 
 > **Última actualización:** 2026-12-08
 > **Estado:** **22.030 / 22.030 = 100,00 %** (0 stubs, 0 regresiones locales); catálogo completo.
-> **Fase 2 en curso:** **2.776 funciones en C real** (12,60 %) frente a **19.254 streams `__asm__`** (87,40 %). 583 funciones ya de-streamed en los batches 137–154.
+> **Fase 2 en curso:** **2.779 funciones en C real** (12,61 %) frente a **19.251 streams `__asm__`** (87,39 %). 586 funciones ya de-streamed en los batches 137–155.
 > **Fuente canónica de progreso:** `config/functions.csv` + `README.md`.
 > Este documento es la memoria operativa para agentes: qué se hizo, qué falta, qué decisiones técnicas importan y cómo reanudar sin romper nada.
 
@@ -16,12 +16,12 @@
 | **Matched en manifiesto** | **22,030** |
 | Stubs ASM restantes | 0 |
 | Staged / WIP | 0 / 0 |
-| **C real (sin `__asm__`)** | **2,776** (119,072 B) |
-| **Streams `__asm__`** | **19,254** (5,435,607 B) |
+| **C real (sin `__asm__`)** | **2,779** (119,276 B) |
+| **Streams `__asm__`** | **19,251** (5,435,427 B) |
 | Bytes matched (C/C++) | **5,554,603 B** / 6,238,892 B (89.0319 % de `.text`) |
 | Layer 1 — CTR-SDK | 493 C real + 3,522 streams |
 | Layer 2 — Level-5 Engine | 987 C real + 6,371 streams |
-| Layer 3 — Game | 1,266 C real + 9,391 streams |
+| Layer 3 — Game | 1,269 C real + 9,388 streams |
 | **Cobertura única del catálogo** | **22,030 / 22,030** (5,554,603 B; 40 B de solapes preexistentes contados una vez) |
 
 ### Verificación real en este entorno
@@ -57,7 +57,8 @@ Objetivo: sustituir los streams `.word` por C reconstruido, sin perder el matchi
 | 152 | 22 | liberación recursiva de un subárbol rojo-negro en la lista libre del pool (60 B, ARMCC 4.0 b771) |
 | 153 | 9 | constructores que limpian campos e instalan la vtable (68 B con literal, ARMCC 4.0 b771) |
 | 154 | 8 | comparador unsigned de tres vías contra la clave en +0x0C (24 B) |
-| **Total** | **583** | **0 regresiones**; 49.244 B nuevos en C real |
+| 155 | 3 | inicializador VFP con dos floats a cero y vtable (68 B con literales) |
+| **Total** | **586** | **0 regresiones**; 49.448 B nuevos en C real |
 
 Hallazgos clave:
 
@@ -984,16 +985,17 @@ Las **194 entradas restantes** de `ykw_2_identify_fuctions.csv` no son funciones
 - **Normalización de streams:** `tools/normalize_raw_streams.py`, `tools/annotate_raw_streams.py`, `tools/audit_readability.py`, `tools/convert_catalog_blocks.py` (con `--layer`/`--subsystems` y guard de bloques multi-símbolo), `tools/convert_thumb_blocks.py`, los 27 `*_catalog_Expanded*.c`/`crt_Remaining.c` normalizados, las capas `ctr`, `engine` y `game` convertidas, `src/engine/core/func_006109D8.c`, `src/game/core/one_byte_stubs.c`, flags VFP de `lfw_*`, `ctr_*` y `game_catalog_*`, `make quality`/`make verify` y `make annotate` en el `Makefile`.
 - **Funciones C de la fase 3C:** `src/game/loops/func_0011037C.c`, `func_0010CBB0.c`, `func_0010CBEC.c`, `func_0010CA78.c`, `func_0010CAB0.c`, `func_0010CB5C.c`, `func_0010CB00.c`, `func_00110564.c`, `func_001105E4.c`, `func_0010CC24.c`, `func_0010C8B0.c`, `func_001103B8.c`, `func_001102F4.c`, `func_0010D25C.c`, `func_00110178.c`, `func_0010FED0.c`, `func_0010D248.c` y `func_00110BB0.c`, más las reglas `-ffixed-r2 -ffixed-r3` y `-mfpu=vfpv2 -mfloat-abi=hard` correspondientes.
 - **Piloto C de 822 funciones:** `src/game/core/` (346), `src/engine/core/` (248), `src/ctr/nn/nex/` (108), `src/engine/lxp/` (66) y `src/ctr/nn/cecd/` (54); prototipos en `include/engine/core.h`, `include/game/core.h`, `include/engine/lxp.h`, `include/ctr/nex.h` e `include/ctr/cecd.h`, más las reglas por objeto `-ffixed-r1/-r2/-r3` y `-fno-optimize-sibling-calls`.
-- **Fase 2 (batches 137–154):** `tools/audit_progress.py` (métrica `C real` vs `stream`), `README.md`, `config/functions.csv`, `config/gcc_fallbacks.csv`, `Makefile` (reglas `ARMCC504_BATCH137`–`151` y `154`, `ARMCC400_BATCH152`–`153`), 583 archivos `src/<layer>/<subsystem>/func_XXXXXXXX.c` nuevos con sus `*_gcc_fallback.inc`, y los `*_catalog_Expanded*.c` de los que se eliminó cada stream. `expected/` cambia al regenerarse.
+- **Fase 2 (batches 137–155):** `tools/audit_progress.py` (métrica `C real` vs `stream`), `README.md`, `config/functions.csv`, `config/gcc_fallbacks.csv`, `Makefile` (reglas `ARMCC504_BATCH137`–`151` y `154`, `ARMCC400_BATCH152`–`153` y `155`), 586 archivos `src/<layer>/<subsystem>/func_XXXXXXXX.c` nuevos con sus `*_gcc_fallback.inc`, y los `*_catalog_Expanded*.c` de los que se eliminó cada stream. `expected/` cambia al regenerarse.
 - **Toolchain de Fase 2:** `tools/destream.py` (escanea familias, compila con ARMCC 5.04 y verifica contra `code.raw.bin`) y `tools/integrate_destream.py` (escribe los `.c`, retira streams, actualiza manifiesto/fallbacks/Makefile). Uso:
   ```bash
   python3 tools/destream.py --json build/destream_candidates.json
-  python3 tools/integrate_destream.py 155 build/destream_candidates.json
+  python3 tools/integrate_destream.py 156 build/destream_candidates.json
   make fallbacks && make check && make quality
   ```
   Los probes van a `$TMPDIR/yw2_destream` (no a `build/`, porque `make check` escanea todos los `.o` de `build/`).
 - **Familia de 22 funciones de 60 B (`0x006C5584`):** `_Rb_tree::_M_erase` con reciclado de nodos; recursión por `right` (+0xC), enlace en la lista libre del pool (`pool+4`) y avance por `left` (+8). Encaja byte-exacto con **ARMCC 4.0 b771 -O3** (ARMCC 5.04 reordena los dos `mov` iniciales). Regla `ARMCC400_BATCH152` en el Makefile; el `bl` recursivo es una relocación local que `make check` resuelve al propio símbolo.
 - **Familia de 8×68 B (`0x001D1D28`):** búsqueda lineal de un `u16` en una tabla global (`{u16 *data; u32 count;}`) que devuelve el índice como `s8` (-1 si no está). El literal de la tabla está en +0x40 (fuera del `size` de 64 B; ampliar a 68 al integrar). La variante más cercana usa copia de la struct + `goto found` con un único índice: ARMCC 4.0 b771 da 68 B y solo difiere en 4 palabras del prólogo (el original ordena `ldr/uxth/mov/ldm`, la variante `ldr/ldm/uxth/mov`). Pendiente de scheduling; no usar `count` como local separado porque dispara la ruta de wrap y crece a 160 B.
+- **Familia de 3×68 B (`0x00541B60`):** inicializador que guarda el argumento en +4, pone dos floats a 0.0f por VFP, limpia enteros (con +0x24 antes de +0x14..+0x20) e instala la vtable en +0. El pool de 8 B (0.0f + vtable) está en +0x3C y obliga a ampliar el `size` de 60 a 68. Encaja byte-exacto con ARMCC 4.0 b771 -O3.
 - **Familia de 8×24 B (`0x0012D4DC`):** comparador unsigned de tres vías contra la clave en +0x0C. El orden `==` (0), `<` (-1), resto (1) es el que reproduce `movhi/mvncc/moveq`; `>`/`<`/0 invierte los dos `mov`. Encaja con ARMCC 5.04 b82 (regla `ARMCC504_BATCH154`).
 - **Familia de 9×68 B (`0x004787D0`):** constructores que guardan el argumento en +0/+8, ponen a cero los campos +0xC..+0x2C en el orden original e instalan su vtable en +4. El literal de 4 B está en +0x40, fuera del `size` de 64 B del manifiesto; se subió a 68 B (sin solapar la siguiente entrada). Encaja byte-exacto con **ARMCC 4.0 b771 -O3** cargando la vtable en un local `void *vt`; 5.04 fusiona los dos primeros stores en `stm`.
 - **Familia de 16×352 B (`0x0012D5D4`):** borrado de un array (`u16` count/cap en +8/+10) + inserción en un anillo con sobrescritura (`+32` filas, `+36` cabeza, `+38` usado). Sin llamadas; ARMCC 4.0 b771 da el tamaño exacto (352 B) pero no la asignación de registros del prólogo (`r4=&array`, `r6=elemento`). Pendiente de regalloc.

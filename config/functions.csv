@@ -15564,7 +15564,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00541A94,func_00541A94,28,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00541B10,func_00541B10,44,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00541B40,func_00541B40,28,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x00541B60,func_00541B60,60,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x00541B60,func_00541B60,68,game,core,3_arithmetic_logic,matched,Initializer that zeroes float fields and installs the vtable
 0x00541BAC,func_00541BAC,772,game,core,7_complex_caller,matched,Complex caller (22 calls)
 0x00541F60,func_00541F60,112,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00541FD0,func_00541FD0,160,game,core,7_complex_caller,matched,Complex caller (4 calls)
@@ -15572,8 +15572,8 @@ address,symbol,size,layer,subsystem,level,status,description
 0x005420F8,func_005420F8,32,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00542120,func_00542120,28,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00542148,func_00542148,40,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x00542188,func_00542188,60,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x005421D0,func_005421D0,60,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x00542188,func_00542188,68,game,core,3_arithmetic_logic,matched,Initializer that zeroes float fields and installs the vtable
+0x005421D0,func_005421D0,68,game,core,3_arithmetic_logic,matched,Initializer that zeroes float fields and installs the vtable
 0x0054222C,func_0054222C,160,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x005422E4,func_005422E4,132,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x0054236C,func_0054236C,120,game,core,7_complex_caller,matched,Complex caller (4 calls)

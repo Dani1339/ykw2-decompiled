@@ -438,6 +438,11 @@ void func_004E04C4(GameVtableNode *self, void *arg);
 void func_004F9A48(GameVtableNode *self, void *arg);
 void func_004FE888(GameVtableNode *self, void *arg);
 void func_005040A4(GameVtableNode *self, void *arg);
+
+/* Float-zero initializers with vtable (0x00541B60 family). */
+void func_00541B60(GameFloatNode *self, void *arg);
+void func_00542188(GameFloatNode *self, void *arg);
+void func_005421D0(GameFloatNode *self, void *arg);
 #ifdef __cplusplus
 }
 #endif
