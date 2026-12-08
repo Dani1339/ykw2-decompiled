@@ -2,7 +2,7 @@
 
 > **Última actualización:** 2026-12-08
 > **Estado:** **22.030 / 22.030 = 100,00 %** (0 stubs, 0 regresiones locales); catálogo completo.
-> **Fase 2 en curso:** **2.728 funciones en C real** (12,38 %) frente a **19.302 streams `__asm__`** (87,62 %). 535 funciones ya de-streamed en los batches 137–150.
+> **Fase 2 en curso:** **2.737 funciones en C real** (12,42 %) frente a **19.293 streams `__asm__`** (87,58 %). 544 funciones ya de-streamed en los batches 137–151.
 > **Fuente canónica de progreso:** `config/functions.csv` + `README.md`.
 > Este documento es la memoria operativa para agentes: qué se hizo, qué falta, qué decisiones técnicas importan y cómo reanudar sin romper nada.
 
@@ -16,12 +16,12 @@
 | **Matched en manifiesto** | **22,030** |
 | Stubs ASM restantes | 0 |
 | Staged / WIP | 0 / 0 |
-| **C real (sin `__asm__`)** | **2,728** (116,012 B) |
-| **Streams `__asm__`** | **19,302** (5,438,631 B) |
+| **C real (sin `__asm__`)** | **2,737** (116,948 B) |
+| **Streams `__asm__`** | **19,293** (5,437,695 B) |
 | Bytes matched (C/C++) | **5,554,603 B** / 6,238,892 B (89.0319 % de `.text`) |
 | Layer 1 — CTR-SDK | 493 C real + 3,522 streams |
 | Layer 2 — Level-5 Engine | 987 C real + 6,371 streams |
-| Layer 3 — Game | 1,248 C real + 9,409 streams |
+| Layer 3 — Game | 1,257 C real + 9,400 streams |
 | **Cobertura única del catálogo** | **22,030 / 22,030** (5,554,603 B; 40 B de solapes preexistentes contados una vez) |
 
 ### Verificación real en este entorno
@@ -53,7 +53,8 @@ Objetivo: sustituir los streams `.word` por C reconstruido, sin perder el matchi
 | 148 | 16 | destructores de dos vtables con release |
 | 149 | 25 | dispatchers virtuales sobre objeto ajustado (`[r0,#-8]!`) |
 | 150 | 169 | limpiador de campos con 5 releases; 169 cuerpos idénticos, solo cambian las ramas |
-| **Total** | **535** | **0 regresiones**; 46.184 B nuevos en C real |
+| 151 | 9 | limpieza virtual en dos etapas + destructor base (104 B) |
+| **Total** | **544** | **0 regresiones**; 47.120 B nuevos en C real |
 
 Hallazgos clave:
 
@@ -980,7 +981,14 @@ Las **194 entradas restantes** de `ykw_2_identify_fuctions.csv` no son funciones
 - **Normalización de streams:** `tools/normalize_raw_streams.py`, `tools/annotate_raw_streams.py`, `tools/audit_readability.py`, `tools/convert_catalog_blocks.py` (con `--layer`/`--subsystems` y guard de bloques multi-símbolo), `tools/convert_thumb_blocks.py`, los 27 `*_catalog_Expanded*.c`/`crt_Remaining.c` normalizados, las capas `ctr`, `engine` y `game` convertidas, `src/engine/core/func_006109D8.c`, `src/game/core/one_byte_stubs.c`, flags VFP de `lfw_*`, `ctr_*` y `game_catalog_*`, `make quality`/`make verify` y `make annotate` en el `Makefile`.
 - **Funciones C de la fase 3C:** `src/game/loops/func_0011037C.c`, `func_0010CBB0.c`, `func_0010CBEC.c`, `func_0010CA78.c`, `func_0010CAB0.c`, `func_0010CB5C.c`, `func_0010CB00.c`, `func_00110564.c`, `func_001105E4.c`, `func_0010CC24.c`, `func_0010C8B0.c`, `func_001103B8.c`, `func_001102F4.c`, `func_0010D25C.c`, `func_00110178.c`, `func_0010FED0.c`, `func_0010D248.c` y `func_00110BB0.c`, más las reglas `-ffixed-r2 -ffixed-r3` y `-mfpu=vfpv2 -mfloat-abi=hard` correspondientes.
 - **Piloto C de 822 funciones:** `src/game/core/` (346), `src/engine/core/` (248), `src/ctr/nn/nex/` (108), `src/engine/lxp/` (66) y `src/ctr/nn/cecd/` (54); prototipos en `include/engine/core.h`, `include/game/core.h`, `include/engine/lxp.h`, `include/ctr/nex.h` e `include/ctr/cecd.h`, más las reglas por objeto `-ffixed-r1/-r2/-r3` y `-fno-optimize-sibling-calls`.
-- **Fase 2 (batches 137–150):** `tools/audit_progress.py` (métrica `C real` vs `stream`), `README.md`, `config/functions.csv`, `config/gcc_fallbacks.csv`, `Makefile` (reglas `ARMCC504_BATCH137`–`150`), 535 archivos `src/<layer>/<subsystem>/func_XXXXXXXX.c` nuevos con sus `*_gcc_fallback.inc`, y los `*_catalog_Expanded*.c` de los que se eliminó cada stream. `expected/` cambia al regenerarse.
+- **Fase 2 (batches 137–151):** `tools/audit_progress.py` (métrica `C real` vs `stream`), `README.md`, `config/functions.csv`, `config/gcc_fallbacks.csv`, `Makefile` (reglas `ARMCC504_BATCH137`–`151`), 544 archivos `src/<layer>/<subsystem>/func_XXXXXXXX.c` nuevos con sus `*_gcc_fallback.inc`, y los `*_catalog_Expanded*.c` de los que se eliminó cada stream. `expected/` cambia al regenerarse.
+- **Toolchain de Fase 2:** `tools/destream.py` (escanea familias, compila con ARMCC 5.04 y verifica contra `code.raw.bin`) y `tools/integrate_destream.py` (escribe los `.c`, retira streams, actualiza manifiesto/fallbacks/Makefile). Uso:
+  ```bash
+  python3 tools/destream.py --json build/destream_candidates.json
+  python3 tools/integrate_destream.py 152 build/destream_candidates.json
+  make fallbacks && make check && make quality
+  ```
+  Los probes van a `$TMPDIR/yw2_destream` (no a `build/`, porque `make check` escanea todos los `.o` de `build/`).
 - **Familia de 169 funciones de 204 B:** todas comparten el mismo cuerpo y las 5 llamadas van a `func_001310B0`; solo cambian las ramas. El C usa dos `__schedule_barrier()` para conservar el orden `strh fC` / `ldr f14` / `ldr f10`. Es el mayor lote de la Fase 2 y no requiere plantillas por función.
 - `extracted/`, `build/`, `live.json`, `live.txt`, `tools/armcc/`, `tools/wibo` están ignorados.
 

@@ -12603,7 +12603,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004770BC,func_004770BC,104,game,core,7_complex_caller,matched,Complex caller (9 calls)
 0x0047712C,func_0047712C,128,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x004771B0,func_004771B0,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x0047724C,func_0047724C,104,game,core,7_complex_caller,matched,Complex caller (9 calls)
+0x0047724C,func_0047724C,104,game,core,7_complex_caller,matched,Two-stage virtual cleanup and base destructor.
 0x004772BC,func_004772BC,140,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00477348,func_00477348,164,game,core,7_complex_caller,matched,Complex caller (12 calls)
 0x004773F0,func_004773F0,320,game,core,7_complex_caller,matched,Complex caller (8 calls)
@@ -13860,7 +13860,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004DB7E0,func_004DB7E0,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x004DB830,func_004DB830,148,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x004DB8C8,func_004DB8C8,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x004DB964,func_004DB964,104,game,core,7_complex_caller,matched,Complex caller (9 calls)
+0x004DB964,func_004DB964,104,game,core,7_complex_caller,matched,Two-stage virtual cleanup and base destructor.
 0x004DB9D4,func_004DB9D4,148,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x004DBA6C,func_004DBA6C,328,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x004DBBC4,func_004DBBC4,16,game,core,7_complex_caller,matched,Call + tail-call wrapper
@@ -13885,7 +13885,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004DC670,func_004DC670,188,game,core,7_complex_caller,matched,Complex caller (16 calls)
 0x004DC73C,func_004DC73C,148,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x004DC7D4,func_004DC7D4,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x004DC870,func_004DC870,104,game,core,7_complex_caller,matched,Complex caller (9 calls)
+0x004DC870,func_004DC870,104,game,core,7_complex_caller,matched,Two-stage virtual cleanup and base destructor.
 0x004DC8E0,func_004DC8E0,148,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x004DC978,func_004DC978,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x004DCA14,func_004DCA14,108,game,core,7_complex_caller,matched,Complex caller (9 calls)
@@ -14094,7 +14094,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004E9B08,func_004E9B08,112,game,core,7_complex_caller,matched,Complex caller (9 calls)
 0x004E9B84,func_004E9B84,148,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x004E9C1C,func_004E9C1C,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x004E9CB8,func_004E9CB8,104,game,core,7_complex_caller,matched,Complex caller (9 calls)
+0x004E9CB8,func_004E9CB8,104,game,core,7_complex_caller,matched,Two-stage virtual cleanup and base destructor.
 0x004E9D28,func_004E9D28,156,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x004E9DC8,func_004E9DC8,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x004E9E74,func_004E9E74,140,game,core,7_complex_caller,matched,Complex caller (10 calls)
@@ -14729,7 +14729,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00511F70,func_00511F70,104,game,core,7_complex_caller,matched,Complex caller (9 calls)
 0x00511FE0,func_00511FE0,148,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x00512078,func_00512078,264,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x0051218C,func_0051218C,104,game,core,7_complex_caller,matched,Complex caller (9 calls)
+0x0051218C,func_0051218C,104,game,core,7_complex_caller,matched,Two-stage virtual cleanup and base destructor.
 0x0051220C,func_0051220C,140,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00512298,func_00512298,96,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00512304,func_00512304,164,game,core,7_complex_caller,matched,Complex caller (17 calls)
@@ -15110,7 +15110,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00524B58,func_00524B58,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00524BA8,func_00524BA8,128,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x00524C2C,func_00524C2C,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x00524CC8,func_00524CC8,104,game,core,7_complex_caller,matched,Complex caller (9 calls)
+0x00524CC8,func_00524CC8,104,game,core,7_complex_caller,matched,Two-stage virtual cleanup and base destructor.
 0x00524D38,func_00524D38,948,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005250EC,func_005250EC,284,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00525208,func_00525208,40,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -15197,7 +15197,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x005295D8,func_005295D8,336,game,core,7_complex_caller,matched,Complex caller (18 calls)
 0x00529730,func_00529730,148,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x005297C8,func_005297C8,192,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x00529894,func_00529894,104,game,core,7_complex_caller,matched,Complex caller (9 calls)
+0x00529894,func_00529894,104,game,core,7_complex_caller,matched,Two-stage virtual cleanup and base destructor.
 0x00529904,func_00529904,128,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x00529988,func_00529988,240,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00529A84,func_00529A84,112,game,core,7_complex_caller,matched,Complex caller (9 calls)
@@ -15209,7 +15209,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00529F68,func_00529F68,236,game,core,7_complex_caller,matched,Complex caller (17 calls)
 0x0052A060,func_0052A060,148,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x0052A0F8,func_0052A0F8,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x0052A194,func_0052A194,104,game,core,7_complex_caller,matched,Complex caller (9 calls)
+0x0052A194,func_0052A194,104,game,core,7_complex_caller,matched,Two-stage virtual cleanup and base destructor.
 0x0052A218,func_0052A218,256,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0052A318,func_0052A318,212,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0052A3EC,func_0052A3EC,372,game,core,7_complex_caller,matched,Complex caller (10 calls)
@@ -15338,7 +15338,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00532CA8,func_00532CA8,236,game,core,7_complex_caller,matched,Complex caller (12 calls)
 0x00532D9C,func_00532D9C,128,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x00532E20,func_00532E20,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x00532EBC,func_00532EBC,104,game,core,7_complex_caller,matched,Complex caller (9 calls)
+0x00532EBC,func_00532EBC,104,game,core,7_complex_caller,matched,Two-stage virtual cleanup and base destructor.
 0x00532F2C,func_00532F2C,136,game,core,7_complex_caller,matched,Complex caller (10 calls
 0x00532FB8,func_00532FB8,96,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x0053302C,func_0053302C,116,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)

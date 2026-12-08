@@ -1515,11 +1515,11 @@ El CSV resultante tiene: `address`, `gap_start`, `gap_size`, `pattern`,
 
 Con el catálogo cerrado al 100 % (22.030/22.030), arranca la Fase 2: sustituir los streams `__asm__` (`.word` con anotación `@ 0xADDRESS:`) por C reconstruido y verificado byte-exacto. La métrica honesta se añadió a `tools/audit_progress.py` y al README:
 
-- **C real:** 2.728 funciones (116.012 B) — 12,38 %.
-- **Streams `__asm__`:** 19.302 funciones (5.438.631 B) — 87,62 %.
+- **C real:** 2.737 funciones (116.948 B) — 12,42 %.
+- **Streams `__asm__`:** 19.293 funciones (5.437.695 B) — 87,58 %.
 - `make check`: 22.030 decompiled, 0 assembly stubs, 0 regressed.
 
-### Batches 137–150 (535 funciones)
+### Batches 137–151 (544 funciones)
 
 | Batch | Funciones | Patrón dominante |
 | :---: | ---: | :--- |
@@ -1537,6 +1537,7 @@ Con el catálogo cerrado al 100 % (22.030/22.030), arranca la Fase 2: sustituir 
 | 148 | 16 | destructores de dos vtables con release |
 | 149 | 25 | dispatchers virtuales sobre objeto ajustado (`[r0,#-8]!`) |
 | 150 | 169 | limpiador de campos con 5 releases; 169 cuerpos idénticos, solo cambian las ramas |
+| 151 | 9 | limpieza virtual en dos etapas + destructor base (104 B) |
 
 ### Hallazgos
 
@@ -1546,6 +1547,8 @@ Con el catálogo cerrado al 100 % (22.030/22.030), arranca la Fase 2: sustituir 
 - Los literales inmediatos que caen fuera del tamaño de manifiesto se incorporan subiendo `size` al tamaño real del símbolo, siempre que el hueco no pise la siguiente entrada (batches 138 y 140).
 - Se resolvieron además los dispatchers virtuales de 48 B (`ldr r1,[r0,#-8]!`), los destructores de dos vtables, la doble comprobación global con `__nop()` y la familia de 169 limpiadores de 204 B. Las 169 funciones comparten exactamente el mismo cuerpo (mismas palabras salvo ramas) y las 5 llamadas van a `func_001310B0`; un solo C con dos `__schedule_barrier()` reproduce las 169.
 - El `__schedule_barrier()` se usa solo para conservar el orden `strh fC` / `ldr f14` / `ldr f10`; no emite código y queda documentado en los archivos.
+- La familia de 104 B (9 funciones) es una limpieza virtual en dos etapas: asigna `vt1`, libera/inicializa si `ptr == 0`, asigna `vt2`, libera si `ptr != 0`, y llama al destructor base. Las vtables y la función de liberación varían por miembro; el resto del cuerpo es idéntico.
+- Se consolidó el toolchain en `tools/destream.py` + `tools/integrate_destream.py`. Los probes se escriben en `$TMPDIR/yw2_destream`, no en `build/`, para que `make check` no escanee objetos temporales.
 - Siguen sin C reproducible las familias con `mov r1,r0; ldrb r0,[r1,#off]`, los wrappers `mov r4,r0; mov r0,r4`, los `mov pc,lr`, el comparador unsigned de 24 B (orden `movhi/mvncc/moveq`), el inicializador de cuatro campos con `push {r4-r6,lr}`, el inicializador de 64 B con vtable (el compilador coloca la carga de la vtable en otro punto) y el destructor de 84 B con llamada virtual (el original usa `r1` para el objeto y `r0` para la vtable; ARMCC 5.04 los intercambia). Parecen ensamblador manual o código compilado con flags no disponibles.
 - También se probaron sin éxito los wrappers de 52 B con `svc 0x32` (IPC de CECD/NEX) y el merge recursivo de listas de 60 B (orden de `mov`/`ldr` y `movs`); requieren intrínsecos de TLS o un scheduling que ARMCC 5.04 no reproduce.
 

@@ -53576,42 +53576,6 @@ __asm__(
     ".size func_004771B0, . - func_004771B0\n");
 
 /* 0x0047724C — Complex caller (9 calls) (size 104 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0047724C\n"
-    ".type func_0047724C, %function\n"
-    "func_0047724C:\n"
-    "    push {r4, r5, r6, lr}\n"
-    "    mov r4, r0\n"
-    "    ldr r0, [r0, #16]\n"
-    "    ldr r1, [pc, #84]\n"
-    "    mov r5, #0\n"
-    "    cmp r0, #0\n"
-    "    str r1, [r4]\n"
-    "    bne .L_func_0047724C_00477280\n"
-    "    bl func_003DC258\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_0047724C_00477280:\n"
-    "    ldr r1, [pc, #48]\n"
-    "    ldr r0, [r4, #16]\n"
-    "    str r1, [r4]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_0047724C_004772A8\n"
-    "    bl func_003DC258\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_0047724C_004772A8:\n"
-    "    mov r0, r4\n"
-    "    pop {r4, r5, r6, lr}\n"
-    "    b 0x13a168\n"
-    ".size func_0047724C, . - func_0047724C\n");
-
 /* 0x00477348 — Complex caller (12 calls) (size 164 B) */
 __asm__(
     ".text\n"
@@ -67937,42 +67901,6 @@ __asm__(
     ".size func_004DB8C8, . - func_004DB8C8\n");
 
 /* 0x004DB964 — Complex caller (9 calls) (size 104 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_004DB964\n"
-    ".type func_004DB964, %function\n"
-    "func_004DB964:\n"
-    "    push {r4, r5, r6, lr}\n"
-    "    mov r4, r0\n"
-    "    ldr r0, [r0, #16]\n"
-    "    ldr r1, [pc, #84]\n"
-    "    mov r5, #0\n"
-    "    cmp r0, #0\n"
-    "    str r1, [r4]\n"
-    "    bne .L_func_004DB964_004DB998\n"
-    "    bl func_00488D38\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_004DB964_004DB998:\n"
-    "    ldr r1, [pc, #48]\n"
-    "    ldr r0, [r4, #16]\n"
-    "    str r1, [r4]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_004DB964_004DB9C0\n"
-    "    bl func_00488D38\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_004DB964_004DB9C0:\n"
-    "    mov r0, r4\n"
-    "    pop {r4, r5, r6, lr}\n"
-    "    b 0x13a168\n"
-    ".size func_004DB964, . - func_004DB964\n");
-
 /* 0x004DB9D4 — Complex caller (10 calls) (size 148 B) */
 __asm__(
     ".text\n"
@@ -68759,42 +68687,6 @@ __asm__(
     ".size func_004DC7D4, . - func_004DC7D4\n");
 
 /* 0x004DC870 — Complex caller (9 calls) (size 104 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_004DC870\n"
-    ".type func_004DC870, %function\n"
-    "func_004DC870:\n"
-    "    push {r4, r5, r6, lr}\n"
-    "    mov r4, r0\n"
-    "    ldr r0, [r0, #16]\n"
-    "    ldr r1, [pc, #84]\n"
-    "    mov r5, #0\n"
-    "    cmp r0, #0\n"
-    "    str r1, [r4]\n"
-    "    bne .L_func_004DC870_004DC8A4\n"
-    "    bl func_0048DD08\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_004DC870_004DC8A4:\n"
-    "    ldr r1, [pc, #48]\n"
-    "    ldr r0, [r4, #16]\n"
-    "    str r1, [r4]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_004DC870_004DC8CC\n"
-    "    bl func_0048DD08\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_004DC870_004DC8CC:\n"
-    "    mov r0, r4\n"
-    "    pop {r4, r5, r6, lr}\n"
-    "    b 0x13a168\n"
-    ".size func_004DC870, . - func_004DC870\n");
-
 /* 0x004DC8E0 — Complex caller (10 calls) (size 148 B) */
 __asm__(
     ".text\n"
@@ -71195,42 +71087,6 @@ __asm__(
     ".size func_004E9C1C, . - func_004E9C1C\n");
 
 /* 0x004E9CB8 — Complex caller (9 calls) (size 104 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_004E9CB8\n"
-    ".type func_004E9CB8, %function\n"
-    "func_004E9CB8:\n"
-    "    push {r4, r5, r6, lr}\n"
-    "    mov r4, r0\n"
-    "    ldr r0, [r0, #16]\n"
-    "    ldr r1, [pc, #84]\n"
-    "    mov r5, #0\n"
-    "    cmp r0, #0\n"
-    "    str r1, [r4]\n"
-    "    bne .L_func_004E9CB8_004E9CEC\n"
-    "    bl func_004A6D94\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_004E9CB8_004E9CEC:\n"
-    "    ldr r1, [pc, #48]\n"
-    "    ldr r0, [r4, #16]\n"
-    "    str r1, [r4]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_004E9CB8_004E9D14\n"
-    "    bl func_004A6D94\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_004E9CB8_004E9D14:\n"
-    "    mov r0, r4\n"
-    "    pop {r4, r5, r6, lr}\n"
-    "    b 0x13a168\n"
-    ".size func_004E9CB8, . - func_004E9CB8\n");
-
 /* 0x004E9D28 — Complex caller (10 calls) (size 156 B) */
 __asm__(
     ".text\n"
@@ -78292,42 +78148,6 @@ __asm__(
     ".size func_00511FE0, . - func_00511FE0\n");
 
 /* 0x0051218C — Complex caller (9 calls) (size 104 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0051218C\n"
-    ".type func_0051218C, %function\n"
-    "func_0051218C:\n"
-    "    push {r4, r5, r6, lr}\n"
-    "    mov r4, r0\n"
-    "    ldr r0, [r0, #16]\n"
-    "    ldr r1, [pc, #84]\n"
-    "    mov r5, #0\n"
-    "    cmp r0, #0\n"
-    "    str r1, [r4]\n"
-    "    bne .L_func_0051218C_005121C0\n"
-    "    bl func_004E76AC\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_0051218C_005121C0:\n"
-    "    ldr r1, [pc, #48]\n"
-    "    ldr r0, [r4, #16]\n"
-    "    str r1, [r4]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_0051218C_005121E8\n"
-    "    bl func_004E76AC\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_0051218C_005121E8:\n"
-    "    mov r0, r4\n"
-    "    pop {r4, r5, r6, lr}\n"
-    "    b 0x13a168\n"
-    ".size func_0051218C, . - func_0051218C\n");
-
 /* 0x00512298 — Complex caller (4 calls) (size 96 B) */
 __asm__(
     ".text\n"
@@ -84019,42 +83839,6 @@ __asm__(
     ".size func_00524C2C, . - func_00524C2C\n");
 
 /* 0x00524CC8 — Complex caller (9 calls) (size 104 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00524CC8\n"
-    ".type func_00524CC8, %function\n"
-    "func_00524CC8:\n"
-    "    push {r4, r5, r6, lr}\n"
-    "    mov r4, r0\n"
-    "    ldr r0, [r0, #16]\n"
-    "    ldr r1, [pc, #84]\n"
-    "    mov r5, #0\n"
-    "    cmp r0, #0\n"
-    "    str r1, [r4]\n"
-    "    bne .L_func_00524CC8_00524CFC\n"
-    "    bl func_0050C178\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_00524CC8_00524CFC:\n"
-    "    ldr r1, [pc, #48]\n"
-    "    ldr r0, [r4, #16]\n"
-    "    str r1, [r4]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_00524CC8_00524D24\n"
-    "    bl func_0050C178\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_00524CC8_00524D24:\n"
-    "    mov r0, r4\n"
-    "    pop {r4, r5, r6, lr}\n"
-    "    b 0x13a168\n"
-    ".size func_00524CC8, . - func_00524CC8\n");
-
 /* 0x0052543C — Complex caller (15 calls) (size 188 B) */
 __asm__(
     ".text\n"
@@ -84411,42 +84195,6 @@ __asm__(
     ".size func_005297C8, . - func_005297C8\n");
 
 /* 0x00529894 — Complex caller (9 calls) (size 104 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00529894\n"
-    ".type func_00529894, %function\n"
-    "func_00529894:\n"
-    "    push {r4, r5, r6, lr}\n"
-    "    mov r4, r0\n"
-    "    ldr r0, [r0, #16]\n"
-    "    ldr r1, [pc, #84]\n"
-    "    mov r5, #0\n"
-    "    cmp r0, #0\n"
-    "    str r1, [r4]\n"
-    "    bne .L_func_00529894_005298C8\n"
-    "    bl func_00513F8C\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_00529894_005298C8:\n"
-    "    ldr r1, [pc, #48]\n"
-    "    ldr r0, [r4, #16]\n"
-    "    str r1, [r4]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_00529894_005298F0\n"
-    "    bl func_00513F8C\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_00529894_005298F0:\n"
-    "    mov r0, r4\n"
-    "    pop {r4, r5, r6, lr}\n"
-    "    b 0x13a168\n"
-    ".size func_00529894, . - func_00529894\n");
-
 /* 0x00529904 — Complex caller (8 calls) (size 128 B) */
 __asm__(
     ".text\n"
@@ -84761,42 +84509,6 @@ __asm__(
     ".size func_0052A0F8, . - func_0052A0F8\n");
 
 /* 0x0052A194 — Complex caller (9 calls) (size 104 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0052A194\n"
-    ".type func_0052A194, %function\n"
-    "func_0052A194:\n"
-    "    push {r4, r5, r6, lr}\n"
-    "    mov r4, r0\n"
-    "    ldr r0, [r0, #16]\n"
-    "    ldr r1, [pc, #84]\n"
-    "    mov r5, #0\n"
-    "    cmp r0, #0\n"
-    "    str r1, [r4]\n"
-    "    bne .L_func_0052A194_0052A1C8\n"
-    "    bl func_00519E34\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_0052A194_0052A1C8:\n"
-    "    ldr r1, [pc, #48]\n"
-    "    ldr r0, [r4, #16]\n"
-    "    str r1, [r4]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_0052A194_0052A1F0\n"
-    "    bl func_00519E34\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_0052A194_0052A1F0:\n"
-    "    mov r0, r4\n"
-    "    pop {r4, r5, r6, lr}\n"
-    "    b 0x13a168\n"
-    ".size func_0052A194, . - func_0052A194\n");
-
 /* 0x0052A930 — Complex caller (6 calls) (size 148 B) */
 __asm__(
     ".text\n"
@@ -86141,42 +85853,6 @@ __asm__(
     ".size func_00532E20, . - func_00532E20\n");
 
 /* 0x00532EBC — Complex caller (9 calls) (size 104 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00532EBC\n"
-    ".type func_00532EBC, %function\n"
-    "func_00532EBC:\n"
-    "    push {r4, r5, r6, lr}\n"
-    "    mov r4, r0\n"
-    "    ldr r0, [r0, #16]\n"
-    "    ldr r1, [pc, #84]\n"
-    "    mov r5, #0\n"
-    "    cmp r0, #0\n"
-    "    str r1, [r4]\n"
-    "    bne .L_func_00532EBC_00532EF0\n"
-    "    bl func_0051F8F0\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_00532EBC_00532EF0:\n"
-    "    ldr r1, [pc, #48]\n"
-    "    ldr r0, [r4, #16]\n"
-    "    str r1, [r4]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_00532EBC_00532F18\n"
-    "    bl func_0051F8F0\n"
-    "    mov r2, #1\n"
-    "    ldrd r0, [r4, #12]\n"
-    "    bl func_001310B0\n"
-    "    str r5, [r4, #16]\n"
-    ".L_func_00532EBC_00532F18:\n"
-    "    mov r0, r4\n"
-    "    pop {r4, r5, r6, lr}\n"
-    "    b 0x13a168\n"
-    ".size func_00532EBC, . - func_00532EBC\n");
-
 /* 0x00532F2C — Complex caller (10 calls, vtable) (size 136 B) */
 __asm__(
     ".text\n"
