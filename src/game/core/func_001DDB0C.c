@@ -1,6 +1,6 @@
 /**
  * @file func_001DDB0C.c
- * @brief Validated wrapper.
+ * @brief Bounds-checked byte-table getter.
  * @address 0x001DDB0C
  *
  * Validated with ARMCC 5.04 b82 -O3.

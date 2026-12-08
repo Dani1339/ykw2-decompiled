@@ -1,6 +1,6 @@
 /**
  * @file func_006DC0EC.c
- * @brief Validated wrapper.
+ * @brief Tail-call thunk.
  * @address 0x006DC0EC
  *
  * Validated with ARMCC 5.04 b82 -O3.

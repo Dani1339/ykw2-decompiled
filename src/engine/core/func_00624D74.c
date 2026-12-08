@@ -1,6 +1,6 @@
 /**
  * @file func_00624D74.c
- * @brief Validated wrapper.
+ * @brief Adjusted-argument tail-call.
  * @address 0x00624D74
  *
  * Validated with ARMCC 5.04 b82 -O3.

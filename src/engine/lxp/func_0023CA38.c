@@ -1,6 +1,6 @@
 /**
  * @file func_0023CA38.c
- * @brief Validated wrapper.
+ * @brief Call and success flag.
  * @address 0x0023CA38
  *
  * Validated with ARMCC 5.04 b82 -O3.

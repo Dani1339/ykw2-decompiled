@@ -1,6 +1,6 @@
 /**
  * @file func_004875FC.c
- * @brief Validated wrapper.
+ * @brief Call, test and return.
  * @address 0x004875FC
  *
  * Validated with ARMCC 5.04 b82 -O3.

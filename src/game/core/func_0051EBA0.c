@@ -1,6 +1,6 @@
 /**
  * @file func_0051EBA0.c
- * @brief Validated wrapper.
+ * @brief Call, test and return.
  * @address 0x0051EBA0
  *
  * Validated with ARMCC 5.04 b82 -O3.

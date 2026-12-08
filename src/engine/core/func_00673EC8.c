@@ -1,6 +1,6 @@
 /**
  * @file func_00673EC8.c
- * @brief Validated wrapper.
+ * @brief Global address thunk.
  * @address 0x00673EC8
  *
  * Validated with ARMCC 5.04 b82 -O3.

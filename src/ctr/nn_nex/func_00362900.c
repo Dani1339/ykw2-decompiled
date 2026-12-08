@@ -1,6 +1,6 @@
 /**
  * @file func_00362900.c
- * @brief Validated wrapper.
+ * @brief Conditional global release and clear.
  * @address 0x00362900
  *
  * Validated with ARMCC 5.04 b82 -O3.

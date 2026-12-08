@@ -1,6 +1,6 @@
 /**
  * @file func_004DC068.c
- * @brief Validated wrapper.
+ * @brief Call, test and return.
  * @address 0x004DC068
  *
  * Validated with ARMCC 5.04 b82 -O3.

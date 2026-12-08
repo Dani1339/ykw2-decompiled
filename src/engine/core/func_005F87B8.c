@@ -1,6 +1,6 @@
 /**
  * @file func_005F87B8.c
- * @brief Validated wrapper.
+ * @brief Zero a 64-bit value.
  * @address 0x005F87B8
  *
  * Validated with ARMCC 5.04 b82 -O3.

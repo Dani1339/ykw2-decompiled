@@ -1,6 +1,6 @@
 /**
  * @file func_003E2068.c
- * @brief Validated wrapper.
+ * @brief Tail-call thunk.
  * @address 0x003E2068
  *
  * Validated with ARMCC 5.04 b82 -O3.

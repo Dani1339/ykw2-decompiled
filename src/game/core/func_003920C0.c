@@ -1,6 +1,6 @@
 /**
  * @file func_003920C0.c
- * @brief Validated wrapper.
+ * @brief Global guard and tail-call.
  * @address 0x003920C0
  *
  * Validated with ARMCC 5.04 b82 -O3.

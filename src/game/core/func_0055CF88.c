@@ -1,6 +1,6 @@
 /**
  * @file func_0055CF88.c
- * @brief Validated wrapper.
+ * @brief Tail-call thunk.
  * @address 0x0055CF88
  *
  * Validated with ARMCC 5.04 b82 -O3.

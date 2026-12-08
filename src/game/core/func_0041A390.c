@@ -1,6 +1,6 @@
 /**
  * @file func_0041A390.c
- * @brief Validated wrapper.
+ * @brief Table lookup and field access.
  * @address 0x0041A390
  *
  * Validated with ARMCC 5.04 b82 -O3.

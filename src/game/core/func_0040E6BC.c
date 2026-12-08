@@ -1,6 +1,6 @@
 /**
  * @file func_0040E6BC.c
- * @brief Validated wrapper.
+ * @brief Table lookup and field access.
  * @address 0x0040E6BC
  *
  * Validated with ARMCC 5.04 b82 -O3.

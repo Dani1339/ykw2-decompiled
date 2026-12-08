@@ -6721,7 +6721,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002C57C4,func_002C57C4,168,ctr,nn_cecd,7_complex_caller,matched,Complex caller (4 calls)
 0x002C5874,func_002C5874,128,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x002C58F4,func_002C58F4,32,ctr,nn_cecd,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x002C5914,func_002C5914,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x002C5914,func_002C5914,48,ctr,nn_cecd,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x002C5944,func_002C5944,100,ctr,nn_cecd,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x002C59AC,func_002C59AC,52,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x002C59E0,func_002C59E0,84,ctr,nn_cecd,4_complex_leaf,matched,Large leaf algorithm
@@ -6769,7 +6769,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002C77E0,func_002C77E0,260,ctr,nn_cecd,7_complex_caller,matched,Complex caller (5 calls
 0x002C78F0,func_002C78F0,236,ctr,nn_cecd,7_complex_caller,matched,Complex caller (20 calls
 0x002C79DC,func_002C79DC,240,ctr,nn_cecd,7_complex_caller,matched,Complex caller (4 calls)
-0x002C7AD8,func_002C7AD8,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x002C7AD8,func_002C7AD8,48,ctr,nn_cecd,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x002C7B08,func_002C7B08,556,ctr,nn_cecd,7_complex_caller,matched,Complex caller (24 calls
 0x002C7D3C,func_002C7D3C,104,ctr,nn_cecd,7_complex_caller,matched,Complex caller (11 calls)
 0x002C7DB0,func_002C7DB0,24,ctr,nn_cecd,7_complex_caller,matched,CECD small wrapper
@@ -6814,7 +6814,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002CAB34,func_002CAB34,448,ctr,nn_cecd,7_complex_caller,matched,Complex caller (11 calls
 0x002CACF8,func_002CACF8,328,ctr,nn_cecd,7_complex_caller,matched,Complex caller (15 calls
 0x002CAE60,func_002CAE60,692,ctr,nn_cecd,7_complex_caller,matched,Complex caller (39 calls)
-0x002CB168,func_002CB168,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x002CB168,func_002CB168,48,ctr,nn_cecd,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x002CB198,func_002CB198,952,ctr,nn_cecd,7_complex_caller,matched,Complex caller (48 calls
 0x002CB564,func_002CB564,196,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x002CB628,func_002CB628,76,ctr,nn_cecd,5_simple_wrapper,matched,Single function call wrapper / thunk
@@ -6888,7 +6888,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002CFBE4,func_002CFBE4,160,ctr,nn_cecd,7_complex_caller,matched,Complex caller (5 calls)
 0x002CFC84,func_002CFC84,84,ctr,nn_cecd,7_complex_caller,matched,Complex caller (3 calls
 0x002CFCD8,func_002CFCD8,60,ctr,nn_cecd,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x002CFD18,func_002CFD18,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x002CFD18,func_002CFD18,48,ctr,nn_cecd,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x002CFD48,func_002CFD48,72,ctr,nn_cecd,7_complex_caller,matched,Complex caller (3 calls
 0x002CFD94,func_002CFD94,112,ctr,nn_cecd,7_complex_caller,matched,Complex caller (6 calls)
 0x002CFE0C,func_002CFE0C,44,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -6942,7 +6942,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002D6668,func_002D6668,844,ctr,nn_cecd,7_complex_caller,matched,Complex caller (37 calls
 0x002D69FC,func_002D69FC,208,ctr,nn_cecd,7_complex_caller,matched,Complex caller (8 calls
 0x002D6ACC,func_002D6ACC,1836,ctr,nn_cecd,7_complex_caller,matched,Complex caller (78 calls)
-0x002D7228,func_002D7228,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x002D7228,func_002D7228,48,ctr,nn_cecd,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x002D7258,func_002D7258,1816,ctr,nn_cecd,7_complex_caller,matched,Complex caller (72 calls
 0x002D797C,func_002D797C,464,ctr,nn_cecd,7_complex_caller,matched,Complex caller (6 calls)
 0x002D7B4C,func_002D7B4C,100,ctr,nn_cecd,5_simple_wrapper,matched,Exact byte stream (GCC __asm__ fallback)
@@ -6954,7 +6954,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002D8E80,func_002D8E80,404,ctr,nn_cecd,7_complex_caller,matched,Complex caller (8 calls
 0x002D9014,func_002D9014,128,ctr,nn_cecd,7_complex_caller,matched,Complex caller (6 calls)
 0x002D9094,func_002D9094,308,ctr,nn_cecd,7_complex_caller,matched,Complex caller (11 calls
-0x002D91E0,func_002D91E0,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x002D91E0,func_002D91E0,48,ctr,nn_cecd,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x002D9210,func_002D9210,416,ctr,nn_cecd,7_complex_caller,matched,Complex caller (21 calls
 0x002D93C4,func_002D93C4,240,ctr,nn_cecd,7_complex_caller,matched,Complex caller (6 calls)
 0x002D94B4,func_002D94B4,32,ctr,nn_cecd,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
@@ -6987,7 +6987,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002DA39C,func_002DA39C,312,ctr,nn_cecd,7_complex_caller,matched,Complex caller (30 calls)
 0x002DA4E4,func_002DA4E4,208,ctr,nn_cecd,7_complex_caller,matched,Complex caller (4 calls)
 0x002DA5CC,func_002DA5CC,1484,ctr,nn_cecd,7_complex_caller,matched,Complex caller (30 calls
-0x002DABC4,func_002DABC4,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x002DABC4,func_002DABC4,48,ctr,nn_cecd,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x002DABF4,func_002DABF4,720,ctr,nn_cecd,7_complex_caller,matched,Complex caller (29 calls
 0x002DAED4,func_002DAED4,252,ctr,nn_cecd,7_complex_caller,matched,Complex caller (4 calls)
 0x002DAFD0,func_002DAFD0,600,ctr,nn_cecd,7_complex_caller,matched,Complex caller (31 calls
@@ -6995,7 +6995,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002DBD24,func_002DBD24,584,ctr,nn_cecd,7_complex_caller,matched,Complex caller (10 calls)
 0x002DBF70,func_002DBF70,92,ctr,nn_cecd,7_complex_caller,matched,Complex caller (4 calls)
 0x002DBFD0,func_002DBFD0,400,ctr,nn_cecd,7_complex_caller,matched,Complex caller (16 calls)
-0x002DC168,func_002DC168,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x002DC168,func_002DC168,48,ctr,nn_cecd,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x002DC198,func_002DC198,588,ctr,nn_cecd,7_complex_caller,matched,Complex caller (24 calls
 0x002DC3F0,func_002DC3F0,156,ctr,nn_cecd,7_complex_caller,matched,Complex caller (2 calls
 0x002DC490,func_002DC490,124,ctr,nn_cecd,7_complex_caller,matched,Complex caller (11 calls
@@ -7058,7 +7058,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002E045C,func_002E045C,132,ctr,nn_cecd,7_complex_caller,matched,Complex caller (8 calls)
 0x002E04EC,func_002E04EC,272,ctr,nn_cecd,7_complex_caller,matched,Complex caller (16 calls)
 0x002E0610,func_002E0610,220,ctr,nn_cecd,7_complex_caller,matched,Complex caller (12 calls)
-0x002E06FC,func_002E06FC,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x002E06FC,func_002E06FC,48,ctr,nn_cecd,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x002E072C,func_002E072C,244,ctr,nn_cecd,7_complex_caller,matched,Complex caller (8 calls
 0x002E0838,func_002E0838,148,ctr,nn_cecd,7_complex_caller,matched,Complex caller (6 calls)
 0x002E08F4,func_002E08F4,452,ctr,nn_cecd,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
@@ -7130,7 +7130,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002E5E20,func_002E5E20,236,ctr,nn_cecd,7_complex_caller,matched,Complex caller (12 calls)
 0x002E5F24,func_002E5F24,208,ctr,nn_cecd,7_complex_caller,matched,Complex caller (6 calls
 0x002E5FFC,func_002E5FFC,1324,ctr,nn_cecd,7_complex_caller,matched,Complex caller (128 calls)
-0x002E6654,func_002E6654,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x002E6654,func_002E6654,48,ctr,nn_cecd,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x002E6684,func_002E6684,720,ctr,nn_cecd,7_complex_caller,matched,Complex caller (68 calls
 0x002E6968,func_002E6968,112,ctr,nn_cecd,7_complex_caller,matched,Complex caller (4 calls)
 0x002E69E0,func_002E69E0,56,ctr,nn_cecd,7_complex_caller,matched,Complex caller (4 calls)
@@ -7182,7 +7182,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002EB338,func_002EB338,60,ctr,nn_cecd,7_complex_caller,matched,Complex caller (4 calls)
 0x002EB384,func_002EB384,360,ctr,nn_cecd,7_complex_caller,matched,Complex caller (10 calls)
 0x002EB4F0,func_002EB4F0,1052,ctr,nn_cecd,7_complex_caller,matched,Complex caller (52 calls)
-0x002EB95C,func_002EB95C,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x002EB95C,func_002EB95C,48,ctr,nn_cecd,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x002EB98C,func_002EB98C,820,ctr,nn_cecd,7_complex_caller,matched,Complex caller (58 calls
 0x002EBCE8,func_002EBCE8,172,ctr,nn_cecd,7_complex_caller,matched,Complex caller (5 calls
 0x002EBD94,func_002EBD94,116,ctr,nn_cecd,7_complex_caller,matched,Complex caller (4 calls)
@@ -7299,7 +7299,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002F300C,func_002F300C,1280,ctr,nn_cecd,7_complex_caller,matched,Complex caller (58 calls)
 0x002F3520,func_002F3520,420,ctr,nn_cecd,7_complex_caller,matched,Complex caller (10 calls)
 0x002F36CC,func_002F36CC,224,ctr,nn_cecd,7_complex_caller,matched,Complex caller (6 calls)
-0x002F37BC,func_002F37BC,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x002F37BC,func_002F37BC,48,ctr,nn_cecd,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x002F37EC,func_002F37EC,384,ctr,nn_cecd,7_complex_caller,matched,Complex caller (27 calls
 0x002F397C,func_002F397C,304,ctr,nn_cecd,7_complex_caller,matched,Complex caller (16 calls
 0x002F3AAC,func_002F3AAC,456,ctr,nn_cecd,7_complex_caller,matched,Complex caller (26 calls
@@ -7352,7 +7352,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002F6A08,func_002F6A08,240,ctr,nn_cecd,7_complex_caller,matched,Complex caller (13 calls
 0x002F6B04,func_002F6B04,136,ctr,nn_cecd,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x002F6B8C,func_002F6B8C,820,ctr,nn_cecd,7_complex_caller,matched,Complex caller (23 calls
-0x002F6F04,func_002F6F04,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x002F6F04,func_002F6F04,48,ctr,nn_cecd,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x002F6F34,func_002F6F34,492,ctr,nn_cecd,7_complex_caller,matched,Complex caller (17 calls
 0x002F7128,func_002F7128,848,ctr,nn_cecd,7_complex_caller,matched,Complex caller (52 calls)
 0x002F7490,func_002F7490,276,ctr,nn_cecd,7_complex_caller,matched,Complex caller (14 calls)
@@ -7397,13 +7397,13 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002FA7F4,func_002FA7F4,640,ctr,nn_cecd,7_complex_caller,matched,Complex caller (46 calls)
 0x002FAA7C,func_002FAA7C,336,ctr,nn_cecd,7_complex_caller,matched,Complex caller (22 calls)
 0x002FABD4,func_002FABD4,428,ctr,nn_cecd,7_complex_caller,matched,Complex caller (14 calls)
-0x002FAD90,func_002FAD90,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x002FAD90,func_002FAD90,48,ctr,nn_cecd,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x002FADC0,func_002FADC0,256,ctr,nn_cecd,7_complex_caller,matched,Complex caller (18 calls
 0x002FAEC4,func_002FAEC4,160,ctr,nn_cecd,7_complex_caller,matched,Complex caller (8 calls)
 0x002FAF6C,func_002FAF6C,132,ctr,nn_cecd,7_complex_caller,matched,Complex caller (3 calls
 0x002FAFF4,func_002FAFF4,120,ctr,nn_cecd,7_complex_caller,matched,Complex caller (5 calls
 0x002FB070,func_002FB070,200,ctr,nn_cecd,7_complex_caller,matched,Complex caller (4 calls)
-0x002FB13C,func_002FB13C,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x002FB13C,func_002FB13C,48,ctr,nn_cecd,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x002FB16C,func_002FB16C,160,ctr,nn_cecd,7_complex_caller,matched,Complex caller (7 calls
 0x002FB224,func_002FB224,148,ctr,nn_cecd,7_complex_caller,matched,Complex caller (4 calls)
 0x002FB2C0,func_002FB2C0,188,ctr,nn_cecd,7_complex_caller,matched,Complex caller (7 calls
@@ -7435,7 +7435,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002FCFA4,func_002FCFA4,256,ctr,nn_cecd,7_complex_caller,matched,Complex caller (14 calls)
 0x002FD0BC,func_002FD0BC,348,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x002FD218,func_002FD218,400,ctr,nn_cecd,7_complex_caller,matched,Complex caller (14 calls)
-0x002FD3DC,func_002FD3DC,48,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x002FD3DC,func_002FD3DC,48,ctr,nn_cecd,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x002FD40C,func_002FD40C,804,ctr,nn_cecd,7_complex_caller,matched,Complex caller (22 calls
 0x002FD758,func_002FD758,140,ctr,nn_cecd,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x002FD7F8,func_002FD7F8,120,ctr,nn_cecd,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
@@ -7651,7 +7651,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00304090,func_00304090,272,ctr,nn_nex,7_complex_caller,matched,Complex caller (11 calls
 0x003041A0,func_003041A0,32,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x003041C0,func_003041C0,196,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
-0x00304290,func_00304290,48,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x00304290,func_00304290,48,ctr,nn_nex,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x003042C0,func_003042C0,316,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls
 0x00304474,func_00304474,228,ctr,nn_nex,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00304558,func_00304558,1008,ctr,nn_nex,7_complex_caller,matched,Complex caller (88 calls)
@@ -7824,7 +7824,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0030EDE0,func_0030EDE0,652,ctr,nn_nex,7_complex_caller,matched,Complex caller (26 calls)
 0x0030F074,func_0030F074,248,ctr,nn_nex,7_complex_caller,matched,Complex caller (9 calls
 0x0030F1A0,func_0030F1A0,1084,ctr,nn_nex,7_complex_caller,matched,Complex caller (37 calls
-0x0030F640,func_0030F640,48,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x0030F640,func_0030F640,48,ctr,nn_nex,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x0030F670,func_0030F670,644,ctr,nn_nex,7_complex_caller,matched,Complex caller (20 calls
 0x0030F904,func_0030F904,72,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x0030F950,func_0030F950,80,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls)
@@ -7855,7 +7855,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00310B28,func_00310B28,384,ctr,nn_nex,7_complex_caller,matched,Complex caller (14 calls
 0x00310CA8,func_00310CA8,200,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x00310D70,func_00310D70,328,ctr,nn_nex,7_complex_caller,matched,Complex caller (14 calls)
-0x00310EC4,func_00310EC4,48,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x00310EC4,func_00310EC4,48,ctr,nn_nex,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00310EF4,func_00310EF4,280,ctr,nn_nex,7_complex_caller,matched,Complex caller (16 calls
 0x00311010,func_00311010,380,ctr,nn_nex,7_complex_caller,matched,Complex caller (39 calls
 0x0031119C,func_0031119C,900,ctr,nn_nex,7_complex_caller,matched,Complex caller (38 calls)
@@ -7966,7 +7966,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00318EF0,func_00318EF0,96,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00318F54,func_00318F54,204,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00319024,func_00319024,44,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x00319054,func_00319054,48,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x00319054,func_00319054,48,ctr,nn_nex,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00319084,func_00319084,80,ctr,nn_nex,7_complex_caller,matched,Complex caller (3 calls
 0x003190DC,func_003190DC,48,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x0031910C,func_0031910C,500,ctr,nn_nex,7_complex_caller,matched,Complex caller (5 calls
@@ -7980,7 +7980,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003196E0,func_003196E0,136,ctr,nn_nex,7_complex_caller,matched,Complex caller (10 calls
 0x00319770,func_00319770,28,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00319804,func_00319804,776,ctr,nn_nex,7_complex_caller,matched,Complex caller (60 calls)
-0x00319B30,func_00319B30,48,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x00319B30,func_00319B30,48,ctr,nn_nex,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00319B60,func_00319B60,412,ctr,nn_nex,7_complex_caller,matched,Complex caller (29 calls
 0x00319D1C,func_00319D1C,20,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
 0x00319D38,func_00319D38,68,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -8019,7 +8019,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0031B310,func_0031B310,128,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x0031B394,func_0031B394,80,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0031B3E8,func_0031B3E8,48,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
-0x0031B41C,func_0031B41C,48,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x0031B41C,func_0031B41C,48,ctr,nn_nex,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x0031B44C,func_0031B44C,80,ctr,nn_nex,7_complex_caller,matched,Complex caller (3 calls
 0x0031B4A4,func_0031B4A4,156,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x0031B540,func_0031B540,116,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
@@ -8076,7 +8076,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0031DDE8,func_0031DDE8,180,ctr,nn_nex,7_complex_caller,matched,Complex caller (9 calls
 0x0031DEA8,func_0031DEA8,80,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x0031DEF8,func_0031DEF8,1336,ctr,nn_nex,7_complex_caller,matched,Complex caller (96 calls
-0x0031E478,func_0031E478,48,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x0031E478,func_0031E478,48,ctr,nn_nex,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x0031E4A8,func_0031E4A8,820,ctr,nn_nex,7_complex_caller,matched,Complex caller (51 calls
 0x0031E804,func_0031E804,92,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0031E884,func_0031E884,32,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -8179,7 +8179,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0032162C,func_0032162C,240,ctr,nn_nex,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0032171C,func_0032171C,256,ctr,nn_nex,7_complex_caller,matched,Complex caller (13 calls
 0x00321820,func_00321820,200,ctr,nn_nex,7_complex_caller,matched,Complex caller (8 calls)
-0x003218F0,func_003218F0,48,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x003218F0,func_003218F0,48,ctr,nn_nex,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00321920,func_00321920,164,ctr,nn_nex,7_complex_caller,matched,Complex caller (2 calls
 0x003219D4,func_003219D4,112,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x00321A4C,func_00321A4C,448,ctr,nn_nex,7_complex_caller,matched,Complex caller (28 calls
@@ -8192,7 +8192,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00322428,func_00322428,428,ctr,nn_nex,7_complex_caller,matched,Complex caller (21 calls)
 0x003225E0,func_003225E0,496,ctr,nn_nex,7_complex_caller,matched,Complex caller (22 calls)
 0x003227D0,func_003227D0,552,ctr,nn_nex,7_complex_caller,matched,Complex caller (22 calls)
-0x00322A30,func_00322A30,48,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x00322A30,func_00322A30,48,ctr,nn_nex,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00322A60,func_00322A60,680,ctr,nn_nex,7_complex_caller,matched,Complex caller (34 calls
 0x00322D28,func_00322D28,100,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x00322D9C,func_00322D9C,72,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
@@ -10501,20 +10501,20 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003ADA0C,func_003ADA0C,492,game,core,7_complex_caller,matched,Complex caller (27 calls
 0x003ADC08,func_003ADC08,236,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x003ADCFC,func_003ADCFC,452,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x003ADED0,func_003ADED0,52,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x003ADF08,func_003ADF08,52,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x003ADED0,func_003ADED0,52,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
+0x003ADF08,func_003ADF08,52,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x003ADF44,func_003ADF44,48,game,core,7_complex_caller,matched,Null-checked singleton accessor (ARMCC 5.04)
 0x003ADF7C,func_003ADF7C,48,game,core,7_complex_caller,matched,Null-checked singleton accessor (ARMCC 5.04)
-0x003ADFB0,func_003ADFB0,52,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x003ADFB0,func_003ADFB0,52,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x003ADFEC,func_003ADFEC,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x003AE038,func_003AE038,52,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x003AE038,func_003AE038,52,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x003AE070,func_003AE070,52,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x003AE0AC,func_003AE0AC,48,game,core,7_complex_caller,matched,Null-checked singleton accessor (ARMCC 5.04)
 0x003AE0E4,func_003AE0E4,48,game,core,7_complex_caller,matched,Null-checked singleton accessor (ARMCC 5.04)
 0x003AE118,func_003AE118,160,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x003AE1C4,func_003AE1C4,112,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x003AE240,func_003AE240,64,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x003AE284,func_003AE284,52,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x003AE284,func_003AE284,52,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x003AE2C0,func_003AE2C0,48,game,core,7_complex_caller,matched,Null-checked singleton accessor (ARMCC 5.04)
 0x003AE2F4,func_003AE2F4,80,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x003AE34C,func_003AE34C,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
@@ -10530,21 +10530,21 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003AE724,func_003AE724,44,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x003AE754,func_003AE754,44,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003AE784,func_003AE784,56,game,core,7_complex_caller,matched,Complex caller (11 calls)
-0x003AE7BC,func_003AE7BC,52,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x003AE7BC,func_003AE7BC,52,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x003AE7F4,func_003AE7F4,88,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x003AE864,func_003AE864,56,game,core,7_complex_caller,matched,Complex caller (7 calls)
 0x003AE89C,func_003AE89C,56,game,core,7_complex_caller,matched,Complex caller (34 calls)
-0x003AE8D4,func_003AE8D4,52,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x003AE8D4,func_003AE8D4,52,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x003AE90C,func_003AE90C,104,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x003AE978,func_003AE978,56,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x003AE9B0,func_003AE9B0,52,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x003AE9B0,func_003AE9B0,52,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x003AE9EC,func_003AE9EC,48,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003AEA24,func_003AEA24,48,game,core,7_complex_caller,matched,Null-checked singleton accessor (ARMCC 5.04)
 0x003AEA58,func_003AEA58,44,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003AEA88,func_003AEA88,264,game,core,7_complex_caller,matched,Complex caller (14 calls)
 0x003AEBA8,func_003AEBA8,44,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003AEBDC,func_003AEBDC,48,game,core,7_complex_caller,matched,Null-checked singleton accessor (ARMCC 5.04)
-0x003AEC10,func_003AEC10,52,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x003AEC10,func_003AEC10,52,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x003AEC48,func_003AEC48,60,game,core,7_complex_caller,matched,Complex caller (7 calls)
 0x003AEC84,func_003AEC84,60,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x003AECC4,func_003AECC4,64,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -10559,7 +10559,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003AF094,func_003AF094,104,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x003AF2E0,func_003AF2E0,44,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003AF314,func_003AF314,48,game,core,7_complex_caller,matched,Null-checked singleton accessor (ARMCC 5.04)
-0x003AF348,func_003AF348,52,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x003AF348,func_003AF348,52,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x003AF388,func_003AF388,48,game,core,7_complex_caller,matched,Null-checked singleton accessor (ARMCC 5.04)
 0x003AF3BC,func_003AF3BC,44,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003AF3EC,func_003AF3EC,44,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -10567,7 +10567,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003AF44C,func_003AF44C,44,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003AF47C,func_003AF47C,60,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003AF4BC,func_003AF4BC,60,game,core,7_complex_caller,matched,Complex caller (5 calls)
-0x003AF518,func_003AF518,56,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x003AF518,func_003AF518,56,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x003AF558,func_003AF558,184,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x003AF610,func_003AF610,4,game,core,1_trivial,matched,Constant return stub or leaf identity
 0x003AF614,func_003AF614,56,game,core,7_complex_caller,matched,Complex caller (4 calls)
@@ -11576,7 +11576,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0040EE88,func_0040EE88,84,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0040EEE0,func_0040EEE0,100,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x0040EF48,func_0040EF48,28,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x0040EF68,func_0040EF68,56,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x0040EF68,func_0040EF68,56,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x0040EFA4,func_0040EFA4,76,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x0040EFF0,func_0040EFF0,224,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0040F0D0,func_0040F0D0,212,game,core,7_complex_caller,matched,Complex caller (6 calls)
@@ -11674,7 +11674,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00412A44,func_00412A44,36,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00412A6C,func_00412A6C,68,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x00412AB4,func_00412AB4,68,game,core,7_complex_caller,matched,Complex caller (5 calls)
-0x00412B00,func_00412B00,52,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x00412B00,func_00412B00,52,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00412B38,func_00412B38,268,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x00412C4C,func_00412C4C,168,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x00412CFC,func_00412CFC,84,game,core,7_complex_caller,matched,Complex caller (7 calls)
@@ -11718,7 +11718,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00414214,func_00414214,156,game,core,7_complex_caller,matched,Complex caller (15 calls)
 0x004142B8,func_004142B8,308,game,core,7_complex_caller,matched,Complex caller (22 calls)
 0x004147F4,func_004147F4,168,game,core,7_complex_caller,matched,Complex caller (14 calls)
-0x004148A8,func_004148A8,56,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x004148A8,func_004148A8,56,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x004148E4,func_004148E4,44,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00414914,func_00414914,48,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x00414948,func_00414948,660,game,core,7_complex_caller,matched,Complex caller (33 calls)
@@ -11748,7 +11748,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00415614,func_00415614,56,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x0041565C,func_0041565C,12,game,core,1_trivial,matched,Constant return stub or leaf identity
 0x00415668,func_00415668,44,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x00415698,func_00415698,52,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x00415698,func_00415698,52,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x004156D0,func_004156D0,84,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00415728,func_00415728,244,game,core,7_complex_caller,matched,Complex caller (12 calls)
 0x00415830,func_00415830,64,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
@@ -11764,8 +11764,8 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00415DB0,func_00415DB0,352,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x00415F14,func_00415F14,520,game,core,7_complex_caller,matched,Complex caller (15 calls)
 0x0041612C,func_0041612C,1076,game,core,7_complex_caller,matched,Complex caller (51 calls)
-0x004165A8,func_004165A8,56,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x004165E4,func_004165E4,56,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x004165A8,func_004165A8,56,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
+0x004165E4,func_004165E4,56,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00416620,func_00416620,144,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x004166B4,func_004166B4,132,game,core,7_complex_caller,matched,Complex caller (14 calls)
 0x00416740,func_00416740,108,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
@@ -11784,7 +11784,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00416C68,func_00416C68,48,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x00416C9C,func_00416C9C,60,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00416CDC,func_00416CDC,248,game,core,7_complex_caller,matched,Complex caller (13 calls)
-0x00416DE0,func_00416DE0,56,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x00416DE0,func_00416DE0,56,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00416E1C,func_00416E1C,140,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00416EB0,func_00416EB0,140,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00416F44,func_00416F44,140,game,core,7_complex_caller,matched,Complex caller (4 calls)
@@ -11805,7 +11805,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00418270,func_00418270,160,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00418338,func_00418338,148,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x004183D0,func_004183D0,44,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x00418400,func_00418400,56,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x00418400,func_00418400,56,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x0041843C,func_0041843C,68,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x00418480,func_00418480,48,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x004184B4,func_004184B4,140,game,core,7_complex_caller,matched,Complex caller (4 calls)
@@ -11889,7 +11889,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0041B858,func_0041B858,80,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0041B8B0,func_0041B8B0,200,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x0041B98C,func_0041B98C,308,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x0041BACC,func_0041BACC,56,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x0041BACC,func_0041BACC,56,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x0041BB08,func_0041BB08,60,game,core,7_complex_caller,matched,Complex caller (18 calls)
 0x0041BB44,func_0041BB44,240,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x0041BC40,func_0041BC40,236,game,core,7_complex_caller,matched,Complex caller (10 calls)
@@ -12613,10 +12613,10 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00477690,func_00477690,96,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00477708,func_00477708,136,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x00477794,func_00477794,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x0047782C,func_0047782C,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
+0x0047782C,func_0047782C,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x0047787C,func_0047787C,364,game,core,7_complex_caller,matched,Complex caller (16 calls)
 0x004779F0,func_004779F0,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x00477A8C,func_00477A8C,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
+0x00477A8C,func_00477A8C,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00477AEC,func_00477AEC,140,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00477B78,func_00477B78,96,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00477BF4,func_00477BF4,128,game,core,7_complex_caller,matched,Complex caller (8 calls)
@@ -12799,7 +12799,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004875A0,func_004875A0,84,game,core,7_complex_caller,matched,Complex caller (4 calls
 0x004875FC,func_004875FC,36,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00487620,func_00487620,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x004876B8,func_004876B8,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
+0x004876B8,func_004876B8,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x0048771C,func_0048771C,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x004877B8,func_004877B8,180,game,core,7_complex_caller,matched,Complex caller (17 calls)
 0x00487878,func_00487878,152,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
@@ -13140,7 +13140,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004A6650,func_004A6650,172,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x004A66FC,func_004A66FC,176,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x004A67B0,func_004A67B0,152,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x004A6850,func_004A6850,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
+0x004A6850,func_004A6850,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x004A68A0,func_004A68A0,148,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x004A6938,func_004A6938,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x004A69E4,func_004A69E4,240,game,core,7_complex_caller,matched,Complex caller (20 calls)
@@ -13523,7 +13523,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004C0170,func_004C0170,256,game,core,7_complex_caller,matched,Complex caller (20 calls)
 0x004C027C,func_004C027C,148,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x004C0314,func_004C0314,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x004C03B0,func_004C03B0,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
+0x004C03B0,func_004C03B0,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x004C0400,func_004C0400,148,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x004C0498,func_004C0498,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x004C0544,func_004C0544,180,game,core,7_complex_caller,matched,Complex caller (12 calls)
@@ -13538,7 +13538,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004C0B8C,func_004C0B8C,124,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x004C0C14,func_004C0C14,136,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x004C0CA0,func_004C0CA0,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x004C0D3C,func_004C0D3C,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
+0x004C0D3C,func_004C0D3C,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x004C0D8C,func_004C0D8C,156,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x004C0E2C,func_004C0E2C,232,game,core,7_complex_caller,matched,Complex caller (22 calls)
 0x004C0F30,func_004C0F30,100,game,core,7_complex_caller,matched,Complex caller (9 calls)
@@ -13854,10 +13854,10 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004DB3A8,func_004DB3A8,136,game,core,7_complex_caller,matched,Complex caller (11 calls)
 0x004DB438,func_004DB438,156,game,core,7_complex_caller,matched,Complex caller (12 calls)
 0x004DB4D8,func_004DB4D8,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x004DB574,func_004DB574,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
+0x004DB574,func_004DB574,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x004DB5C4,func_004DB5C4,380,game,core,7_complex_caller,matched,Complex caller (14 calls)
 0x004DB744,func_004DB744,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x004DB7E0,func_004DB7E0,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
+0x004DB7E0,func_004DB7E0,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x004DB830,func_004DB830,148,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x004DB8C8,func_004DB8C8,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x004DB964,func_004DB964,104,game,core,7_complex_caller,matched,Complex caller (9 calls)
@@ -13867,10 +13867,10 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004DBBD4,func_004DBBD4,332,game,core,7_complex_caller,matched,Complex caller (16 calls)
 0x004DBD2C,func_004DBD2C,188,game,core,7_complex_caller,matched,Complex caller (12 calls)
 0x004DBDF0,func_004DBDF0,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x004DBE8C,func_004DBE8C,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
+0x004DBE8C,func_004DBE8C,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x004DBEDC,func_004DBEDC,156,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x004DBF7C,func_004DBF7C,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x004DC018,func_004DC018,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
+0x004DC018,func_004DC018,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x004DC068,func_004DC068,36,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x004DC08C,func_004DC08C,148,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x004DC130,func_004DC130,136,game,core,7_complex_caller,matched,Complex caller (11 calls)
@@ -13879,7 +13879,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004DC300,func_004DC300,176,game,core,7_complex_caller,matched,Complex caller (9 calls)
 0x004DC3B8,func_004DC3B8,140,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x004DC444,func_004DC444,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x004DC4E0,func_004DC4E0,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
+0x004DC4E0,func_004DC4E0,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x004DC530,func_004DC530,148,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x004DC5C8,func_004DC5C8,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x004DC670,func_004DC670,188,game,core,7_complex_caller,matched,Complex caller (16 calls)
@@ -14322,9 +14322,9 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004F9180,func_004F9180,104,game,core,7_complex_caller,matched,Complex caller (9 calls)
 0x004F91F0,func_004F91F0,172,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x004F92A0,func_004F92A0,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x004F933C,func_004F933C,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
+0x004F933C,func_004F933C,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x004F93A0,func_004F93A0,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x004F943C,func_004F943C,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
+0x004F943C,func_004F943C,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x004F948C,func_004F948C,128,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x004F9510,func_004F9510,240,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x004F960C,func_004F960C,112,game,core,7_complex_caller,matched,Complex caller (9 calls)
@@ -15098,16 +15098,16 @@ address,symbol,size,layer,subsystem,level,status,description
 0x005243D8,func_005243D8,112,game,core,7_complex_caller,matched,Complex caller (9 calls)
 0x00524454,func_00524454,156,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x005244F4,func_005244F4,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x00524590,func_00524590,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
+0x00524590,func_00524590,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x005245E0,func_005245E0,148,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x00524678,func_00524678,216,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0052476C,func_0052476C,316,game,core,7_complex_caller,matched,Complex caller (16 calls)
 0x005248B0,func_005248B0,140,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0052493C,func_0052493C,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x005249D8,func_005249D8,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
+0x005249D8,func_005249D8,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00524A28,func_00524A28,148,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x00524AC0,func_00524AC0,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x00524B58,func_00524B58,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
+0x00524B58,func_00524B58,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00524BA8,func_00524BA8,128,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x00524C2C,func_00524C2C,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x00524CC8,func_00524CC8,104,game,core,7_complex_caller,matched,Complex caller (9 calls)
@@ -16215,7 +16215,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00576470,func_00576470,60,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005764AC,func_005764AC,156,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00576548,func_00576548,228,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
-0x0057662C,func_0057662C,52,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x0057662C,func_0057662C,52,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00576674,func_00576674,120,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005766EC,func_005766EC,8,game,core,1_trivial,matched,Constant return stub or leaf identity
 0x005766F4,func_005766F4,664,game,core,7_complex_caller,matched,Complex caller (33 calls)
@@ -17323,8 +17323,8 @@ address,symbol,size,layer,subsystem,level,status,description
 0x005E3CC8,func_005E3CC8,36,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x005E3CEC,func_005E3CEC,48,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x005E3D1C,func_005E3D1C,72,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x005E3D68,func_005E3D68,52,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x005E3DA0,func_005E3DA0,52,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
+0x005E3D68,func_005E3D68,52,engine,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
+0x005E3DA0,func_005E3DA0,52,engine,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x005E3DD8,func_005E3DD8,100,engine,core,7_complex_caller,matched,Complex caller (5 calls)
 0x005E3E44,func_005E3E44,56,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x005E3E80,func_005E3E80,372,engine,core,7_complex_caller,matched,Complex caller (12 calls)

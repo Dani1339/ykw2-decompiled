@@ -1591,28 +1591,6 @@ __asm__(
     ".size func_002C5744, . - func_002C5744\n");
 
 /* 0x002C5914 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002C5914\n"
-    ".type func_002C5914, %function\n"
-    "func_002C5914:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002C5944\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002C5914_002C5940\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_002C5914_002C5938\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_002C5914_002C5938:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_002C5914_002C5940:\n"
-    "    pop {r4, pc}\n"
-    ".size func_002C5914, . - func_002C5914\n");
-
 /* 0x002C59AC — Moderate caller (2 subcalls) (size 52 B) */
 __asm__(
     ".text\n"
@@ -1936,28 +1914,6 @@ __asm__(
     ".size func_002C7448, . - func_002C7448\n");
 
 /* 0x002C7AD8 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002C7AD8\n"
-    ".type func_002C7AD8, %function\n"
-    "func_002C7AD8:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002C7B08\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002C7AD8_002C7B04\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_002C7AD8_002C7AFC\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_002C7AD8_002C7AFC:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_002C7AD8_002C7B04:\n"
-    "    pop {r4, pc}\n"
-    ".size func_002C7AD8, . - func_002C7AD8\n");
-
 /* 0x002C7F1C — Moderate caller (2 subcalls) (size 40 B) */
 __asm__(
     ".text\n"
@@ -2017,28 +1973,6 @@ __asm__(
     ".size func_002C9860, . - func_002C9860\n");
 
 /* 0x002CB168 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002CB168\n"
-    ".type func_002CB168, %function\n"
-    "func_002CB168:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002CB198\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002CB168_002CB194\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_002CB168_002CB18C\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_002CB168_002CB18C:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_002CB168_002CB194:\n"
-    "    pop {r4, pc}\n"
-    ".size func_002CB168, . - func_002CB168\n");
-
 /* 0x002CFCD8 — Local arithmetic/bitwise computation (size 60 B) */
 __asm__(
     ".text\n"
@@ -2064,28 +1998,6 @@ __asm__(
     ".size func_002CFCD8, . - func_002CFCD8\n");
 
 /* 0x002CFD18 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002CFD18\n"
-    ".type func_002CFD18, %function\n"
-    "func_002CFD18:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002CFD48\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002CFD18_002CFD44\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_002CFD18_002CFD3C\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_002CFD18_002CFD3C:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_002CFD18_002CFD44:\n"
-    "    pop {r4, pc}\n"
-    ".size func_002CFD18, . - func_002CFD18\n");
-
 /* 0x002CFE0C — Moderate caller (2 subcalls) (size 44 B) */
 __asm__(
     ".text\n"
@@ -2152,51 +2064,7 @@ __asm__(
     ".size func_002D1A1C, . - func_002D1A1C\n");
 
 /* 0x002D7228 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002D7228\n"
-    ".type func_002D7228, %function\n"
-    "func_002D7228:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002D7258\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002D7228_002D7254\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_002D7228_002D724C\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_002D7228_002D724C:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_002D7228_002D7254:\n"
-    "    pop {r4, pc}\n"
-    ".size func_002D7228, . - func_002D7228\n");
-
 /* 0x002D91E0 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002D91E0\n"
-    ".type func_002D91E0, %function\n"
-    "func_002D91E0:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002D9210\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002D91E0_002D920C\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_002D91E0_002D9204\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_002D91E0_002D9204:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_002D91E0_002D920C:\n"
-    "    pop {r4, pc}\n"
-    ".size func_002D91E0, . - func_002D91E0\n");
-
 /* 0x002D94D4 — Complex caller (3 calls, vtable) (size 48 B) */
 __asm__(
     ".text\n"
@@ -2311,51 +2179,7 @@ __asm__(
     ".size func_002D9A4C, . - func_002D9A4C\n");
 
 /* 0x002DABC4 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002DABC4\n"
-    ".type func_002DABC4, %function\n"
-    "func_002DABC4:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002DABF4\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002DABC4_002DABF0\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_002DABC4_002DABE8\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_002DABC4_002DABE8:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_002DABC4_002DABF0:\n"
-    "    pop {r4, pc}\n"
-    ".size func_002DABC4, . - func_002DABC4\n");
-
 /* 0x002DC168 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002DC168\n"
-    ".type func_002DC168, %function\n"
-    "func_002DC168:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002DC198\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002DC168_002DC194\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_002DC168_002DC18C\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_002DC168_002DC18C:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_002DC168_002DC194:\n"
-    "    pop {r4, pc}\n"
-    ".size func_002DC168, . - func_002DC168\n");
-
 /* 0x002DE54C — Complex caller (4 calls) (size 52 B) */
 __asm__(
     ".text\n"
@@ -2424,28 +2248,6 @@ __asm__(
     ".size func_002DF930, . - func_002DF930\n");
 
 /* 0x002E06FC — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002E06FC\n"
-    ".type func_002E06FC, %function\n"
-    "func_002E06FC:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002E072C\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002E06FC_002E0728\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_002E06FC_002E0720\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_002E06FC_002E0720:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_002E06FC_002E0728:\n"
-    "    pop {r4, pc}\n"
-    ".size func_002E06FC, . - func_002E06FC\n");
-
 /* 0x002E0AB8 — Moderate caller (2 subcalls) (size 40 B) */
 __asm__(
     ".text\n"
@@ -2550,28 +2352,6 @@ __asm__(
     ".size func_002E53E8, . - func_002E53E8\n");
 
 /* 0x002E6654 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002E6654\n"
-    ".type func_002E6654, %function\n"
-    "func_002E6654:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002E6684\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002E6654_002E6680\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_002E6654_002E6678\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_002E6654_002E6678:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_002E6654_002E6680:\n"
-    "    pop {r4, pc}\n"
-    ".size func_002E6654, . - func_002E6654\n");
-
 /* 0x002E69E0 — Complex caller (4 calls) (size 56 B) */
 __asm__(
     ".text\n"
@@ -2771,28 +2551,6 @@ __asm__(
     ".size func_002EB338, . - func_002EB338\n");
 
 /* 0x002EB95C — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002EB95C\n"
-    ".type func_002EB95C, %function\n"
-    "func_002EB95C:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002EB98C\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002EB95C_002EB988\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_002EB95C_002EB980\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_002EB95C_002EB980:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_002EB95C_002EB988:\n"
-    "    pop {r4, pc}\n"
-    ".size func_002EB95C, . - func_002EB95C\n");
-
 /* 0x002EBF68 — Moderate caller (2 subcalls) (size 48 B) */
 __asm__(
     ".text\n"
@@ -3003,28 +2761,6 @@ __asm__(
     ".size func_002F2370, . - func_002F2370\n");
 
 /* 0x002F37BC — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002F37BC\n"
-    ".type func_002F37BC, %function\n"
-    "func_002F37BC:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002F37EC\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002F37BC_002F37E8\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_002F37BC_002F37E0\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_002F37BC_002F37E0:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_002F37BC_002F37E8:\n"
-    "    pop {r4, pc}\n"
-    ".size func_002F37BC, . - func_002F37BC\n");
-
 /* 0x002F4A04 — Moderate caller (2 subcalls) (size 52 B) */
 __asm__(
     ".text\n"
@@ -3091,74 +2827,8 @@ __asm__(
     ".size func_002F6460, . - func_002F6460\n");
 
 /* 0x002F6F04 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002F6F04\n"
-    ".type func_002F6F04, %function\n"
-    "func_002F6F04:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002F6F34\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002F6F04_002F6F30\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_002F6F04_002F6F28\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_002F6F04_002F6F28:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_002F6F04_002F6F30:\n"
-    "    pop {r4, pc}\n"
-    ".size func_002F6F04, . - func_002F6F04\n");
-
 /* 0x002FAD90 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002FAD90\n"
-    ".type func_002FAD90, %function\n"
-    "func_002FAD90:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002FADC0\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002FAD90_002FADBC\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_002FAD90_002FADB4\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_002FAD90_002FADB4:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_002FAD90_002FADBC:\n"
-    "    pop {r4, pc}\n"
-    ".size func_002FAD90, . - func_002FAD90\n");
-
 /* 0x002FB13C — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002FB13C\n"
-    ".type func_002FB13C, %function\n"
-    "func_002FB13C:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002FB16C\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002FB13C_002FB168\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_002FB13C_002FB160\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_002FB13C_002FB160:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_002FB13C_002FB168:\n"
-    "    pop {r4, pc}\n"
-    ".size func_002FB13C, . - func_002FB13C\n");
-
 /* 0x002FCF78 — Moderate caller (2 subcalls) (size 44 B) */
 __asm__(
     ".text\n"
@@ -3180,28 +2850,6 @@ __asm__(
     ".size func_002FCF78, . - func_002FCF78\n");
 
 /* 0x002FD3DC — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002FD3DC\n"
-    ".type func_002FD3DC, %function\n"
-    "func_002FD3DC:\n"
-    "    push {r4, lr}\n"
-    "    bl func_002FD40C\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002FD3DC_002FD408\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_002FD3DC_002FD400\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_002FD3DC_002FD400:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_002FD3DC_002FD408:\n"
-    "    pop {r4, pc}\n"
-    ".size func_002FD3DC, . - func_002FD3DC\n");
-
 /* 0x002FDC94 — Moderate caller (3 subcalls) (size 48 B) */
 __asm__(
     ".text\n"
@@ -3864,28 +3512,6 @@ __asm__(
     ".size func_00303F00, . - func_00303F00\n");
 
 /* 0x00304290 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00304290\n"
-    ".type func_00304290, %function\n"
-    "func_00304290:\n"
-    "    push {r4, lr}\n"
-    "    bl func_003042C0\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_00304290_003042BC\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_00304290_003042B4\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_00304290_003042B4:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_00304290_003042BC:\n"
-    "    pop {r4, pc}\n"
-    ".size func_00304290, . - func_00304290\n");
-
 /* 0x00307718 — Complex caller (7 calls) (size 44 B) */
 __asm__(
     ".text\n"
@@ -4067,28 +3693,6 @@ __asm__(
     ".size func_0030E198, . - func_0030E198\n");
 
 /* 0x0030F640 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0030F640\n"
-    ".type func_0030F640, %function\n"
-    "func_0030F640:\n"
-    "    push {r4, lr}\n"
-    "    bl func_0030F670\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_0030F640_0030F66C\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_0030F640_0030F664\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_0030F640_0030F664:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_0030F640_0030F66C:\n"
-    "    pop {r4, pc}\n"
-    ".size func_0030F640, . - func_0030F640\n");
-
 /* 0x003108B8 — Complex caller (4 calls) (size 44 B) */
 __asm__(
     ".text\n"
@@ -4110,28 +3714,6 @@ __asm__(
     ".size func_003108B8, . - func_003108B8\n");
 
 /* 0x00310EC4 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00310EC4\n"
-    ".type func_00310EC4, %function\n"
-    "func_00310EC4:\n"
-    "    push {r4, lr}\n"
-    "    bl func_00310EF4\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_00310EC4_00310EF0\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_00310EC4_00310EE8\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_00310EC4_00310EE8:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_00310EC4_00310EF0:\n"
-    "    pop {r4, pc}\n"
-    ".size func_00310EC4, . - func_00310EC4\n");
-
 /* 0x00315258 — Complex caller (4 calls) (size 44 B) */
 __asm__(
     ".text\n"
@@ -4195,28 +3777,6 @@ __asm__(
     ".size func_00319024, . - func_00319024\n");
 
 /* 0x00319054 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00319054\n"
-    ".type func_00319054, %function\n"
-    "func_00319054:\n"
-    "    push {r4, lr}\n"
-    "    bl func_00319084\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_00319054_00319080\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_00319054_00319078\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_00319054_00319078:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_00319054_00319080:\n"
-    "    pop {r4, pc}\n"
-    ".size func_00319054, . - func_00319054\n");
-
 /* 0x003190DC — Complex caller (4 calls) (size 48 B) */
 __asm__(
     ".text\n"
@@ -4239,28 +3799,6 @@ __asm__(
     ".size func_003190DC, . - func_003190DC\n");
 
 /* 0x00319B30 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00319B30\n"
-    ".type func_00319B30, %function\n"
-    "func_00319B30:\n"
-    "    push {r4, lr}\n"
-    "    bl func_00319B60\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_00319B30_00319B5C\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_00319B30_00319B54\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_00319B30_00319B54:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_00319B30_00319B5C:\n"
-    "    pop {r4, pc}\n"
-    ".size func_00319B30, . - func_00319B30\n");
-
 /* 0x0031AFE0 — Moderate caller (2 subcalls) (size 48 B) */
 __asm__(
     ".text\n"
@@ -4304,28 +3842,6 @@ __asm__(
     ".size func_0031B3E8, . - func_0031B3E8\n");
 
 /* 0x0031B41C — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0031B41C\n"
-    ".type func_0031B41C, %function\n"
-    "func_0031B41C:\n"
-    "    push {r4, lr}\n"
-    "    bl func_0031B44C\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_0031B41C_0031B448\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_0031B41C_0031B440\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_0031B41C_0031B440:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_0031B41C_0031B448:\n"
-    "    pop {r4, pc}\n"
-    ".size func_0031B41C, . - func_0031B41C\n");
-
 /* 0x0031C02C — Single function call wrapper / thunk (size 52 B) */
 __asm__(
     ".text\n"
@@ -4444,28 +3960,6 @@ __asm__(
     ".size func_0031D6EC, . - func_0031D6EC\n");
 
 /* 0x0031E478 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0031E478\n"
-    ".type func_0031E478, %function\n"
-    "func_0031E478:\n"
-    "    push {r4, lr}\n"
-    "    bl func_0031E4A8\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_0031E478_0031E4A4\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_0031E478_0031E49C\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_0031E478_0031E49C:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_0031E478_0031E4A4:\n"
-    "    pop {r4, pc}\n"
-    ".size func_0031E478, . - func_0031E478\n");
-
 /* 0x0031EAC4 — Local arithmetic/bitwise computation (size 44 B) */
 __asm__(
     ".text\n"
@@ -4665,51 +4159,7 @@ __asm__(
     ".size func_0032127C, . - func_0032127C\n");
 
 /* 0x003218F0 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_003218F0\n"
-    ".type func_003218F0, %function\n"
-    "func_003218F0:\n"
-    "    push {r4, lr}\n"
-    "    bl func_00321920\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_003218F0_0032191C\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_003218F0_00321914\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_003218F0_00321914:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_003218F0_0032191C:\n"
-    "    pop {r4, pc}\n"
-    ".size func_003218F0, . - func_003218F0\n");
-
 /* 0x00322A30 — Moderate caller (3 subcalls) (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00322A30\n"
-    ".type func_00322A30, %function\n"
-    "func_00322A30:\n"
-    "    push {r4, lr}\n"
-    "    bl func_00322A60\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_00322A30_00322A5C\n"
-    "    ldr r1, [r0, #-8]!\n"
-    "    cmp r1, #0\n"
-    "    beq .L_func_00322A30_00322A54\n"
-    "    pop {r4, lr}\n"
-    "    bx r1\n"
-    ".L_func_00322A30_00322A54:\n"
-    "    pop {r4, lr}\n"
-    "    b 0x300c38\n"
-    ".L_func_00322A30_00322A5C:\n"
-    "    pop {r4, pc}\n"
-    ".size func_00322A30, . - func_00322A30\n");
-
 /* 0x00323C80 — Local arithmetic/bitwise computation (size 52 B) */
 __asm__(
     ".text\n"

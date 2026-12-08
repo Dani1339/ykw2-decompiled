@@ -1,6 +1,6 @@
 /**
  * @file func_006E9614.c
- * @brief Validated wrapper.
+ * @brief Virtual destructor helper.
  * @address 0x006E9614
  *
  * Validated with ARMCC 5.04 b82 -O3.

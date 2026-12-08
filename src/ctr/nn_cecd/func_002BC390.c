@@ -1,6 +1,6 @@
 /**
  * @file func_002BC390.c
- * @brief Validated wrapper.
+ * @brief Zero a 64-bit value.
  * @address 0x002BC390
  *
  * Validated with ARMCC 5.04 b82 -O3.

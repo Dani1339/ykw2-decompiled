@@ -1,6 +1,6 @@
 /**
  * @file func_0064EE64.c
- * @brief Validated wrapper.
+ * @brief Bounds-checked array element accessor.
  * @address 0x0064EE64
  *
  * Validated with ARMCC 5.04 b82 -O3.

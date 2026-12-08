@@ -1,6 +1,6 @@
 /**
  * @file func_00612AEC.c
- * @brief Validated wrapper.
+ * @brief Field reload around a call and two-argument tail-call.
  * @address 0x00612AEC
  *
  * Validated with ARMCC 5.04 b82 -O3.

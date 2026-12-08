@@ -1,6 +1,6 @@
 /**
  * @file func_001D1CC0.c
- * @brief Validated wrapper.
+ * @brief 64-bit global field getter.
  * @address 0x001D1CC0
  *
  * Validated with ARMCC 5.04 b82 -O3.

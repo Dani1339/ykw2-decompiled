@@ -1,6 +1,6 @@
 /**
  * @file func_00622108.c
- * @brief Validated wrapper.
+ * @brief Ignored-result call wrapper.
  * @address 0x00622108
  *
  * Validated with ARMCC 5.04 b82 -O3.
@@ -11,7 +11,7 @@ void func_00171938(s32 v);
 s32 func_00622108(s32 p)
 {
     func_00171938(p + 0x23C);
-    /* Original code falls through, returning the callee value in r0. */
+    /* No return statement in the original: r0 is left as the call result. */
 }
 #else
 #include "func_00622108_gcc_fallback.inc"

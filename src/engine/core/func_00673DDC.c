@@ -1,6 +1,6 @@
 /**
  * @file func_00673DDC.c
- * @brief Validated wrapper.
+ * @brief Global guard and tail-call.
  * @address 0x00673DDC
  *
  * Validated with ARMCC 5.04 b82 -O3.

@@ -1,15 +1,13 @@
 /**
  * @file func_002C0DAC.c
- * @brief Validated wrapper.
+ * @brief Close handle and clear the field.
  * @address 0x002C0DAC
  *
  * Validated with ARMCC 5.04 b82 -O3.
  */
 #ifdef __ARMCC_VERSION
-typedef signed int s32;
-typedef unsigned int u32;
+#include <ctr/svc.h>
 typedef struct { s32 handle; } S;
-u32 __svc(0x23) svcCloseHandle_inline(u32 handle);
 S *func_002C0DAC(S *p)
 {
     if (p->handle) {

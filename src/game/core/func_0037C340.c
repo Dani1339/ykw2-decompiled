@@ -1,6 +1,6 @@
 /**
  * @file func_0037C340.c
- * @brief Validated wrapper.
+ * @brief Tail-call thunk.
  * @address 0x0037C340
  *
  * Validated with ARMCC 5.04 b82 -O3.

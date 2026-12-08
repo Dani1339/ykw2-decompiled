@@ -1,6 +1,6 @@
 /**
  * @file func_0015C460.c
- * @brief Validated wrapper.
+ * @brief Global address thunk.
  * @address 0x0015C460
  *
  * Validated with ARMCC 5.04 b82 -O3.

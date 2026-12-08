@@ -1,6 +1,6 @@
 /**
  * @file func_00214B08.c
- * @brief Validated wrapper.
+ * @brief Mode check and passthrough tail-call.
  * @address 0x00214B08
  *
  * Validated with ARMCC 5.04 b82 -O3.

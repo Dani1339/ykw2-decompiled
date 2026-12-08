@@ -1,6 +1,6 @@
 /**
  * @file func_0059B4D0.c
- * @brief Validated wrapper.
+ * @brief Zero two adjacent float fields.
  * @address 0x0059B4D0
  *
  * Validated with ARMCC 5.04 b82 -O3.

@@ -1,6 +1,6 @@
 /**
  * @file func_00540244.c
- * @brief Validated wrapper.
+ * @brief Call and success flag.
  * @address 0x00540244
  *
  * Validated with ARMCC 5.04 b82 -O3.

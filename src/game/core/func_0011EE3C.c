@@ -1,6 +1,6 @@
 /**
  * @file func_0011EE3C.c
- * @brief Validated wrapper.
+ * @brief Global guard and tail-call.
  * @address 0x0011EE3C
  *
  * Validated with ARMCC 5.04 b82 -O3.

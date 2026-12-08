@@ -1,6 +1,6 @@
 /**
  * @file func_0010AC24.c
- * @brief Validated wrapper.
+ * @brief 64-bit global field getter.
  * @address 0x0010AC24
  *
  * Validated with ARMCC 5.04 b82 -O3.
