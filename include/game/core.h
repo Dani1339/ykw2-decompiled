@@ -427,6 +427,17 @@ u32 func_0016E768(GameNode0016E758 *self); /* 0x0016E768 */
 void func_00170798(void); /* 0x00170798 */
 void func_00277CA0(GameNode00277CA0 *self, u32 value); /* 0x00277CA0 */
 void func_003E0C1C(GameFlags003E0854 *self); /* 0x003E0C1C */
+
+/* Vtable-initializing node constructors (0x004787D0 family). */
+void func_004787D0(GameVtableNode *self, void *arg);
+void func_00478814(GameVtableNode *self, void *arg);
+void func_0047C108(GameVtableNode *self, void *arg);
+void func_004AC3E4(GameVtableNode *self, void *arg);
+void func_004CF07C(GameVtableNode *self, void *arg);
+void func_004E04C4(GameVtableNode *self, void *arg);
+void func_004F9A48(GameVtableNode *self, void *arg);
+void func_004FE888(GameVtableNode *self, void *arg);
+void func_005040A4(GameVtableNode *self, void *arg);
 #ifdef __cplusplus
 }
 #endif

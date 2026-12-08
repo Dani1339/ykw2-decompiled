@@ -12631,8 +12631,8 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00478348,func_00478348,48,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00478388,func_00478388,772,game,core,7_complex_caller,matched,Complex caller (13 calls)
 0x004786B0,func_004786B0,288,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x004787D0,func_004787D0,64,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x00478814,func_00478814,64,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x004787D0,func_004787D0,68,game,core,3_arithmetic_logic,matched,Constructor that clears fields and installs the vtable
+0x00478814,func_00478814,68,game,core,3_arithmetic_logic,matched,Constructor that clears fields and installs the vtable
 0x00478858,func_00478858,32,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x00478878,func_00478878,388,game,core,7_complex_caller,matched,Complex caller (17 calls
 0x00478A04,func_00478A04,272,game,core,7_complex_caller,matched,Complex caller (5 calls
@@ -12683,7 +12683,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0047BE08,func_0047BE08,544,game,core,7_complex_caller,matched,Complex caller (16 calls)
 0x0047C028,func_0047C028,156,game,core,4_complex_leaf,matched,Large leaf algorithm
 0x0047C0D0,func_0047C0D0,56,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x0047C108,func_0047C108,64,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x0047C108,func_0047C108,68,game,core,3_arithmetic_logic,matched,Constructor that clears fields and installs the vtable
 0x0047C14C,func_0047C14C,92,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x0047C1B0,func_0047C1B0,352,game,core,7_complex_caller,matched,Complex caller (14 calls)
 0x0047C318,func_0047C318,288,game,core,7_complex_caller,matched,Complex caller (14 calls)
@@ -13219,7 +13219,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004AC148,func_004AC148,380,game,core,7_complex_caller,matched,Complex caller (12 calls)
 0x004AC2C4,func_004AC2C4,140,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x004AC358,func_004AC358,140,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x004AC3E4,func_004AC3E4,64,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x004AC3E4,func_004AC3E4,68,game,core,3_arithmetic_logic,matched,Constructor that clears fields and installs the vtable
 0x004AC428,func_004AC428,904,game,core,7_complex_caller,matched,Complex caller (35 calls
 0x004AC7D8,func_004AC7D8,632,game,core,7_complex_caller,matched,Complex caller (16 calls)
 0x004ACA54,func_004ACA54,176,game,core,7_complex_caller,matched,Complex caller (11 calls)
@@ -13720,7 +13720,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004CED2C,func_004CED2C,424,game,core,7_complex_caller,matched,Complex caller (26 calls)
 0x004CEEDC,func_004CEEDC,64,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x004CEF20,func_004CEF20,348,game,core,7_complex_caller,matched,Complex caller (2 calls
-0x004CF07C,func_004CF07C,64,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x004CF07C,func_004CF07C,68,game,core,3_arithmetic_logic,matched,Constructor that clears fields and installs the vtable
 0x004CF0C0,func_004CF0C0,172,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x004CF180,func_004CF180,132,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x004CF204,func_004CF204,200,game,core,7_complex_caller,matched,Complex caller (7 calls)
@@ -13942,7 +13942,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004E01E0,func_004E01E0,128,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x004E0260,func_004E0260,464,game,core,7_complex_caller,matched,Complex caller (8 calls
 0x004E0430,func_004E0430,140,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x004E04C4,func_004E04C4,64,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x004E04C4,func_004E04C4,68,game,core,3_arithmetic_logic,matched,Constructor that clears fields and installs the vtable
 0x004E051C,func_004E051C,164,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x004E05C0,func_004E05C0,216,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x004E0698,func_004E0698,216,game,core,7_complex_caller,matched,Complex caller (12 calls)
@@ -14334,7 +14334,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004F9878,func_004F9878,156,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x004F9918,func_004F9918,144,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x004F99C4,func_004F99C4,120,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x004F9A48,func_004F9A48,64,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x004F9A48,func_004F9A48,68,game,core,3_arithmetic_logic,matched,Constructor that clears fields and installs the vtable
 0x004F9A8C,func_004F9A8C,372,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x004F9C00,func_004F9C00,208,game,core,7_complex_caller,matched,Complex caller (5 calls
 0x004F9CD0,func_004F9CD0,1472,game,core,7_complex_caller,matched,Complex caller (47 calls
@@ -14394,7 +14394,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x004FE6D4,func_004FE6D4,172,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x004FE780,func_004FE780,140,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x004FE80C,func_004FE80C,124,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
-0x004FE888,func_004FE888,64,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x004FE888,func_004FE888,68,game,core,3_arithmetic_logic,matched,Constructor that clears fields and installs the vtable
 0x004FE8CC,func_004FE8CC,256,game,core,7_complex_caller,matched,Complex caller (16 calls)
 0x004FE9D0,func_004FE9D0,40,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x004FE9F8,func_004FE9F8,320,game,core,7_complex_caller,matched,Complex caller (18 calls
@@ -14504,7 +14504,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00503DF4,func_00503DF4,252,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00503F18,func_00503F18,120,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00503F90,func_00503F90,264,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x005040A4,func_005040A4,64,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x005040A4,func_005040A4,68,game,core,3_arithmetic_logic,matched,Constructor that clears fields and installs the vtable
 0x005040E8,func_005040E8,220,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x005041C8,func_005041C8,20,game,core,6_moderate_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x005041F4,func_005041F4,288,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)

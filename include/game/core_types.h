@@ -306,3 +306,26 @@ typedef struct GameNode0038BFC8 { u8 pad_00[56]; u32 f38; } GameNode0038BFC8;
 typedef struct GameByte0014C824 { u8 pad_00[88]; volatile u8 f58; } GameByte0014C824;
 
 
+
+/* ========================================================================
+ * Vtable-initializing node constructors (family 0x004787D0)
+ * ======================================================================== */
+
+typedef struct GameVtableNode
+{
+    void *field_00;   /* +0x00: stored argument */
+    void *vtable;     /* +0x04 */
+    void *field_08;   /* +0x08: stored argument */
+    u16 field_0C;     /* +0x0C */
+    u16 field_0E;     /* +0x0E */
+    u16 field_10;     /* +0x10 */
+    u32 field_14;     /* +0x14 */
+    u32 field_18;     /* +0x18 */
+    u32 field_1C;     /* +0x1C */
+    u8 field_20;      /* +0x20 */
+    u8 pad_21[3];
+    u8 field_24;      /* +0x24 */
+    u8 pad_25[3];
+    u32 field_28;     /* +0x28 */
+    u32 field_2C;     /* +0x2C */
+} GameVtableNode;
