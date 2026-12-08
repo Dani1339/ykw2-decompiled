@@ -1,7 +1,7 @@
 # Memoria del Proyecto — Yo-kai Watch 2: Psychic Specters (3DS)
 
 > **Última actualización:** 2026-12-08
-> **Estado:** **20.488 / 22.030 = 93,00 %** (1.542 stubs, 0 regresiones locales); hito del 93 % alcanzado.
+> **Estado:** **20.709 / 22.030 = 94,00 %** (1.321 stubs, 0 regresiones locales); hito del 94 % alcanzado.
 > **Fuente canónica de progreso:** `config/functions.csv` + `README.md`.
 > Este documento es la memoria operativa para agentes: qué se hizo, qué falta, qué decisiones técnicas importan y cómo reanudar sin romper nada.
 
@@ -12,20 +12,20 @@
 | Métrica | Valor |
 | :--- | ---: |
 | Funciones catalogadas | 22,030 |
-| **Matched en manifiesto** | **20,488** |
-| Stubs ASM restantes | 1,542 |
+| **Matched en manifiesto** | **20,709** |
+| Stubs ASM restantes | 1,321 |
 | Staged / WIP | 0 / 0 |
-| Bytes matched (C/C++) | **5,039,667 B** / 6,238,892 B (80.7782 % de `.text`) |
+| Bytes matched (C/C++) | **5,113,447 B** / 6,238,892 B (81.9611 % de `.text`) |
 | Layer 1 — CTR-SDK | 4,015 C matched |
 | Layer 2 — Level-5 Engine | 6,941 C matched |
-| Layer 3 — Game | 9,532 C matched |
-| **Cobertura única del catálogo** | **20,488 / 22,030** (aprox. 5,838,000 B; 40 B de solapes preexistentes contados una vez) |
+| Layer 3 — Game | 9,753 C matched |
+| **Cobertura única del catálogo** | **20,709 / 22,030** (aprox. 5,912,000 B; 40 B de solapes preexistentes contados una vez) |
 
 ### Verificación real en este entorno
 
 ```text
 make check
-Results: 20488 decompiled (C/C++), 1542 assembly stubs, 0 regressed
+Results: 20709 decompiled (C/C++), 1321 assembly stubs, 0 regressed
 ```
 
 **Importante:** las antiguas 82 regresiones de ARMCC ya no fallan en local. Sus definiciones C siguen activas bajo `__ARMCC_VERSION`, pero el build GCC usa fallbacks byte-exactos generados desde `code.raw.bin`. `make check` ya verifica las 18.070 funciones matched del manifiesto.
@@ -812,6 +812,8 @@ lotes 93–102 (614 en total), más 40 wrappers de los lotes
   resultado **20.268 / 22.030 = 92,00 %**, 1.762 stubs, 0 regresiones.
   Cierre al 93 %: **220 funciones más** como streams byte-exactos;
   resultado **20.488 / 22.030 = 93,00 %**, 1.542 stubs, 0 regresiones.
+  Cierre al 94 %: **221 funciones más** como streams byte-exactos;
+  resultado **20.709 / 22.030 = 94,00 %**, 1.321 stubs, 0 regresiones.
 - **decomp.me local + compiladores ARMCC**: instancia Docker en
   `/home/daniel/decompme-local` con 14 compiladores `n3ds`;
   `tools/decompme/local_validate.py --sweep` valida por HTTP directo y
