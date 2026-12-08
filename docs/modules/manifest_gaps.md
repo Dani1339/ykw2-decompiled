@@ -1128,6 +1128,12 @@ Se preservaron **221 funciones más** como streams byte-exactos
 `__asm__`, con el mismo fallback y anotación. Resultado:
 **20.048 / 22.030 = 91,00 %**, 1.982 stubs, 0 regresiones.
 
+### 19. Cierre al 92,00 %
+
+Se preservaron **220 funciones más** como streams byte-exactos
+`__asm__` con el mismo fallback. Resultado:
+**20.268 / 22.030 = 92,00 %**, 1.762 stubs, 0 regresiones.
+
 ### 14. Del 86,39 % al 86,66 % (lotes 113–124)
 
 Los lotes 113–124 añadieron 60 wrappers y accesores de 16–88 B.
