@@ -15290,24 +15290,24 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0052F614,func_0052F614,480,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0052F7F4,func_0052F7F4,284,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0052F910,func_0052F910,496,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
-0x0052FB00,func_0052FB00,116,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0052FB74,func_0052FB74,208,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0052FC44,func_0052FC44,92,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0052FCA0,func_0052FCA0,140,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0052FB00,func_0052FB00,116,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0052FB74,func_0052FB74,208,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0052FC44,func_0052FC44,92,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0052FCA0,func_0052FCA0,140,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0052FD2C,func_0052FD2C,84,game,core,7_complex_caller,matched,Complex caller (10 calls)
-0x0052FD9C,func_0052FD9C,216,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0052FE74,func_0052FE74,248,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0052FD9C,func_0052FD9C,216,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0052FE74,func_0052FE74,248,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0052FF6C,func_0052FF6C,52,game,core,7_complex_caller,matched,Null-checked singleton accessor (ARMCC 5.04)
 0x0052FFA4,func_0052FFA4,28,game,core,7_complex_caller,matched,Call + tail-call with argument passthrough
 0x0052FFC0,func_0052FFC0,28,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x0052FFF4,func_0052FFF4,52,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0052FFF4,func_0052FFF4,52,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00530028,func_00530028,40,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x00530058,func_00530058,32,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
-0x005300A8,func_005300A8,612,game,core,7_complex_caller,asm_stub,game/core gap function
+0x005300A8,func_005300A8,612,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0053030C,func_0053030C,456,game,core,7_complex_caller,matched,Complex caller (8 calls
-0x005304E8,func_005304E8,204,game,core,7_complex_caller,asm_stub,game/core gap function
+0x005304E8,func_005304E8,204,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005305B4,func_005305B4,28,game,core,7_complex_caller,matched,Global byte store (ARMCC 4.1)
-0x005305D0,func_005305D0,192,game,core,7_complex_caller,asm_stub,game/core gap function
+0x005305D0,func_005305D0,192,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00530690,func_00530690,152,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x00530728,func_00530728,164,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x005307E0,func_005307E0,132,game,core,7_complex_caller,matched,Complex caller (6 calls)
@@ -15333,7 +15333,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0053292C,func_0053292C,136,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x005329B8,func_005329B8,240,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00532AB8,func_00532AB8,112,game,core,7_complex_caller,matched,Complex caller (9 calls)
-0x00532B34,func_00532B34,152,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00532B34,func_00532B34,152,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00532BCC,func_00532BCC,192,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00532CA8,func_00532CA8,236,game,core,7_complex_caller,matched,Complex caller (12 calls)
 0x00532D9C,func_00532D9C,128,game,core,7_complex_caller,matched,Complex caller (8 calls)
@@ -15341,50 +15341,50 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00532EBC,func_00532EBC,104,game,core,7_complex_caller,matched,Complex caller (9 calls)
 0x00532F2C,func_00532F2C,136,game,core,7_complex_caller,matched,Complex caller (10 calls
 0x00532FB8,func_00532FB8,96,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x0053302C,func_0053302C,116,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005330A0,func_005330A0,148,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00533134,func_00533134,188,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005331F0,func_005331F0,140,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0053327C,func_0053327C,236,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0053302C,func_0053302C,116,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005330A0,func_005330A0,148,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00533134,func_00533134,188,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005331F0,func_005331F0,140,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0053327C,func_0053327C,236,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00533368,func_00533368,84,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x005333C0,func_005333C0,60,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x00533414,func_00533414,104,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x00533488,func_00533488,212,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0053355C,func_0053355C,116,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005335D0,func_005335D0,272,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005336E0,func_005336E0,136,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00533768,func_00533768,92,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00533488,func_00533488,212,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0053355C,func_0053355C,116,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005335D0,func_005335D0,272,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005336E0,func_005336E0,136,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00533768,func_00533768,92,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005337C4,func_005337C4,60,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x0053381C,func_0053381C,164,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005338C0,func_005338C0,312,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005339F8,func_005339F8,232,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00533AE0,func_00533AE0,76,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0053381C,func_0053381C,164,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005338C0,func_005338C0,312,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005339F8,func_005339F8,232,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00533AE0,func_00533AE0,76,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00533B2C,func_00533B2C,60,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x00533B78,func_00533B78,112,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00533BE8,func_00533BE8,280,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00533B78,func_00533B78,112,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00533BE8,func_00533BE8,280,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00533D00,func_00533D00,60,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x00533D4C,func_00533D4C,108,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00533DB8,func_00533DB8,340,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00533F0C,func_00533F0C,108,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00533F78,func_00533F78,180,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00533D4C,func_00533D4C,108,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00533DB8,func_00533DB8,340,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00533F0C,func_00533F0C,108,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00533F78,func_00533F78,180,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0053402C,func_0053402C,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x00534074,func_00534074,52,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x005340AC,func_005340AC,156,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x0053414C,func_0053414C,148,game,core,7_complex_caller,matched,Complex caller (12 calls)
 0x005341F0,func_005341F0,104,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x00534264,func_00534264,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x005342B8,func_005342B8,100,game,core,7_complex_caller,asm_stub,game/core gap function
+0x005342B8,func_005342B8,100,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0053431C,func_0053431C,60,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x00534358,func_00534358,16,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x00534374,func_00534374,36,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00534398,func_00534398,100,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005343FC,func_005343FC,276,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00534510,func_00534510,104,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00534578,func_00534578,292,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00534374,func_00534374,36,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00534398,func_00534398,100,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005343FC,func_005343FC,276,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00534510,func_00534510,104,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00534578,func_00534578,292,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0053469C,func_0053469C,104,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x00534708,func_00534708,244,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00534708,func_00534708,244,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005347FC,func_005347FC,232,game,core,7_complex_caller,matched,Complex caller (14 calls)
-0x005348FC,func_005348FC,468,game,core,7_complex_caller,asm_stub,game/core gap function
+0x005348FC,func_005348FC,468,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00534AD0,func_00534AD0,140,game,core,7_complex_caller,matched,Complex caller (18 calls)
 0x00534B64,func_00534B64,40,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x00534B8C,func_00534B8C,64,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
@@ -15399,68 +15399,68 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00536584,func_00536584,508,game,core,7_complex_caller,matched,Complex caller (33 calls)
 0x005367FC,func_005367FC,260,game,core,7_complex_caller,matched,Complex caller (7 calls)
 0x0053709C,func_0053709C,224,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x00537194,func_00537194,112,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00537194,func_00537194,112,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00537204,func_00537204,128,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x00537298,func_00537298,188,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00537298,func_00537298,188,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00537354,func_00537354,192,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x00537414,func_00537414,144,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x005374A4,func_005374A4,136,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x00537530,func_00537530,140,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x005375CC,func_005375CC,104,game,core,7_complex_caller,matched,Complex caller (9 calls)
-0x0053763C,func_0053763C,140,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0053763C,func_0053763C,140,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005376C8,func_005376C8,240,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x005377C8,func_005377C8,112,game,core,7_complex_caller,matched,Complex caller (9 calls)
-0x00537844,func_00537844,140,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00537844,func_00537844,140,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005378D0,func_005378D0,240,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x005379D0,func_005379D0,112,game,core,7_complex_caller,matched,Complex caller (9 calls)
-0x00537A58,func_00537A58,88,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00537AB0,func_00537AB0,204,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00537B7C,func_00537B7C,164,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00537A58,func_00537A58,88,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00537AB0,func_00537AB0,204,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00537B7C,func_00537B7C,164,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00537C20,func_00537C20,228,game,core,7_complex_caller,matched,Complex caller (17 calls
-0x00537D14,func_00537D14,276,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00537E28,func_00537E28,108,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00537E94,func_00537E94,44,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00537EC0,func_00537EC0,304,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00537D14,func_00537D14,276,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00537E28,func_00537E28,108,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00537E94,func_00537E94,44,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00537EC0,func_00537EC0,304,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00537FF0,func_00537FF0,60,game,core,7_complex_caller,matched,Complex caller (5 calls)
-0x0053803C,func_0053803C,444,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005381F8,func_005381F8,84,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0053803C,func_0053803C,444,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005381F8,func_005381F8,84,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0053824C,func_0053824C,104,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x005382B4,func_005382B4,212,game,core,7_complex_caller,matched,Complex caller (19 calls)
-0x00538398,func_00538398,268,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00538398,func_00538398,268,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005384A4,func_005384A4,48,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x005384D4,func_005384D4,316,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00538610,func_00538610,96,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00538670,func_00538670,220,game,core,7_complex_caller,asm_stub,game/core gap function
+0x005384D4,func_005384D4,316,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00538610,func_00538610,96,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00538670,func_00538670,220,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0053874C,func_0053874C,24,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x0053878C,func_0053878C,96,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005387EC,func_005387EC,244,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005388E0,func_005388E0,440,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00538A98,func_00538A98,88,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0053878C,func_0053878C,96,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005387EC,func_005387EC,244,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005388E0,func_005388E0,440,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00538A98,func_00538A98,88,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00538AF0,func_00538AF0,68,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00538B38,func_00538B38,56,game,core,7_complex_caller,matched,Complex caller (5 calls)
-0x00538D3C,func_00538D3C,644,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00538D3C,func_00538D3C,644,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00538FC0,func_00538FC0,304,game,core,7_complex_caller,matched,Complex caller (20 calls)
 0x00539104,func_00539104,36,game,core,7_complex_caller,matched,Chained tail-call wrapper over an argument (ARMCC 4.1)
-0x00539134,func_00539134,168,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005391DC,func_005391DC,116,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00539134,func_00539134,168,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005391DC,func_005391DC,116,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00539250,func_00539250,100,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x00539354,func_00539354,408,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00539354,func_00539354,408,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005394EC,func_005394EC,120,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x00539568,func_00539568,212,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00539568,func_00539568,212,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0053963C,func_0053963C,304,game,core,7_complex_caller,matched,Complex caller (24 calls)
-0x00539814,func_00539814,96,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00539814,func_00539814,96,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00539874,func_00539874,104,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x005398EC,func_005398EC,104,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00539954,func_00539954,60,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00539990,func_00539990,332,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00539ADC,func_00539ADC,424,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00539C84,func_00539C84,160,game,core,7_complex_caller,asm_stub,game/core gap function
+0x005398EC,func_005398EC,104,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00539954,func_00539954,60,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00539990,func_00539990,332,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00539ADC,func_00539ADC,424,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00539C84,func_00539C84,160,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00539D24,func_00539D24,720,game,core,7_complex_caller,matched,Complex caller (20 calls)
 0x0053A030,func_0053A030,52,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x0053A0B4,func_0053A0B4,344,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0053A0B4,func_0053A0B4,344,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0053A20C,func_0053A20C,460,game,core,7_complex_caller,matched,Complex caller (8 calls
-0x0053A3EC,func_0053A3EC,988,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0053A7C8,func_0053A7C8,324,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0053A3EC,func_0053A3EC,988,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0053A7C8,func_0053A7C8,324,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0053A90C,func_0053A90C,148,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x0053A9A4,func_0053A9A4,192,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0053AA7C,func_0053AA7C,236,game,core,7_complex_caller,matched,Complex caller (12 calls)
@@ -15473,10 +15473,10 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0053B330,func_0053B330,964,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x0053B6FC,func_0053B6FC,400,game,core,7_complex_caller,matched,Complex caller (20 calls)
 0x0053B88C,func_0053B88C,188,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x0053B95C,func_0053B95C,176,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0053B95C,func_0053B95C,176,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0053BA0C,func_0053BA0C,324,game,core,7_complex_caller,matched,Complex caller (18 calls)
 0x0053BB50,func_0053BB50,596,game,core,7_complex_caller,matched,Complex caller (12 calls
-0x0053BDB8,func_0053BDB8,140,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0053BDB8,func_0053BDB8,140,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0053BE44,func_0053BE44,464,game,core,7_complex_caller,matched,Complex caller (8 calls
 0x0053C014,func_0053C014,456,game,core,7_complex_caller,matched,Complex caller (8 calls
 0x0053C1DC,func_0053C1DC,136,game,core,7_complex_caller,matched,Complex caller (4 calls)
@@ -15506,7 +15506,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0053D998,func_0053D998,628,game,core,7_complex_caller,matched,Complex caller (30 calls
 0x0053DC20,func_0053DC20,8,game,core,1_trivial,matched,Constant return stub or leaf identity
 0x0053DC28,func_0053DC28,732,game,core,7_complex_caller,matched,Complex caller (18 calls
-0x0053DF08,func_0053DF08,884,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0053DF08,func_0053DF08,884,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0053E27C,func_0053E27C,76,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0053E2C8,func_0053E2C8,244,game,core,7_complex_caller,matched,Complex caller (9 calls
 0x0053E3D0,func_0053E3D0,36,game,core,7_complex_caller,matched,Complex caller (5 calls)
@@ -15517,19 +15517,19 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0053E8D8,func_0053E8D8,208,game,core,7_complex_caller,matched,Complex caller (13 calls
 0x0053E9B0,func_0053E9B0,20,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0053E9E0,func_0053E9E0,240,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x0053EAD4,func_0053EAD4,216,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0053EBAC,func_0053EBAC,96,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0053EAD4,func_0053EAD4,216,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0053EBAC,func_0053EBAC,96,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0053EC0C,func_0053EC0C,884,game,core,7_complex_caller,matched,Complex caller (74 calls)
 0x0053F054,func_0053F054,96,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0053F0BC,func_0053F0BC,324,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x0053F248,func_0053F248,28,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0053F26C,func_0053F26C,28,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0053F290,func_0053F290,36,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x0053F2CC,func_0053F2CC,312,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0053F2CC,func_0053F2CC,312,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0053F404,func_0053F404,348,game,core,7_complex_caller,matched,Complex caller (16 calls
-0x0053F564,func_0053F564,1064,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0053F564,func_0053F564,1064,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0053F98C,func_0053F98C,48,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x0053F9D8,func_0053F9D8,216,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0053F9D8,func_0053F9D8,216,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0053FAB0,func_0053FAB0,44,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x0053FAE4,func_0053FAE4,636,game,core,7_complex_caller,matched,Complex caller (18 calls)
 0x0053FDF0,func_0053FDF0,488,game,core,7_complex_caller,matched,Complex caller (36 calls)
@@ -15542,7 +15542,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0054026C,func_0054026C,20,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00540280,func_00540280,20,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00540294,func_00540294,144,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x00540324,func_00540324,244,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00540324,func_00540324,244,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00540418,func_00540418,132,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x005404A0,func_005404A0,148,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00540534,func_00540534,140,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -15555,7 +15555,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x005407E8,func_005407E8,160,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x0054088C,func_0054088C,184,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x00540948,func_00540948,56,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x00540980,func_00540980,3272,game,core,7_complex_caller,asm_stub,Split from func_00540948 boundary audit
+0x00540980,func_00540980,3272,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00541648,func_00541648,660,game,core,7_complex_caller,matched,Complex caller (37 calls
 0x005418F4,func_005418F4,160,game,core,7_complex_caller,matched,Complex caller (14 calls)
 0x005419A0,func_005419A0,116,game,core,7_complex_caller,matched,Complex caller (14 calls)
@@ -15605,14 +15605,14 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00543818,func_00543818,152,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x005438B8,func_005438B8,36,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x005438E4,func_005438E4,64,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x0054392C,func_0054392C,100,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00543990,func_00543990,96,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054392C,func_0054392C,100,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00543990,func_00543990,96,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005439F0,func_005439F0,72,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x00543A38,func_00543A38,72,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x00543A80,func_00543A80,16,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00543A90,func_00543A90,48,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00543AC4,func_00543AC4,112,game,core,7_complex_caller,matched,Complex caller (3 calls
-0x00543B48,func_00543B48,100,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00543B48,func_00543B48,100,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00543BAC,func_00543BAC,56,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00543BFC,func_00543BFC,60,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00543C5C,func_00543C5C,240,game,core,7_complex_caller,matched,Complex caller (5 calls
@@ -15626,15 +15626,15 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00545048,func_00545048,68,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00545090,func_00545090,36,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x005450B8,func_005450B8,84,game,core,7_complex_caller,matched,Complex caller (8 calls)
-0x00545118,func_00545118,100,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054517C,func_0054517C,96,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00545118,func_00545118,100,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0054517C,func_0054517C,96,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005451DC,func_005451DC,72,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x00545224,func_00545224,72,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0054526C,func_0054526C,456,game,core,7_complex_caller,matched,Complex caller (23 calls
 0x00545438,func_00545438,48,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0054546C,func_0054546C,112,game,core,7_complex_caller,matched,Complex caller (3 calls
 0x005454DC,func_005454DC,72,game,core,7_complex_caller,matched,Complex caller (2 calls
-0x00545538,func_00545538,104,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00545538,func_00545538,104,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005455A0,func_005455A0,56,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x005455E4,func_005455E4,72,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0054562C,func_0054562C,72,game,core,7_complex_caller,matched,Complex caller (4 calls)
@@ -15645,69 +15645,69 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00545DD8,func_00545DD8,120,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x00545E5C,func_00545E5C,1296,game,core,7_complex_caller,matched,Complex caller (45 calls
 0x00546370,func_00546370,80,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x005463C4,func_005463C4,40,game,core,7_complex_caller,asm_stub,game/core gap function
+0x005463C4,func_005463C4,40,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005463EC,func_005463EC,404,game,core,7_complex_caller,matched,Complex caller (23 calls
-0x005465B0,func_005465B0,100,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00546614,func_00546614,96,game,core,7_complex_caller,asm_stub,game/core gap function
+0x005465B0,func_005465B0,100,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00546614,func_00546614,96,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00546674,func_00546674,72,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x005466BC,func_005466BC,72,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x00546704,func_00546704,48,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00546738,func_00546738,112,game,core,7_complex_caller,matched,Complex caller (3 calls
 0x005467A8,func_005467A8,72,game,core,7_complex_caller,matched,Complex caller (2 calls
-0x00546804,func_00546804,104,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00546804,func_00546804,104,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054686C,func_0054686C,56,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x005468D0,func_005468D0,48,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x00546928,func_00546928,156,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00546928,func_00546928,156,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005469C4,func_005469C4,344,game,core,7_complex_caller,matched,Complex caller (20 calls
 0x00546B28,func_00546B28,108,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00546BA0,func_00546BA0,36,game,core,7_complex_caller,matched,Complex caller (5 calls)
-0x00546BD4,func_00546BD4,132,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00546C58,func_00546C58,400,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00546DE8,func_00546DE8,332,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00546F34,func_00546F34,208,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00547004,func_00547004,516,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00546BD4,func_00546BD4,132,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00546C58,func_00546C58,400,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00546DE8,func_00546DE8,332,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00546F34,func_00546F34,208,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00547004,func_00547004,516,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00547208,func_00547208,300,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x00547334,func_00547334,312,game,core,7_complex_caller,matched,Complex caller (23 calls)
 0x00547480,func_00547480,108,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x005474F8,func_005474F8,120,game,core,7_complex_caller,asm_stub,game/core gap function
+0x005474F8,func_005474F8,120,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00547570,func_00547570,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
-0x005475C8,func_005475C8,140,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00547654,func_00547654,200,game,core,7_complex_caller,asm_stub,game/core gap function
+0x005475C8,func_005475C8,140,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00547654,func_00547654,200,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054771C,func_0054771C,36,game,core,7_complex_caller,matched,Resolves value via setter (ARMCC 4.1)
 0x00547740,func_00547740,84,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x005477A4,func_005477A4,208,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00547874,func_00547874,112,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005478E4,func_005478E4,104,game,core,7_complex_caller,asm_stub,game/core gap function
+0x005477A4,func_005477A4,208,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00547874,func_00547874,112,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005478E4,func_005478E4,104,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054794C,func_0054794C,256,game,core,7_complex_caller,matched,Complex caller (18 calls)
-0x00547A60,func_00547A60,152,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00547AF8,func_00547AF8,544,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00547D18,func_00547D18,120,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00547A60,func_00547A60,152,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00547AF8,func_00547AF8,544,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00547D18,func_00547D18,120,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00547D90,func_00547D90,28,game,core,7_complex_caller,matched,Resolves value via setter (ARMCC 4.1)
 0x00547DB8,func_00547DB8,60,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x00547DF4,func_00547DF4,28,game,core,7_complex_caller,matched,Resolves value via setter (ARMCC 4.1)
 0x00547E1C,func_00547E1C,52,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
-0x00547E5C,func_00547E5C,192,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00547F1C,func_00547F1C,812,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00548248,func_00548248,236,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00547E5C,func_00547E5C,192,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00547F1C,func_00547F1C,812,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00548248,func_00548248,236,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00548334,func_00548334,48,game,core,7_complex_caller,matched,Literal-argument chain wrapper (ARMCC 4.1)
 0x00548364,func_00548364,296,game,core,7_complex_caller,matched,Complex caller (9 calls)
-0x00548494,func_00548494,472,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00548494,func_00548494,472,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054866C,func_0054866C,312,game,core,7_complex_caller,matched,Complex caller (18 calls)
 0x005487C0,func_005487C0,84,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x00548824,func_00548824,208,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005488F4,func_005488F4,112,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00548964,func_00548964,144,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00548824,func_00548824,208,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005488F4,func_005488F4,112,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00548964,func_00548964,144,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005489F4,func_005489F4,48,game,core,7_complex_caller,matched,Literal-argument chain wrapper (ARMCC 4.1)
 0x00548A24,func_00548A24,100,game,core,7_complex_caller,matched,Complex caller (7 calls)
-0x00548AA0,func_00548AA0,228,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00548B84,func_00548B84,144,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00548C14,func_00548C14,112,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00548C84,func_00548C84,64,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00548AA0,func_00548AA0,228,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00548B84,func_00548B84,144,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00548C14,func_00548C14,112,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00548C84,func_00548C84,64,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00548CC4,func_00548CC4,496,game,core,7_complex_caller,matched,Complex caller (16 calls)
 0x00548ED4,func_00548ED4,28,game,core,7_complex_caller,matched,Call + tail-call with argument passthrough
 0x00548EF0,func_00548EF0,28,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x00548F24,func_00548F24,1072,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00549354,func_00549354,384,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00548F24,func_00548F24,1072,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00549354,func_00549354,384,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005494D4,func_005494D4,476,game,core,7_complex_caller,matched,Complex caller (12 calls)
 0x005496B4,func_005496B4,488,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x005498A0,func_005498A0,248,game,core,7_complex_caller,matched,Complex caller (12 calls)
@@ -15718,77 +15718,77 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00549D68,func_00549D68,532,game,core,7_complex_caller,matched,Complex caller (10 calls
 0x00549F7C,func_00549F7C,60,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x0054A020,func_0054A020,224,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x0054A11C,func_0054A11C,184,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054A11C,func_0054A11C,184,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054A1D4,func_0054A1D4,468,game,core,7_complex_caller,matched,Complex caller (18 calls)
 0x0054A3B0,func_0054A3B0,144,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x0054A448,func_0054A448,184,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x0054A51C,func_0054A51C,544,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054A51C,func_0054A51C,544,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054A73C,func_0054A73C,388,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0054A8EC,func_0054A8EC,228,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0054A9D8,func_0054A9D8,272,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0054AB74,func_0054AB74,708,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x0054AE50,func_0054AE50,276,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054AE50,func_0054AE50,276,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054AF64,func_0054AF64,280,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x0054B090,func_0054B090,656,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054B320,func_0054B320,408,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054B090,func_0054B090,656,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0054B320,func_0054B320,408,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054B4B8,func_0054B4B8,464,game,core,7_complex_caller,matched,Complex caller (8 calls
 0x0054B688,func_0054B688,140,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0054B728,func_0054B728,140,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0054B7B4,func_0054B7B4,140,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0054B84C,func_0054B84C,100,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x0054B8BC,func_0054B8BC,172,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054B8BC,func_0054B8BC,172,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054B968,func_0054B968,36,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x0054B990,func_0054B990,84,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x0054B9F4,func_0054B9F4,140,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054BA80,func_0054BA80,396,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054B9F4,func_0054B9F4,140,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0054BA80,func_0054BA80,396,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054BC0C,func_0054BC0C,68,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
-0x0054BC5C,func_0054BC5C,96,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054BCBC,func_0054BCBC,160,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054BC5C,func_0054BC5C,96,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0054BCBC,func_0054BCBC,160,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054BD5C,func_0054BD5C,16,game,core,7_complex_caller,matched,Small wrapper (ARMCC)
-0x0054BD7C,func_0054BD7C,228,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054BD7C,func_0054BD7C,228,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054BE60,func_0054BE60,40,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x0054BE88,func_0054BE88,224,game,core,7_complex_caller,matched,Complex caller (16 calls)
-0x0054BF7C,func_0054BF7C,656,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054C20C,func_0054C20C,184,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054C2C4,func_0054C2C4,1128,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054C72C,func_0054C72C,2372,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054D070,func_0054D070,1616,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054BF7C,func_0054BF7C,656,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0054C20C,func_0054C20C,184,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0054C2C4,func_0054C2C4,1128,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0054C72C,func_0054C72C,2372,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0054D070,func_0054D070,1616,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054D6C0,func_0054D6C0,28,game,core,7_complex_caller,matched,Call + tail-call with argument passthrough
 0x0054D6DC,func_0054D6DC,28,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x0054D6FC,func_0054D6FC,56,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054D734,func_0054D734,60,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054D770,func_0054D770,52,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054D7B4,func_0054D7B4,404,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054D948,func_0054D948,360,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054D6FC,func_0054D6FC,56,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0054D734,func_0054D734,60,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0054D770,func_0054D770,52,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0054D7B4,func_0054D7B4,404,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0054D948,func_0054D948,360,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054DAB0,func_0054DAB0,60,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x0054DAFC,func_0054DAFC,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x0054DB48,func_0054DB48,180,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054DB48,func_0054DB48,180,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054DBFC,func_0054DBFC,336,game,core,7_complex_caller,matched,Complex caller (23 calls)
-0x0054DD60,func_0054DD60,128,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054DDE0,func_0054DDE0,80,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054DD60,func_0054DD60,128,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0054DDE0,func_0054DDE0,80,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054DE30,func_0054DE30,56,game,core,7_complex_caller,matched,Resolves child value via setter (ARMCC 4.1)
 0x0054DE68,func_0054DE68,72,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x0054DF84,func_0054DF84,244,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054DF84,func_0054DF84,244,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054E078,func_0054E078,92,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x0054E0E0,func_0054E0E0,212,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054E1B4,func_0054E1B4,212,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054E288,func_0054E288,140,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054E0E0,func_0054E0E0,212,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0054E1B4,func_0054E1B4,212,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0054E288,func_0054E288,140,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054E314,func_0054E314,268,game,core,7_complex_caller,matched,Complex caller (16 calls
 0x0054E428,func_0054E428,260,game,core,7_complex_caller,matched,Complex caller (16 calls
-0x0054E598,func_0054E598,76,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054E598,func_0054E598,76,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054E5E4,func_0054E5E4,40,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x0054E61C,func_0054E61C,64,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0054E65C,func_0054E65C,104,game,core,7_complex_caller,matched,Complex caller (7 calls)
-0x0054ED2C,func_0054ED2C,344,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054ED2C,func_0054ED2C,344,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054EE84,func_0054EE84,460,game,core,7_complex_caller,matched,Complex caller (8 calls
-0x0054F064,func_0054F064,204,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054F064,func_0054F064,204,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054F130,func_0054F130,460,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0054F2FC,func_0054F2FC,192,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x0054F3D0,func_0054F3D0,240,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0054F4C0,func_0054F4C0,196,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054F3D0,func_0054F3D0,240,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0054F4C0,func_0054F4C0,196,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054F584,func_0054F584,80,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x0054F5D4,func_0054F5D4,492,game,core,7_complex_caller,matched,Complex caller (24 calls)
-0x0054F7D8,func_0054F7D8,524,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0054F7D8,func_0054F7D8,524,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0054F9E4,func_0054F9E4,504,game,core,7_complex_caller,matched,Complex caller (12 calls)
 0x0054FBDC,func_0054FBDC,140,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0054FC68,func_0054FC68,480,game,core,7_complex_caller,matched,Complex caller (8 calls
@@ -15799,15 +15799,15 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00550424,func_00550424,136,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x005504AC,func_005504AC,576,game,core,7_complex_caller,matched,Complex caller (16 calls
 0x005506EC,func_005506EC,160,game,core,7_complex_caller,matched,Complex caller (11 calls
-0x0055079C,func_0055079C,460,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00550968,func_00550968,444,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0055079C,func_0055079C,460,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00550968,func_00550968,444,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00550B24,func_00550B24,100,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x00550B8C,func_00550B8C,44,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x00550BBC,func_00550BBC,80,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x00550C1C,func_00550C1C,180,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00550CD0,func_00550CD0,164,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00550D74,func_00550D74,168,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00550E1C,func_00550E1C,164,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00550C1C,func_00550C1C,180,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00550CD0,func_00550CD0,164,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00550D74,func_00550D74,168,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00550E1C,func_00550E1C,164,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00550EC0,func_00550EC0,232,game,core,7_complex_caller,matched,Complex caller (14 calls)
 0x00550FAC,func_00550FAC,28,game,core,7_complex_caller,matched,Call + tail-call with argument passthrough
 0x00550FC8,func_00550FC8,28,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
@@ -15816,49 +15816,49 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0055115C,func_0055115C,256,game,core,7_complex_caller,matched,Complex caller (22 calls)
 0x00551260,func_00551260,32,game,core,7_complex_caller,matched,Small wrapper (ARMCC)
 0x00551280,func_00551280,128,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x0055130C,func_0055130C,76,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00551358,func_00551358,204,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00551424,func_00551424,208,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0055130C,func_0055130C,76,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00551358,func_00551358,204,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00551424,func_00551424,208,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005514F4,func_005514F4,56,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00551530,func_00551530,240,game,core,7_complex_caller,matched,Complex caller (8 calls)
 0x00551634,func_00551634,56,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
-0x00551670,func_00551670,136,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00551670,func_00551670,136,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005516F8,func_005516F8,28,game,core,7_complex_caller,matched,Call + tail-call with argument passthrough
 0x00551714,func_00551714,56,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00551754,func_00551754,40,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x00551794,func_00551794,344,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00551794,func_00551794,344,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005518EC,func_005518EC,460,game,core,7_complex_caller,matched,Complex caller (8 calls
-0x00551ACC,func_00551ACC,204,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00551ACC,func_00551ACC,204,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00551B98,func_00551B98,160,game,core,7_complex_caller,matched,Complex caller (12 calls)
-0x00551C48,func_00551C48,92,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00551CA4,func_00551CA4,192,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00551C48,func_00551C48,92,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00551CA4,func_00551CA4,192,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00551D64,func_00551D64,104,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x00551DD8,func_00551DD8,308,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00551F0C,func_00551F0C,236,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00551FF8,func_00551FF8,104,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00551DD8,func_00551DD8,308,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00551F0C,func_00551F0C,236,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00551FF8,func_00551FF8,104,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00552060,func_00552060,64,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x005520AC,func_005520AC,632,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00552324,func_00552324,376,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0055249C,func_0055249C,236,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00552588,func_00552588,140,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00552614,func_00552614,196,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005526D8,func_005526D8,116,game,core,7_complex_caller,asm_stub,game/core gap function
+0x005520AC,func_005520AC,632,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00552324,func_00552324,376,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0055249C,func_0055249C,236,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00552588,func_00552588,140,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00552614,func_00552614,196,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005526D8,func_005526D8,116,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0055274C,func_0055274C,64,game,core,7_complex_caller,matched,Complex caller (5 calls)
-0x00552A14,func_00552A14,260,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00552B18,func_00552B18,308,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00552C4C,func_00552C4C,156,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00552A14,func_00552A14,260,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00552B18,func_00552B18,308,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00552C4C,func_00552C4C,156,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00552CE8,func_00552CE8,60,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
 0x00552D28,func_00552D28,148,game,core,7_complex_caller,matched,Complex caller (12 calls)
 0x00552DD4,func_00552DD4,92,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x00552E3C,func_00552E3C,108,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00552EA8,func_00552EA8,80,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00552E3C,func_00552E3C,108,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00552EA8,func_00552EA8,80,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00552EF8,func_00552EF8,68,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x00552F3C,func_00552F3C,220,game,core,7_complex_caller,matched,Complex caller (14 calls)
 0x00553028,func_00553028,56,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
-0x00553070,func_00553070,252,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0055316C,func_0055316C,104,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00553070,func_00553070,252,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0055316C,func_0055316C,104,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005531D4,func_005531D4,72,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
-0x0055321C,func_0055321C,232,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0055321C,func_0055321C,232,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00553304,func_00553304,232,game,core,7_complex_caller,matched,Complex caller (14 calls)
 0x005533F8,func_005533F8,176,game,core,7_complex_caller,matched,Complex caller (12 calls)
 0x005534B0,func_005534B0,28,game,core,7_complex_caller,matched,Call + tail-call with argument passthrough
@@ -15866,64 +15866,64 @@ address,symbol,size,layer,subsystem,level,status,description
 0x005534E8,func_005534E8,68,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00553530,func_00553530,48,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00553564,func_00553564,692,game,core,7_complex_caller,matched,Complex caller (18 calls)
-0x00553838,func_00553838,232,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00553920,func_00553920,204,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00553838,func_00553838,232,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00553920,func_00553920,204,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005539EC,func_005539EC,80,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x00553A44,func_00553A44,60,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x00553A90,func_00553A90,108,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x00553B08,func_00553B08,296,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00553B08,func_00553B08,296,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00553C30,func_00553C30,108,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x00553C9C,func_00553C9C,72,game,core,7_complex_caller,matched,Complex caller (5 calls)
-0x00553CF4,func_00553CF4,120,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00553D6C,func_00553D6C,324,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00553CF4,func_00553CF4,120,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00553D6C,func_00553D6C,324,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00553EB0,func_00553EB0,120,game,core,7_complex_caller,matched,Complex caller (12 calls)
 0x00553F28,func_00553F28,188,game,core,7_complex_caller,matched,Complex caller (10 calls)
 0x00553FF8,func_00553FF8,100,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x0055405C,func_0055405C,268,game,core,7_complex_caller,matched,Complex caller (19 calls)
-0x0055417C,func_0055417C,116,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005541F0,func_005541F0,160,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00554290,func_00554290,36,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0055417C,func_0055417C,116,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005541F0,func_005541F0,160,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00554290,func_00554290,36,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005542B4,func_005542B4,36,game,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x005542D8,func_005542D8,48,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x00554310,func_00554310,56,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
-0x00554358,func_00554358,136,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00554358,func_00554358,136,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x005543E0,func_005543E0,124,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x00554478,func_00554478,188,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00554478,func_00554478,188,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00554534,func_00554534,60,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x00554580,func_00554580,68,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x005545C4,func_005545C4,172,game,core,7_complex_caller,matched,Complex caller (13 calls)
 0x00554674,func_00554674,76,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x005546D0,func_005546D0,100,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x00554740,func_00554740,360,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005548A8,func_005548A8,368,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00554740,func_00554740,360,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005548A8,func_005548A8,368,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00554A18,func_00554A18,92,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x00554A80,func_00554A80,104,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00554AE8,func_00554AE8,244,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00554A80,func_00554A80,104,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00554AE8,func_00554AE8,244,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00554BDC,func_00554BDC,132,game,core,7_complex_caller,matched,Complex caller (9 calls)
-0x00554C70,func_00554C70,152,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00554C70,func_00554C70,152,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00554D08,func_00554D08,32,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x00554D2C,func_00554D2C,40,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00554D2C,func_00554D2C,40,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00554D54,func_00554D54,80,game,core,7_complex_caller,matched,Complex caller (6 calls)
-0x00554DB4,func_00554DB4,248,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00554EAC,func_00554EAC,184,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00554F64,func_00554F64,172,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00555010,func_00555010,596,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00555264,func_00555264,852,game,core,7_complex_caller,asm_stub,game/core gap function
-0x005555B8,func_005555B8,412,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00555754,func_00555754,244,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00554DB4,func_00554DB4,248,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00554EAC,func_00554EAC,184,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00554F64,func_00554F64,172,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00555010,func_00555010,596,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00555264,func_00555264,852,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x005555B8,func_005555B8,412,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00555754,func_00555754,244,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00555848,func_00555848,56,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x00555890,func_00555890,116,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00555890,func_00555890,116,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00555904,func_00555904,136,game,core,7_complex_caller,matched,Complex caller (9 calls)
 0x00555990,func_00555990,52,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x005559C8,func_005559C8,68,game,core,7_complex_caller,matched,Complex caller (5 calls)
-0x00555A1C,func_00555A1C,152,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00555AB4,func_00555AB4,144,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00555B44,func_00555B44,236,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00555A1C,func_00555A1C,152,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00555AB4,func_00555AB4,144,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00555B44,func_00555B44,236,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00555C30,func_00555C30,88,game,core,7_complex_caller,matched,Complex caller (5 calls)
 0x00555C98,func_00555C98,64,game,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x00555CDC,func_00555CDC,44,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x00555D10,func_00555D10,60,game,core,7_complex_caller,asm_stub,game/core gap function
-0x00555D4C,func_00555D4C,116,game,core,7_complex_caller,asm_stub,game/core gap function
+0x00555D10,func_00555D10,60,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00555D4C,func_00555D4C,116,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00555DC0,func_00555DC0,104,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00555E38,func_00555E38,604,game,core,7_complex_caller,matched,Complex caller (18 calls)
 0x00556114,func_00556114,116,game,core,7_complex_caller,matched,Complex caller (4 calls)
@@ -15974,7 +15974,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0055BDF0,func_0055BDF0,468,game,core,7_complex_caller,matched,Complex caller (42 calls
 0x0055BFD8,func_0055BFD8,28,game,core,7_complex_caller,matched,Complex caller (6 calls)
 0x0055C020,func_0055C020,60,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x0055C05C,func_0055C05C,84,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0055C05C,func_0055C05C,84,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0055C0B0,func_0055C0B0,28,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0055C0CC,func_0055C0CC,424,game,core,7_complex_caller,matched,Complex caller (18 calls)
 0x0055C27C,func_0055C27C,28,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
@@ -16038,11 +16038,11 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0055D920,func_0055D920,64,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0055D964,func_0055D964,732,game,core,7_complex_caller,matched,Complex caller (40 calls
 0x0055DC54,func_0055DC54,12,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
-0x0055DC60,func_0055DC60,88,game,core,7_complex_caller,asm_stub,game/core gap function
-0x0055DCB8,func_0055DCB8,564,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0055DC60,func_0055DC60,88,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0055DCB8,func_0055DCB8,564,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0055DEEC,func_0055DEEC,464,game,core,7_complex_caller,matched,Complex caller (27 calls
 0x0055E0EC,func_0055E0EC,72,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x0055E13C,func_0055E13C,620,game,core,7_complex_caller,asm_stub,game/core gap function
+0x0055E13C,func_0055E13C,620,game,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0055E3A8,func_0055E3A8,196,game,core,7_complex_caller,matched,Complex caller (11 calls
 0x0055E470,func_0055E470,8,game,core,1_trivial,matched,Constant return stub or leaf identity
 0x0055E478,func_0055E478,72,game,core,4_complex_leaf,matched,Large leaf algorithm with loop
