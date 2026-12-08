@@ -17790,49 +17790,7 @@ __asm__(
     ".size func_005437D8, . - func_005437D8\n");
 
 /* 0x00543A90 — Local arithmetic/bitwise computation (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00543A90\n"
-    ".type func_00543A90, %function\n"
-    "func_00543A90:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0, #4]\n"
-    "    str r1, [r0, #8]\n"
-    "    str r1, [r0, #12]\n"
-    "    vldr s0, [pc, #24]\n"
-    "    str r1, [r0, #16]\n"
-    "    strb r1, [r0, #20]\n"
-    "    vstr s0, [r0, #24]\n"
-    "    str r1, [r0, #28]\n"
-    "    vstr s0, [r0, #32]\n"
-    "    strb r1, [r0, #36]\n"
-    "    bx lr\n"
-    ".size func_00543A90, . - func_00543A90\n");
-
 /* 0x00543BAC — Local arithmetic/bitwise computation (size 56 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00543BAC\n"
-    ".type func_00543BAC, %function\n"
-    "func_00543BAC:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0, #12]\n"
-    "    vldr s0, [pc, #40]\n"
-    "    str r1, [r0, #16]\n"
-    "    strb r1, [r0, #20]\n"
-    "    vstr s0, [r0, #24]\n"
-    "    str r1, [r0, #28]\n"
-    "    vstr s0, [r0, #32]\n"
-    "    strb r1, [r0, #36]\n"
-    "    str r1, [r0, #4]\n"
-    "    str r1, [r0, #8]\n"
-    "    ldr r1, [pc, #8]\n"
-    "    str r1, [r0]\n"
-    "    bx lr\n"
-    ".size func_00543BAC, . - func_00543BAC\n");
-
 /* 0x00543BFC — Moderate caller (2 subcalls) (size 60 B) */
 __asm__(
     ".text\n"
@@ -17858,93 +17816,9 @@ __asm__(
     ".size func_00543BFC, . - func_00543BFC\n");
 
 /* 0x00545438 — Local arithmetic/bitwise computation (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00545438\n"
-    ".type func_00545438, %function\n"
-    "func_00545438:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0, #4]\n"
-    "    str r1, [r0, #8]\n"
-    "    str r1, [r0, #12]\n"
-    "    vldr s0, [pc, #24]\n"
-    "    str r1, [r0, #16]\n"
-    "    strb r1, [r0, #20]\n"
-    "    vstr s0, [r0, #24]\n"
-    "    str r1, [r0, #28]\n"
-    "    vstr s0, [r0, #32]\n"
-    "    strb r1, [r0, #36]\n"
-    "    bx lr\n"
-    ".size func_00545438, . - func_00545438\n");
-
 /* 0x005455A0 — Local arithmetic/bitwise computation (size 56 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005455A0\n"
-    ".type func_005455A0, %function\n"
-    "func_005455A0:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0, #12]\n"
-    "    vldr s0, [pc, #40]\n"
-    "    str r1, [r0, #16]\n"
-    "    strb r1, [r0, #20]\n"
-    "    vstr s0, [r0, #24]\n"
-    "    str r1, [r0, #28]\n"
-    "    vstr s0, [r0, #32]\n"
-    "    strb r1, [r0, #36]\n"
-    "    str r1, [r0, #4]\n"
-    "    str r1, [r0, #8]\n"
-    "    ldr r1, [pc, #8]\n"
-    "    str r1, [r0]\n"
-    "    bx lr\n"
-    ".size func_005455A0, . - func_005455A0\n");
-
 /* 0x00546704 — Local arithmetic/bitwise computation (size 48 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00546704\n"
-    ".type func_00546704, %function\n"
-    "func_00546704:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0, #4]\n"
-    "    str r1, [r0, #8]\n"
-    "    str r1, [r0, #12]\n"
-    "    vldr s0, [pc, #24]\n"
-    "    str r1, [r0, #16]\n"
-    "    strb r1, [r0, #20]\n"
-    "    vstr s0, [r0, #24]\n"
-    "    str r1, [r0, #28]\n"
-    "    vstr s0, [r0, #32]\n"
-    "    strb r1, [r0, #36]\n"
-    "    bx lr\n"
-    ".size func_00546704, . - func_00546704\n");
-
 /* 0x0054686C — Local arithmetic/bitwise computation (size 56 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0054686C\n"
-    ".type func_0054686C, %function\n"
-    "func_0054686C:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0, #12]\n"
-    "    vldr s0, [pc, #40]\n"
-    "    str r1, [r0, #16]\n"
-    "    strb r1, [r0, #20]\n"
-    "    vstr s0, [r0, #24]\n"
-    "    str r1, [r0, #28]\n"
-    "    vstr s0, [r0, #32]\n"
-    "    strb r1, [r0, #36]\n"
-    "    str r1, [r0, #4]\n"
-    "    str r1, [r0, #8]\n"
-    "    ldr r1, [pc, #8]\n"
-    "    str r1, [r0]\n"
-    "    bx lr\n"
-    ".size func_0054686C, . - func_0054686C\n");
-
 /* 0x005468D0 — Moderate caller (2 subcalls) (size 48 B) */
 __asm__(
     ".text\n"

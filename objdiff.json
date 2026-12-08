@@ -56278,12 +56278,46 @@
       }
     },
     {
+      "name": "game/core/func_00543A90",
+      "target_path": "expected/func_00543A90.o",
+      "base_path": "build/src/game/core/func_00543A90.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00543A90.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_00543B48",
       "target_path": "expected/func_00543B48.o",
       "base_path": "build/src/game/core/func_00543B48.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_00543B48.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_00543BAC",
+      "target_path": "expected/func_00543BAC.o",
+      "base_path": "build/src/game/core/func_00543BAC.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00543BAC.c",
         "progress_categories": [
           "game"
         ]
@@ -56329,12 +56363,46 @@
       }
     },
     {
+      "name": "game/core/func_00545438",
+      "target_path": "expected/func_00545438.o",
+      "base_path": "build/src/game/core/func_00545438.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00545438.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_00545538",
       "target_path": "expected/func_00545538.o",
       "base_path": "build/src/game/core/func_00545538.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_00545538.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_005455A0",
+      "target_path": "expected/func_005455A0.o",
+      "base_path": "build/src/game/core/func_005455A0.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_005455A0.c",
         "progress_categories": [
           "game"
         ]
@@ -56414,12 +56482,46 @@
       }
     },
     {
+      "name": "game/core/func_00546704",
+      "target_path": "expected/func_00546704.o",
+      "base_path": "build/src/game/core/func_00546704.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_00546704.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
       "name": "game/core/func_00546804",
       "target_path": "expected/func_00546804.o",
       "base_path": "build/src/game/core/func_00546804.o",
       "metadata": {
         "complete": true,
         "source_path": "src/game/core/func_00546804.c",
+        "progress_categories": [
+          "game"
+        ]
+      },
+      "scratch": {
+        "platform": "n3ds",
+        "compiler": "armcc_40_821",
+        "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
+      }
+    },
+    {
+      "name": "game/core/func_0054686C",
+      "target_path": "expected/func_0054686C.o",
+      "base_path": "build/src/game/core/func_0054686C.o",
+      "metadata": {
+        "complete": true,
+        "source_path": "src/game/core/func_0054686C.c",
         "progress_categories": [
           "game"
         ]

@@ -348,3 +348,23 @@ typedef struct GameFloatNode
     u32 field_20;    /* +0x20 */
     u32 field_24;    /* +0x24 */
 } GameFloatNode;
+
+/* ========================================================================
+ * Float-zero node initializers (families 0x00543A90 and 0x00543BAC)
+ * ======================================================================== */
+
+typedef struct GameFloatZeroNode
+{
+    void *field_00;   /* +0x00: vtable in the derived variant */
+    u32 field_04;     /* +0x04 */
+    u32 field_08;     /* +0x08 */
+    u32 field_0C;     /* +0x0C */
+    u32 field_10;     /* +0x10 */
+    u8 field_14;      /* +0x14 */
+    u8 pad_15[3];
+    float field_18;   /* +0x18 */
+    u32 field_1C;     /* +0x1C */
+    float field_20;   /* +0x20 */
+    u8 field_24;      /* +0x24 */
+    u8 pad_25[3];
+} GameFloatZeroNode;

@@ -443,6 +443,14 @@ void func_005040A4(GameVtableNode *self, void *arg);
 void func_00541B60(GameFloatNode *self, void *arg);
 void func_00542188(GameFloatNode *self, void *arg);
 void func_005421D0(GameFloatNode *self, void *arg);
+
+/* Float-zero node initializers (0x00543A90 base, 0x00543BAC derived). */
+void func_00543A90(GameFloatZeroNode *self);
+void func_00545438(GameFloatZeroNode *self);
+void func_00546704(GameFloatZeroNode *self);
+void func_00543BAC(GameFloatZeroNode *self);
+void func_005455A0(GameFloatZeroNode *self);
+void func_0054686C(GameFloatZeroNode *self);
 #ifdef __cplusplus
 }
 #endif
