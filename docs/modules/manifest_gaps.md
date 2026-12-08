@@ -1515,11 +1515,11 @@ El CSV resultante tiene: `address`, `gap_start`, `gap_size`, `pattern`,
 
 Con el catálogo cerrado al 100 % (22.030/22.030), arranca la Fase 2: sustituir los streams `__asm__` (`.word` con anotación `@ 0xADDRESS:`) por C reconstruido y verificado byte-exacto. La métrica honesta se añadió a `tools/audit_progress.py` y al README:
 
-- **C real:** 2.429 funciones (75.600 B) — 11,03 %.
-- **Streams `__asm__`:** 19.601 funciones (5.479.043 B) — 88,97 %.
+- **C real:** 2.495 funciones (77.956 B) — 11,33 %.
+- **Streams `__asm__`:** 19.535 funciones (5.476.687 B) — 88,67 %.
 - `make check`: 22.030 decompiled, 0 assembly stubs, 0 regressed.
 
-### Batches 137–143 (236 funciones)
+### Batches 137–146 (302 funciones)
 
 | Batch | Funciones | Patrón dominante |
 | :---: | ---: | :--- |
@@ -1530,6 +1530,9 @@ Con el catálogo cerrado al 100 % (22.030/22.030), arranca la Fase 2: sustituir 
 | 141 | 85 | clúster `p[0x18F]` (arity r1/r2/r3/ip), test de signo, cadena de llamadas |
 | 142 | 18 | `tst` global, release con `svc 0x23`, estado, clear, tabla |
 | 143 | 10 | guardas globales + tail-call, guard-call con constante, tail-call de 3 args |
+| 144 | 46 | 27 variantes `p[0x18F]` (cmp 3/4/9), 17 arrays con bounds-check, 2 getters `ldrd` |
+| 145 | 7 | recarga de campo alrededor de una llamada + tail-call de 2 args |
+| 146 | 13 | destructores virtuales con release y limpieza de campos |
 
 ### Hallazgos
 
@@ -1537,7 +1540,8 @@ Con el catálogo cerrado al 100 % (22.030/22.030), arranca la Fase 2: sustituir 
 - El clúster de 42 funciones `ldrb rX,[r0,#0x18F]; cmp rX,#N; ... ldr r0,[r0,#0x198]; b func; bx lr` se explica por el **número de argumentos**: 1→r1, 2→r2, 3→r3, 4→ip. La fuente pasa los argumentos extra al tail-call.
 - Varias funciones acaban en `bl` + `pop` en lugar de un tail-call porque el C original **no tiene `return`**; el valor devuelto es el que deja el calleado en r0. Se anota con un comentario en el archivo.
 - Los literales inmediatos que caen fuera del tamaño de manifiesto se incorporan subiendo `size` al tamaño real del símbolo, siempre que el hueco no pise la siguiente entrada (batches 138 y 140).
-- Siguen sin C reproducible las familias con `mov r1,r0; ldrb r0,[r1,#off]`, los wrappers `mov r4,r0; mov r0,r4`, los `mov pc,lr` y el inicializador de cuatro campos con `push {r4-r6,lr}`. Parecen ensamblador manual o código compilado con flags no disponibles.
+- Siguen sin C reproducible las familias con `mov r1,r0; ldrb r0,[r1,#off]`, los wrappers `mov r4,r0; mov r0,r4`, los `mov pc,lr`, el comparador unsigned de 24 B (orden `movhi/mvncc/moveq`), el inicializador de cuatro campos con `push {r4-r6,lr}` y el inicializador de 64 B con vtable. Parecen ensamblador manual o código compilado con flags no disponibles.
+- También se probaron sin éxito los wrappers de 52 B con `svc 0x32` (IPC de CECD/NEX) y los de 48 B que llaman a un puntero virtual con `ldr r1,[r0,#-8]!`; requieren intrínsecos de TLS o estructuras internas que aún no están modeladas.
 
 ### Próximo paso
 

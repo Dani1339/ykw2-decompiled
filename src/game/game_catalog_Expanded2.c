@@ -10,17 +10,6 @@
 
 
 /* 0x0010AC24 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0010AC24\n"
-    ".type func_0010AC24, %function\n"
-    "func_0010AC24:\n"
-    "    ldr r1, [pc, #4]\n"
-    "    ldrd r0, [r1, #8]\n"
-    "    bx lr\n"
-    ".size func_0010AC24, . - func_0010AC24\n");
-
 /* 0x00114274 — implemented in src/game/core/func_00114274.c */
 
 /* 0x00117684 — implemented in src/game/core/func_00117684.c */
@@ -1049,17 +1038,6 @@ __asm__(
 /* 0x001CE5C8 — implemented in src/game/core/func_001CE5C8.c */
 
 /* 0x001D1CC0 — Single field getter/setter or global read (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001D1CC0\n"
-    ".type func_001D1CC0, %function\n"
-    "func_001D1CC0:\n"
-    "    ldr r1, [pc, #4]\n"
-    "    ldrd r0, [r1, #56]\n"
-    "    bx lr\n"
-    ".size func_001D1CC0, . - func_001D1CC0\n");
-
 /* 0x001D1CD0 — implemented in src/game/core/func_001D1CD0.c */
 
 /* 0x001D4F18 — implemented in src/game/core/func_001D4F18.c */

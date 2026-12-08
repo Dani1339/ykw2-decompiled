@@ -2,7 +2,7 @@
 
 > **Última actualización:** 2026-12-08
 > **Estado:** **22.030 / 22.030 = 100,00 %** (0 stubs, 0 regresiones locales); catálogo completo.
-> **Fase 2 en curso:** **2.429 funciones en C real** (11,03 %) frente a **19.601 streams `__asm__`** (88,97 %). 236 funciones ya de-streamed en los batches 137–143.
+> **Fase 2 en curso:** **2.495 funciones en C real** (11,33 %) frente a **19.535 streams `__asm__`** (88,67 %). 302 funciones ya de-streamed en los batches 137–146.
 > **Fuente canónica de progreso:** `config/functions.csv` + `README.md`.
 > Este documento es la memoria operativa para agentes: qué se hizo, qué falta, qué decisiones técnicas importan y cómo reanudar sin romper nada.
 
@@ -16,12 +16,12 @@
 | **Matched en manifiesto** | **22,030** |
 | Stubs ASM restantes | 0 |
 | Staged / WIP | 0 / 0 |
-| **C real (sin `__asm__`)** | **2,429** (75,600 B) |
-| **Streams `__asm__`** | **19,601** (5,479,043 B) |
+| **C real (sin `__asm__`)** | **2,495** (77,956 B) |
+| **Streams `__asm__`** | **19,535** (5,476,687 B) |
 | Bytes matched (C/C++) | **5,554,603 B** / 6,238,892 B (89.0319 % de `.text`) |
 | Layer 1 — CTR-SDK | 468 C real + 3,547 streams |
-| Layer 2 — Level-5 Engine | 752 C real + 6,606 streams |
-| Layer 3 — Game | 1,209 C real + 9,448 streams |
+| Layer 2 — Level-5 Engine | 816 C real + 6,542 streams |
+| Layer 3 — Game | 1,211 C real + 9,446 streams |
 | **Cobertura única del catálogo** | **22,030 / 22,030** (5,554,603 B; 40 B de solapes preexistentes contados una vez) |
 
 ### Verificación real en este entorno
@@ -46,7 +46,10 @@ Objetivo: sustituir los streams `.word` por C reconstruido, sin perder el matchi
 | 141 | 85 | 44 del clúster `p[0x18F]` (arity = r1/r2/r3/ip), 17 de signo, 11 de cadena, etc. |
 | 142 | 18 | `tst` global, release con `svc 0x23`, estado, clear, tabla |
 | 143 | 10 | guardas globales + tail-call de 2 args, guard-call + constante, tail-call de 3 args |
-| **Total** | **236** | **0 regresiones**; 5.772 B nuevos en C real |
+| 144 | 46 | 27 variantes `p[0x18F]` (cmp 3/4/9), 17 arrays con bounds-check y 2 getters `ldrd` |
+| 145 | 7 | recarga de campo alrededor de una llamada + tail-call de 2 args |
+| 146 | 13 | destructores virtuales con release y limpieza de campos |
+| **Total** | **302** | **0 regresiones**; 8.128 B nuevos en C real |
 
 Hallazgos clave:
 
@@ -973,7 +976,7 @@ Las **194 entradas restantes** de `ykw_2_identify_fuctions.csv` no son funciones
 - **Normalización de streams:** `tools/normalize_raw_streams.py`, `tools/annotate_raw_streams.py`, `tools/audit_readability.py`, `tools/convert_catalog_blocks.py` (con `--layer`/`--subsystems` y guard de bloques multi-símbolo), `tools/convert_thumb_blocks.py`, los 27 `*_catalog_Expanded*.c`/`crt_Remaining.c` normalizados, las capas `ctr`, `engine` y `game` convertidas, `src/engine/core/func_006109D8.c`, `src/game/core/one_byte_stubs.c`, flags VFP de `lfw_*`, `ctr_*` y `game_catalog_*`, `make quality`/`make verify` y `make annotate` en el `Makefile`.
 - **Funciones C de la fase 3C:** `src/game/loops/func_0011037C.c`, `func_0010CBB0.c`, `func_0010CBEC.c`, `func_0010CA78.c`, `func_0010CAB0.c`, `func_0010CB5C.c`, `func_0010CB00.c`, `func_00110564.c`, `func_001105E4.c`, `func_0010CC24.c`, `func_0010C8B0.c`, `func_001103B8.c`, `func_001102F4.c`, `func_0010D25C.c`, `func_00110178.c`, `func_0010FED0.c`, `func_0010D248.c` y `func_00110BB0.c`, más las reglas `-ffixed-r2 -ffixed-r3` y `-mfpu=vfpv2 -mfloat-abi=hard` correspondientes.
 - **Piloto C de 822 funciones:** `src/game/core/` (346), `src/engine/core/` (248), `src/ctr/nn/nex/` (108), `src/engine/lxp/` (66) y `src/ctr/nn/cecd/` (54); prototipos en `include/engine/core.h`, `include/game/core.h`, `include/engine/lxp.h`, `include/ctr/nex.h` e `include/ctr/cecd.h`, más las reglas por objeto `-ffixed-r1/-r2/-r3` y `-fno-optimize-sibling-calls`.
-- **Fase 2 (batches 137–143):** `tools/audit_progress.py` (métrica `C real` vs `stream`), `README.md`, `config/functions.csv`, `config/gcc_fallbacks.csv`, `Makefile` (reglas `ARMCC504_BATCH137`–`143`), 236 archivos `src/<layer>/<subsystem>/func_XXXXXXXX.c` nuevos con sus `*_gcc_fallback.inc`, y los `*_catalog_Expanded*.c` de los que se eliminó cada stream. `expected/` cambia al regenerarse.
+- **Fase 2 (batches 137–146):** `tools/audit_progress.py` (métrica `C real` vs `stream`), `README.md`, `config/functions.csv`, `config/gcc_fallbacks.csv`, `Makefile` (reglas `ARMCC504_BATCH137`–`146`), 302 archivos `src/<layer>/<subsystem>/func_XXXXXXXX.c` nuevos con sus `*_gcc_fallback.inc`, y los `*_catalog_Expanded*.c` de los que se eliminó cada stream. `expected/` cambia al regenerarse.
 - `extracted/`, `build/`, `live.json`, `live.txt`, `tools/armcc/`, `tools/wibo` están ignorados.
 
 ---
@@ -983,7 +986,7 @@ Las **194 entradas restantes** de `ykw_2_identify_fuctions.csv` no son funciones
 1. Leer `memory.md` (este archivo) y `AGENTS.md`.
 2. Revisar `config/functions.csv` y `README.md` para el estado canónico.
 3. Ejecutar `make check` para confirmar 22.030/0/0 y `make quality`.
-4. Para Fase 2, elegir un clúster de streams y probar plantillas C con `tools/check_match.py` o comparador estricto antes de integrar.
+4. Para Fase 2, elegir un clúster de streams y probar plantillas C con `tools/check_match.py` o comparador estricto antes de integrar. El minero de plantillas vive en `/tmp/opencode/p2/miner.py` (recreable) y cubre: tail-calls condicionales, clúster `p[0x18F]`, getters `ldrd`, arrays con bounds-check, recarga de campo + llamada y destructores virtuales.
 5. Actualizar `memory.md` al cerrar la tanda.
 6. No abrir Pull Requests ni tocar remotos no autorizados.
 
