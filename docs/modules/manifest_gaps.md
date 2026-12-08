@@ -1078,6 +1078,20 @@ Hallazgos de la tanda:
 Resultado: **19.169 / 22.030 = 87,01 %**, 2.861 stubs,
 0 regresiones y unión `5.554.903 B`; faltan 218 para el 88 %.
 
+Continuación (lotes 130–134): 29 accesores más del registro global
+(`00522540`, `00552CE8`, `00553028`, `00554310`, `00494404`,
+`004B0508`, `0051C26C`, `004F2AB4`, `00526A1C`, `00547E1C`,
+`005006F4`, `00483210`, `005B9F34`, `005514F4`, `00551634`,
+`00481A84`, `004FFA14`, `00538AF0`, `004AFD40`, `00530058`,
+`0054BC0C`, `0052F1C4`, `005531D4`, `00416910`, `004B17C8`,
+`0067925C`, `00466BF8`, `004F3174`, `004B0924`). Se corrigieron
+límites en `00552CE8` (60), `00522540` (60), `004F2AB4` (64),
+`00526A1C` (60), `00547E1C` (52), `00416910` (76) y `00530058` (32).
+Nuevos bloqueos: `0054D734`/`0054D770`/`0054D6FC`/`004BF068` por el
+orden `mov`/`ldr`; `00533AE0`, `005AEA60` y `0055130C` por plegado de
+ramas o reparto de inmediatos. Estado: **19.198 / 22.030 = 87,14 %**,
+2.832 stubs, 0 regresiones.
+
 ### 14. Del 86,39 % al 86,66 % (lotes 113–124)
 
 Los lotes 113–124 añadieron 60 wrappers y accesores de 16–88 B.

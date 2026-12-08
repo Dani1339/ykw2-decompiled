@@ -238,26 +238,3 @@ func_00538A98:
     .word 0x00815524
     .word 0xE59F1040
 .size func_00538A98, . - func_00538A98
-
-.global func_00538AF0
-.type func_00538AF0, %function
-func_00538AF0:
-    .word 0xE92D4010
-    .word 0xE5911000
-    .word 0xE3510000
-    .word 0x0A000007
-    .word 0xE5911010
-    .word 0xE3510000
-    .word 0x0A000006
-    .word 0xE5D111B6
-    .word 0xE8BD4010
-    .word 0xE1A01D81
-    .word 0xE1A01FA1
-    .word 0xEAEF6863
-    .word 0xE320F000
-    .word 0xEBF71400
-    .word 0xE8BD4010
-    .word 0xE3A01000
-    .word 0xEAEF685E
-    .word 0x0081521C
-.size func_00538AF0, . - func_00538AF0

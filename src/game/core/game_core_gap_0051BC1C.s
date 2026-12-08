@@ -403,27 +403,3 @@ func_0051BF70:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_0051BF70, . - func_0051BF70
-
-.global func_0051C26C
-.type func_0051C26C, %function
-func_0051C26C:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE1A00002
-    .word 0xEB042487
-    .word 0xE1A01000
-    .word 0xE59F002C
-    .word 0xEBFA4926
-    .word 0xE3500000
-    .word 0x0A000004
-    .word 0xE5D00018
-    .word 0xE200100F
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xEAEFDAAC
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xE3A01000
-    .word 0xEAEFDAA8
-    .word 0x008156D8
-.size func_0051C26C, . - func_0051C26C

@@ -27,28 +27,3 @@ func_004B1774:
     .word 0x33A00000
     .word 0x312FFF1E
 .size func_004B1774, . - func_004B1774
-
-.global func_004B17C8
-.type func_004B17C8, %function
-func_004B17C8:
-    .word 0xE92D4070
-    .word 0xE1A04002
-    .word 0xE1A05001
-    .word 0xE1A00002
-    .word 0xEB05CFAE
-    .word 0xE1A06000
-    .word 0xE1A01005
-    .word 0xE2840008
-    .word 0xEB0706D3
-    .word 0xE59F0020
-    .word 0xE5900000
-    .word 0xE3500000
-    .word 0x0A000003
-    .word 0xE1A01006
-    .word 0xEB04DC31
-    .word 0xE3A00001
-    .word 0xE8BD8070
-    .word 0xE320F000
-    .word 0xEBF930C5
-    .word 0x00815184
-.size func_004B17C8, . - func_004B17C8

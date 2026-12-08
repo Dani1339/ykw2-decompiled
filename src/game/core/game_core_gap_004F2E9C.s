@@ -189,24 +189,3 @@ func_004F3098:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_004F3098, . - func_004F3098
-
-.global func_004F3174
-.type func_004F3174, %function
-func_004F3174:
-    .word 0xE92D4010
-    .word 0xE1A04000
-    .word 0xE1A00002
-    .word 0xEB06006D
-    .word 0xE59F0024
-    .word 0xE5900000
-    .word 0xE3500000
-    .word 0x0A000004
-    .word 0xEBFF3E5D
-    .word 0xE1A00004
-    .word 0xE8BD4010
-    .word 0xE3A01001
-    .word 0xEAF07EC1
-    .word 0xE320F000
-    .word 0xEBF82A5E
-    .word 0x008151EC
-.size func_004F3174, . - func_004F3174
