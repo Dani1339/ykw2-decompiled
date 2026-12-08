@@ -1643,35 +1643,6 @@ func_001C648C:
 .word 0x03A00000
 .word 0x012FFF1E
 .size func_001C648C, . - func_001C648C
-
-.global func_001C6554
-.type func_001C6554, %function
-func_001C6554:
-.word 0xE92D4070
-.word 0xE1A05000
-.word 0xE5910004
-.word 0xE5904000
-.word 0xE1A00002
-.word 0xEB117BCB
-.word 0xE1A01000
-.word 0xE1A00004
-.word 0xEB12AB76
-.word 0xE1B04000
-.word 0x0A000007
-.word 0xEB11836D
-.word 0xE1A01000
-.word 0xE1A00004
-.word 0xEBFD60C9
-.word 0xE3A01001
-.word 0xE1A00005
-.word 0xEBFD31C4
-.word 0xE3A00001
-.word 0xE8BD8070
-.word 0xE3530003
-.word 0x33A00000
-.word 0x312FFF1E
-.size func_001C6554, . - func_001C6554
-
 .global func_001C65B0
 .type func_001C65B0, %function
 func_001C65B0:
@@ -2025,69 +1996,6 @@ func_001C6A40:
 .word 0x33A00000
 .word 0x312FFF1E
 .size func_001C6A40, . - func_001C6A40
-
-.global func_001C6AC0
-.type func_001C6AC0, %function
-func_001C6AC0:
-.word 0xE92D41F0
-.word 0xE1A04002
-.word 0xE1A07000
-.word 0xE5910004
-.word 0xE1A06001
-.word 0xE5905000
-.word 0xE1A00002
-.word 0xEB117A6E
-.word 0xE1A01000
-.word 0xE1A00005
-.word 0xEB12AA19
-.word 0xE1B05000
-.word 0x0A000008
-.word 0xE1A01006
-.word 0xE2840008
-.word 0xEB12B20E
-.word 0xE1A00005
-.word 0xEB1181A6
-.word 0xE1A01000
-.word 0xE1A00007
-.word 0xEBFD3090
-.word 0xE3A00001
-.word 0xE8BD81F0
-.word 0xE3530000
-.word 0x03A00000
-.word 0x012FFF1E
-.size func_001C6AC0, . - func_001C6AC0
-.global func_001C6B78
-.type func_001C6B78, %function
-func_001C6B78:
-.word 0xE92D41F0
-.word 0xE1A04002
-.word 0xE1A07000
-.word 0xE5910004
-.word 0xE1A06001
-.word 0xE5905000
-.word 0xE1A00002
-.word 0xEB117A40
-.word 0xE1A01000
-.word 0xE1A00005
-.word 0xEB12A9EB
-.word 0xE1B05000
-.word 0x0A000009
-.word 0xE1A01006
-.word 0xE2840008
-.word 0xEB12B269
-.word 0xE1A01000
-.word 0xE1A00005
-.word 0xEB0128F0
-.word 0xE1A01000
-.word 0xE1A00007
-.word 0xEBFD3037
-.word 0xE3A00001
-.word 0xE8BD81F0
-.word 0xE3530002
-.word 0x33A00000
-.word 0x312FFF1E
-.size func_001C6B78, . - func_001C6B78
-
 .global func_001C6BE4
 .type func_001C6BE4, %function
 func_001C6BE4:

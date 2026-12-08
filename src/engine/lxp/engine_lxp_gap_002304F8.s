@@ -53,25 +53,3 @@ func_0023050C:
     .word 0xE12FFF1E
     .word 0xE3A01000
 .size func_0023050C, . - func_0023050C
-
-.global func_002305C8
-.type func_002305C8, %function
-func_002305C8:
-    .word 0xE92D4010
-    .word 0xEBFC51BC
-    .word 0xE8BD8010
-    .word 0xE2800A02
-    .word 0xE3A0105C
-    .word 0xE2800FCD
-    .word 0xEA03413F
-    .word 0xE12FFF1E
-    .word 0xE59F1018
-    .word 0xE7D11000
-    .word 0xE3510000
-    .word 0x0A000002
-    .word 0xE2800A02
-    .word 0xE3A01001
-    .word 0xE5C01399
-    .word 0xE12FFF1E
-    .word 0x00002398
-.size func_002305C8, . - func_002305C8

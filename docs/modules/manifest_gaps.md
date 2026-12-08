@@ -1044,6 +1044,40 @@ Total: **714 funciones** convertidas por clústeres.
 Verificación: `19091 decompiled (C/C++), 2939 assembly stubs,
 0 regressed`; unión única `5.555.711 B`; 0 solapes nuevos.
 
+### 15. Del 86,66 % al 87,01 % (lotes 125–129)
+
+Los lotes 125–129 añadieron 78 funciones (4 + 20 + 17 + 15 + 22).
+Hallazgos de la tanda:
+
+- La familia de wrappers del registro global (104 B) se reproduce
+  declarando `s32 *p = *(s32 **)((u8 *)a1 + 4);` y forzando
+  `s32 base = *p;` **antes** de la llamada a `func_0062549C`; así se
+  cargan el puntero y su contenido en el orden correcto.
+- La familia de 17 accesores de 96–100 B usa el mismo molde y, cuando
+  `q` sobrevive a una segunda llamada (`strb` o `q + 0x1B0`), necesita
+  un alias `u8 *qb = (u8 *)q;` para que ARMCC no intercambie `r4`/`r5`.
+- Los wrappers `func_0011EC18` + vtbl (`0x30`, `0x6C`, `0x88`, `0x34`,
+  `0x38`) responden a `if (q == 0) return 0; fp(q, a2); return 1;`
+  (genera `blx`); la forma `return fp(q, a2);` genera el tail-call
+  `pop`+`bx` y queda bloqueada por el plegado `moveq`.
+- Los getters con `mul 0x9D` se resuelven con
+  `u8 *q = (u8 *)func_00649050(p) + v * 0x9D * 8;` y las extracciones
+  de bits con `(q[off] >> n) & 1`.
+- Los accesores `func_005B6980` reutilizan el puntero como valor
+  (`s32 v = p[4]; if (v != 0) v = ...;`) para evitar el `mov v,#0`.
+- Los thunks `push {r4,lr}; bl; pop` (`0012F8D4`, `002305C8`,
+  `0063C3C8`) se compilan a `-O0`; se añadió el grupo
+  `ARMCC504_BATCH129_O0` para esos dos últimos.
+- Bloqueos nuevos o persistentes: la familia de forwarding de 43
+  miembros (92 B) sigue sin reproducir el prólogo inverso
+  (`r4←a3`, `r5←a2`, `r6←a1`); la de 77 (124 B) y la de 33 (196 B)
+  chocan con el mismo reparto. `004CB780`, `00537E28`, `004BF068` y
+  `0054D6FC` difieren solo en el orden `mov`/`ldr` o en el registro del
+  inmediato; `001B5088` (15) y `0025D0xx` (8) intercambian `r4`/`r5`.
+
+Resultado: **19.169 / 22.030 = 87,01 %**, 2.861 stubs,
+0 regresiones y unión `5.554.903 B`; faltan 218 para el 88 %.
+
 ### 14. Del 86,39 % al 86,66 % (lotes 113–124)
 
 Los lotes 113–124 añadieron 60 wrappers y accesores de 16–88 B.
