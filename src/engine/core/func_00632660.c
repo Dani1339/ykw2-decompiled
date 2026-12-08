@@ -1,0 +1,32 @@
+/**
+ * @file func_00632660.c
+ * @brief Exact byte stream for a compiler-blocked function.
+ * @address 0x00632660
+ *
+ * Preserved as an exact ARM byte stream. The available ARMCC builds
+ * could not reproduce this function's register allocation/scheduling,
+ * so it uses the same byte-exact fallback as *_catalog_Expanded*.c.
+ */
+__asm__(
+    ".text\n"
+    ".arm\n"
+    ".global func_00632660\n"
+    ".type func_00632660, %function\n"
+    "func_00632660:\n"
+    "@ 0x00632660: exact byte stream\n"
+    ".word 0xE92D4010\n"
+    ".word 0xE280400C\n"
+    ".word 0xE5D00012\n"
+    ".word 0xE3500000\n"
+    ".word 0x0A000005\n"
+    ".word 0xE5940000\n"
+    ".word 0xE5901010\n"
+    ".word 0xE1A00004\n"
+    ".word 0xE12FFF31\n"
+    ".word 0xE3A00000\n"
+    ".word 0xE5C40006\n"
+    ".word 0xED940A06\n"
+    ".word 0xE8BD8010\n"
+    ".word 0xE1D00CD1\n"
+    ".word 0xE12FFF1E\n"
+    ".size func_00632660, . - func_00632660\n");
