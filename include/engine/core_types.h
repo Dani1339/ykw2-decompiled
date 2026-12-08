@@ -304,3 +304,22 @@ typedef struct EngineNode005C3614 { u8 pad_00[4]; u32 f04; } EngineNode005C3614;
 typedef struct EngineByte0058C454 { u8 pad_00[88]; volatile u8 f58; } EngineByte0058C454;
 
 
+
+/* ========================================================================
+ * Red-black tree node recycling (family 0x006C5584)
+ * ======================================================================== */
+
+typedef struct EngineRbNode
+{
+    u8 color;                      /* +0x00 */
+    u8 pad_01[3];
+    struct EngineRbNode *parent;   /* +0x04 */
+    struct EngineRbNode *left;     /* +0x08 */
+    struct EngineRbNode *right;    /* +0x0C */
+} EngineRbNode;
+
+typedef struct EngineRbNodePool
+{
+    u32 field_00;                  /* +0x00 */
+    EngineRbNode *freeList;        /* +0x04 */
+} EngineRbNodePool;

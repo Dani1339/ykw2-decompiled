@@ -3184,3 +3184,14 @@ $(ARMCC504_BATCH151_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# ARMCC 4.0 b771 -O3 recursive red-black node release (batch 152)
+ARMCC400_BATCH152_OBJS := build/src/engine/core/func_006C5584.o build/src/engine/core/func_006C6130.o build/src/engine/core/func_006C6908.o build/src/engine/core/func_006C6FA4.o build/src/engine/core/func_006C7B38.o build/src/engine/core/func_006C8588.o build/src/engine/core/func_006C8AB0.o build/src/engine/core/func_006C9148.o build/src/engine/core/func_006CDF20.o build/src/engine/core/func_006CE924.o build/src/engine/core/func_006CF47C.o build/src/engine/core/func_006CFC24.o build/src/engine/core/func_006D0768.o build/src/engine/core/func_006D57C8.o build/src/engine/core/func_006D61DC.o build/src/engine/core/func_006D6CF0.o build/src/engine/core/func_006D7804.o build/src/engine/core/func_006D8218.o build/src/engine/core/func_006D9574.o build/src/engine/core/func_006D9D4C.o build/src/engine/core/func_006DA3E8.o build/src/engine/core/func_006DAE00.o
+$(ARMCC400_BATCH152_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

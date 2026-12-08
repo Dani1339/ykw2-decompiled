@@ -307,6 +307,30 @@ void func_006B7ECC(EngineNode006B7ECC *self, EngineNode006B7ECC *src); /* 0x006B
 u32 func_005EDE24(u8 *self); /* 0x005EDE24 */
 u8 *func_005B5FF8(u8 *p); /* 0x005B5FF8 */
 u8 *func_006B8B6C(void); /* 0x006B8B6C */
+
+/* Red-black subtree release into a node pool free list (0x006C5584 family). */
+void func_006C5584(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006C6130(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006C6908(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006C6FA4(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006C7B38(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006C8588(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006C8AB0(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006C9148(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006CDF20(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006CE924(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006CF47C(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006CFC24(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006D0768(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006D57C8(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006D61DC(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006D6CF0(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006D7804(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006D8218(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006D9574(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006D9D4C(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006DA3E8(EngineRbNodePool *pool, EngineRbNode *node);
+void func_006DAE00(EngineRbNodePool *pool, EngineRbNode *node);
 #ifdef __cplusplus
 }
 #endif

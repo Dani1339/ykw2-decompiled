@@ -21555,28 +21555,28 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006C4D9C,func_006C4D9C,76,engine,core,7_complex_caller,matched,Complex caller (2 calls
 0x006C4DE8,func_006C4DE8,1628,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x006C5444,func_006C5444,320,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x006C5584,func_006C5584,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006C5584,func_006C5584,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006C55C0,func_006C55C0,976,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006C5994,func_006C5994,1628,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x006C5FF0,func_006C5FF0,320,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x006C6130,func_006C6130,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006C6130,func_006C6130,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006C616C,func_006C616C,1628,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x006C67C8,func_006C67C8,320,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x006C6908,func_006C6908,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006C6908,func_006C6908,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006C6944,func_006C6944,1632,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
-0x006C6FA4,func_006C6FA4,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006C6FA4,func_006C6FA4,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006C6FE0,func_006C6FE0,956,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006C73A0,func_006C73A0,1632,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x006C7A00,func_006C7A00,312,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x006C7B38,func_006C7B38,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006C7B38,func_006C7B38,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006C7B74,func_006C7B74,944,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006C7F28,func_006C7F28,1632,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
-0x006C8588,func_006C8588,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006C8588,func_006C8588,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006C85C4,func_006C85C4,944,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006C8978,func_006C8978,312,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x006C8AB0,func_006C8AB0,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006C8AB0,func_006C8AB0,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006C8AEC,func_006C8AEC,1628,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
-0x006C9148,func_006C9148,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006C9148,func_006C9148,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006C9184,func_006C9184,920,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006C951C,func_006C951C,176,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006C95CC,func_006C95CC,1908,engine,core,7_complex_caller,matched,Complex caller (10 calls)
@@ -21601,20 +21601,20 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006CD344,func_006CD344,1064,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006CD770,func_006CD770,1628,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x006CDDCC,func_006CDDCC,340,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x006CDF20,func_006CDF20,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006CDF20,func_006CDF20,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006CDF5C,func_006CDF5C,876,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006CE2C8,func_006CE2C8,1628,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
-0x006CE924,func_006CE924,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006CE924,func_006CE924,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006CE960,func_006CE960,876,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006CECCC,func_006CECCC,1628,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x006CF328,func_006CF328,340,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x006CF47C,func_006CF47C,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006CF47C,func_006CF47C,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006CF4B8,func_006CF4B8,1900,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x006CFC24,func_006CFC24,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006CFC24,func_006CFC24,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006CFC60,func_006CFC60,876,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006CFFCC,func_006CFFCC,1628,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x006D0628,func_006D0628,320,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x006D0768,func_006D0768,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006D0768,func_006D0768,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006D07A4,func_006D07A4,984,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006D0B80,func_006D0B80,1944,engine,core,7_complex_caller,matched,Complex caller (6 calls)
 0x006D1318,func_006D1318,76,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
@@ -21639,34 +21639,34 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006D4DA4,func_006D4DA4,160,engine,core,7_complex_caller,matched,Complex caller (3 calls
 0x006D4E44,func_006D4E44,804,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x006D5168,func_006D5168,1632,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
-0x006D57C8,func_006D57C8,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006D57C8,func_006D57C8,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006D5804,func_006D5804,892,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006D5B80,func_006D5B80,1628,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
-0x006D61DC,func_006D61DC,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006D61DC,func_006D61DC,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006D6218,func_006D6218,892,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006D6594,func_006D6594,1884,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x006D6CF0,func_006D6CF0,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006D6CF0,func_006D6CF0,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006D6D2C,func_006D6D2C,892,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006D70A8,func_006D70A8,1884,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x006D7804,func_006D7804,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006D7804,func_006D7804,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006D7840,func_006D7840,892,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006D7BBC,func_006D7BBC,1628,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
-0x006D8218,func_006D8218,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006D8218,func_006D8218,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006D8254,func_006D8254,892,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006D85D0,func_006D85D0,1640,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x006D8C38,func_006D8C38,340,engine,core,7_complex_caller,matched,Complex caller (6 calls)
 0x006D8D8C,func_006D8D8C,76,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x006D8DD8,func_006D8DD8,1628,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x006D9434,func_006D9434,320,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x006D9574,func_006D9574,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006D9574,func_006D9574,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006D95B0,func_006D95B0,1628,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x006D9C0C,func_006D9C0C,320,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x006D9D4C,func_006D9D4C,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006D9D4C,func_006D9D4C,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006D9D88,func_006D9D88,1632,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
-0x006DA3E8,func_006DA3E8,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006DA3E8,func_006DA3E8,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006DA424,func_006DA424,892,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006DA7A0,func_006DA7A0,1632,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
-0x006DAE00,func_006DAE00,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
+0x006DAE00,func_006DAE00,60,engine,core,5_simple_wrapper,matched,Recursive red-black subtree release into a node free list
 0x006DAE3C,func_006DAE3C,892,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006DB1C0,func_006DB1C0,88,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006DB218,func_006DB218,120,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
