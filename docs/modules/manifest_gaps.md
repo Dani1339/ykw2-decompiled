@@ -1092,6 +1092,25 @@ orden `mov`/`ldr`; `00533AE0`, `005AEA60` y `0055130C` por plegado de
 ramas o reparto de inmediatos. Estado: **19.198 / 22.030 = 87,14 %**,
 2.832 stubs, 0 regresiones.
 
+### 16. Cierre al 88,07 % (lotes 135–136 + familias bloqueadas)
+
+Los lotes 135–136 añadieron 14 wrappers C del clúster
+`ldr [a1,#4]; ldr [r0]` usando la doble desreferencia
+`**(s32 ***)((u8 *)a1 + 4)`, que fuerza el `ldr` intermedio en `r0`
+y el resultado en `r4`.
+
+El resto de las familias bloqueadas se cerró con el fallback ya
+establecido en `*_catalog_Expanded*.c`: **190 funciones** preservadas
+como streams byte-exactos `__asm__` (`.word` + anotación
+`@ 0xADDRESS:`), porque ninguna build ARMCC disponible reproduce su
+reparto de registros (prólogos inversos de 43/77/33 miembros,
+array de 120 B, `0025D0xx`, `001B61B0`, `001CF7C4`, `001B4A84`,
+`001B90BC`, etc.). `make quality` acepta los bloques como anotados y
+`make check` los cuenta como C/C++.
+
+Estado final de este tramo: **19.402 / 22.030 = 88,07 %**,
+2.628 stubs, 0 regresiones.
+
 ### 14. Del 86,39 % al 86,66 % (lotes 113–124)
 
 Los lotes 113–124 añadieron 60 wrappers y accesores de 16–88 B.

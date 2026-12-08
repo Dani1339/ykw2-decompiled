@@ -41,22 +41,3 @@ func_00501764:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_00501764, . - func_00501764
-
-.global func_005017F0
-.type func_005017F0, %function
-func_005017F0:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE5910004
-    .word 0xE5904000
-    .word 0xE1A00002
-    .word 0xEB048FA3
-    .word 0xE20010FF
-    .word 0xE1A00004
-    .word 0xEB0417ED
-    .word 0xE3A01001
-    .word 0xE1A00005
-    .word 0xEBF04523
-    .word 0xE3A00001
-    .word 0xE8BD8070
-.size func_005017F0, . - func_005017F0

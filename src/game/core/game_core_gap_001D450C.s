@@ -38,27 +38,3 @@ func_001D4564:
     .word 0x03A00000
     .word 0x012FFF1E
 .size func_001D4564, . - func_001D4564
-
-.global func_001D45E8
-.type func_001D45E8, %function
-func_001D45E8:
-    .word 0xE92D4070
-    .word 0xE1A05000
-    .word 0xE5910004
-    .word 0xE5904000
-    .word 0xE1A00002
-    .word 0xEB1143A6
-    .word 0xE1A01000
-    .word 0xE1A00004
-    .word 0xEB10DDD9
-    .word 0xE3500000
-    .word 0x0A000006
-    .word 0xE59018B8
-    .word 0xE3C11001
-    .word 0xE58018B8
-    .word 0xE3A01001
-    .word 0xE1A00005
-    .word 0xEBFCF9A0
-    .word 0xE3A00001
-    .word 0xE8BD8070
-.size func_001D45E8, . - func_001D45E8

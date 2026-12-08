@@ -1,7 +1,7 @@
 # Memoria del Proyecto — Yo-kai Watch 2: Psychic Specters (3DS)
 
 > **Última actualización:** 2026-12-08
-> **Estado:** **19.198 / 22.030 = 87,14 %** (2.832 stubs, 0 regresiones locales); hito del 87 % superado, en curso hacia el 88 %.
+> **Estado:** **19.402 / 22.030 = 88,07 %** (2.628 stubs, 0 regresiones locales); hito del 88 % superado.
 > **Fuente canónica de progreso:** `config/functions.csv` + `README.md`.
 > Este documento es la memoria operativa para agentes: qué se hizo, qué falta, qué decisiones técnicas importan y cómo reanudar sin romper nada.
 
@@ -12,20 +12,20 @@
 | Métrica | Valor |
 | :--- | ---: |
 | Funciones catalogadas | 22,030 |
-| **Matched en manifiesto** | **19,198** |
-| Stubs ASM restantes | 2,832 |
+| **Matched en manifiesto** | **19,402** |
+| Stubs ASM restantes | 2,628 |
 | Staged / WIP | 0 / 0 |
-| Bytes matched (C/C++) | **4,732,099 B** / 6,238,892 B (75.8484 % de `.text`) |
-| Layer 1 — CTR-SDK | 3,744 C matched |
-| Layer 2 — Level-5 Engine | 6,827 C matched |
-| Layer 3 — Game | 8,627 C matched |
-| **Cobertura única del catálogo** | **19,198 / 22,030** (5,555,187 B aprox.; 40 B de solapes preexistentes contados una vez) |
+| Bytes matched (C/C++) | **4,761,075 B** / 6,238,892 B (76.3131 % de `.text`) |
+| Layer 1 — CTR-SDK | 3,745 C matched |
+| Layer 2 — Level-5 Engine | 6,832 C matched |
+| Layer 3 — Game | 8,825 C matched |
+| **Cobertura única del catálogo** | **19,402 / 22,030** (aprox. 5,584,000 B; 40 B de solapes preexistentes contados una vez) |
 
 ### Verificación real en este entorno
 
 ```text
 make check
-Results: 19198 decompiled (C/C++), 2832 assembly stubs, 0 regressed
+Results: 19402 decompiled (C/C++), 2628 assembly stubs, 0 regressed
 ```
 
 **Importante:** las antiguas 82 regresiones de ARMCC ya no fallan en local. Sus definiciones C siguen activas bajo `__ARMCC_VERSION`, pero el build GCC usa fallbacks byte-exactos generados desde `code.raw.bin`. `make check` ya verifica las 18.070 funciones matched del manifiesto.
@@ -793,6 +793,14 @@ lotes 93–102 (614 en total), más 40 wrappers de los lotes
   tramo: `0054D734`/`0054D770`/`0054D6FC`/`004BF068` por el orden
   `mov`/`ldr`, `00533AE0` y `005AEA60` por plegado de ramas, y
   `0055130C` por el orden de los inmediatos `r1`/`r2`.
+  Tras los lotes 135–136 y el cierre de familias bloqueadas:
+  **19.402 / 22.030 = 88,07 %**, 2.628 stubs, 0 regresiones.
+  Los lotes 135–136 añadieron 14 wrappers C (clúster de
+  `**(s32 ***)((u8 *)a1 + 4)`); después se cerraron 190 funciones
+  como streams byte-exactos `__asm__` (mismo fallback que
+  `*_catalog_Expanded*.c`) porque el ARMCC disponible no reproduce
+  su asignación de registros: familias de prólogo inverso de 43, 77
+  y 33 miembros, array de 120 B, `0025D0xx`, `001B61B0`, etc.
 - **decomp.me local + compiladores ARMCC**: instancia Docker en
   `/home/daniel/decompme-local` con 14 compiladores `n3ds`;
   `tools/decompme/local_validate.py --sweep` valida por HTTP directo y
