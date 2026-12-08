@@ -1515,11 +1515,11 @@ El CSV resultante tiene: `address`, `gap_start`, `gap_size`, `pattern`,
 
 Con el catálogo cerrado al 100 % (22.030/22.030), arranca la Fase 2: sustituir los streams `__asm__` (`.word` con anotación `@ 0xADDRESS:`) por C reconstruido y verificado byte-exacto. La métrica honesta se añadió a `tools/audit_progress.py` y al README:
 
-- **C real:** 2.559 funciones (81.536 B) — 11,62 %.
-- **Streams `__asm__`:** 19.471 funciones (5.473.107 B) — 88,38 %.
+- **C real:** 2.728 funciones (116.012 B) — 12,38 %.
+- **Streams `__asm__`:** 19.302 funciones (5.438.631 B) — 87,62 %.
 - `make check`: 22.030 decompiled, 0 assembly stubs, 0 regressed.
 
-### Batches 137–149 (366 funciones)
+### Batches 137–150 (535 funciones)
 
 | Batch | Funciones | Patrón dominante |
 | :---: | ---: | :--- |
@@ -1536,6 +1536,7 @@ Con el catálogo cerrado al 100 % (22.030/22.030), arranca la Fase 2: sustituir 
 | 147 | 23 | doble comprobación global + `__nop()` + tail-call |
 | 148 | 16 | destructores de dos vtables con release |
 | 149 | 25 | dispatchers virtuales sobre objeto ajustado (`[r0,#-8]!`) |
+| 150 | 169 | limpiador de campos con 5 releases; 169 cuerpos idénticos, solo cambian las ramas |
 
 ### Hallazgos
 
@@ -1543,9 +1544,10 @@ Con el catálogo cerrado al 100 % (22.030/22.030), arranca la Fase 2: sustituir 
 - El clúster de 42 funciones `ldrb rX,[r0,#0x18F]; cmp rX,#N; ... ldr r0,[r0,#0x198]; b func; bx lr` se explica por el **número de argumentos**: 1→r1, 2→r2, 3→r3, 4→ip. La fuente pasa los argumentos extra al tail-call.
 - Varias funciones acaban en `bl` + `pop` en lugar de un tail-call porque el C original **no tiene `return`**; el valor devuelto es el que deja el calleado en r0. Se anota con un comentario en el archivo.
 - Los literales inmediatos que caen fuera del tamaño de manifiesto se incorporan subiendo `size` al tamaño real del símbolo, siempre que el hueco no pise la siguiente entrada (batches 138 y 140).
-- Se resolvieron además los dispatchers virtuales de 48 B (`ldr r1,[r0,#-8]!`), los destructores de dos vtables y la doble comprobación global con `__nop()`.
-- Siguen sin C reproducible las familias con `mov r1,r0; ldrb r0,[r1,#off]`, los wrappers `mov r4,r0; mov r0,r4`, los `mov pc,lr`, el comparador unsigned de 24 B (orden `movhi/mvncc/moveq`), el inicializador de cuatro campos con `push {r4-r6,lr}` y el inicializador de 64 B con vtable (el compilador coloca la carga de la vtable en otro punto). Parecen ensamblador manual o código compilado con flags no disponibles.
-- También se probaron sin éxito los wrappers de 52 B con `svc 0x32` (IPC de CECD/NEX), el merge recursivo de listas de 60 B (orden de `mov`/`ldr` y `movs`) y el inicializador de 64 B; requieren intrínsecos de TLS o un scheduling que ARMCC 5.04 no reproduce.
+- Se resolvieron además los dispatchers virtuales de 48 B (`ldr r1,[r0,#-8]!`), los destructores de dos vtables, la doble comprobación global con `__nop()` y la familia de 169 limpiadores de 204 B. Las 169 funciones comparten exactamente el mismo cuerpo (mismas palabras salvo ramas) y las 5 llamadas van a `func_001310B0`; un solo C con dos `__schedule_barrier()` reproduce las 169.
+- El `__schedule_barrier()` se usa solo para conservar el orden `strh fC` / `ldr f14` / `ldr f10`; no emite código y queda documentado en los archivos.
+- Siguen sin C reproducible las familias con `mov r1,r0; ldrb r0,[r1,#off]`, los wrappers `mov r4,r0; mov r0,r4`, los `mov pc,lr`, el comparador unsigned de 24 B (orden `movhi/mvncc/moveq`), el inicializador de cuatro campos con `push {r4-r6,lr}`, el inicializador de 64 B con vtable (el compilador coloca la carga de la vtable en otro punto) y el destructor de 84 B con llamada virtual (el original usa `r1` para el objeto y `r0` para la vtable; ARMCC 5.04 los intercambia). Parecen ensamblador manual o código compilado con flags no disponibles.
+- También se probaron sin éxito los wrappers de 52 B con `svc 0x32` (IPC de CECD/NEX) y el merge recursivo de listas de 60 B (orden de `mov`/`ldr` y `movs`); requieren intrínsecos de TLS o un scheduling que ARMCC 5.04 no reproduce.
 
 ### Próximo paso
 
