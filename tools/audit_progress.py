@@ -47,6 +47,20 @@ DEFAULT_SCRATCH = {
     "c_flags": "--cpu=MPCore -O3 -Otime --split_sections"
 }
 
+STREAM_SYMBOLS = set()
+
+
+def load_stream_symbols():
+    """Return symbols defined by byte-exact __asm__ streams in src/*.c."""
+    symbols = set()
+    for path in PROJECT_ROOT.joinpath("src").rglob("*.c"):
+        text = path.read_text(encoding="utf-8", errors="ignore")
+        if "__asm__(" not in text:
+            continue
+        for match in re.finditer(r'"\.global ([^\\"]+)\\n"', text):
+            symbols.add(match.group(1))
+    return symbols
+
 
 def load_manifest(csv_path: Path):
     functions = []
@@ -106,14 +120,18 @@ def interval_union_size(functions):
 
 
 def calculate_metrics(functions):
+    global STREAM_SYMBOLS
     src_dir = PROJECT_ROOT / "src"
     asm_stems = {sf.stem for sf in src_dir.rglob("*.s")}
+    STREAM_SYMBOLS = load_stream_symbols()
 
     c_matched = [
         f for f in functions
         if f["status"].lower() in ("matched", "community_matched", "matched_community")
         and f["symbol"] not in asm_stems
     ]
+    stream_matched = [f for f in c_matched if f["symbol"] in STREAM_SYMBOLS]
+    real_c_matched = [f for f in c_matched if f["symbol"] not in STREAM_SYMBOLS]
     asm_stubs = [
         f for f in functions
         if f["status"].lower() == "asm_stub" or (f["symbol"] in asm_stems and f["status"].lower() not in ("wip", "staged"))
@@ -160,6 +178,12 @@ def calculate_metrics(functions):
         "c_byte_percent": c_byte_percent,
         "asm_byte_percent": asm_byte_percent,
         "c_matched": c_matched,
+        "real_c_matched": real_c_matched,
+        "stream_matched": stream_matched,
+        "real_c_count": len(real_c_matched),
+        "stream_count": len(stream_matched),
+        "real_c_bytes": interval_union_size(real_c_matched),
+        "stream_bytes": interval_union_size(stream_matched),
         "asm_stubs": asm_stubs,
         "wip_functions": wip_functions,
         "staged_functions": staged_functions,
@@ -196,6 +220,13 @@ def format_progress_charts(metrics):
             "",
             "```mermaid",
             "pie showData",
+            "    title Composición del catálogo",
+            f'    "C real" : {metrics.get("real_c_count", 0)}',
+            f'    "Streams __asm__" : {metrics.get("stream_count", 0)}',
+            "```",
+            "",
+            "```mermaid",
+            "pie showData",
             "    title Cobertura de bytes de .text",
             f'    "Cubierto" : {cmb}',
             f'    "Pendiente" : {pending}',
@@ -211,6 +242,16 @@ def format_progress_table(metrics):
     amc = metrics["asm_count"]
     cmb = metrics["c_matched_bytes"]
     amb = metrics["asm_bytes"]
+    rc = metrics.get("real_c_count", 0)
+    sc = metrics.get("stream_count", 0)
+    rcb = metrics.get("real_c_bytes", 0)
+    scb = metrics.get("stream_bytes", 0)
+    real_layer = {k: [] for k in ("ctr", "engine", "game")}
+    stream_layer = {k: [] for k in ("ctr", "engine", "game")}
+    for f in metrics.get("real_c_matched", []):
+        real_layer[categorize_function(f)].append(f)
+    for f in metrics.get("stream_matched", []):
+        stream_layer[categorize_function(f)].append(f)
     cfp = metrics["c_func_percent"]
     afp = metrics["asm_func_percent"]
     cbp = metrics["c_byte_percent"]
@@ -233,14 +274,16 @@ def format_progress_table(metrics):
     lines = [
         "| Category | Count | Progress | Meaning |",
         "| :--- | :---: | :---: | :--- |",
-        f"| **Decompiled C/C++ (Functions)** | **{cmc}** / {tot_funcs:,} ({cfp:.2f}%) | `{progress_bar(cmc, tot_funcs)}` | Functions implemented in C/C++ and verified byte-exact |",
-        f"| **Total Binary Code Covered** | **{cmb:,} B** / {TOTAL_CODE_BYTES:,} B ({cbp:.4f}%) | `{progress_bar(cmb, TOTAL_CODE_BYTES)}` | Unique C/C++ bytes vs total executable `.text` ({c_bin_percent:.4f}% of `{TOTAL_BINARY_BYTES:,} B` binary) |",
+        f"| **Hand-written C/C++ (byte-exact)** | **{rc}** / {tot_funcs:,} ({rc / tot_funcs * 100.0:.2f}%) | `{progress_bar(rc, tot_funcs)}` | Functions reconstructed as real C/C++ and verified byte-exact ({rcb:,} B) |",
+        f"| **Exact byte streams (`__asm__` fallback)** | **{sc}** / {tot_funcs:,} ({sc / tot_funcs * 100.0:.2f}%) | `{progress_bar(sc, tot_funcs)}` | Functions preserved as exact `.word` streams when no available compiler reproduces their codegen ({scb:,} B) |",
+        f"| **Catalog matched (real C + streams)** | **{cmc}** / {tot_funcs:,} ({cfp:.2f}%) | `{progress_bar(cmc, tot_funcs)}` | Manifest coverage; includes byte-exact stream fallbacks |",
+        f"| **Total Binary Code Covered** | **{cmb:,} B** / {TOTAL_CODE_BYTES:,} B ({cbp:.4f}%) | `{progress_bar(cmb, TOTAL_CODE_BYTES)}` | Unique matched bytes vs total executable `.text` ({c_bin_percent:.4f}% of `{TOTAL_BINARY_BYTES:,} B` binary) |",
         f"| **Assembly Stubs (`.s` extracted)** | **{amc}** / {tot_funcs:,} ({afp:.2f}%) | — | Split stubs for building & progressive replacement ({amb:,} B / {abp:.4f}%) |",
-        f"| **Build Coverage (C/C++ + ASM Stubs)** | **{tot_count}** / {tot_funcs:,} ({tot_func_percent:.2f}%) | `{progress_bar(tot_count, tot_funcs)}` | Combined unique C/C++ & assembly bytes matching `code.raw.bin` ({tot_bytes:,} B / {tot_text_percent:.4f}%) |",
+        f"| **Build Coverage (real C + streams)** | **{tot_count}** / {tot_funcs:,} ({tot_func_percent:.2f}%) | `{progress_bar(tot_count, tot_funcs)}` | Combined unique C/C++ & stream bytes matching `code.raw.bin` ({tot_bytes:,} B / {tot_text_percent:.4f}%) |",
         f"| **Overlapping catalog bytes (deduplicated)** | **{overlap_bytes:,} B** | — | Shared by overlapping ranges; counted once in coverage |",
-        f"| **Layer 1: Nintendo CTR-SDK (`src/ctr/`)** | **{len(c_layer['ctr'])}** C matched + **{len(asm_layer['ctr'])}** stubs | — | CRT startup, `svc`, `nn::os`, `nn::y2r`, `nn::nex`, `nn::dsp` |",
-        f"| **Layer 2: Level-5 Engine (`src/engine/`)** | **{len(c_layer['engine'])}** C matched + **{len(asm_layer['engine'])}** stubs | — | `lfw` base classes, `lfwCLoop`, `lxp`, `gds` |",
-        f"| **Layer 3: Yo-kai Watch 2 Game (`src/game/`)** | **{len(c_layer['game'])}** C matched + **{len(asm_layer['game'])}** stubs | — | `ywCLoop*` state machines, battle, RPG entities |",
+        f"| **Layer 1: Nintendo CTR-SDK (`src/ctr/`)** | **{len(real_layer['ctr'])}** C real + **{len(stream_layer['ctr'])}** streams | — | CRT startup, `svc`, `nn::os`, `nn::y2r`, `nn::nex`, `nn::dsp` |",
+        f"| **Layer 2: Level-5 Engine (`src/engine/`)** | **{len(real_layer['engine'])}** C real + **{len(stream_layer['engine'])}** streams | — | `lfw` base classes, `lfwCLoop`, `lxp`, `gds` |",
+        f"| **Layer 3: Yo-kai Watch 2 Game (`src/game/`)** | **{len(real_layer['game'])}** C real + **{len(stream_layer['game'])}** streams | — | `ywCLoop*` state machines, battle, RPG entities |",
         f"| **Cataloged in Manifest** | **{staged}** / {tot_funcs:,} | `{progress_bar(staged, tot_funcs)}` | Functions actively tracked across `src/` and `scratches/` |",
         "| **Executable Size (`.text`)** | 6,238,892 B | — | Exact code segment size from NCCH ExHeader (EU `00040000001B2900`) |",
         "| **Full Binary Image (`code.raw.bin`)** | 7,737,344 B | — | Decompressed CXI `.code` image (`.text` + `.rodata` + `.data`) |",
@@ -272,7 +315,10 @@ def format_manifest_table(functions):
     ]
 
     for f in functions:
-        badge = status_badges.get(f["status"].lower(), f["status"])
+        if f["symbol"] in STREAM_SYMBOLS:
+            badge = "🟢 Match (Exact Stream)"
+        else:
+            badge = status_badges.get(f["status"].lower(), f["status"])
         addr = f["address"]
         sym = f["symbol"]
         layer = f.get("layer", categorize_function(f))
@@ -285,7 +331,10 @@ def format_manifest_table(functions):
     return "\n".join(lines)
 
     for f in functions:
-        badge = status_badges.get(f["status"].lower(), f["status"])
+        if f["symbol"] in STREAM_SYMBOLS:
+            badge = "🟢 Match (Exact Stream)"
+        else:
+            badge = status_badges.get(f["status"].lower(), f["status"])
         addr = f["address"]
         sym = f["symbol"]
         layer = f.get("layer", categorize_function(f))

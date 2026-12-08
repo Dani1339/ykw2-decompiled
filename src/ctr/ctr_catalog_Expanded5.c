@@ -1214,65 +1214,8 @@ __asm__(
     ".size func_002C0C1C, . - func_002C0C1C\n");
 
 /* 0x002C0DAC — Local arithmetic/bitwise computation (size 40 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002C0DAC\n"
-    ".type func_002C0DAC, %function\n"
-    "func_002C0DAC:\n"
-    "    push {r4, lr}\n"
-    "    mov r4, r0\n"
-    "    ldr r0, [r0]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002C0DAC_002C0DCC\n"
-    "    svc 0x00000023\n"
-    "    mov r0, #0\n"
-    "    str r0, [r4]\n"
-    ".L_func_002C0DAC_002C0DCC:\n"
-    "    mov r0, r4\n"
-    "    pop {r4, pc}\n"
-    ".size func_002C0DAC, . - func_002C0DAC\n");
-
 /* 0x002C0E04 — Local arithmetic/bitwise computation (size 40 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002C0E04\n"
-    ".type func_002C0E04, %function\n"
-    "func_002C0E04:\n"
-    "    push {r4, lr}\n"
-    "    mov r4, r0\n"
-    "    ldr r0, [r0]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002C0E04_002C0E24\n"
-    "    svc 0x00000023\n"
-    "    mov r0, #0\n"
-    "    str r0, [r4]\n"
-    ".L_func_002C0E04_002C0E24:\n"
-    "    mov r0, r4\n"
-    "    pop {r4, pc}\n"
-    ".size func_002C0E04, . - func_002C0E04\n");
-
 /* 0x002C0E2C — Local arithmetic/bitwise computation (size 40 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002C0E2C\n"
-    ".type func_002C0E2C, %function\n"
-    "func_002C0E2C:\n"
-    "    push {r4, lr}\n"
-    "    mov r4, r0\n"
-    "    ldr r0, [r0]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_002C0E2C_002C0E4C\n"
-    "    svc 0x00000023\n"
-    "    mov r0, #0\n"
-    "    str r0, [r4]\n"
-    ".L_func_002C0E2C_002C0E4C:\n"
-    "    mov r0, r4\n"
-    "    pop {r4, pc}\n"
-    ".size func_002C0E2C, . - func_002C0E2C\n");
-
 /* 0x002C0EF0 — Moderate caller (2 subcalls) (size 44 B) */
 __asm__(
     ".text\n"
@@ -7538,25 +7481,6 @@ __asm__(
     ".size func_00368780, . - func_00368780\n");
 
 /* 0x00368848 — Local arithmetic/bitwise computation (size 40 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00368848\n"
-    ".type func_00368848, %function\n"
-    "func_00368848:\n"
-    "    push {r4, lr}\n"
-    "    mov r4, r0\n"
-    "    ldr r0, [r0]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_00368848_00368868\n"
-    "    svc 0x00000023\n"
-    "    mov r0, #0\n"
-    "    str r0, [r4]\n"
-    ".L_func_00368848_00368868:\n"
-    "    mov r0, r4\n"
-    "    pop {r4, pc}\n"
-    ".size func_00368848, . - func_00368848\n");
-
 /* 0x003688B4 — Moderate caller (3 subcalls) (size 56 B) */
 __asm__(
     ".text\n"

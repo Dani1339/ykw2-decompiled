@@ -78939,35 +78939,7 @@ __asm__(
     ".size func_002E5300, . - func_002E5300\n");
 
 /* 0x002E53C0 — Complex caller (21 calls, vtable) (size 504 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002E53C0\n"
-    ".type func_002E53C0, %function\n"
-    "func_002E53C0:\n"
-    "ldr r0, [r0, #132]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_002E53C0_002E53D0\n"
-    "b 0x30ca10\n"
-    ".L_func_002E53C0_002E53D0:\n"
-    "bx lr\n"
-    ".size func_002E53C0, . - func_002E53C0\n");
-
 /* 0x002E53D4 — Complex caller (9 calls, vtable) (size 216 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002E53D4\n"
-    ".type func_002E53D4, %function\n"
-    "func_002E53D4:\n"
-    "ldr r0, [r0, #132]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_002E53D4_002E53E4\n"
-    "b 0x30cbf8\n"
-    ".L_func_002E53D4_002E53E4:\n"
-    "bx lr\n"
-    ".size func_002E53D4, . - func_002E53D4\n");
-
 /* 0x002E5544 — Complex caller (33 calls, vtable) (size 708 B) */
 __asm__(
     ".text\n"

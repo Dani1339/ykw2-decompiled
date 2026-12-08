@@ -1,0 +1,21 @@
+/**
+ * @file func_003924A8.c
+ * @brief Validated wrapper.
+ * @address 0x003924A8
+ *
+ * Validated with ARMCC 5.04 b82 -O3.
+ */
+#ifdef __ARMCC_VERSION
+typedef signed int s32;
+extern s32 *data_0081580C;
+s32 func_002630D8(s32 *p, s32 a);
+s32 func_003924A8(s32 a)
+{
+    s32 *p = data_0081580C;
+    if (p != 0)
+        return func_002630D8(p, a);
+    return 0;
+}
+#else
+#include "func_003924A8_gcc_fallback.inc"
+#endif

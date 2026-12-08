@@ -1152,22 +1152,6 @@ __asm__(
     ".size func_002137C8, . - func_002137C8\n");
 
 /* 0x00213AB4 — Single function call wrapper / thunk (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00213AB4\n"
-    ".type func_00213AB4, %function\n"
-    "func_00213AB4:\n"
-    "    ldrb r2, [r0, #399]\n"
-    "    cmp r2, #13\n"
-    "    movne r0, #0\n"
-    "    bne .L_func_00213AB4_00213ACC\n"
-    "    ldr r0, [r0, #408]\n"
-    "    b 0x2298ec\n"
-    ".L_func_00213AB4_00213ACC:\n"
-    "    bx lr\n"
-    ".size func_00213AB4, . - func_00213AB4\n");
-
 /* 0x00213AD0 — Single field getter/setter or global read (size 20 B) */
 
 
@@ -1309,22 +1293,6 @@ __asm__(
     ".size func_00213CF8, . - func_00213CF8\n");
 
 /* 0x00213D30 — Single function call wrapper / thunk (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00213D30\n"
-    ".type func_00213D30, %function\n"
-    "func_00213D30:\n"
-    "    ldrb r3, [r0, #399]\n"
-    "    cmp r3, #13\n"
-    "    movne r0, #0\n"
-    "    bne .L_func_00213D30_00213D48\n"
-    "    ldr r0, [r0, #408]\n"
-    "    b 0x21ffd4\n"
-    ".L_func_00213D30_00213D48:\n"
-    "    bx lr\n"
-    ".size func_00213D30, . - func_00213D30\n");
-
 /* 0x0021416C — Local arithmetic/bitwise computation (size 32 B) */
 __asm__(
     ".text\n"
@@ -1453,22 +1421,6 @@ __asm__(
     ".size func_002149A0, . - func_002149A0\n");
 
 /* 0x00214A64 — Single function call wrapper / thunk (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00214A64\n"
-    ".type func_00214A64, %function\n"
-    "func_00214A64:\n"
-    "    ldrb r3, [r0, #399]\n"
-    "    cmp r3, #13\n"
-    "    movne r0, #0\n"
-    "    bne .L_func_00214A64_00214A7C\n"
-    "    ldr r0, [r0, #408]\n"
-    "    b 0x220160\n"
-    ".L_func_00214A64_00214A7C:\n"
-    "    bx lr\n"
-    ".size func_00214A64, . - func_00214A64\n");
-
 /* 0x00214AEC — Local arithmetic/bitwise computation (size 28 B) */
 __asm__(
     ".text\n"
@@ -1712,73 +1664,9 @@ __asm__(
     ".size func_00215334, . - func_00215334\n");
 
 /* 0x002153C0 — Single function call wrapper / thunk (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002153C0\n"
-    ".type func_002153C0, %function\n"
-    "func_002153C0:\n"
-    "    ldrb ip, [r0, #399]\n"
-    "    cmp ip, #13\n"
-    "    movne r0, #0\n"
-    "    bne .L_func_002153C0_002153D8\n"
-    "    ldr r0, [r0, #408]\n"
-    "    b 0x221a64\n"
-    ".L_func_002153C0_002153D8:\n"
-    "    bx lr\n"
-    ".size func_002153C0, . - func_002153C0\n");
-
 /* 0x002153F8 — Single function call wrapper / thunk (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002153F8\n"
-    ".type func_002153F8, %function\n"
-    "func_002153F8:\n"
-    "    ldrb r3, [r0, #399]\n"
-    "    cmp r3, #13\n"
-    "    movne r0, #0\n"
-    "    bne .L_func_002153F8_00215410\n"
-    "    ldr r0, [r0, #408]\n"
-    "    b 0x221b04\n"
-    ".L_func_002153F8_00215410:\n"
-    "    bx lr\n"
-    ".size func_002153F8, . - func_002153F8\n");
-
 /* 0x00215588 — Single function call wrapper / thunk (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00215588\n"
-    ".type func_00215588, %function\n"
-    "func_00215588:\n"
-    "    ldrb ip, [r0, #399]\n"
-    "    cmp ip, #13\n"
-    "    movne r0, #0\n"
-    "    bne .L_func_00215588_002155A0\n"
-    "    ldr r0, [r0, #408]\n"
-    "    b 0x222dd0\n"
-    ".L_func_00215588_002155A0:\n"
-    "    bx lr\n"
-    ".size func_00215588, . - func_00215588\n");
-
 /* 0x002155DC — Single function call wrapper / thunk (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002155DC\n"
-    ".type func_002155DC, %function\n"
-    "func_002155DC:\n"
-    "    ldrb ip, [r0, #399]\n"
-    "    cmp ip, #13\n"
-    "    movne r0, #0\n"
-    "    bne .L_func_002155DC_002155F4\n"
-    "    ldr r0, [r0, #408]\n"
-    "    b 0x223230\n"
-    ".L_func_002155DC_002155F4:\n"
-    "    bx lr\n"
-    ".size func_002155DC, . - func_002155DC\n");
-
 /* 0x002155F8 — Local arithmetic/bitwise computation (size 32 B) */
 __asm__(
     ".text\n"
@@ -1815,22 +1703,6 @@ __asm__(
     ".size func_00215618, . - func_00215618\n");
 
 /* 0x0021563C — Single function call wrapper / thunk (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0021563C\n"
-    ".type func_0021563C, %function\n"
-    "func_0021563C:\n"
-    "    ldrb r3, [r0, #399]\n"
-    "    cmp r3, #13\n"
-    "    movne r0, #0\n"
-    "    bne .L_func_0021563C_00215654\n"
-    "    ldr r0, [r0, #408]\n"
-    "    b 0x2232b0\n"
-    ".L_func_0021563C_00215654:\n"
-    "    bx lr\n"
-    ".size func_0021563C, . - func_0021563C\n");
-
 /* 0x002156AC — Single function call wrapper / thunk (size 24 B) */
 __asm__(
     ".text\n"
@@ -1848,39 +1720,7 @@ __asm__(
     ".size func_002156AC, . - func_002156AC\n");
 
 /* 0x00215744 — Single function call wrapper / thunk (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00215744\n"
-    ".type func_00215744, %function\n"
-    "func_00215744:\n"
-    "    ldrb r2, [r0, #399]\n"
-    "    cmp r2, #13\n"
-    "    movne r0, #0\n"
-    "    bne .L_func_00215744_0021575C\n"
-    "    ldr r0, [r0, #408]\n"
-    "    b 0x225478\n"
-    ".L_func_00215744_0021575C:\n"
-    "    bx lr\n"
-    ".size func_00215744, . - func_00215744\n");
-
 /* 0x0021578C — Single function call wrapper / thunk (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0021578C\n"
-    ".type func_0021578C, %function\n"
-    "func_0021578C:\n"
-    "    ldrb r3, [r0, #399]\n"
-    "    cmp r3, #13\n"
-    "    movne r0, #0\n"
-    "    bne .L_func_0021578C_002157A4\n"
-    "    ldr r0, [r0, #408]\n"
-    "    b 0x2255f0\n"
-    ".L_func_0021578C_002157A4:\n"
-    "    bx lr\n"
-    ".size func_0021578C, . - func_0021578C\n");
-
 /* 0x002157A8 — Local arithmetic/bitwise computation (size 32 B) */
 __asm__(
     ".text\n"
@@ -2367,73 +2207,9 @@ __asm__(
     ".size func_0023C664, . - func_0023C664\n");
 
 /* 0x0023C9F0 — Moderate caller (2 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0023C9F0\n"
-    ".type func_0023C9F0, %function\n"
-    "func_0023C9F0:\n"
-    "    ldr r0, [pc, #24]\n"
-    "    push {r4, lr}\n"
-    "    ldr r0, [r0]\n"
-    "    bl func_00352B44\n"
-    "    tst r0, #-2147483648\n"
-    "    movne r0, #0\n"
-    "    moveq r0, #1\n"
-    "    pop {r4, pc}\n"
-    ".size func_0023C9F0, . - func_0023C9F0\n");
-
 /* 0x0023CA14 — Moderate caller (2 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0023CA14\n"
-    ".type func_0023CA14, %function\n"
-    "func_0023CA14:\n"
-    "    ldr r0, [pc, #24]\n"
-    "    push {r4, lr}\n"
-    "    ldr r0, [r0]\n"
-    "    bl func_00352C1C\n"
-    "    tst r0, #-2147483648\n"
-    "    movne r0, #0\n"
-    "    moveq r0, #1\n"
-    "    pop {r4, pc}\n"
-    ".size func_0023CA14, . - func_0023CA14\n");
-
 /* 0x0023CA38 — Moderate caller (2 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0023CA38\n"
-    ".type func_0023CA38, %function\n"
-    "func_0023CA38:\n"
-    "    ldr r0, [pc, #24]\n"
-    "    push {r4, lr}\n"
-    "    ldr r0, [r0]\n"
-    "    bl func_00352C74\n"
-    "    tst r0, #-2147483648\n"
-    "    movne r0, #0\n"
-    "    moveq r0, #1\n"
-    "    pop {r4, pc}\n"
-    ".size func_0023CA38, . - func_0023CA38\n");
-
 /* 0x0023CA8C — Moderate caller (2 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0023CA8C\n"
-    ".type func_0023CA8C, %function\n"
-    "func_0023CA8C:\n"
-    "    ldr r0, [pc, #24]\n"
-    "    push {r4, lr}\n"
-    "    ldr r0, [r0]\n"
-    "    bl func_00352D4C\n"
-    "    tst r0, #-2147483648\n"
-    "    movne r0, #0\n"
-    "    moveq r0, #1\n"
-    "    pop {r4, pc}\n"
-    ".size func_0023CA8C, . - func_0023CA8C\n");
-
 /* 0x0023CBF8 — Single function call wrapper / thunk (size 20 B) */
 __asm__(
     ".text\n"
@@ -3382,56 +3158,8 @@ __asm__(
     ".size func_0059AB28, . - func_0059AB28\n");
 
 /* 0x0059ACB8 — Moderate caller (3 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0059ACB8\n"
-    ".type func_0059ACB8, %function\n"
-    "func_0059ACB8:\n"
-    "    push {r4, lr}\n"
-    "    mov r4, r0\n"
-    "    bl func_00599618\n"
-    "    mov r1, r0\n"
-    "    add r0, r4, #212\n"
-    "    pop {r4, lr}\n"
-    "    mov r2, #60\n"
-    "    b 0x1527a4\n"
-    ".size func_0059ACB8, . - func_0059ACB8\n");
-
 /* 0x0059AD94 — Moderate caller (3 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0059AD94\n"
-    ".type func_0059AD94, %function\n"
-    "func_0059AD94:\n"
-    "    push {r4, lr}\n"
-    "    mov r4, r0\n"
-    "    bl func_0059AB3C\n"
-    "    mov r1, r0\n"
-    "    add r0, r4, #212\n"
-    "    pop {r4, lr}\n"
-    "    mov r2, #60\n"
-    "    b 0x1527a4\n"
-    ".size func_0059AD94, . - func_0059AD94\n");
-
 /* 0x0059ADB4 — Moderate caller (3 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0059ADB4\n"
-    ".type func_0059ADB4, %function\n"
-    "func_0059ADB4:\n"
-    "    push {r4, lr}\n"
-    "    mov r4, r0\n"
-    "    bl func_0059AB48\n"
-    "    mov r1, r0\n"
-    "    add r0, r4, #212\n"
-    "    pop {r4, lr}\n"
-    "    mov r2, #60\n"
-    "    b 0x1527a4\n"
-    ".size func_0059ADB4, . - func_0059ADB4\n");
-
 /* 0x0059EF80 — Local arithmetic/bitwise computation (size 32 B) */
 __asm__(
     ".text\n"
@@ -6694,22 +6422,6 @@ __asm__(
     ".size func_00627DE4, . - func_00627DE4\n");
 
 /* 0x00627E9C — Single function call wrapper / thunk (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00627E9C\n"
-    ".type func_00627E9C, %function\n"
-    "func_00627E9C:\n"
-    "    ldrb r2, [r0, #399]\n"
-    "    cmp r2, #13\n"
-    "    movne r0, #0\n"
-    "    bne .L_00627EB4\n"
-    "    ldr r0, [r0, #408]\n"
-    "    b 0x629cd8\n"
-    ".L_00627EB4:\n"
-    "    bx lr\n"
-    ".size func_00627E9C, . - func_00627E9C\n");
-
 /* 0x00627F6C — Local arithmetic/bitwise computation (size 28 B) */
 __asm__(
     ".text\n"
@@ -6727,22 +6439,6 @@ __asm__(
     ".size func_00627F6C, . - func_00627F6C\n");
 
 /* 0x00628074 — Single function call wrapper / thunk (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00628074\n"
-    ".type func_00628074, %function\n"
-    "func_00628074:\n"
-    "    ldrb ip, [r0, #399]\n"
-    "    cmp ip, #13\n"
-    "    movne r0, #0\n"
-    "    bne .L_0062808C\n"
-    "    ldr r0, [r0, #408]\n"
-    "    b 0x629eb4\n"
-    ".L_0062808C:\n"
-    "    bx lr\n"
-    ".size func_00628074, . - func_00628074\n");
-
 /* 0x006280C8 — Single function call wrapper / thunk (size 28 B) */
 __asm__(
     ".text\n"
@@ -6946,20 +6642,6 @@ __asm__(
     ".size func_0062D1CC, . - func_0062D1CC\n");
 
 /* 0x0062D1E4 — Single function call wrapper / thunk (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0062D1E4\n"
-    ".type func_0062D1E4, %function\n"
-    "func_0062D1E4:\n"
-    "    ldr r0, [r0, #476]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_0062D1F4\n"
-    "    b 0x632740\n"
-    ".L_0062D1F4:\n"
-    "    bx lr\n"
-    ".size func_0062D1E4, . - func_0062D1E4\n");
-
 /* 0x0062D854 — Local arithmetic/bitwise computation (size 32 B) */
 __asm__(
     ".text\n"
@@ -7667,20 +7349,6 @@ __asm__(
     ".size func_006399FC, . - func_006399FC\n");
 
 /* 0x00639CD4 — Single function call wrapper / thunk (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00639CD4\n"
-    ".type func_00639CD4, %function\n"
-    "func_00639CD4:\n"
-    "    ldr r0, [r0, #4]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_00639CE4\n"
-    "    b 0x1002e8\n"
-    ".L_00639CE4:\n"
-    "    bx lr\n"
-    ".size func_00639CD4, . - func_00639CD4\n");
-
 /* 0x00639E7C — Single field getter/setter or global read (size 20 B) */
 __asm__(
     ".text\n"
@@ -9134,20 +8802,6 @@ __asm__(
 
 
 /* 0x00647534 — Single function call wrapper / thunk (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00647534\n"
-    ".type func_00647534, %function\n"
-    "func_00647534:\n"
-    "    ldr r0, [r0]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_00647544\n"
-    "    b 0x647b60\n"
-    ".L_00647544:\n"
-    "    bx lr\n"
-    ".size func_00647534, . - func_00647534\n");
-
 /* 0x006478D4 — Local arithmetic/bitwise computation (size 32 B) */
 __asm__(
     ".text\n"
@@ -9231,20 +8885,6 @@ __asm__(
     ".size func_00649020, . - func_00649020\n");
 
 /* 0x0064903C — Single function call wrapper / thunk (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0064903C\n"
-    ".type func_0064903C, %function\n"
-    "func_0064903C:\n"
-    "    ldr r0, [r0, #12]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_0064904C\n"
-    "    b 0x65c9d8\n"
-    ".L_0064904C:\n"
-    "    bx lr\n"
-    ".size func_0064903C, . - func_0064903C\n");
-
 /* 0x0064905C — Local arithmetic/bitwise computation (size 32 B) */
 __asm__(
     ".text\n"
@@ -9285,35 +8925,7 @@ __asm__(
 
 
 /* 0x0064910C — Single function call wrapper / thunk (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0064910C\n"
-    ".type func_0064910C, %function\n"
-    "func_0064910C:\n"
-    "    ldr r0, [r0]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_0064911C\n"
-    "    b 0x65dfc0\n"
-    ".L_0064911C:\n"
-    "    bx lr\n"
-    ".size func_0064910C, . - func_0064910C\n");
-
 /* 0x00649154 — Single function call wrapper / thunk (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00649154\n"
-    ".type func_00649154, %function\n"
-    "func_00649154:\n"
-    "    ldr r0, [r0, #24]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_00649164\n"
-    "    b 0x668940\n"
-    ".L_00649164:\n"
-    "    bx lr\n"
-    ".size func_00649154, . - func_00649154\n");
-
 /* 0x00649708 — Local arithmetic/bitwise computation (size 32 B) */
 __asm__(
     ".text\n"
@@ -9413,18 +9025,6 @@ __asm__(
     ".size func_0064B838, . - func_0064B838\n");
 
 /* 0x0064B84C — Moderate caller (2 subcalls) (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0064B84C\n"
-    ".type func_0064B84C, %function\n"
-    "func_0064B84C:\n"
-    "    add r0, r0, #4\n"
-    "    push {r4, lr}\n"
-    "    bl func_006ECFD4\n"
-    "    pop {r4, pc}\n"
-    ".size func_0064B84C, . - func_0064B84C\n");
-
 /* 0x0064B85C — Local arithmetic/bitwise computation (size 36 B) */
 __asm__(
     ".text\n"
@@ -10002,20 +9602,6 @@ __asm__(
     ".size func_006523E4, . - func_006523E4\n");
 
 /* 0x0065240C — Single function call wrapper / thunk (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0065240C\n"
-    ".type func_0065240C, %function\n"
-    "func_0065240C:\n"
-    "    ldr r0, [r0, #4]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_0065241C\n"
-    "    b 0x63090c\n"
-    ".L_0065241C:\n"
-    "    bx lr\n"
-    ".size func_0065240C, . - func_0065240C\n");
-
 /* 0x00652430 — Local arithmetic/bitwise computation (size 28 B) */
 __asm__(
     ".text\n"
@@ -10815,19 +10401,6 @@ __asm__(
     ".size func_0065DBF8, . - func_0065DBF8\n");
 
 /* 0x0065E090 — Moderate caller (2 subcalls) (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0065E090\n"
-    ".type func_0065E090, %function\n"
-    "func_0065E090:\n"
-    "    push {r4, lr}\n"
-    "    bl func_0065DE84\n"
-    "    cmp r0, #0\n"
-    "    movne r0, #1\n"
-    "    pop {r4, pc}\n"
-    ".size func_0065E090, . - func_0065E090\n");
-
 /* 0x0065E658 — implemented in src/engine/core/func_0065E658.c */
 
 /* 0x0065E668 — Single field getter/setter or global read (size 16 B) */
@@ -11913,47 +11486,8 @@ __asm__(
     ".size func_00673630, . - func_00673630\n");
 
 /* 0x00673A8C — Moderate caller (2 subcalls) (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00673A8C\n"
-    ".type func_00673A8C, %function\n"
-    "func_00673A8C:\n"
-    "    push {r4, lr}\n"
-    "    bl func_006745A0\n"
-    "    cmp r0, #0\n"
-    "    movne r0, #1\n"
-    "    pop {r4, pc}\n"
-    ".size func_00673A8C, . - func_00673A8C\n");
-
 /* 0x00673AB0 — Moderate caller (2 subcalls) (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00673AB0\n"
-    ".type func_00673AB0, %function\n"
-    "func_00673AB0:\n"
-    "    push {r4, lr}\n"
-    "    bl func_006745D8\n"
-    "    cmp r0, #0\n"
-    "    movne r0, #1\n"
-    "    pop {r4, pc}\n"
-    ".size func_00673AB0, . - func_00673AB0\n");
-
 /* 0x00673B0C — Moderate caller (2 subcalls) (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00673B0C\n"
-    ".type func_00673B0C, %function\n"
-    "func_00673B0C:\n"
-    "    push {r4, lr}\n"
-    "    bl func_00674620\n"
-    "    cmp r0, #0\n"
-    "    movne r0, #1\n"
-    "    pop {r4, pc}\n"
-    ".size func_00673B0C, . - func_00673B0C\n");
-
 /* 0x00673B20 — Moderate caller (3 subcalls) (size 32 B) */
 __asm__(
     ".text\n"
@@ -12021,19 +11555,6 @@ __asm__(
     ".size func_00673B98, . - func_00673B98\n");
 
 /* 0x00673BB0 — Moderate caller (2 subcalls) (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00673BB0\n"
-    ".type func_00673BB0, %function\n"
-    "func_00673BB0:\n"
-    "    push {r4, lr}\n"
-    "    bl func_00674658\n"
-    "    cmp r0, #0\n"
-    "    movne r0, #1\n"
-    "    pop {r4, pc}\n"
-    ".size func_00673BB0, . - func_00673BB0\n");
-
 /* 0x00673CBC — Moderate caller (3 subcalls) (size 36 B) */
 __asm__(
     ".text\n"
@@ -12054,21 +11575,6 @@ __asm__(
     ".size func_00673CBC, . - func_00673CBC\n");
 
 /* 0x00673D24 — Single function call wrapper / thunk (size 24 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00673D24\n"
-    ".type func_00673D24, %function\n"
-    "func_00673D24:\n"
-    "    cmp r1, #0\n"
-    "    moveq r0, #0\n"
-    "    beq .L_00673D38\n"
-    "    ldr r0, [pc, #4]\n"
-    "    b 0x131c24\n"
-    ".L_00673D38:\n"
-    "    bx lr\n"
-    ".size func_00673D24, . - func_00673D24\n");
-
 /* 0x00673D74 — Moderate caller (2 subcalls) (size 24 B) */
 __asm__(
     ".text\n"
@@ -12085,37 +11591,7 @@ __asm__(
     ".size func_00673D74, . - func_00673D74\n");
 
 /* 0x00673D9C — Single function call wrapper / thunk (size 24 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00673D9C\n"
-    ".type func_00673D9C, %function\n"
-    "func_00673D9C:\n"
-    "    cmp r1, #0\n"
-    "    moveq r0, #0\n"
-    "    beq .L_00673DB0\n"
-    "    ldr r0, [pc, #4]\n"
-    "    b 0x22fe68\n"
-    ".L_00673DB0:\n"
-    "    bx lr\n"
-    ".size func_00673D9C, . - func_00673D9C\n");
-
 /* 0x00673DDC — Single function call wrapper / thunk (size 24 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00673DDC\n"
-    ".type func_00673DDC, %function\n"
-    "func_00673DDC:\n"
-    "    cmp r1, #0\n"
-    "    moveq r0, #0\n"
-    "    beq .L_00673DF0\n"
-    "    ldr r0, [pc, #4]\n"
-    "    b 0x131f08\n"
-    ".L_00673DF0:\n"
-    "    bx lr\n"
-    ".size func_00673DDC, . - func_00673DDC\n");
-
 /* 0x00673DF8 — Moderate caller (3 subcalls) (size 36 B) */
 __asm__(
     ".text\n"
@@ -12155,21 +11631,6 @@ __asm__(
     ".size func_00673E24, . - func_00673E24\n");
 
 /* 0x00673E74 — Single function call wrapper / thunk (size 24 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00673E74\n"
-    ".type func_00673E74, %function\n"
-    "func_00673E74:\n"
-    "    cmp r1, #0\n"
-    "    moveq r0, #0\n"
-    "    beq .L_00673E88\n"
-    "    ldr r0, [pc, #4]\n"
-    "    b 0x131fa0\n"
-    ".L_00673E88:\n"
-    "    bx lr\n"
-    ".size func_00673E74, . - func_00673E74\n");
-
 /* 0x00673F30 — Single function call wrapper / thunk (size 32 B) */
 __asm__(
     ".text\n"
@@ -12393,44 +11854,8 @@ __asm__(
     ".size func_00674CB4, . - func_00674CB4\n");
 
 /* 0x00674DE0 — Moderate caller (2 subcalls) (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00674DE0\n"
-    ".type func_00674DE0, %function\n"
-    "func_00674DE0:\n"
-    "    add r0, r0, #752\n"
-    "    push {r4, lr}\n"
-    "    bl func_0013C3CC\n"
-    "    pop {r4, pc}\n"
-    ".size func_00674DE0, . - func_00674DE0\n");
-
 /* 0x00674E58 — Moderate caller (2 subcalls) (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00674E58\n"
-    ".type func_00674E58, %function\n"
-    "func_00674E58:\n"
-    "    add r0, r0, #572\n"
-    "    push {r4, lr}\n"
-    "    bl func_0015152C\n"
-    "    pop {r4, pc}\n"
-    ".size func_00674E58, . - func_00674E58\n");
-
 /* 0x00674ED0 — Moderate caller (2 subcalls) (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00674ED0\n"
-    ".type func_00674ED0, %function\n"
-    "func_00674ED0:\n"
-    "    add r0, r0, #676\n"
-    "    push {r4, lr}\n"
-    "    bl func_0014BA00\n"
-    "    pop {r4, pc}\n"
-    ".size func_00674ED0, . - func_00674ED0\n");
-
 /* 0x00674F60 — Local arithmetic/bitwise computation (size 36 B) */
 __asm__(
     ".text\n"
@@ -12577,31 +12002,7 @@ __asm__(
     ".size func_00675188, . - func_00675188\n");
 
 /* 0x006751DC — Moderate caller (2 subcalls) (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006751DC\n"
-    ".type func_006751DC, %function\n"
-    "func_006751DC:\n"
-    "    add r0, r0, #836\n"
-    "    push {r4, lr}\n"
-    "    bl func_00171B14\n"
-    "    pop {r4, pc}\n"
-    ".size func_006751DC, . - func_006751DC\n");
-
 /* 0x00675254 — Moderate caller (2 subcalls) (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00675254\n"
-    ".type func_00675254, %function\n"
-    "func_00675254:\n"
-    "    add r0, r0, #704\n"
-    "    push {r4, lr}\n"
-    "    bl func_0013C4DC\n"
-    "    pop {r4, pc}\n"
-    ".size func_00675254, . - func_00675254\n");
-
 /* 0x006757B8 — Local arithmetic/bitwise computation (size 24 B) */
 __asm__(
     ".text\n"
@@ -13872,41 +13273,7 @@ __asm__(
     ".size func_006B8BB4, . - func_006B8BB4\n");
 
 /* 0x006DBF58 — Moderate caller (3 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006DBF58\n"
-    ".type func_006DBF58, %function\n"
-    "func_006DBF58:\n"
-    "    push {r4, lr}\n"
-    "    ldr r0, [r0, #12]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_006DBF74\n"
-    "    bl func_003E759C\n"
-    "    pop {r4, lr}\n"
-    "    b 0x2ff284\n"
-    ".L_006DBF74:\n"
-    "    pop {r4, pc}\n"
-    ".size func_006DBF58, . - func_006DBF58\n");
-
 /* 0x006DBFE8 — Moderate caller (3 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006DBFE8\n"
-    ".type func_006DBFE8, %function\n"
-    "func_006DBFE8:\n"
-    "    push {r4, lr}\n"
-    "    ldr r0, [r0, #12]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_006DC004\n"
-    "    bl func_00402324\n"
-    "    pop {r4, lr}\n"
-    "    b 0x13a168\n"
-    ".L_006DC004:\n"
-    "    pop {r4, pc}\n"
-    ".size func_006DBFE8, . - func_006DBFE8\n");
-
 /* 0x006DC09C — Moderate caller (2 subcalls) (size 16 B) */
 __asm__(
     ".text\n"
@@ -13921,167 +13288,14 @@ __asm__(
     ".size func_006DC09C, . - func_006DC09C\n");
 
 /* 0x006DC0AC — Moderate caller (3 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006DC0AC\n"
-    ".type func_006DC0AC, %function\n"
-    "func_006DC0AC:\n"
-    "    push {r4, lr}\n"
-    "    ldr r0, [r0, #12]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_006DC0C8\n"
-    "    bl func_00451D6C\n"
-    "    pop {r4, lr}\n"
-    "    b 0x13a168\n"
-    ".L_006DC0C8:\n"
-    "    pop {r4, pc}\n"
-    ".size func_006DC0AC, . - func_006DC0AC\n");
-
 /* 0x006DC0CC — Moderate caller (3 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006DC0CC\n"
-    ".type func_006DC0CC, %function\n"
-    "func_006DC0CC:\n"
-    "    push {r4, lr}\n"
-    "    ldr r0, [r0, #12]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_006DC0E8\n"
-    "    bl func_00452130\n"
-    "    pop {r4, lr}\n"
-    "    b 0x2ff284\n"
-    ".L_006DC0E8:\n"
-    "    pop {r4, pc}\n"
-    ".size func_006DC0CC, . - func_006DC0CC\n");
-
 /* 0x006DC0EC — Moderate caller (3 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006DC0EC\n"
-    ".type func_006DC0EC, %function\n"
-    "func_006DC0EC:\n"
-    "    push {r4, lr}\n"
-    "    ldr r0, [r0, #12]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_006DC108\n"
-    "    bl func_004589E8\n"
-    "    pop {r4, lr}\n"
-    "    b 0x13a168\n"
-    ".L_006DC108:\n"
-    "    pop {r4, pc}\n"
-    ".size func_006DC0EC, . - func_006DC0EC\n");
-
 /* 0x006DC33C — Moderate caller (3 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006DC33C\n"
-    ".type func_006DC33C, %function\n"
-    "func_006DC33C:\n"
-    "    push {r4, lr}\n"
-    "    ldr r0, [r0, #12]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_006DC358\n"
-    "    bl func_0049314C\n"
-    "    pop {r4, lr}\n"
-    "    b 0x2ff284\n"
-    ".L_006DC358:\n"
-    "    pop {r4, pc}\n"
-    ".size func_006DC33C, . - func_006DC33C\n");
-
 /* 0x006DC63C — Moderate caller (3 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006DC63C\n"
-    ".type func_006DC63C, %function\n"
-    "func_006DC63C:\n"
-    "    push {r4, lr}\n"
-    "    ldr r0, [r0, #12]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_006DC658\n"
-    "    bl func_004C328C\n"
-    "    pop {r4, lr}\n"
-    "    b 0x13a168\n"
-    ".L_006DC658:\n"
-    "    pop {r4, pc}\n"
-    ".size func_006DC63C, . - func_006DC63C\n");
-
 /* 0x006DC65C — Moderate caller (3 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006DC65C\n"
-    ".type func_006DC65C, %function\n"
-    "func_006DC65C:\n"
-    "    push {r4, lr}\n"
-    "    ldr r0, [r0, #12]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_006DC678\n"
-    "    bl func_004C987C\n"
-    "    pop {r4, lr}\n"
-    "    b 0x2ff284\n"
-    ".L_006DC678:\n"
-    "    pop {r4, pc}\n"
-    ".size func_006DC65C, . - func_006DC65C\n");
-
 /* 0x006DCD64 — Moderate caller (3 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006DCD64\n"
-    ".type func_006DCD64, %function\n"
-    "func_006DCD64:\n"
-    "    push {r4, lr}\n"
-    "    ldr r0, [r0, #12]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_006DCD80\n"
-    "    bl func_0059B4A0\n"
-    "    pop {r4, lr}\n"
-    "    b 0x2ff284\n"
-    ".L_006DCD80:\n"
-    "    pop {r4, pc}\n"
-    ".size func_006DCD64, . - func_006DCD64\n");
-
 /* 0x006DCDA0 — Moderate caller (3 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006DCDA0\n"
-    ".type func_006DCDA0, %function\n"
-    "func_006DCDA0:\n"
-    "    push {r4, lr}\n"
-    "    ldr r0, [r0, #12]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_006DCDBC\n"
-    "    bl func_005E6744\n"
-    "    pop {r4, lr}\n"
-    "    b 0x13a168\n"
-    ".L_006DCDBC:\n"
-    "    pop {r4, pc}\n"
-    ".size func_006DCDA0, . - func_006DCDA0\n");
-
 /* 0x006DCF6C — Moderate caller (3 subcalls) (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_006DCF6C\n"
-    ".type func_006DCF6C, %function\n"
-    "func_006DCF6C:\n"
-    "    push {r4, lr}\n"
-    "    ldr r0, [r0, #12]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_006DCF88\n"
-    "    bl func_005EB2D4\n"
-    "    pop {r4, lr}\n"
-    "    b 0x13a168\n"
-    ".L_006DCF88:\n"
-    "    pop {r4, pc}\n"
-    ".size func_006DCF6C, . - func_006DCF6C\n");
-
 /* 0x006DEAB4 — Single function call wrapper / thunk (size 32 B) */
 
 

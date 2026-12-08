@@ -1146,34 +1146,7 @@ __asm__(
     ".size func_001140C8, . - func_001140C8\n");
 
 /* 0x001141C4 — Moderate caller (2 subcalls) (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001141C4\n"
-    ".type func_001141C4, %function\n"
-    "func_001141C4:\n"
-    "    add r0, r0, #1488\n"
-    "    push {r4, lr}\n"
-    "    bl func_0012CB84\n"
-    "    mov r0, #1\n"
-    "    pop {r4, pc}\n"
-    ".size func_001141C4, . - func_001141C4\n");
-
 /* 0x00114284 — Single function call wrapper / thunk (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00114284\n"
-    ".type func_00114284, %function\n"
-    "func_00114284:\n"
-    "    ldr r0, [r0, #3136]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_00114284_00114294\n"
-    "    b 0x125d24\n"
-    ".L_func_00114284_00114294:\n"
-    "    bx lr\n"
-    ".size func_00114284, . - func_00114284\n");
-
 /* 0x001142C8 — Complex caller (3 calls, vtable) (size 104 B) */
 __asm__(
     ".text\n"
@@ -11578,21 +11551,6 @@ __asm__(
     ".size func_0011EE08, . - func_0011EE08\n");
 
 /* 0x0011EE3C — Single function call wrapper / thunk (size 24 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0011EE3C\n"
-    ".type func_0011EE3C, %function\n"
-    "func_0011EE3C:\n"
-    "    cmp r1, #0\n"
-    "    moveq r0, #0\n"
-    "    beq .L_func_0011EE3C_0011EE50\n"
-    "    ldr r0, [pc, #4]\n"
-    "    b 0x121210\n"
-    ".L_func_0011EE3C_0011EE50:\n"
-    "    bx lr\n"
-    ".size func_0011EE3C, . - func_0011EE3C\n");
-
 /* 0x0011EE58 — Complex caller (4 calls) (size 80 B) */
 __asm__(
     ".text\n"

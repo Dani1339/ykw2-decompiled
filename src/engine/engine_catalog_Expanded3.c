@@ -1936,21 +1936,6 @@ __asm__(
     ".size func_0012C1C4, . - func_0012C1C4\n");
 
 /* 0x0012C428 — Single function call wrapper / thunk (size 24 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0012C428\n"
-    ".type func_0012C428, %function\n"
-    "func_0012C428:\n"
-    "    cmp r1, #0\n"
-    "    moveq r0, #0\n"
-    "    beq .L_func_0012C428_0012C43C\n"
-    "    ldr r0, [pc, #4]\n"
-    "    b 0x131bcc\n"
-    ".L_func_0012C428_0012C43C:\n"
-    "    bx lr\n"
-    ".size func_0012C428, . - func_0012C428\n");
-
 /* 0x0012C450 — Moderate caller (2 subcalls) (size 36 B) */
 __asm__(
     ".text\n"
@@ -19589,19 +19574,6 @@ __asm__(
 /* 0x0014005C — implemented in src/engine/core/func_0014005C.c */
 
 /* 0x001400DC — Moderate caller (2 subcalls) (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001400DC\n"
-    ".type func_001400DC, %function\n"
-    "func_001400DC:\n"
-    "    push {r4, lr}\n"
-    "    bl func_00153AEC\n"
-    "    cmp r0, #0\n"
-    "    movne r0, #1\n"
-    "    pop {r4, pc}\n"
-    ".size func_001400DC, . - func_001400DC\n");
-
 /* 0x001400F0 — Complex caller (8 calls) (size 292 B) */
 __asm__(
     ".text\n"

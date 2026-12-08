@@ -16,14 +16,16 @@ Progress is split into categories so that extracted assembly stubs are never cou
 
 | Category | Count | Progress | Meaning |
 | :--- | :---: | :---: | :--- |
-| **Decompiled C/C++ (Functions)** | **22030** / 22,030 (100.00%) | `████████████████████` | Functions implemented in C/C++ and verified byte-exact |
-| **Total Binary Code Covered** | **5,554,551 B** / 6,238,892 B (89.0310%) | `█████████████████░░░` | Unique C/C++ bytes vs total executable `.text` (71.7889% of `7,737,344 B` binary) |
+| **Hand-written C/C++ (byte-exact)** | **2429** / 22,030 (11.03%) | `██░░░░░░░░░░░░░░░░░░` | Functions reconstructed as real C/C++ and verified byte-exact (75,600 B) |
+| **Exact byte streams (`__asm__` fallback)** | **19601** / 22,030 (88.97%) | `█████████████████░░░` | Functions preserved as exact `.word` streams when no available compiler reproduces their codegen (5,479,043 B) |
+| **Catalog matched (real C + streams)** | **22030** / 22,030 (100.00%) | `████████████████████` | Manifest coverage; includes byte-exact stream fallbacks |
+| **Total Binary Code Covered** | **5,554,603 B** / 6,238,892 B (89.0319%) | `█████████████████░░░` | Unique matched bytes vs total executable `.text` (71.7895% of `7,737,344 B` binary) |
 | **Assembly Stubs (`.s` extracted)** | **0** / 22,030 (0.00%) | — | Split stubs for building & progressive replacement (0 B / 0.0000%) |
-| **Build Coverage (C/C++ + ASM Stubs)** | **22030** / 22,030 (100.00%) | `████████████████████` | Combined unique C/C++ & assembly bytes matching `code.raw.bin` (5,554,551 B / 89.0310%) |
+| **Build Coverage (real C + streams)** | **22030** / 22,030 (100.00%) | `████████████████████` | Combined unique C/C++ & stream bytes matching `code.raw.bin` (5,554,603 B / 89.0319%) |
 | **Overlapping catalog bytes (deduplicated)** | **40 B** | — | Shared by overlapping ranges; counted once in coverage |
-| **Layer 1: Nintendo CTR-SDK (`src/ctr/`)** | **4015** C matched + **0** stubs | — | CRT startup, `svc`, `nn::os`, `nn::y2r`, `nn::nex`, `nn::dsp` |
-| **Layer 2: Level-5 Engine (`src/engine/`)** | **7358** C matched + **0** stubs | — | `lfw` base classes, `lfwCLoop`, `lxp`, `gds` |
-| **Layer 3: Yo-kai Watch 2 Game (`src/game/`)** | **10657** C matched + **0** stubs | — | `ywCLoop*` state machines, battle, RPG entities |
+| **Layer 1: Nintendo CTR-SDK (`src/ctr/`)** | **468** C real + **3547** streams | — | CRT startup, `svc`, `nn::os`, `nn::y2r`, `nn::nex`, `nn::dsp` |
+| **Layer 2: Level-5 Engine (`src/engine/`)** | **752** C real + **6606** streams | — | `lfw` base classes, `lfwCLoop`, `lxp`, `gds` |
+| **Layer 3: Yo-kai Watch 2 Game (`src/game/`)** | **1209** C real + **9448** streams | — | `ywCLoop*` state machines, battle, RPG entities |
 | **Cataloged in Manifest** | **22030** / 22,030 | `████████████████████` | Functions actively tracked across `src/` and `scratches/` |
 | **Executable Size (`.text`)** | 6,238,892 B | — | Exact code segment size from NCCH ExHeader (EU `00040000001B2900`) |
 | **Full Binary Image (`code.raw.bin`)** | 7,737,344 B | — | Decompressed CXI `.code` image (`.text` + `.rodata` + `.data`) |
@@ -44,9 +46,16 @@ pie showData
 
 ```mermaid
 pie showData
+    title Composición del catálogo
+    "C real" : 2429
+    "Streams __asm__" : 19601
+```
+
+```mermaid
+pie showData
     title Cobertura de bytes de .text
-    "Cubierto" : 5554551
-    "Pendiente" : 684341
+    "Cubierto" : 5554603
+    "Pendiente" : 684289
 ```
 
 > Los gráficos y las barras se regeneran automáticamente con `make progress`.

@@ -3019,3 +3019,80 @@ $(ARMCC504_BATCH136_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# ARMCC 5.04 -O3 wrappers (batch 137)
+ARMCC504_BATCH137_OBJS := build/src/game/core/func_00114284.o build/src/ctr/nn_cecd/func_002E53C0.o build/src/ctr/nn_cecd/func_002E53D4.o build/src/game/core/func_00397914.o build/src/game/core/func_003E2068.o build/src/game/core/func_003E26B4.o build/src/game/core/func_00456794.o build/src/game/core/func_004569C8.o build/src/game/core/func_004569DC.o build/src/game/core/func_004569F0.o build/src/game/core/func_00456D54.o build/src/game/core/func_00456DD0.o build/src/game/core/func_00456DE4.o build/src/game/core/func_00456E70.o build/src/game/core/func_00456F70.o build/src/game/core/func_00457054.o build/src/game/core/func_00457234.o build/src/game/core/func_004572A8.o build/src/game/core/func_00457548.o build/src/game/core/func_0045755C.o build/src/game/core/func_00457598.o build/src/game/core/func_00457700.o build/src/game/core/func_00457844.o build/src/game/core/func_00457858.o build/src/game/core/func_00458070.o build/src/game/core/func_00458144.o build/src/game/core/func_00458158.o build/src/game/core/func_00458290.o build/src/game/core/func_004583B4.o build/src/game/core/func_004586F4.o build/src/game/core/func_00458784.o build/src/game/core/func_00458798.o build/src/game/core/func_004BC91C.o build/src/engine/core/func_0062D1E4.o build/src/engine/core/func_00639CD4.o build/src/engine/core/func_0063FDB4.o build/src/engine/core/func_00647534.o build/src/engine/core/func_0064900C.o build/src/engine/core/func_0064903C.o build/src/engine/core/func_006490C4.o build/src/engine/core/func_0064910C.o build/src/engine/core/func_00649154.o build/src/engine/core/func_0065240C.o
+$(ARMCC504_BATCH137_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# ARMCC 5.04 -O3 wrappers (batch 138)
+ARMCC504_BATCH138_OBJS := build/src/game/core/func_0011EE3C.o build/src/engine/lxp/func_0012C428.o build/src/engine/lxp/func_0012C490.o build/src/game/core/func_00391DA0.o build/src/game/core/func_00391DE8.o build/src/game/core/func_00391F10.o build/src/game/core/func_00391F30.o build/src/game/core/func_00391F50.o build/src/game/core/func_00392058.o build/src/game/core/func_003920A0.o build/src/game/core/func_003920C0.o build/src/game/core/func_003920E8.o build/src/game/core/func_003921E0.o build/src/game/core/func_00392378.o build/src/game/core/func_003924A8.o build/src/game/core/func_003B3710.o build/src/game/core/func_003B63B0.o build/src/engine/core/func_00673D24.o build/src/engine/core/func_00673D9C.o build/src/engine/core/func_00673DDC.o build/src/engine/core/func_00673E74.o
+$(ARMCC504_BATCH138_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# ARMCC 5.04 -O3 wrappers (batch 139)
+ARMCC504_BATCH139_OBJS := build/src/engine/lxp/func_0012C478.o build/src/engine/lxp/func_0012C4AC.o build/src/game/core/func_0015C460.o build/src/engine/core/func_00673DB8.o build/src/engine/core/func_00673E5C.o build/src/engine/core/func_00673EBC.o build/src/engine/core/func_00673EC8.o build/src/engine/core/func_00673FC0.o build/src/engine/core/func_00673FD8.o build/src/engine/core/func_006743B8.o
+$(ARMCC504_BATCH139_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# ARMCC 5.04 -O3 wrappers (batch 140)
+ARMCC504_BATCH140_OBJS := build/src/engine/lxp/func_00130D38.o build/src/engine/core/func_0013C4B8.o build/src/game/core/func_0015362C.o build/src/game/core/func_0015364C.o build/src/game/core/func_0015366C.o build/src/game/core/func_0015368C.o build/src/game/core/func_001536E4.o build/src/game/core/func_001CE5D8.o build/src/game/core/func_001CE5F8.o build/src/game/core/func_001CE618.o build/src/game/core/func_001CE638.o build/src/game/core/func_001DDAEC.o build/src/game/core/func_001DDB0C.o build/src/game/core/func_001FBA00.o build/src/engine/lxp/func_002298EC.o build/src/game/core/func_00267C14.o build/src/game/core/func_002682E8.o build/src/ctr/nn_cecd/func_002BC390.o build/src/ctr/nn_cecd/func_002EFD30.o build/src/ctr/nn_nex/func_00340858.o build/src/ctr/nn_nex/func_00340878.o build/src/game/core/func_0055DC54.o build/src/engine/core/func_0059B4D0.o build/src/engine/core/func_005F6DCC.o build/src/engine/core/func_005F86FC.o build/src/engine/core/func_005F87B8.o build/src/engine/core/func_0061B0F0.o build/src/engine/core/func_00621270.o build/src/engine/core/func_006212E8.o build/src/engine/core/func_00621624.o build/src/engine/core/func_00621630.o build/src/engine/core/func_00621710.o build/src/engine/core/func_0062177C.o build/src/engine/core/func_006220C0.o build/src/engine/core/func_006220D0.o build/src/engine/core/func_006220E0.o build/src/engine/core/func_006220F8.o build/src/engine/core/func_00622108.o build/src/engine/core/func_00622328.o build/src/engine/core/func_00622338.o build/src/engine/core/func_00622348.o build/src/engine/core/func_00624AD4.o build/src/engine/core/func_00624D74.o build/src/engine/core/func_0064B84C.o build/src/engine/core/func_00674DE0.o build/src/engine/core/func_00674E58.o build/src/engine/core/func_00674ED0.o build/src/engine/core/func_006751DC.o build/src/engine/core/func_00675254.o
+$(ARMCC504_BATCH140_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# ARMCC 5.04 -O3 wrappers (batch 141)
+ARMCC504_BATCH141_OBJS := build/src/game/core/func_001141C4.o build/src/game/core/func_0012011C.o build/src/engine/core/func_001400DC.o build/src/game/core/func_0014695C.o build/src/engine/lxp/func_00213AB4.o build/src/engine/lxp/func_00213D14.o build/src/engine/lxp/func_00213D30.o build/src/engine/lxp/func_00214A64.o build/src/engine/lxp/func_00214A80.o build/src/engine/lxp/func_00214A9C.o build/src/engine/lxp/func_00214F50.o build/src/engine/lxp/func_0021526C.o build/src/engine/lxp/func_00215288.o build/src/engine/lxp/func_002152E4.o build/src/engine/lxp/func_002153C0.o build/src/engine/lxp/func_002153DC.o build/src/engine/lxp/func_002153F8.o build/src/engine/lxp/func_002154AC.o build/src/engine/lxp/func_002154C8.o build/src/engine/lxp/func_002154E4.o build/src/engine/lxp/func_00215550.o build/src/engine/lxp/func_0021556C.o build/src/engine/lxp/func_00215588.o build/src/engine/lxp/func_002155A4.o build/src/engine/lxp/func_002155C0.o build/src/engine/lxp/func_002155DC.o build/src/engine/lxp/func_0021563C.o build/src/engine/lxp/func_00215658.o build/src/engine/lxp/func_00215674.o build/src/engine/lxp/func_00215690.o build/src/engine/lxp/func_002156F0.o build/src/engine/lxp/func_0021570C.o build/src/engine/lxp/func_00215728.o build/src/engine/lxp/func_00215744.o build/src/engine/lxp/func_00215770.o build/src/engine/lxp/func_0021578C.o build/src/ctr/nn_nex/func_00368898.o build/src/ctr/nn_nex/func_003689A4.o build/src/ctr/nn_nex/func_003689FC.o build/src/ctr/nn_nex/func_00368A18.o build/src/ctr/nn_nex/func_00368A34.o build/src/ctr/nn_nex/func_00368A98.o build/src/ctr/nn_nex/func_00368AB4.o build/src/ctr/nn_nex/func_00368AD0.o build/src/ctr/nn_nex/func_00368F34.o build/src/game/core/func_0037B960.o build/src/game/core/func_0037BA24.o build/src/game/core/func_0037BA40.o build/src/game/core/func_0037BC90.o build/src/game/core/func_0037C004.o build/src/game/core/func_0037C020.o build/src/game/core/func_0037C340.o build/src/game/core/func_00502FEC.o build/src/game/core/func_005041C8.o build/src/game/core/func_00529498.o build/src/game/core/func_00540244.o build/src/game/core/func_00540258.o build/src/engine/core/func_006278A0.o build/src/engine/core/func_00627B34.o build/src/engine/core/func_00627C4C.o build/src/engine/core/func_00627C68.o build/src/engine/core/func_00627DC8.o build/src/engine/core/func_00627E00.o build/src/engine/core/func_00627E9C.o build/src/engine/core/func_00627EB8.o build/src/engine/core/func_00627FEC.o build/src/engine/core/func_00628074.o build/src/engine/core/func_00628090.o build/src/engine/core/func_006280AC.o build/src/engine/core/func_0065E090.o build/src/engine/core/func_00673A8C.o build/src/engine/core/func_00673AB0.o build/src/engine/core/func_00673B0C.o build/src/engine/core/func_00673BB0.o build/src/engine/core/func_006DBF58.o build/src/engine/core/func_006DBFE8.o build/src/engine/core/func_006DC0AC.o build/src/engine/core/func_006DC0CC.o build/src/engine/core/func_006DC0EC.o build/src/engine/core/func_006DC33C.o build/src/engine/core/func_006DC63C.o build/src/engine/core/func_006DC65C.o build/src/engine/core/func_006DCD64.o build/src/engine/core/func_006DCDA0.o build/src/engine/core/func_006DCF6C.o
+$(ARMCC504_BATCH141_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# ARMCC 5.04 -O3 wrappers (batch 142)
+ARMCC504_BATCH142_OBJS := build/src/engine/lxp/func_0023C9F0.o build/src/engine/lxp/func_0023CA14.o build/src/engine/lxp/func_0023CA38.o build/src/engine/lxp/func_0023CA8C.o build/src/ctr/nn_cecd/func_002C0DAC.o build/src/ctr/nn_cecd/func_002C0E04.o build/src/ctr/nn_cecd/func_002C0E2C.o build/src/ctr/nn_nex/func_00342204.o build/src/ctr/nn_nex/func_00342D8C.o build/src/ctr/nn_nex/func_00362900.o build/src/ctr/nn_nex/func_00368848.o build/src/game/core/func_0040D9D0.o build/src/game/core/func_0040E6BC.o build/src/game/core/func_0041101C.o build/src/game/core/func_0041A390.o build/src/game/core/func_004875FC.o build/src/game/core/func_004DC068.o build/src/game/core/func_0051EBA0.o
+$(ARMCC504_BATCH142_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
+
+# ARMCC 5.04 -O3 wrappers (batch 143)
+ARMCC504_BATCH143_OBJS := build/src/game/core/func_00391D80.o build/src/game/core/func_00391FD0.o build/src/game/core/func_00392038.o build/src/game/core/func_00392190.o build/src/game/core/func_0055CF88.o build/src/game/core/func_0055CFAC.o build/src/game/core/func_0055CFF0.o build/src/engine/core/func_0059ACB8.o build/src/engine/core/func_0059AD94.o build/src/engine/core/func_0059ADB4.o
+$(ARMCC504_BATCH143_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

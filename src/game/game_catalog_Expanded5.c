@@ -8553,25 +8553,6 @@ __asm__(
     ".size func_00391C88, . - func_00391C88\n");
 
 /* 0x00391DA0 — Single function call wrapper / thunk (size 40 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00391DA0\n"
-    ".type func_00391DA0, %function\n"
-    "func_00391DA0:\n"
-    "    mov r1, r0\n"
-    "    ldr r0, [pc, #16]\n"
-    "    ldr r0, [r0]\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_00391DA0_00391DB8\n"
-    "    b 0x263708\n"
-    ".L_func_00391DA0_00391DB8:\n"
-    "    bx lr\n"
-    "    .word 0x0081580C\n"
-    "    mov r1, r0\n"
-    "    ldr r0, [pc, #20]\n"
-    ".size func_00391DA0, . - func_00391DA0\n");
-
 /* 0x00391E60 — Moderate caller (2 subcalls) (size 52 B) */
 __asm__(
     ".text\n"

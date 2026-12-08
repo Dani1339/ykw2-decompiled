@@ -627,19 +627,6 @@ __asm__(
     ".size func_0011FCFC, . - func_0011FCFC\n");
 
 /* 0x0012011C — Moderate caller (2 subcalls) (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0012011C\n"
-    ".type func_0012011C, %function\n"
-    "func_0012011C:\n"
-    "    add r0, r0, #1488\n"
-    "    push {r4, lr}\n"
-    "    bl func_0014E648\n"
-    "    mov r0, #1\n"
-    "    pop {r4, pc}\n"
-    ".size func_0012011C, . - func_0012011C\n");
-
 /* 0x0012078C — Complex caller (10 calls) (size 152 B) */
 __asm__(
     ".text\n"

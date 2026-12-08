@@ -185,18 +185,6 @@ __asm__(
 
 
 /* 0x002BC390 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002BC390\n"
-    ".type func_002BC390, %function\n"
-    "func_002BC390:\n"
-    "    mov r1, #0\n"
-    "    mov r2, r1\n"
-    "    stm r0, {r1, r2}\n"
-    "    bx lr\n"
-    ".size func_002BC390, . - func_002BC390\n");
-
 /* 0x002BCA48 — Constant return stub or leaf identity (size 4 B) */
 __asm__(
     ".text\n"
@@ -354,18 +342,6 @@ __asm__(
 
 
 /* 0x002EFD30 — Moderate caller (2 subcalls) (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002EFD30\n"
-    ".type func_002EFD30, %function\n"
-    "func_002EFD30:\n"
-    "    add r0, r0, #76\n"
-    "    push {r4, lr}\n"
-    "    bl func_006F1ACC\n"
-    "    pop {r4, pc}\n"
-    ".size func_002EFD30, . - func_002EFD30\n");
-
 /* 0x002F4344 — Single field getter/setter or global read (size 16 B) */
 
 
@@ -1277,19 +1253,6 @@ __asm__(
     ".size func_0033EAB8, . - func_0033EAB8\n");
 
 /* 0x00340858 — Single function call wrapper / thunk (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00340858\n"
-    ".type func_00340858, %function\n"
-    "func_00340858:\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_00340858_00340864\n"
-    "    b 0x5ede98\n"
-    ".L_func_00340858_00340864:\n"
-    "    bx lr\n"
-    ".size func_00340858, . - func_00340858\n");
-
 /* 0x00340868 — Moderate caller (2 subcalls) (size 16 B) */
 __asm__(
     ".text\n"
@@ -1304,19 +1267,6 @@ __asm__(
     ".size func_00340868, . - func_00340868\n");
 
 /* 0x00340878 — Single function call wrapper / thunk (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00340878\n"
-    ".type func_00340878, %function\n"
-    "func_00340878:\n"
-    "    cmp r0, #0\n"
-    "    beq .L_func_00340878_00340884\n"
-    "    b 0x5ede98\n"
-    ".L_func_00340878_00340884:\n"
-    "    bx lr\n"
-    ".size func_00340878, . - func_00340878\n");
-
 /* 0x003409D8 — Single field getter/setter or global read (size 12 B) */
 __asm__(
     ".text\n"

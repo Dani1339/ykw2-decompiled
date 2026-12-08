@@ -462,17 +462,6 @@ __asm__(
 /* 0x0015BD48 — implemented in src/game/core/func_0015BD48.c */
 
 /* 0x0015C460 — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0015C460\n"
-    ".type func_0015C460, %function\n"
-    "func_0015C460:\n"
-    "    ldr r0, [pc]\n"
-    "    b 0x16c130\n"
-    "    .word 0x0088A85C\n"
-    ".size func_0015C460, . - func_0015C460\n");
-
 /* 0x0015E1AC — Single field getter/setter or global read (size 12 B) */
 __asm__(
     ".text\n"
@@ -1111,18 +1100,6 @@ __asm__(
     ".size func_001F975C, . - func_001F975C\n");
 
 /* 0x001FBA00 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001FBA00\n"
-    ".type func_001FBA00, %function\n"
-    "func_001FBA00:\n"
-    "    vldr s0, [pc, #8]\n"
-    "    vstr s0, [r0]\n"
-    "    vstr s0, [r0, #4]\n"
-    "    bx lr\n"
-    ".size func_001FBA00, . - func_001FBA00\n");
-
 /* 0x001FC048 — implemented in src/game/core/func_001FC048.c */
 
 /* 0x001FC07C — Constant return stub or leaf identity (size 8 B) */
@@ -1279,30 +1256,7 @@ __asm__(
     ".size func_002661A8, . - func_002661A8\n");
 
 /* 0x00267C14 — Moderate caller (2 subcalls) (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00267C14\n"
-    ".type func_00267C14, %function\n"
-    "func_00267C14:\n"
-    "    add r0, r0, #900\n"
-    "    push {r4, lr}\n"
-    "    bl func_00171938\n"
-    "    pop {r4, pc}\n"
-    ".size func_00267C14, . - func_00267C14\n");
-
 /* 0x002682E8 — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002682E8\n"
-    ".type func_002682E8, %function\n"
-    "func_002682E8:\n"
-    "    add r0, r0, #4096\n"
-    "    add r0, r0, #380\n"
-    "    b 0x141244\n"
-    ".size func_002682E8, . - func_002682E8\n");
-
 /* 0x00273110 — Moderate caller (2 subcalls) (size 16 B) */
 __asm__(
     ".text\n"
@@ -1927,17 +1881,6 @@ __asm__(
     ".size func_0055D590, . - func_0055D590\n");
 
 /* 0x0055DC54 — Single function call wrapper / thunk (size 12 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0055DC54\n"
-    ".type func_0055DC54, %function\n"
-    "func_0055DC54:\n"
-    "    add r0, r0, #5120\n"
-    "    add r0, r0, #852\n"
-    "    b 0x3d89ac\n"
-    ".size func_0055DC54, . - func_0055DC54\n");
-
 /* 0x0055E470 — Constant return stub or leaf identity (size 8 B) */
 __asm__(
     ".text\n"

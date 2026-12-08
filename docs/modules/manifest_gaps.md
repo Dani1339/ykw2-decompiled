@@ -1508,3 +1508,37 @@ python3 tools/audit_manifest_gaps.py --min-gap 64 --limit 60
 
 El CSV resultante tiene: `address`, `gap_start`, `gap_size`, `pattern`,
 `words`, `previous_symbol`, `next_symbol`.
+
+---
+
+## Fase 2 — de-streaming a C real (2026-12-08)
+
+Con el catálogo cerrado al 100 % (22.030/22.030), arranca la Fase 2: sustituir los streams `__asm__` (`.word` con anotación `@ 0xADDRESS:`) por C reconstruido y verificado byte-exacto. La métrica honesta se añadió a `tools/audit_progress.py` y al README:
+
+- **C real:** 2.429 funciones (75.600 B) — 11,03 %.
+- **Streams `__asm__`:** 19.601 funciones (5.479.043 B) — 88,97 %.
+- `make check`: 22.030 decompiled, 0 assembly stubs, 0 regressed.
+
+### Batches 137–143 (236 funciones)
+
+| Batch | Funciones | Patrón dominante |
+| :---: | ---: | :--- |
+| 137 | 43 | `s32 v = p[N]; if (v) return f(v); return 0;` |
+| 138 | 21 | global + tail-call condicional |
+| 139 | 10 | thunks `ldr r0,=global; b func` |
+| 140 | 49 | `*(s64*)p = 0`, extractores de bit, cero de floats, getter de tabla global |
+| 141 | 85 | clúster `p[0x18F]` (arity r1/r2/r3/ip), test de signo, cadena de llamadas |
+| 142 | 18 | `tst` global, release con `svc 0x23`, estado, clear, tabla |
+| 143 | 10 | guardas globales + tail-call, guard-call con constante, tail-call de 3 args |
+
+### Hallazgos
+
+- De los 500 streams restantes de ≤16 B, **308 son fragmentos, padding o solapamientos**, no funciones completas. Los `nop` (`E1A00000`) sueltos y las secuencias que acaban en `nop` son relleno de alineación o trozos de una función mayor; no se pueden expresar en C sin revisar los límites del manifiesto.
+- El clúster de 42 funciones `ldrb rX,[r0,#0x18F]; cmp rX,#N; ... ldr r0,[r0,#0x198]; b func; bx lr` se explica por el **número de argumentos**: 1→r1, 2→r2, 3→r3, 4→ip. La fuente pasa los argumentos extra al tail-call.
+- Varias funciones acaban en `bl` + `pop` en lugar de un tail-call porque el C original **no tiene `return`**; el valor devuelto es el que deja el calleado en r0. Se anota con un comentario en el archivo.
+- Los literales inmediatos que caen fuera del tamaño de manifiesto se incorporan subiendo `size` al tamaño real del símbolo, siempre que el hueco no pise la siguiente entrada (batches 138 y 140).
+- Siguen sin C reproducible las familias con `mov r1,r0; ldrb r0,[r1,#off]`, los wrappers `mov r4,r0; mov r0,r4`, los `mov pc,lr` y el inicializador de cuatro campos con `push {r4-r6,lr}`. Parecen ensamblador manual o código compilado con flags no disponibles.
+
+### Próximo paso
+
+Seguir con los clústeres completos de 17–80 B: comparadores, getters/setters de campos, guardas globales, llamadas encadenadas y máquinas de estado pequeñas. Cada lote se valida con `make check` (0 regresiones) y `make quality` antes de integrarse.

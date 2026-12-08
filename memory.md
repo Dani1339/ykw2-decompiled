@@ -2,6 +2,7 @@
 
 > **Última actualización:** 2026-12-08
 > **Estado:** **22.030 / 22.030 = 100,00 %** (0 stubs, 0 regresiones locales); catálogo completo.
+> **Fase 2 en curso:** **2.429 funciones en C real** (11,03 %) frente a **19.601 streams `__asm__`** (88,97 %). 236 funciones ya de-streamed en los batches 137–143.
 > **Fuente canónica de progreso:** `config/functions.csv` + `README.md`.
 > Este documento es la memoria operativa para agentes: qué se hizo, qué falta, qué decisiones técnicas importan y cómo reanudar sin romper nada.
 
@@ -15,11 +16,13 @@
 | **Matched en manifiesto** | **22,030** |
 | Stubs ASM restantes | 0 |
 | Staged / WIP | 0 / 0 |
-| Bytes matched (C/C++) | **5,554,591 B** / 6,238,892 B (89.0317 % de `.text`) |
-| Layer 1 — CTR-SDK | 4,015 C matched |
-| Layer 2 — Level-5 Engine | 7,358 C matched |
-| Layer 3 — Game | 10,657 C matched |
-| **Cobertura única del catálogo** | **22,030 / 22,030** (5,554,551 B; 40 B de solapes preexistentes contados una vez) |
+| **C real (sin `__asm__`)** | **2,429** (75,600 B) |
+| **Streams `__asm__`** | **19,601** (5,479,043 B) |
+| Bytes matched (C/C++) | **5,554,603 B** / 6,238,892 B (89.0319 % de `.text`) |
+| Layer 1 — CTR-SDK | 468 C real + 3,547 streams |
+| Layer 2 — Level-5 Engine | 752 C real + 6,606 streams |
+| Layer 3 — Game | 1,209 C real + 9,448 streams |
+| **Cobertura única del catálogo** | **22,030 / 22,030** (5,554,603 B; 40 B de solapes preexistentes contados una vez) |
 
 ### Verificación real en este entorno
 
@@ -29,6 +32,29 @@ Results: 22030 decompiled (C/C++), 0 assembly stubs, 0 regressed
 ```
 
 **Importante:** las antiguas 82 regresiones de ARMCC ya no fallan en local. Sus definiciones C siguen activas bajo `__ARMCC_VERSION`, pero el build GCC usa fallbacks byte-exactos generados desde `code.raw.bin`. `make check` ya verifica las 18.070 funciones matched del manifiesto.
+
+### Fase 2 — de-streaming a C real (batches 137–143)
+
+Objetivo: sustituir los streams `.word` por C reconstruido, sin perder el matching byte-exacto. Métrica honesta añadida a `tools/audit_progress.py` y al README: `C real` vs `streams __asm__`.
+
+| Batch | Funciones | Patrón |
+| :---: | ---: | :--- |
+| 137 | 43 | `s32 v = p[N]; if (v) return f(v); return 0;` |
+| 138 | 21 | global + tail-call condicional (`if (p) return f(p, a); return 0;`) |
+| 139 | 10 | thunks `ldr r0,=global; b func` |
+| 140 | 49 | `*(s64*)p = 0`, extractores de bit, cero de floats, getter de tabla global |
+| 141 | 85 | 44 del clúster `p[0x18F]` (arity = r1/r2/r3/ip), 17 de signo, 11 de cadena, etc. |
+| 142 | 18 | `tst` global, release con `svc 0x23`, estado, clear, tabla |
+| 143 | 10 | guardas globales + tail-call de 2 args, guard-call + constante, tail-call de 3 args |
+| **Total** | **236** | **0 regresiones**; 5.772 B nuevos en C real |
+
+Hallazgos clave:
+
+- De los 500 streams restantes de ≤16 B, **308 son fragmentos, padding o solapamientos**, no funciones completas. Los `nop` (`E1A00000`) y secuencias que acaban en `nop` son relleno de alineación o trozos de una función mayor; no se pueden expresar en C sin cambiar los límites del manifiesto.
+- El clúster `ldrb rX,[r0,#0x18F]; cmp rX,#N; ... ldr r0,[r0,#0x198]; b func; bx lr` se explica por el **número de argumentos**: 1→r1, 2→r2, 3→r3, 4→ip. La fuente pasa los argumentos extra al tail-call.
+- Muchas funciones acaban en `bl` + `pop` en vez de un tail-call porque el C original **no tiene `return`** (el valor de retorno es el que deja el calleado en r0). Se documenta con un comentario en el archivo.
+- Los literales fuera del tamaño de manifiesto se incorporan subiendo `size` al tamaño real del símbolo (si el hueco no pisa la siguiente entrada), como en los batches 138 y 140.
+- Siguen sin C reproducible las familias con `mov r1,r0; ldrb r0,[r1,#off]`, los wrappers con `mov r4,r0; mov r0,r4`, los `mov pc,lr` y el inicializador de 4 campos con `push {r4-r6,lr}`; huelen a ensamblador manual o a flags de compilación no disponibles.
 
 ---
 
@@ -907,6 +933,8 @@ lotes 93–102 (614 en total), más 40 wrappers de los lotes
 
 ## 7. Stubs restantes por subsistema
 
+> **Nota (Fase 2):** esta sección es histórica del cierre de catálogo. A día de hoy el manifiesto tiene **22.030/22.030** entradas `matched`, **0 stubs**, y el trabajo pendiente ya no es cobertura sino sustituir los 19.601 streams `__asm__` restantes por C real. La tabla de stubs de abajo se conserva como referencia de los subsistemas ya cerrados.
+
 | Subsistema | Stubs | Notas |
 | :--- | ---: | :--- |
 | `crt` | 1 | Solo queda `clear_bss` (36 B) como stub ASM verificado; los 115 restantes están en `crt_Remaining.c`. |
@@ -945,6 +973,7 @@ Las **194 entradas restantes** de `ykw_2_identify_fuctions.csv` no son funciones
 - **Normalización de streams:** `tools/normalize_raw_streams.py`, `tools/annotate_raw_streams.py`, `tools/audit_readability.py`, `tools/convert_catalog_blocks.py` (con `--layer`/`--subsystems` y guard de bloques multi-símbolo), `tools/convert_thumb_blocks.py`, los 27 `*_catalog_Expanded*.c`/`crt_Remaining.c` normalizados, las capas `ctr`, `engine` y `game` convertidas, `src/engine/core/func_006109D8.c`, `src/game/core/one_byte_stubs.c`, flags VFP de `lfw_*`, `ctr_*` y `game_catalog_*`, `make quality`/`make verify` y `make annotate` en el `Makefile`.
 - **Funciones C de la fase 3C:** `src/game/loops/func_0011037C.c`, `func_0010CBB0.c`, `func_0010CBEC.c`, `func_0010CA78.c`, `func_0010CAB0.c`, `func_0010CB5C.c`, `func_0010CB00.c`, `func_00110564.c`, `func_001105E4.c`, `func_0010CC24.c`, `func_0010C8B0.c`, `func_001103B8.c`, `func_001102F4.c`, `func_0010D25C.c`, `func_00110178.c`, `func_0010FED0.c`, `func_0010D248.c` y `func_00110BB0.c`, más las reglas `-ffixed-r2 -ffixed-r3` y `-mfpu=vfpv2 -mfloat-abi=hard` correspondientes.
 - **Piloto C de 822 funciones:** `src/game/core/` (346), `src/engine/core/` (248), `src/ctr/nn/nex/` (108), `src/engine/lxp/` (66) y `src/ctr/nn/cecd/` (54); prototipos en `include/engine/core.h`, `include/game/core.h`, `include/engine/lxp.h`, `include/ctr/nex.h` e `include/ctr/cecd.h`, más las reglas por objeto `-ffixed-r1/-r2/-r3` y `-fno-optimize-sibling-calls`.
+- **Fase 2 (batches 137–143):** `tools/audit_progress.py` (métrica `C real` vs `stream`), `README.md`, `config/functions.csv`, `config/gcc_fallbacks.csv`, `Makefile` (reglas `ARMCC504_BATCH137`–`143`), 236 archivos `src/<layer>/<subsystem>/func_XXXXXXXX.c` nuevos con sus `*_gcc_fallback.inc`, y los `*_catalog_Expanded*.c` de los que se eliminó cada stream. `expected/` cambia al regenerarse.
 - `extracted/`, `build/`, `live.json`, `live.txt`, `tools/armcc/`, `tools/wibo` están ignorados.
 
 ---
@@ -953,8 +982,9 @@ Las **194 entradas restantes** de `ykw_2_identify_fuctions.csv` no son funciones
 
 1. Leer `memory.md` (este archivo) y `AGENTS.md`.
 2. Revisar `config/functions.csv` y `README.md` para el estado canónico.
-3. Ejecutar `make check` para conocer las regresiones históricas actuales.
-4. Elegir un stub y seguir el flujo de la sección 6.
+3. Ejecutar `make check` para confirmar 22.030/0/0 y `make quality`.
+4. Para Fase 2, elegir un clúster de streams y probar plantillas C con `tools/check_match.py` o comparador estricto antes de integrar.
 5. Actualizar `memory.md` al cerrar la tanda.
+6. No abrir Pull Requests ni tocar remotos no autorizados.
 
 > **Regla de oro:** el manifiesto manda. Si `make check` no verifica una función histórica por falta de ARMCC, no se debe contar como nueva verificación local; se documenta como histórica/ARMCC.

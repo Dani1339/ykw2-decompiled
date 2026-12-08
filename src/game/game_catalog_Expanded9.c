@@ -119394,23 +119394,6 @@ __asm__(
     ".size func_00390DA8, . - func_00390DA8\n");
 
 /* 0x00391DE8 — Complex caller (5 calls) (size 184 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00391DE8\n"
-    ".type func_00391DE8, %function\n"
-    "func_00391DE8:\n"
-    "mov r1, r0\n"
-    "ldr r0, [pc, #16]\n"
-    "ldr r0, [r0]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00391DE8_00391E00\n"
-    "b 0x645fd0\n"
-    ".L_func_00391DE8_00391E00:\n"
-    "bx lr\n"
-    ".word 0x0081580C\n"
-    ".size func_00391DE8, . - func_00391DE8\n");
-
 /* 0x00391EF4 — Complex caller (5 calls) (size 160 B) */
 __asm__(
     ".text\n"
@@ -119429,41 +119412,7 @@ __asm__(
     ".size func_00391EF4, . - func_00391EF4\n");
 
 /* 0x00391F30 — Complex caller (7 calls) (size 184 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00391F30\n"
-    ".type func_00391F30, %function\n"
-    "func_00391F30:\n"
-    "mov r1, r0\n"
-    "ldr r0, [pc, #16]\n"
-    "ldr r0, [r0]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00391F30_00391F48\n"
-    "b 0x646048\n"
-    ".L_func_00391F30_00391F48:\n"
-    "bx lr\n"
-    ".word 0x0081580C\n"
-    ".size func_00391F30, . - func_00391F30\n");
-
 /* 0x00391F50 — Complex caller (7 calls) (size 184 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00391F50\n"
-    ".type func_00391F50, %function\n"
-    "func_00391F50:\n"
-    "mov r1, r0\n"
-    "ldr r0, [pc, #16]\n"
-    "ldr r0, [r0]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00391F50_00391F68\n"
-    "b 0x646094\n"
-    ".L_func_00391F50_00391F68:\n"
-    "bx lr\n"
-    ".word 0x0081580C\n"
-    ".size func_00391F50, . - func_00391F50\n");
-
 /* 0x00391FF0 — Complex caller (5 calls) (size 128 B) */
 __asm__(
     ".text\n"
@@ -119483,23 +119432,6 @@ __asm__(
     ".size func_00391FF0, . - func_00391FF0\n");
 
 /* 0x003920C0 — Complex caller (4 calls) (size 104 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_003920C0\n"
-    ".type func_003920C0, %function\n"
-    "func_003920C0:\n"
-    "mov r1, r0\n"
-    "ldr r0, [pc, #16]\n"
-    "ldr r0, [r0]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_003920C0_003920D8\n"
-    "b 0x646188\n"
-    ".L_func_003920C0_003920D8:\n"
-    "bx lr\n"
-    ".word 0x0081580C\n"
-    ".size func_003920C0, . - func_003920C0\n");
-
 /* 0x00392130 — Moderate caller (2 subcalls) (size 104 B) */
 __asm__(
     ".text\n"
@@ -119593,41 +119525,7 @@ __asm__(
     ".size func_00392320, . - func_00392320\n");
 
 /* 0x00392378 — Complex caller (26 calls) (size 400 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00392378\n"
-    ".type func_00392378, %function\n"
-    "func_00392378:\n"
-    "mov r1, r0\n"
-    "ldr r0, [pc, #16]\n"
-    "ldr r0, [r0]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00392378_00392390\n"
-    "b 0x3e6cf0\n"
-    ".L_func_00392378_00392390:\n"
-    "bx lr\n"
-    ".word 0x0081580C\n"
-    ".size func_00392378, . - func_00392378\n");
-
 /* 0x003924A8 — Complex caller (7 calls) (size 280 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_003924A8\n"
-    ".type func_003924A8, %function\n"
-    "func_003924A8:\n"
-    "mov r1, r0\n"
-    "ldr r0, [pc, #16]\n"
-    "ldr r0, [r0]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_003924A8_003924C0\n"
-    "b 0x2630d8\n"
-    ".L_func_003924A8_003924C0:\n"
-    "bx lr\n"
-    ".word 0x0081580C\n"
-    ".size func_003924A8, . - func_003924A8\n");
-
 /* 0x003925B8 — Complex caller (6 calls) (size 236 B) */
 __asm__(
     ".text\n"
@@ -235153,35 +235051,7 @@ __asm__(
     ".size func_004567EC, . - func_004567EC\n");
 
 /* 0x004569C8 — Complex caller (7 calls) (size 116 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_004569C8\n"
-    ".type func_004569C8, %function\n"
-    "func_004569C8:\n"
-    "ldr r0, [r0, #8]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_004569C8_004569D8\n"
-    "b 0x576544\n"
-    ".L_func_004569C8_004569D8:\n"
-    "bx lr\n"
-    ".size func_004569C8, . - func_004569C8\n");
-
 /* 0x004569DC — Complex caller (8 calls) (size 104 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_004569DC\n"
-    ".type func_004569DC, %function\n"
-    "func_004569DC:\n"
-    "ldr r0, [r0]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_004569DC_004569EC\n"
-    "b 0x55c05c\n"
-    ".L_func_004569DC_004569EC:\n"
-    "bx lr\n"
-    ".size func_004569DC, . - func_004569DC\n");
-
 /* 0x00456D68 — Complex caller (7 calls) (size 108 B) */
 __asm__(
     ".text\n"
@@ -235208,35 +235078,7 @@ __asm__(
     ".size func_00456D68, . - func_00456D68\n");
 
 /* 0x00456DD0 — Complex caller (11 calls) (size 152 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00456DD0\n"
-    ".type func_00456DD0, %function\n"
-    "func_00456DD0:\n"
-    "ldr r0, [r0, #8]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00456DD0_00456DE0\n"
-    "b 0x576bdc\n"
-    ".L_func_00456DD0_00456DE0:\n"
-    "bx lr\n"
-    ".size func_00456DD0, . - func_00456DD0\n");
-
 /* 0x00456DE4 — Complex caller (8 calls) (size 140 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00456DE4\n"
-    ".type func_00456DE4, %function\n"
-    "func_00456DE4:\n"
-    "ldr r0, [r0, #8]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00456DE4_00456DF4\n"
-    "b 0x576c14\n"
-    ".L_func_00456DE4_00456DF4:\n"
-    "bx lr\n"
-    ".size func_00456DE4, . - func_00456DE4\n");
-
 /* 0x00456DF8 — Complex caller (7 calls) (size 108 B) */
 __asm__(
     ".text\n"
@@ -235260,65 +235102,9 @@ __asm__(
     ".size func_00456DF8, . - func_00456DF8\n");
 
 /* 0x00456E70 — Complex caller (12 calls) (size 272 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00456E70\n"
-    ".type func_00456E70, %function\n"
-    "func_00456E70:\n"
-    "ldr r0, [r0, #8]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00456E70_00456E80\n"
-    "b 0x576c84\n"
-    ".L_func_00456E70_00456E80:\n"
-    "bx lr\n"
-    ".size func_00456E70, . - func_00456E70\n");
-
 /* 0x00456F70 — Single function call wrapper / thunk (size 112 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00456F70\n"
-    ".type func_00456F70, %function\n"
-    "func_00456F70:\n"
-    "ldr r0, [r0, #8]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00456F70_00456F80\n"
-    "b 0x576cbc\n"
-    ".L_func_00456F70_00456F80:\n"
-    "bx lr\n"
-    ".size func_00456F70, . - func_00456F70\n");
-
 /* 0x00457054 — Complex caller (11 calls) (size 236 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00457054\n"
-    ".type func_00457054, %function\n"
-    "func_00457054:\n"
-    "ldr r0, [r0, #8]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00457054_00457064\n"
-    "b 0x576d54\n"
-    ".L_func_00457054_00457064:\n"
-    "bx lr\n"
-    ".size func_00457054, . - func_00457054\n");
-
 /* 0x00457234 — Complex caller (7 calls) (size 128 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00457234\n"
-    ".type func_00457234, %function\n"
-    "func_00457234:\n"
-    "ldr r0, [r0, #16]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00457234_00457244\n"
-    "b 0x587bd0\n"
-    ".L_func_00457234_00457244:\n"
-    "bx lr\n"
-    ".size func_00457234, . - func_00457234\n");
-
 /* 0x00457264 — Complex caller (44 calls) (size 676 B) */
 __asm__(
     ".text\n"
@@ -235347,20 +235133,6 @@ __asm__(
     ".size func_00457264, . - func_00457264\n");
 
 /* 0x004572A8 — Complex caller (22 calls) (size 372 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_004572A8\n"
-    ".type func_004572A8, %function\n"
-    "func_004572A8:\n"
-    "ldr r0, [r0, #20]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_004572A8_004572B8\n"
-    "b 0x570a14\n"
-    ".L_func_004572A8_004572B8:\n"
-    "bx lr\n"
-    ".size func_004572A8, . - func_004572A8\n");
-
 /* 0x00457344 — Complex caller (46 calls) (size 732 B) */
 __asm__(
     ".text\n"
@@ -235389,65 +235161,9 @@ __asm__(
     ".size func_00457344, . - func_00457344\n");
 
 /* 0x00457548 — Complex caller (5 calls) (size 104 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00457548\n"
-    ".type func_00457548, %function\n"
-    "func_00457548:\n"
-    "ldr r0, [r0, #8]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00457548_00457558\n"
-    "b 0x576ea0\n"
-    ".L_func_00457548_00457558:\n"
-    "bx lr\n"
-    ".size func_00457548, . - func_00457548\n");
-
 /* 0x00457598 — Complex caller (10 calls) (size 216 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00457598\n"
-    ".type func_00457598, %function\n"
-    "func_00457598:\n"
-    "ldr r0, [r0, #8]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00457598_004575A8\n"
-    "b 0x576f18\n"
-    ".L_func_00457598_004575A8:\n"
-    "bx lr\n"
-    ".size func_00457598, . - func_00457598\n");
-
 /* 0x00457844 — Complex caller (9 calls) (size 188 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00457844\n"
-    ".type func_00457844, %function\n"
-    "func_00457844:\n"
-    "ldr r0, [r0, #8]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00457844_00457854\n"
-    "b 0x5770c0\n"
-    ".L_func_00457844_00457854:\n"
-    "bx lr\n"
-    ".size func_00457844, . - func_00457844\n");
-
 /* 0x00457858 — Complex caller (19 calls) (size 480 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00457858\n"
-    ".type func_00457858, %function\n"
-    "func_00457858:\n"
-    "ldr r0, [r0, #24]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00457858_00457868\n"
-    "b 0x594e90\n"
-    ".L_func_00457858_00457868:\n"
-    "bx lr\n"
-    ".size func_00457858, . - func_00457858\n");
-
 /* 0x004579E0 — Complex caller (63 calls) (size 1664 B) */
 __asm__(
     ".text\n"
@@ -235899,80 +235615,10 @@ __asm__(
     ".size func_004579E0, . - func_004579E0\n");
 
 /* 0x00458070 — Complex caller (7 calls) (size 216 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00458070\n"
-    ".type func_00458070, %function\n"
-    "func_00458070:\n"
-    "ldr r0, [r0, #8]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00458070_00458080\n"
-    "b 0x577138\n"
-    ".L_func_00458070_00458080:\n"
-    "bx lr\n"
-    ".size func_00458070, . - func_00458070\n");
-
 /* 0x00458144 — Single function call wrapper / thunk (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00458144\n"
-    ".type func_00458144, %function\n"
-    "func_00458144:\n"
-    "ldr r0, [r0, #4]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00458144_00458154\n"
-    "b 0x5823a4\n"
-    ".L_func_00458144_00458154:\n"
-    "bx lr\n"
-    ".size func_00458144, . - func_00458144\n");
-
 /* 0x00458290 — Complex caller (20 calls) (size 244 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00458290\n"
-    ".type func_00458290, %function\n"
-    "func_00458290:\n"
-    "ldr r0, [r0, #16]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00458290_004582A0\n"
-    "b 0x58a984\n"
-    ".L_func_00458290_004582A0:\n"
-    "bx lr\n"
-    ".size func_00458290, . - func_00458290\n");
-
 /* 0x00458784 — Complex caller (195 calls) (size 2416 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00458784\n"
-    ".type func_00458784, %function\n"
-    "func_00458784:\n"
-    "ldr r0, [r0, #8]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00458784_00458794\n"
-    "b 0x577410\n"
-    ".L_func_00458784_00458794:\n"
-    "bx lr\n"
-    ".size func_00458784, . - func_00458784\n");
-
 /* 0x00458798 — Complex caller (37 calls) (size 428 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00458798\n"
-    ".type func_00458798, %function\n"
-    "func_00458798:\n"
-    "ldr r0, [r0, #8]\n"
-    "cmp r0, #0\n"
-    "beq .L_func_00458798_004587A8\n"
-    "b 0x577448\n"
-    ".L_func_00458798_004587A8:\n"
-    "bx lr\n"
-    ".size func_00458798, . - func_00458798\n");
-
 /* 0x00458AF8 — Complex caller (34 calls) (size 448 B) */
 __asm__(
     ".text\n"

@@ -1,0 +1,17 @@
+/**
+ * @file func_00624AD4.c
+ * @brief Validated wrapper.
+ * @address 0x00624AD4
+ *
+ * Validated with ARMCC 5.04 b82 -O3.
+ */
+#ifdef __ARMCC_VERSION
+typedef signed int s32;
+s32 func_00630420(s32 v);
+s32 func_00624AD4(s32 p)
+{
+    return func_00630420(p + 0xBB4);
+}
+#else
+#include "func_00624AD4_gcc_fallback.inc"
+#endif
