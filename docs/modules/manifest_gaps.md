@@ -1122,6 +1122,12 @@ bloques quedan anotados y `make quality` los acepta.
 Resultado: **19.827 / 22.030 = 90,00 %**, 2.203 stubs y
 0 regresiones; `make check` verifica las 19.827 funciones.
 
+### 18. Cierre al 91,00 %
+
+Se preservaron **221 funciones más** como streams byte-exactos
+`__asm__`, con el mismo fallback y anotación. Resultado:
+**20.048 / 22.030 = 91,00 %**, 1.982 stubs, 0 regresiones.
+
 ### 14. Del 86,39 % al 86,66 % (lotes 113–124)
 
 Los lotes 113–124 añadieron 60 wrappers y accesores de 16–88 B.

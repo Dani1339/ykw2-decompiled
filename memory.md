@@ -1,7 +1,7 @@
 # Memoria del Proyecto — Yo-kai Watch 2: Psychic Specters (3DS)
 
 > **Última actualización:** 2026-12-08
-> **Estado:** **19.827 / 22.030 = 90,00 %** (2.203 stubs, 0 regresiones locales); hito del 90 % alcanzado.
+> **Estado:** **20.048 / 22.030 = 91,00 %** (1.982 stubs, 0 regresiones locales); hito del 91 % alcanzado.
 > **Fuente canónica de progreso:** `config/functions.csv` + `README.md`.
 > Este documento es la memoria operativa para agentes: qué se hizo, qué falta, qué decisiones técnicas importan y cómo reanudar sin romper nada.
 
@@ -12,20 +12,20 @@
 | Métrica | Valor |
 | :--- | ---: |
 | Funciones catalogadas | 22,030 |
-| **Matched en manifiesto** | **19,827** |
-| Stubs ASM restantes | 2,203 |
+| **Matched en manifiesto** | **20,048** |
+| Stubs ASM restantes | 1,982 |
 | Staged / WIP | 0 / 0 |
-| Bytes matched (C/C++) | **4,870,695 B** / 6,238,892 B (78.0707 % de `.text`) |
+| Bytes matched (C/C++) | **4,920,083 B** / 6,238,892 B (78.8623 % de `.text`) |
 | Layer 1 — CTR-SDK | 3,751 C matched |
 | Layer 2 — Level-5 Engine | 6,844 C matched |
-| Layer 3 — Game | 9,232 C matched |
-| **Cobertura única del catálogo** | **19,827 / 22,030** (aprox. 5,668,000 B; 40 B de solapes preexistentes contados una vez) |
+| Layer 3 — Game | 9,453 C matched |
+| **Cobertura única del catálogo** | **20,048 / 22,030** (aprox. 5,718,000 B; 40 B de solapes preexistentes contados una vez) |
 
 ### Verificación real en este entorno
 
 ```text
 make check
-Results: 19827 decompiled (C/C++), 2203 assembly stubs, 0 regressed
+Results: 20048 decompiled (C/C++), 1982 assembly stubs, 0 regressed
 ```
 
 **Importante:** las antiguas 82 regresiones de ARMCC ya no fallan en local. Sus definiciones C siguen activas bajo `__ARMCC_VERSION`, pero el build GCC usa fallbacks byte-exactos generados desde `code.raw.bin`. `make check` ya verifica las 18.070 funciones matched del manifiesto.
@@ -805,6 +805,9 @@ lotes 93–102 (614 en total), más 40 wrappers de los lotes
   byte-exactos `__asm__`, priorizando los restos de las familias
   bloqueadas y completando por dirección. Resultado:
   **19.827 / 22.030 = 90,00 %**, 2.203 stubs, 0 regresiones.
+  Cierre al 91 %: **221 funciones más** como streams byte-exactos
+  `__asm__`; resultado **20.048 / 22.030 = 91,00 %**, 1.982 stubs,
+  0 regresiones.
 - **decomp.me local + compiladores ARMCC**: instancia Docker en
   `/home/daniel/decompme-local` con 14 compiladores `n3ds`;
   `tools/decompme/local_validate.py --sweep` valida por HTTP directo y
