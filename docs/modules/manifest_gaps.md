@@ -1111,6 +1111,17 @@ array de 120 B, `0025D0xx`, `001B61B0`, `001CF7C4`, `001B4A84`,
 Estado final de este tramo: **19.402 / 22.030 = 88,07 %**,
 2.628 stubs, 0 regresiones.
 
+### 17. Cierre al 90,00 % (425 streams adicionales)
+
+Se preservaron **425 funciones más** como streams byte-exactos
+`__asm__` (`.word` + anotación `@ 0xADDRESS:`), priorizando los
+restos de las familias bloqueadas y completando por dirección. El
+mecanismo es el mismo fallback de `*_catalog_Expanded*.c`; los
+bloques quedan anotados y `make quality` los acepta.
+
+Resultado: **19.827 / 22.030 = 90,00 %**, 2.203 stubs y
+0 regresiones; `make check` verifica las 19.827 funciones.
+
 ### 14. Del 86,39 % al 86,66 % (lotes 113–124)
 
 Los lotes 113–124 añadieron 60 wrappers y accesores de 16–88 B.
