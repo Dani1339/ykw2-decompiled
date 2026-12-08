@@ -1,0 +1,62 @@
+/**
+ * @file func_00523044.c
+ * @brief Exact byte stream for a compiler-blocked function.
+ * @address 0x00523044
+ *
+ * Preserved as an exact ARM byte stream. The available ARMCC builds
+ * could not reproduce this function's register allocation/scheduling,
+ * so it uses the same byte-exact fallback as *_catalog_Expanded*.c.
+ */
+__asm__(
+    ".text\n"
+    ".arm\n"
+    ".global func_00523044\n"
+    ".type func_00523044, %function\n"
+    "func_00523044:\n"
+    "@ 0x00523044: exact byte stream\n"
+    ".word 0xE92D4010\n"
+    ".word 0xE5911000\n"
+    ".word 0xE3510000\n"
+    ".word 0x0A000016\n"
+    ".word 0xE5911010\n"
+    ".word 0xE3510000\n"
+    ".word 0x0A000015\n"
+    ".word 0xE3A02000\n"
+    ".word 0xE5812804\n"
+    ".word 0xE5812808\n"
+    ".word 0xE581280C\n"
+    ".word 0xE5812810\n"
+    ".word 0xE5812814\n"
+    ".word 0xE5812818\n"
+    ".word 0xE581281C\n"
+    ".word 0xE5812820\n"
+    ".word 0xE5812824\n"
+    ".word 0xE5812828\n"
+    ".word 0xE581282C\n"
+    ".word 0xE5812830\n"
+    ".word 0xE5812834\n"
+    ".word 0xE5812838\n"
+    ".word 0xE581283C\n"
+    ".word 0xE5812840\n"
+    ".word 0xE8BD4010\n"
+    ".word 0xE3A01001\n"
+    ".word 0xEAEFBEFF\n"
+    ".word 0xE320F000\n"
+    ".word 0xEBF76A9C\n"
+    ".word 0xE8BD4010\n"
+    ".word 0xE3A01000\n"
+    ".word 0xEAEFBEFA\n"
+    ".word 0x0081521C\n"
+    ".word 0xE5911004\n"
+    ".word 0xE5911000\n"
+    ".word 0xE3510000\n"
+    ".word 0x03A00000\n"
+    ".word 0x0A000002\n"
+    ".word 0xE2811901\n"
+    ".word 0xE5911D74\n"
+    ".word 0xEAEFBEF1\n"
+    ".word 0xE12FFF1E\n"
+    ".word 0xE3530002\n"
+    ".word 0x33A00000\n"
+    ".word 0x312FFF1E\n"
+    ".size func_00523044, . - func_00523044\n");
