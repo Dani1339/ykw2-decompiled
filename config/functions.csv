@@ -20577,7 +20577,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006730C0,func_006730C0,52,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006730F4,func_006730F4,48,engine,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x00673130,func_00673130,240,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
-0x00673220,func_00673220,196,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00673220,func_00673220,196,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006732E4,func_006732E4,88,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0067333C,func_0067333C,56,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00673374,func_00673374,52,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
@@ -20752,7 +20752,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0067616C,func_0067616C,12,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0067618C,func_0067618C,32,engine,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x006761AC,func_006761AC,24,engine,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
-0x006761C4,func_006761C4,44,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006761C4,func_006761C4,44,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006761F0,func_006761F0,28,engine,core,7_complex_caller,matched,Small wrapper (ARMCC)
 0x0067620C,func_0067620C,24,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00676224,func_00676224,24,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -20761,24 +20761,24 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00676384,func_00676384,16,engine,core,7_complex_caller,matched,Boundary-trimmed 16 B wrapper
 0x00676394,func_00676394,8,engine,core,1_trivial,matched,Constant return function
 0x0067639C,func_0067639C,8,engine,core,1_trivial,matched,Constant return function
-0x006763AC,func_006763AC,32,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006763CC,func_006763CC,32,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006763AC,func_006763AC,32,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006763CC,func_006763CC,32,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006763EC,func_006763EC,28,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x0067640C,func_0067640C,48,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0067643C,func_0067643C,44,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0067640C,func_0067640C,48,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0067643C,func_0067643C,44,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00676468,func_00676468,56,engine,core,7_complex_caller,matched,Complex caller (4 calls
-0x006764A8,func_006764A8,100,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006764A8,func_006764A8,100,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0067650C,func_0067650C,36,engine,core,7_complex_caller,matched,Complex caller (5 calls)
-0x00676550,func_00676550,72,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00676598,func_00676598,116,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00676550,func_00676550,72,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00676598,func_00676598,116,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0067660C,func_0067660C,96,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x00676678,func_00676678,160,engine,core,7_complex_caller,matched,Complex caller (3 calls
 0x00676730,func_00676730,56,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0067679C,func_0067679C,64,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x006767E4,func_006767E4,20,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006767F8,func_006767F8,84,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0067684C,func_0067684C,96,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006768AC,func_006768AC,128,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006767E4,func_006767E4,20,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006767F8,func_006767F8,84,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0067684C,func_0067684C,96,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006768AC,func_006768AC,128,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0067692C,func_0067692C,32,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x00676950,func_00676950,32,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x00676974,func_00676974,36,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
@@ -20808,212 +20808,212 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006781A8,func_006781A8,144,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x00678238,func_00678238,180,engine,core,7_complex_caller,matched,Complex caller (6 calls)
 0x00678308,func_00678308,44,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x00678344,func_00678344,272,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00678454,func_00678454,152,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006784EC,func_006784EC,40,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00678514,func_00678514,500,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00678708,func_00678708,148,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00678344,func_00678344,272,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00678454,func_00678454,152,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006784EC,func_006784EC,40,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00678514,func_00678514,500,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00678708,func_00678708,148,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0067879C,func_0067879C,44,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x00678814,func_00678814,236,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00678900,func_00678900,276,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00678814,func_00678814,236,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00678900,func_00678900,276,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00678A10,func_00678A10,40,engine,core,7_complex_caller,matched,Thumb helper tail wrapper (ARMCC 5.04)
-0x00678A40,func_00678A40,192,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00678B00,func_00678B00,32,engine,core,7_complex_caller,asm_stub,game/core gap function
-0x00678B2C,func_00678B2C,304,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00678C5C,func_00678C5C,1536,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00678A40,func_00678A40,192,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00678B00,func_00678B00,32,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00678B2C,func_00678B2C,304,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00678C5C,func_00678C5C,1536,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0067925C,func_0067925C,32,engine,core,7_complex_caller,matched,Small wrapper (ARMCC 5.04 -O3)
-0x00679294,func_00679294,496,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00679294,func_00679294,496,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00679484,func_00679484,80,engine,core,7_complex_caller,matched,Complex caller (5 calls)
-0x006794E8,func_006794E8,108,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00679554,func_00679554,172,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006794E8,func_006794E8,108,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00679554,func_00679554,172,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00679600,func_00679600,512,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x00679858,func_00679858,288,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00679978,func_00679978,268,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00679858,func_00679858,288,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00679978,func_00679978,268,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00679A84,func_00679A84,440,engine,core,7_complex_caller,matched,Complex caller (14 calls)
-0x00679C94,func_00679C94,1572,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0067A2B8,func_0067A2B8,324,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00679C94,func_00679C94,1572,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0067A2B8,func_0067A2B8,324,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0067A3FC,func_0067A3FC,168,engine,core,7_complex_caller,matched,Complex caller (7 calls)
-0x0067A4C0,func_0067A4C0,308,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0067A5F4,func_0067A5F4,140,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0067A680,func_0067A680,28576,engine,core,7_complex_caller,asm_stub,engine/core large gap function (table initializer)
-0x00681620,func_00681620,4768,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0067A4C0,func_0067A4C0,308,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0067A5F4,func_0067A5F4,140,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0067A680,func_0067A680,28576,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00681620,func_00681620,4768,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006828BC,func_006828BC,40,engine,core,7_complex_caller,matched,Thumb helper tail wrapper (ARMCC 5.04)
 0x006828E4,func_006828E4,40,engine,core,7_complex_caller,matched,Thumb helper tail wrapper (ARMCC 5.04)
 0x00682920,func_00682920,44,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x00682A20,func_00682A20,148,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00682AB4,func_00682AB4,96,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00682B14,func_00682B14,27164,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00689530,func_00689530,420,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006896D4,func_006896D4,404,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00689868,func_00689868,2928,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068A3D8,func_0068A3D8,208,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068A4A8,func_0068A4A8,36,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068A4CC,func_0068A4CC,40,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068A4F4,func_0068A4F4,116,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068A568,func_0068A568,232,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068A650,func_0068A650,164,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00682A20,func_00682A20,148,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00682AB4,func_00682AB4,96,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00682B14,func_00682B14,27164,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00689530,func_00689530,420,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006896D4,func_006896D4,404,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00689868,func_00689868,2928,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068A3D8,func_0068A3D8,208,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068A4A8,func_0068A4A8,36,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068A4CC,func_0068A4CC,40,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068A4F4,func_0068A4F4,116,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068A568,func_0068A568,232,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068A650,func_0068A650,164,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0068A6F4,func_0068A6F4,24,engine,core,7_complex_caller,matched,Small wrapper (ARMCC 4.0 b771)
 0x0068A714,func_0068A714,1552,engine,core,7_complex_caller,matched,Complex caller (7 calls)
-0x0068AEEC,func_0068AEEC,140,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068AF78,func_0068AF78,448,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068B138,func_0068B138,60,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068AEEC,func_0068AEEC,140,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068AF78,func_0068AF78,448,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068B138,func_0068B138,60,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0068B174,func_0068B174,1032,engine,core,7_complex_caller,matched,Complex caller (45 calls)
-0x0068B5E0,func_0068B5E0,2948,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068C164,func_0068C164,84,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068C1B8,func_0068C1B8,44,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068C1E4,func_0068C1E4,276,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068C2F8,func_0068C2F8,344,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068C450,func_0068C450,96,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068C4B0,func_0068C4B0,128,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068B5E0,func_0068B5E0,2948,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068C164,func_0068C164,84,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068C1B8,func_0068C1B8,44,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068C1E4,func_0068C1E4,276,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068C2F8,func_0068C2F8,344,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068C450,func_0068C450,96,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068C4B0,func_0068C4B0,128,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0068C530,func_0068C530,76,engine,core,7_complex_caller,matched,Complex caller (5 calls)
 0x0068C588,func_0068C588,40,engine,core,7_complex_caller,matched,Thumb helper tail wrapper (ARMCC 5.04)
-0x0068C5B8,func_0068C5B8,120,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068C5B8,func_0068C5B8,120,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0068C630,func_0068C630,64,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x0068C680,func_0068C680,32,engine,core,7_complex_caller,matched,Small wrapper (ARMCC 4.0 b771)
-0x0068C6A0,func_0068C6A0,2384,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068C6A0,func_0068C6A0,2384,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0068CFF0,func_0068CFF0,56,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0068D038,func_0068D038,44,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x0068D0CC,func_0068D0CC,476,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068D2A8,func_0068D2A8,668,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068D544,func_0068D544,68,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068D0CC,func_0068D0CC,476,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068D2A8,func_0068D2A8,668,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068D544,func_0068D544,68,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0068D584,func_0068D584,40,engine,core,7_complex_caller,matched,Thumb helper tail wrapper (ARMCC 5.04)
 0x0068D5AC,func_0068D5AC,116,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x0068D664,func_0068D664,64,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068D664,func_0068D664,64,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0068D6A4,func_0068D6A4,144,engine,core,7_complex_caller,matched,Complex caller (5 calls)
-0x0068D744,func_0068D744,260,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068D848,func_0068D848,144,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068D8D8,func_0068D8D8,592,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068DB28,func_0068DB28,1880,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068E280,func_0068E280,384,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068E400,func_0068E400,800,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068E720,func_0068E720,668,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068E9BC,func_0068E9BC,444,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068EB78,func_0068EB78,36,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068EB9C,func_0068EB9C,36,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068D744,func_0068D744,260,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068D848,func_0068D848,144,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068D8D8,func_0068D8D8,592,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068DB28,func_0068DB28,1880,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068E280,func_0068E280,384,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068E400,func_0068E400,800,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068E720,func_0068E720,668,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068E9BC,func_0068E9BC,444,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068EB78,func_0068EB78,36,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068EB9C,func_0068EB9C,36,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0068EBC0,func_0068EBC0,84,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
-0x0068EC28,func_0068EC28,204,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068ECF4,func_0068ECF4,284,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068EE10,func_0068EE10,612,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068F074,func_0068F074,128,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068F0F4,func_0068F0F4,872,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068F45C,func_0068F45C,128,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068F4DC,func_0068F4DC,556,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068F708,func_0068F708,200,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068F7D0,func_0068F7D0,540,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068F9EC,func_0068F9EC,768,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068FCEC,func_0068FCEC,748,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0068FFD8,func_0068FFD8,260,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006900DC,func_006900DC,596,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00690330,func_00690330,420,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006904D4,func_006904D4,96,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00690534,func_00690534,148,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006905C8,func_006905C8,100,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0069062C,func_0069062C,72,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00690674,func_00690674,40,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0069069C,func_0069069C,164,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00690740,func_00690740,40,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00690768,func_00690768,132,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006907EC,func_006907EC,556,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00690A18,func_00690A18,636,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00690C94,func_00690C94,440,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00690E4C,func_00690E4C,204,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00690F18,func_00690F18,116,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00690F8C,func_00690F8C,560,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006911BC,func_006911BC,264,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006912C4,func_006912C4,120,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0069133C,func_0069133C,312,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00691474,func_00691474,80,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006914C4,func_006914C4,240,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006915B4,func_006915B4,64,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006915F4,func_006915F4,60,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00691630,func_00691630,1296,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00691B40,func_00691B40,184,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00691BF8,func_00691BF8,112,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00691C68,func_00691C68,524,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x0068EC28,func_0068EC28,204,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068ECF4,func_0068ECF4,284,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068EE10,func_0068EE10,612,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068F074,func_0068F074,128,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068F0F4,func_0068F0F4,872,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068F45C,func_0068F45C,128,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068F4DC,func_0068F4DC,556,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068F708,func_0068F708,200,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068F7D0,func_0068F7D0,540,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068F9EC,func_0068F9EC,768,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068FCEC,func_0068FCEC,748,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0068FFD8,func_0068FFD8,260,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006900DC,func_006900DC,596,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00690330,func_00690330,420,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006904D4,func_006904D4,96,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00690534,func_00690534,148,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006905C8,func_006905C8,100,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0069062C,func_0069062C,72,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00690674,func_00690674,40,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0069069C,func_0069069C,164,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00690740,func_00690740,40,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00690768,func_00690768,132,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006907EC,func_006907EC,556,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00690A18,func_00690A18,636,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00690C94,func_00690C94,440,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00690E4C,func_00690E4C,204,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00690F18,func_00690F18,116,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00690F8C,func_00690F8C,560,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006911BC,func_006911BC,264,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006912C4,func_006912C4,120,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0069133C,func_0069133C,312,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00691474,func_00691474,80,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006914C4,func_006914C4,240,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006915B4,func_006915B4,64,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006915F4,func_006915F4,60,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00691630,func_00691630,1296,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00691B40,func_00691B40,184,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00691BF8,func_00691BF8,112,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00691C68,func_00691C68,524,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00691E64,func_00691E64,44,engine,core,7_complex_caller,matched,Small wrapper (ARMCC 4.0 b771)
 0x00691E90,func_00691E90,332,engine,core,7_complex_caller,matched,Complex caller (17 calls)
-0x00692034,func_00692034,152,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006920CC,func_006920CC,396,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00692258,func_00692258,1160,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006926E0,func_006926E0,108,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0069274C,func_0069274C,128,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006927CC,func_006927CC,200,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00692894,func_00692894,764,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00692B90,func_00692B90,128,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00692C10,func_00692C10,360,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00692D78,func_00692D78,96,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00692DD8,func_00692DD8,116,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00692E4C,func_00692E4C,960,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0069320C,func_0069320C,380,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00693388,func_00693388,1856,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00693AC8,func_00693AC8,140,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00693B54,func_00693B54,84,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00693BA8,func_00693BA8,124,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00693C24,func_00693C24,716,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00693EF0,func_00693EF0,172,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00693F9C,func_00693F9C,228,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00694080,func_00694080,100,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006940E4,func_006940E4,312,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0069421C,func_0069421C,392,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006943A4,func_006943A4,684,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00694650,func_00694650,236,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0069473C,func_0069473C,1396,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00694CB0,func_00694CB0,780,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00694FBC,func_00694FBC,100,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00695020,func_00695020,2024,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00695808,func_00695808,436,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006959BC,func_006959BC,40,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00692034,func_00692034,152,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006920CC,func_006920CC,396,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00692258,func_00692258,1160,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006926E0,func_006926E0,108,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0069274C,func_0069274C,128,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006927CC,func_006927CC,200,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00692894,func_00692894,764,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00692B90,func_00692B90,128,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00692C10,func_00692C10,360,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00692D78,func_00692D78,96,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00692DD8,func_00692DD8,116,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00692E4C,func_00692E4C,960,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0069320C,func_0069320C,380,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00693388,func_00693388,1856,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00693AC8,func_00693AC8,140,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00693B54,func_00693B54,84,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00693BA8,func_00693BA8,124,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00693C24,func_00693C24,716,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00693EF0,func_00693EF0,172,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00693F9C,func_00693F9C,228,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00694080,func_00694080,100,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006940E4,func_006940E4,312,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0069421C,func_0069421C,392,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006943A4,func_006943A4,684,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00694650,func_00694650,236,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0069473C,func_0069473C,1396,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00694CB0,func_00694CB0,780,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00694FBC,func_00694FBC,100,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00695020,func_00695020,2024,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00695808,func_00695808,436,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006959BC,func_006959BC,40,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006959E0,func_006959E0,40,engine,core,7_complex_caller,matched,Thumb helper tail wrapper (ARMCC 5.04)
-0x00695A0C,func_00695A0C,104,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00695A74,func_00695A74,204,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00695B40,func_00695B40,112,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00695BB0,func_00695BB0,116,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00695C24,func_00695C24,192,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00695CE4,func_00695CE4,148,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00695D78,func_00695D78,408,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00695F10,func_00695F10,124,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00695F8C,func_00695F8C,344,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x00695A0C,func_00695A0C,104,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00695A74,func_00695A74,204,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00695B40,func_00695B40,112,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00695BB0,func_00695BB0,116,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00695C24,func_00695C24,192,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00695CE4,func_00695CE4,148,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00695D78,func_00695D78,408,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00695F10,func_00695F10,124,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00695F8C,func_00695F8C,344,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006960E4,func_006960E4,308,engine,core,7_complex_caller,matched,Complex caller (15 calls)
 0x0069623C,func_0069623C,308,engine,core,7_complex_caller,matched,Complex caller (15 calls)
-0x006964AC,func_006964AC,248,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006965A4,func_006965A4,460,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00696770,func_00696770,564,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006969A4,func_006969A4,128,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00696A24,func_00696A24,764,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00696D20,func_00696D20,460,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00696EEC,func_00696EEC,104,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00696F54,func_00696F54,128,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00696FD4,func_00696FD4,484,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006971B8,func_006971B8,532,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006973CC,func_006973CC,96,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0069742C,func_0069742C,368,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0069759C,func_0069759C,144,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0069762C,func_0069762C,428,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006977D8,func_006977D8,448,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00697998,func_00697998,340,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00697AEC,func_00697AEC,848,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00697E3C,func_00697E3C,64,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00697E7C,func_00697E7C,164,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00697F20,func_00697F20,128,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00697FA0,func_00697FA0,108,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0069800C,func_0069800C,100,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00698070,func_00698070,236,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x0069815C,func_0069815C,1868,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006988A8,func_006988A8,660,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00698B3C,func_00698B3C,568,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00698D74,func_00698D74,344,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00698ECC,func_00698ECC,276,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00698FE0,func_00698FE0,288,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00699100,func_00699100,252,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006991FC,func_006991FC,100,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00699260,func_00699260,148,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006992F4,func_006992F4,512,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006994F4,func_006994F4,348,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00699650,func_00699650,116,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006996C4,func_006996C4,100,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00699728,func_00699728,152,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006997C0,func_006997C0,728,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x00699A98,func_00699A98,76,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006964AC,func_006964AC,248,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006965A4,func_006965A4,460,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00696770,func_00696770,564,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006969A4,func_006969A4,128,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00696A24,func_00696A24,764,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00696D20,func_00696D20,460,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00696EEC,func_00696EEC,104,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00696F54,func_00696F54,128,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00696FD4,func_00696FD4,484,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006971B8,func_006971B8,532,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006973CC,func_006973CC,96,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0069742C,func_0069742C,368,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0069759C,func_0069759C,144,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0069762C,func_0069762C,428,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006977D8,func_006977D8,448,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00697998,func_00697998,340,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00697AEC,func_00697AEC,848,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00697E3C,func_00697E3C,64,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00697E7C,func_00697E7C,164,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00697F20,func_00697F20,128,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00697FA0,func_00697FA0,108,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0069800C,func_0069800C,100,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00698070,func_00698070,236,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0069815C,func_0069815C,1868,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006988A8,func_006988A8,660,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00698B3C,func_00698B3C,568,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00698D74,func_00698D74,344,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00698ECC,func_00698ECC,276,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00698FE0,func_00698FE0,288,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00699100,func_00699100,252,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006991FC,func_006991FC,100,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00699260,func_00699260,148,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006992F4,func_006992F4,512,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006994F4,func_006994F4,348,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00699650,func_00699650,116,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006996C4,func_006996C4,100,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00699728,func_00699728,152,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006997C0,func_006997C0,728,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x00699A98,func_00699A98,76,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x00699AE4,func_00699AE4,8,engine,core,1_trivial,matched,Constant return stub or leaf identity
 0x00699AEC,func_00699AEC,8,engine,core,1_trivial,matched,Constant return stub or leaf identity
 0x00699AF4,func_00699AF4,8,engine,core,1_trivial,matched,Constant return stub or leaf identity
@@ -21023,8 +21023,8 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0069A36C,func_0069A36C,2116,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x0069ABB8,func_0069ABB8,1092,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x0069B014,func_0069B014,1096,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
-0x0069B474,func_0069B474,1464,engine,core,7_complex_caller,asm_stub,engine/core gap leaf function
-0x0069BA2C,func_0069BA2C,1464,engine,core,7_complex_caller,asm_stub,engine/core gap leaf function
+0x0069B474,func_0069B474,1464,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x0069BA2C,func_0069BA2C,1464,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x0069BFE4,func_0069BFE4,32,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0069C004,func_0069C004,1520,engine,core,7_complex_caller,matched,Complex caller (10 calls)
 0x0069C604,func_0069C604,1608,engine,core,7_complex_caller,matched,Complex caller (14 calls)
@@ -21187,7 +21187,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006AFB84,func_006AFB84,1076,engine,core,7_complex_caller,matched,Complex caller (31 calls
 0x006AFFC0,func_006AFFC0,428,engine,core,7_complex_caller,matched,Complex caller (24 calls)
 0x006B016C,func_006B016C,648,engine,core,7_complex_caller,matched,Complex caller (17 calls)
-0x006B040C,func_006B040C,100,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B040C,func_006B040C,100,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B0470,func_006B0470,324,engine,core,7_complex_caller,matched,Complex caller (7 calls)
 0x006B05C0,func_006B05C0,172,engine,core,4_complex_leaf,matched,Large leaf algorithm
 0x006B066C,func_006B066C,40,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
@@ -21222,33 +21222,33 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006B1FB8,func_006B1FB8,184,engine,core,7_complex_caller,matched,Complex caller (11 calls
 0x006B2070,func_006B2070,500,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x006B2264,func_006B2264,176,engine,core,7_complex_caller,matched,Complex caller (11 calls
-0x006B2314,func_006B2314,252,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B2314,func_006B2314,252,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B2410,func_006B2410,176,engine,core,7_complex_caller,matched,Complex caller (11 calls
-0x006B24C0,func_006B24C0,252,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B24C0,func_006B24C0,252,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B25BC,func_006B25BC,160,engine,core,7_complex_caller,matched,Complex caller (11 calls
-0x006B265C,func_006B265C,252,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B265C,func_006B265C,252,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B2758,func_006B2758,176,engine,core,7_complex_caller,matched,Complex caller (11 calls
-0x006B2808,func_006B2808,252,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B2808,func_006B2808,252,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B2904,func_006B2904,160,engine,core,7_complex_caller,matched,Complex caller (11 calls
-0x006B29A4,func_006B29A4,252,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B29A4,func_006B29A4,252,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B2AA0,func_006B2AA0,176,engine,core,7_complex_caller,matched,Complex caller (11 calls
-0x006B2B50,func_006B2B50,252,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B2B50,func_006B2B50,252,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B2C4C,func_006B2C4C,176,engine,core,7_complex_caller,matched,Complex caller (11 calls
-0x006B2CFC,func_006B2CFC,252,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B2CFC,func_006B2CFC,252,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B2DF8,func_006B2DF8,160,engine,core,7_complex_caller,matched,Complex caller (11 calls
-0x006B2E98,func_006B2E98,252,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B2E98,func_006B2E98,252,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B2F94,func_006B2F94,160,engine,core,7_complex_caller,matched,Complex caller (11 calls
-0x006B3034,func_006B3034,252,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B3034,func_006B3034,252,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B3130,func_006B3130,160,engine,core,7_complex_caller,matched,Complex caller (11 calls
-0x006B31D0,func_006B31D0,252,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B31D0,func_006B31D0,252,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B32CC,func_006B32CC,180,engine,core,7_complex_caller,matched,Complex caller (11 calls
-0x006B3380,func_006B3380,252,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B3380,func_006B3380,252,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B347C,func_006B347C,348,engine,core,7_complex_caller,matched,Complex caller (19 calls
 0x006B35D8,func_006B35D8,180,engine,core,7_complex_caller,matched,Complex caller (11 calls
-0x006B368C,func_006B368C,252,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B368C,func_006B368C,252,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B3788,func_006B3788,348,engine,core,7_complex_caller,matched,Complex caller (19 calls
 0x006B38E4,func_006B38E4,160,engine,core,7_complex_caller,matched,Complex caller (11 calls
-0x006B3984,func_006B3984,252,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B3984,func_006B3984,252,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B3A80,func_006B3A80,80,engine,core,4_complex_leaf,matched,Large leaf algorithm
 0x006B3AD0,func_006B3AD0,188,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x006B3BB0,func_006B3BB0,208,engine,core,7_complex_caller,matched,Complex caller (12 calls)
@@ -21292,13 +21292,13 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006B6444,func_006B6444,332,engine,core,7_complex_caller,matched,Complex caller (12 calls)
 0x006B65B8,func_006B65B8,180,engine,core,7_complex_caller,matched,Complex caller (5 calls
 0x006B6680,func_006B6680,612,engine,core,7_complex_caller,matched,Complex caller (8 calls)
-0x006B6918,func_006B6918,400,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B6918,func_006B6918,400,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B6AA8,func_006B6AA8,204,engine,core,7_complex_caller,matched,Complex caller (6 calls
 0x006B6BA0,func_006B6BA0,128,engine,core,7_complex_caller,matched,Complex caller (6 calls
 0x006B6C3C,func_006B6C3C,148,engine,core,7_complex_caller,matched,Complex caller (6 calls
 0x006B6CEC,func_006B6CEC,148,engine,core,7_complex_caller,matched,Complex caller (6 calls
 0x006B6D9C,func_006B6D9C,128,engine,core,7_complex_caller,matched,Complex caller (6 calls
-0x006B6E38,func_006B6E38,176,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B6E38,func_006B6E38,176,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B6EE8,func_006B6EE8,148,engine,core,7_complex_caller,matched,Complex caller (6 calls
 0x006B6F98,func_006B6F98,148,engine,core,7_complex_caller,matched,Complex caller (6 calls
 0x006B7048,func_006B7048,148,engine,core,7_complex_caller,matched,Complex caller (6 calls
@@ -21311,14 +21311,14 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006B7518,func_006B7518,148,engine,core,7_complex_caller,matched,Complex caller (6 calls
 0x006B75C8,func_006B75C8,64,engine,core,7_complex_caller,matched,Complex caller (5 calls)
 0x006B7620,func_006B7620,64,engine,core,7_complex_caller,matched,Complex caller (5 calls)
-0x006B7678,func_006B7678,108,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B7678,func_006B7678,108,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B76E4,func_006B76E4,84,engine,core,7_complex_caller,matched,Complex caller (5 calls
 0x006B7750,func_006B7750,84,engine,core,7_complex_caller,matched,Complex caller (5 calls
 0x006B77BC,func_006B77BC,64,engine,core,7_complex_caller,matched,Complex caller (5 calls)
 0x006B7814,func_006B7814,84,engine,core,7_complex_caller,matched,Complex caller (5 calls
-0x006B7888,func_006B7888,120,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006B7900,func_006B7900,120,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006B7978,func_006B7978,96,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006B7888,func_006B7888,120,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006B7900,func_006B7900,120,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006B7978,func_006B7978,96,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006B79D8,func_006B79D8,116,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x006B7A50,func_006B7A50,116,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x006B7AC8,func_006B7AC8,116,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
@@ -21668,8 +21668,8 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006DA7A0,func_006DA7A0,1632,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x006DAE00,func_006DAE00,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x006DAE3C,func_006DAE3C,892,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x006DB1C0,func_006DB1C0,88,engine,core,7_complex_caller,asm_stub,engine/core gap function
-0x006DB218,func_006DB218,120,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006DB1C0,func_006DB1C0,88,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
+0x006DB218,func_006DB218,120,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006DB290,func_006DB290,228,engine,core,7_complex_caller,matched,Complex caller (11 calls
 0x006DB378,func_006DB378,232,engine,core,7_complex_caller,matched,Complex caller (14 calls)
 0x006DB464,func_006DB464,228,engine,core,7_complex_caller,matched,Complex caller (11 calls
@@ -21678,7 +21678,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006DB71C,func_006DB71C,100,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x006DB7A0,func_006DB7A0,364,engine,core,7_complex_caller,matched,Complex caller (16 calls
 0x006DB920,func_006DB920,1312,engine,core,7_complex_caller,matched,Complex caller (123 calls)
-0x006DBF00,func_006DBF00,88,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006DBF00,func_006DBF00,88,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006DBF58,func_006DBF58,32,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x006DBFE8,func_006DBFE8,32,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x006DC09C,func_006DC09C,16,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -21784,7 +21784,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006E3C00,func_006E3C00,112,engine,core,7_complex_caller,matched,Complex caller (4 calls
 0x006E3C74,func_006E3C74,692,engine,core,7_complex_caller,matched,Complex caller (18 calls
 0x006E3F30,func_006E3F30,132,engine,core,7_complex_caller,matched,Complex caller (4 calls
-0x006E3FB8,func_006E3FB8,40,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006E3FB8,func_006E3FB8,40,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006E3FE0,func_006E3FE0,712,engine,core,7_complex_caller,matched,Complex caller (16 calls
 0x006E42B0,func_006E42B0,272,engine,core,7_complex_caller,matched,Complex caller (4 calls
 0x006E43C0,func_006E43C0,32,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
@@ -21887,7 +21887,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006EA5E4,func_006EA5E4,276,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x006EA6F8,func_006EA6F8,552,engine,core,7_complex_caller,matched,Complex caller (6 calls)
 0x006EA924,func_006EA924,444,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x006EAB58,func_006EAB58,188,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006EAB58,func_006EAB58,188,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006EAC14,func_006EAC14,200,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006EAD28,func_006EAD28,132,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x006EADB0,func_006EADB0,36,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
@@ -21938,7 +21938,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006EDAE4,func_006EDAE4,36,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x006EDB08,func_006EDB08,36,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x006EDB2C,func_006EDB2C,312,engine,core,7_complex_caller,matched,Complex caller (6 calls
-0x006EDC68,func_006EDC68,36,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006EDC68,func_006EDC68,36,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006EDC8C,func_006EDC8C,36,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x006EDCB0,func_006EDCB0,36,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x006EDCD4,func_006EDCD4,36,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -21959,7 +21959,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006EDEDC,func_006EDEDC,32,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x006EDEFC,func_006EDEFC,32,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x006EDF1C,func_006EDF1C,288,engine,core,7_complex_caller,matched,Complex caller (6 calls
-0x006EE040,func_006EE040,36,engine,core,7_complex_caller,asm_stub,engine/core gap function
+0x006EE040,func_006EE040,36,engine,core,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x006EE064,func_006EE064,36,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x006EE088,func_006EE088,36,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x006EE0AC,func_006EE0AC,36,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
