@@ -303,18 +303,6 @@ __asm__(
 
 
 /* 0x0014CAB4 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0014CAB4\n"
-    ".type func_0014CAB4, %function\n"
-    "func_0014CAB4:\n"
-    "    mov r1, r0\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldrsb r0, [r0, r1]\n"
-    "    bx lr\n"
-    ".size func_0014CAB4, . - func_0014CAB4\n");
-
 /* 0x0014CAC8 — Single field getter/setter or global read (size 12 B) */
 __asm__(
     ".text\n"
@@ -330,44 +318,8 @@ __asm__(
 /* 0x0014CAD4 — implemented in src/game/core/func_0014CAD4.c */
 
 /* 0x0014D4B4 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0014D4B4\n"
-    ".type func_0014D4B4, %function\n"
-    "func_0014D4B4:\n"
-    "    mov r1, r0\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldrsb r0, [r0, r1]\n"
-    "    bx lr\n"
-    ".size func_0014D4B4, . - func_0014D4B4\n");
-
 /* 0x0014D4C8 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0014D4C8\n"
-    ".type func_0014D4C8, %function\n"
-    "func_0014D4C8:\n"
-    "    mov r1, r0\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldrsb r0, [r0, r1]\n"
-    "    bx lr\n"
-    ".size func_0014D4C8, . - func_0014D4C8\n");
-
 /* 0x0014D514 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0014D514\n"
-    ".type func_0014D514, %function\n"
-    "func_0014D514:\n"
-    "    mov r1, r0\n"
-    "    ldr r0, [pc, #4]\n"
-    "    ldrsb r0, [r0, r1]\n"
-    "    bx lr\n"
-    ".size func_0014D514, . - func_0014D514\n");
-
 /* 0x0014D528 — Constant return stub or leaf identity (size 8 B) */
 __asm__(
     ".text\n"

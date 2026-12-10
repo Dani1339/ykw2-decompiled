@@ -1118,7 +1118,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0013C610,func_0013C610,12,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x0013C61C,func_0013C61C,20,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0013C630,func_0013C630,12,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
-0x0013C63C,func_0013C63C,16,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
+0x0013C63C,func_0013C63C,20,engine,core,2_simple_accessor,matched,Reads a signed byte from the ITCM table at 0x63F
 0x0013C650,func_0013C650,256,engine,core,7_complex_caller,matched,Complex caller (14 calls)
 0x0013C750,func_0013C750,20,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0013C80C,func_0013C80C,176,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
@@ -1415,16 +1415,16 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0014C9B4,func_0014C9B4,100,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0014CA18,func_0014CA18,12,game,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x0014CA24,func_0014CA24,140,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
-0x0014CAB4,func_0014CAB4,16,game,core,2_simple_accessor,matched,Single field getter/setter or global read
+0x0014CAB4,func_0014CAB4,20,game,core,2_simple_accessor,matched,Reads a signed byte from the ITCM table at 0x4E7
 0x0014CAC8,func_0014CAC8,12,game,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x0014CAD4,func_0014CAD4,12,game,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x0014CAE0,func_0014CAE0,128,game,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0014CB60,func_0014CB60,1960,game,core,7_complex_caller,matched,Complex caller (40 calls)
 0x0014D320,func_0014D320,404,game,core,7_complex_caller,matched,Complex caller (10 calls)
-0x0014D4B4,func_0014D4B4,16,game,core,2_simple_accessor,matched,Single field getter/setter or global read
-0x0014D4C8,func_0014D4C8,16,game,core,2_simple_accessor,matched,Single field getter/setter or global read
+0x0014D4B4,func_0014D4B4,20,game,core,2_simple_accessor,matched,Reads a signed byte from the ITCM table at 0x63C
+0x0014D4C8,func_0014D4C8,20,game,core,2_simple_accessor,matched,Reads a signed byte from the ITCM table at 0x63D
 0x0014D4DC,func_0014D4DC,56,game,core,7_complex_caller,matched,Complex caller (4 calls)
-0x0014D514,func_0014D514,16,game,core,2_simple_accessor,matched,Single field getter/setter or global read
+0x0014D514,func_0014D514,20,game,core,2_simple_accessor,matched,Reads a signed byte from the ITCM table at 0x63E
 0x0014D528,func_0014D528,8,game,core,1_trivial,matched,Constant return stub or leaf identity
 0x0014D530,func_0014D530,4,game,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0014D534,func_0014D534,8,game,core,1_trivial,matched,Constant return stub or leaf identity
@@ -18895,10 +18895,10 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0062CEAC,func_0062CEAC,20,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x0062CEC0,func_0062CEC0,88,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0062CF18,func_0062CF18,596,engine,core,7_complex_caller,matched,Complex caller (8 calls)
-0x0062D17C,func_0062D17C,16,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
-0x0062D190,func_0062D190,16,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
-0x0062D1A4,func_0062D1A4,16,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
-0x0062D1B8,func_0062D1B8,16,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
+0x0062D17C,func_0062D17C,20,engine,core,2_simple_accessor,matched,Reads a signed 16-bit value from the ITCM table at 0x42A
+0x0062D190,func_0062D190,20,engine,core,2_simple_accessor,matched,Reads a signed 16-bit value from the ITCM table at 0x428
+0x0062D1A4,func_0062D1A4,20,engine,core,2_simple_accessor,matched,Reads a signed 16-bit value from the ITCM table at 0x44A
+0x0062D1B8,func_0062D1B8,20,engine,core,2_simple_accessor,matched,Reads a signed 16-bit value from the ITCM table at 0x448
 0x0062D1CC,func_0062D1CC,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0062D1E4,func_0062D1E4,20,engine,core,5_simple_wrapper,matched,Small wrapper (ARMCC 5.04 -O3)
 0x0062D1F8,func_0062D1F8,172,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
@@ -18911,7 +18911,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0062D5D8,func_0062D5D8,12,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x0062D5E4,func_0062D5E4,208,engine,core,7_complex_caller,matched,Complex caller (10 calls)
 0x0062D6B4,func_0062D6B4,12,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
-0x0062D6C0,func_0062D6C0,16,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
+0x0062D6C0,func_0062D6C0,20,engine,core,2_simple_accessor,matched,Reads a signed byte from the ITCM table at 0x61C
 0x0062D6D4,func_0062D6D4,40,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x0062D6FC,func_0062D6FC,340,engine,core,7_complex_caller,matched,Complex caller (22 calls)
 0x0062D854,func_0062D854,32,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation

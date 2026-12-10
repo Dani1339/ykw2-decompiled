@@ -3250,3 +3250,14 @@ $(ARMCC400_BATCH156_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# ARMCC 5.04 b82 -O0 signed ITCM table accessors (batch 157)
+ARMCC504_BATCH157_OBJS := build/src/engine/core/func_0013C63C.o build/src/game/core/func_0014CAB4.o build/src/game/core/func_0014D4B4.o build/src/game/core/func_0014D4C8.o build/src/game/core/func_0014D514.o build/src/engine/core/func_0062D6C0.o build/src/engine/core/func_0062D17C.o build/src/engine/core/func_0062D190.o build/src/engine/core/func_0062D1A4.o build/src/engine/core/func_0062D1B8.o
+$(ARMCC504_BATCH157_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu=mpcore -O0 --gnu -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi

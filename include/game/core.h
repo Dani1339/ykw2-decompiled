@@ -451,6 +451,12 @@ void func_00546704(GameFloatZeroNode *self);
 void func_00543BAC(GameFloatZeroNode *self);
 void func_005455A0(GameFloatZeroNode *self);
 void func_0054686C(GameFloatZeroNode *self);
+
+/* Signed ITCM table accessors (0x0013C63C byte, 0x0062D17C word). */
+s8 func_0014CAB4(s32 offset);
+s8 func_0014D4B4(s32 offset);
+s8 func_0014D4C8(s32 offset);
+s8 func_0014D514(s32 offset);
 #ifdef __cplusplus
 }
 #endif

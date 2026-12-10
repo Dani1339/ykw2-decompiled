@@ -341,6 +341,14 @@ int func_006A91D8(u32 value, EngineKeyedNode12 *node);
 int func_006A91F0(u32 value, EngineKeyedNode12 *node);
 int func_006A9208(u32 value, EngineKeyedNode12 *node);
 int func_006A9250(u32 value, EngineKeyedNode12 *node);
+
+/* Signed ITCM table accessors (0x0013C63C byte, 0x0062D17C word). */
+s8 func_0013C63C(s32 offset);
+s8 func_0062D6C0(s32 offset);
+s16 func_0062D17C(s32 offset);
+s16 func_0062D190(s32 offset);
+s16 func_0062D1A4(s32 offset);
+s16 func_0062D1B8(s32 offset);
 #ifdef __cplusplus
 }
 #endif

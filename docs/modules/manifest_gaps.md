@@ -1515,11 +1515,11 @@ El CSV resultante tiene: `address`, `gap_start`, `gap_size`, `pattern`,
 
 Con el catálogo cerrado al 100 % (22.030/22.030), arranca la Fase 2: sustituir los streams `__asm__` (`.word` con anotación `@ 0xADDRESS:`) por C reconstruido y verificado byte-exacto. La métrica honesta se añadió a `tools/audit_progress.py` y al README:
 
-- **C real:** 2.785 funciones (119.624 B) — 12,64 %.
-- **Streams `__asm__`:** 19.245 funciones (5.435.115 B) — 87,36 %.
+- **C real:** 2.795 funciones (119.824 B) — 12,69 %.
+- **Streams `__asm__`:** 19.235 funciones (5.434.955 B) — 87,31 %.
 - `make check`: 22.030 decompiled, 0 assembly stubs, 0 regressed.
 
-### Batches 137–156 (592 funciones)
+### Batches 137–157 (602 funciones)
 
 | Batch | Funciones | Patrón dominante |
 | :---: | ---: | :--- |
@@ -1543,6 +1543,7 @@ Con el catálogo cerrado al 100 % (22.030/22.030), arranca la Fase 2: sustituir 
 | 154 | 8 | comparador unsigned de tres vías contra la clave en +0x0C (24 B) |
 | 155 | 3 | inicializador VFP con dos floats a cero y vtable (68 B con literales) |
 | 156 | 6 | inicializadores base (52 B) y derivados con vtable (64 B) |
+| 157 | 10 | accessors de tablas ITCM con signo (20 B, -O0) |
 
 ### Hallazgos
 
@@ -1553,6 +1554,7 @@ Con el catálogo cerrado al 100 % (22.030/22.030), arranca la Fase 2: sustituir 
 - Se resolvieron además los dispatchers virtuales de 48 B (`ldr r1,[r0,#-8]!`), los destructores de dos vtables, la doble comprobación global con `__nop()` y la familia de 169 limpiadores de 204 B. Las 169 funciones comparten exactamente el mismo cuerpo (mismas palabras salvo ramas) y las 5 llamadas van a `func_001310B0`; un solo C con dos `__schedule_barrier()` reproduce las 169.
 - El `__schedule_barrier()` se usa solo para conservar el orden `strh fC` / `ldr f14` / `ldr f10`; no emite código y queda documentado en los archivos.
 - La familia de 104 B (9 funciones) es una limpieza virtual en dos etapas: asigna `vt1`, libera/inicializa si `ptr == 0`, asigna `vt2`, libera si `ptr != 0`, y llama al destructor base. Las vtables y la función de liberación varían por miembro; el resto del cuerpo es idéntico.
+- Las familias de 6×20 B (`0x0013C63C`) y 4×20 B (`0x0062D17C`) son accessors de tablas **ITCM**: `ldrsb`/`ldrsh` con un literal absoluto bajo (0x428–0x44A, 0x61C–0x63F) en +0x10. El original está compilado a **-O0** (`mov r1,r0; ldr r0,=tabla; ldr<s><b/h> r0,[r0,r1]`); -O1+ pliega la dirección y elimina el `mov`. ARMCC 5.04 b82 a -O0 reproduce los 10.
 - Las familias de 3×52 B (`0x00543A90`) y 3×64 B (`0x00543BAC`) son inicializadores VFP emparentados: la base limpia los campos y deja 0.0f en el pool (+0x30, size 48→52); la derivada añade la vtable y tiene un pool de 8 B en +0x38 (size 56→64). La base encaja con 5.04 y la derivada con 4.0 b771.
 - La familia de 3×68 B (`0x00541B60`) guarda el argumento en +4, pone dos floats a 0.0f con VFP, limpia los enteros (+0x24 antes de +0x14..+0x20) e instala la vtable. El pool de 8 B (0.0f + vtable) vive en +0x3C; el `size` pasa de 60 a 68. ARMCC 4.0 b771 lo reproduce exacto.
 - La familia de 8×24 B (`0x0012D4DC`) es un comparador unsigned de tres vías contra la clave en +0x0C. La clave para el matching es el orden de las condiciones: `==` (0), `<` (-1), resto (1) hace que ARMCC 4.1+/5.04 emita exactamente `movhi/mvncc/moveq`; con `>`/`<`/0 el orden se invierte. Encaja con 5.04 b82.
