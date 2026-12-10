@@ -368,3 +368,15 @@ typedef struct GameFloatZeroNode
     u8 field_24;      /* +0x24 */
     u8 pad_25[3];
 } GameFloatZeroNode;
+
+/* ========================================================================
+ * Small vtable node initializer (family 0x0053F26C)
+ * ======================================================================== */
+
+typedef struct GameVtableNode3
+{
+    void *vtable;   /* +0x00 */
+    void *field_04; /* +0x04 */
+    float field_08; /* +0x08 */
+    float field_0C; /* +0x0C */
+} GameVtableNode3;

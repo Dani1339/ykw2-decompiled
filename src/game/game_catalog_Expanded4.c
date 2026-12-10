@@ -8520,21 +8520,6 @@ __asm__(
     ".size func_0053F248, . - func_0053F248\n");
 
 /* 0x0053F26C — Local arithmetic/bitwise computation (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0053F26C\n"
-    ".type func_0053F26C, %function\n"
-    "func_0053F26C:\n"
-    "    vldr s0, [pc, #20]\n"
-    "    str r1, [r0, #4]\n"
-    "    ldr r1, [pc, #16]\n"
-    "    vstr s0, [r0, #8]\n"
-    "    vstr s0, [r0, #12]\n"
-    "    str r1, [r0]\n"
-    "    bx lr\n"
-    ".size func_0053F26C, . - func_0053F26C\n");
-
 /* 0x0053F290 — Local arithmetic/bitwise computation (size 36 B) */
 __asm__(
     ".text\n"
@@ -8637,21 +8622,6 @@ __asm__(
     ".size func_00541A6C, . - func_00541A6C\n");
 
 /* 0x00541A94 — Local arithmetic/bitwise computation (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00541A94\n"
-    ".type func_00541A94, %function\n"
-    "func_00541A94:\n"
-    "    vldr s0, [pc, #20]\n"
-    "    str r1, [r0, #4]\n"
-    "    ldr r1, [pc, #16]\n"
-    "    vstr s0, [r0, #8]\n"
-    "    vstr s0, [r0, #12]\n"
-    "    str r1, [r0]\n"
-    "    bx lr\n"
-    ".size func_00541A94, . - func_00541A94\n");
-
 /* 0x00541B40 — Local arithmetic/bitwise computation (size 28 B) */
 __asm__(
     ".text\n"
@@ -8687,37 +8657,7 @@ __asm__(
     ".size func_005420F8, . - func_005420F8\n");
 
 /* 0x00542120 — Local arithmetic/bitwise computation (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00542120\n"
-    ".type func_00542120, %function\n"
-    "func_00542120:\n"
-    "    vldr s0, [pc, #20]\n"
-    "    str r1, [r0, #4]\n"
-    "    ldr r1, [pc, #16]\n"
-    "    vstr s0, [r0, #8]\n"
-    "    vstr s0, [r0, #12]\n"
-    "    str r1, [r0]\n"
-    "    bx lr\n"
-    ".size func_00542120, . - func_00542120\n");
-
 /* 0x005423F4 — Local arithmetic/bitwise computation (size 28 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_005423F4\n"
-    ".type func_005423F4, %function\n"
-    "func_005423F4:\n"
-    "    vldr s0, [pc, #20]\n"
-    "    str r1, [r0, #4]\n"
-    "    ldr r1, [pc, #16]\n"
-    "    vstr s0, [r0, #8]\n"
-    "    vstr s0, [r0, #12]\n"
-    "    str r1, [r0]\n"
-    "    bx lr\n"
-    ".size func_005423F4, . - func_005423F4\n");
-
 /* 0x005438B8 — Moderate caller (2 subcalls) (size 36 B) */
 __asm__(
     ".text\n"

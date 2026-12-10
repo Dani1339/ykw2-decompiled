@@ -457,6 +457,12 @@ s8 func_0014CAB4(s32 offset);
 s8 func_0014D4B4(s32 offset);
 s8 func_0014D4C8(s32 offset);
 s8 func_0014D514(s32 offset);
+
+/* Small vtable node initializers (0x0053F26C family). */
+void func_0053F26C(GameVtableNode3 *self, void *arg);
+void func_00541A94(GameVtableNode3 *self, void *arg);
+void func_00542120(GameVtableNode3 *self, void *arg);
+void func_005423F4(GameVtableNode3 *self, void *arg);
 #ifdef __cplusplus
 }
 #endif

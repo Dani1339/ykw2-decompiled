@@ -3261,3 +3261,14 @@ $(ARMCC504_BATCH157_OBJS): build/src/%.o: src/%.c
 		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
 		$(CC) $(CFLAGS) $< -o $@; \
 	fi
+
+# ARMCC 4.0 b771 -O3 small vtable node initializers (batch 158)
+ARMCC400_BATCH158_OBJS := build/src/game/core/func_0053F26C.o build/src/game/core/func_00541A94.o build/src/game/core/func_00542120.o build/src/game/core/func_005423F4.o
+$(ARMCC400_BATCH158_OBJS): build/src/%.o: src/%.c
+	@mkdir -p $(dir $@)
+	@if [ -f "tools/armcc/4.0/b771/bin/armcc.exe" ]; then \
+		$(WIBO) tools/armcc/4.0/b771/bin/armcc.exe --cpu=mpcore -O3 --gnu -Otime -c -I . -I include $< -o $@; \
+	else \
+		echo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \
+		$(CC) $(CFLAGS) $< -o $@; \
+	fi
