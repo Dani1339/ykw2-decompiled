@@ -43,6 +43,11 @@ typedef struct LfwState_0010B888 {
 
 void func_0010B888(LfwState_0010B888 *state); /* 0x0010B888: resets state and channel fields */
 
+
+/* De-streamed small helpers (batch 159). */
+extern u8 data_00815DAC[];
+s32 func_0010C584(void);
+
 #ifdef __cplusplus
 }
 #endif

@@ -453,6 +453,26 @@ s32 func_003240C8(NexParserStateTable *state, NexParserToken16 **parser); /* 0x0
 }
 #endif
 
+
+/* ========================================================================
+ * De-streamed small nodes (batch 159)
+ * ======================================================================== */
+
+typedef struct NexQuadNode
+{
+    u32 field_00; /* +0x00 */
+    u32 field_04; /* +0x04 */
+    u32 field_08; /* +0x08 */
+    u32 field_0C; /* +0x0C */
+} NexQuadNode;
+
+
+/* De-streamed small nodes and helpers (batch 159). */
+u32 func_003433F8(u32 value);
+u32 func_00343738(u32 value);
+void func_003548A4(NexQuadNode *self);
+void func_003548B8(NexQuadNode *self);
+
 #endif /* CTR_NEX_H */
 
 

@@ -7251,19 +7251,6 @@ __asm__(
     ".size func_00130C4C, . - func_00130C4C\n");
 
 /* 0x00130D48 — Single field getter/setter or global read (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00130D48\n"
-    ".type func_00130D48, %function\n"
-    "func_00130D48:\n"
-    "    ldr r2, [pc, #12]\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0, #4]\n"
-    "    str r2, [r0]\n"
-    "    bx lr\n"
-    ".size func_00130D48, . - func_00130D48\n");
-
 /* 0x00130D6C — Complex caller (30 calls) (size 832 B) */
 __asm__(
     ".text\n"
@@ -20711,19 +20698,6 @@ __asm__(
 /* 0x00141098 — implemented in src/engine/core/func_00141098.c */
 
 /* 0x001410B0 — Single field getter/setter or global read (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001410B0\n"
-    ".type func_001410B0, %function\n"
-    "func_001410B0:\n"
-    "    ldr r2, [pc, #12]\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0, #4]\n"
-    "    str r2, [r0]\n"
-    "    bx lr\n"
-    ".size func_001410B0, . - func_001410B0\n");
-
 /* 0x001410EC — Complex caller (4 calls) (size 128 B) */
 __asm__(
     ".text\n"
@@ -20842,23 +20816,6 @@ __asm__(
     ".size func_001411EC, . - func_001411EC\n");
 
 /* 0x00141244 — Local arithmetic/bitwise computation (size 32 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00141244\n"
-    ".type func_00141244, %function\n"
-    "func_00141244:\n"
-    "    ldr r1, [r0]\n"
-    "    cmp r1, #0\n"
-    "    beq .L_00141260\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0]\n"
-    "    strh r1, [r0, #10]\n"
-    "    strh r1, [r0, #8]\n"
-    ".L_00141260:\n"
-    "    bx lr\n"
-    ".size func_00141244, . - func_00141244\n");
-
 /* 0x00141264 — Complex caller (8 calls) (size 172 B) */
 __asm__(
     ".text\n"

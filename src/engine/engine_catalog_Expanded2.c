@@ -157,31 +157,7 @@ __asm__(
     ".size func_0013CB04, . - func_0013CB04\n");
 
 /* 0x0013CB14 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0013CB14\n"
-    ".type func_0013CB14, %function\n"
-    "func_0013CB14:\n"
-    "    ldrh r0, [r0, #22]\n"
-    "    lsl r0, r0, #23\n"
-    "    lsr r0, r0, #31\n"
-    "    bx lr\n"
-    ".size func_0013CB14, . - func_0013CB14\n");
-
 /* 0x0013CB24 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0013CB24\n"
-    ".type func_0013CB24, %function\n"
-    "func_0013CB24:\n"
-    "    ldrh r0, [r0, #22]\n"
-    "    lsl r0, r0, #23\n"
-    "    lsr r0, r0, #31\n"
-    "    bx lr\n"
-    ".size func_0013CB24, . - func_0013CB24\n");
-
 /* 0x0013CE64 — Single field getter/setter or global read (size 16 B) */
 __asm__(
     ".text\n"

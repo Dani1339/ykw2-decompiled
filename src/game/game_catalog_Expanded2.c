@@ -47,18 +47,6 @@ __asm__(
 /* 0x0011896C — implemented in src/game/core/func_0011896C.c */
 
 /* 0x001189F0 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_001189F0\n"
-    ".type func_001189F0, %function\n"
-    "func_001189F0:\n"
-    "    ldr r1, [pc, #8]\n"
-    "    mov r0, #1\n"
-    "    strb r0, [r1, #1]\n"
-    "    bx lr\n"
-    ".size func_001189F0, . - func_001189F0\n");
-
 /* 0x0011E9DC — Constant return stub or leaf identity (size 8 B) */
 __asm__(
     ".text\n"

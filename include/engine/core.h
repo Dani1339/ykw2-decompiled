@@ -349,6 +349,33 @@ s16 func_0062D17C(s32 offset);
 s16 func_0062D190(s32 offset);
 s16 func_0062D1A4(s32 offset);
 s16 func_0062D1B8(s32 offset);
+
+/* ========================================================================
+ * De-streamed small nodes and globals (batch 159)
+ * ======================================================================== */
+
+extern u32 data_0082C6E0[2];
+extern u32 data_0082C6C4[2];
+extern u8 data_008024D4[];
+extern u8 data_0080252C[];
+
+void func_001410B0(EngineVtableNode2 *self);
+void func_006193C4(EngineHalfwordNode *self, u32 value);
+void func_006193F4(EngineHalfwordNode *self, u32 value);
+void func_0069EAAC(void);
+void func_0069EEA0(void);
+u32 func_0013CB14(EngineBitfield16 *self);
+u32 func_0013CB24(EngineBitfield16 *self);
+void func_00141244(EngineHandleNode *self);
+void func_005F8E40(EngineTablePair *self);
+void func_005F8FE4(EngineTablePair *self);
+void func_006B7D14(EngineTaggedByteNode *self, u32 *src, u8 value);
+void func_006B7EE0(EngineTaggedByteNode *self, u32 *src, u8 value);
+void func_006B7D2C(EngineTaggedWordNode *self, u32 *src, u32 value);
+void func_006B7EF8(EngineTaggedWordNode *self, u32 *src, u32 value);
+void func_006B7D44(EngineTaggedHalfwordNode *self, u32 *src, u16 value);
+void func_006B7F10(EngineTaggedHalfwordNode *self, u32 *src, u16 value);
+
 #ifdef __cplusplus
 }
 #endif

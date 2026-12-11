@@ -1150,20 +1150,6 @@ __asm__(
     ".size func_002C7FC8, . - func_002C7FC8\n");
 
 /* 0x002C8F68 — Local arithmetic/bitwise computation (size 24 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002C8F68\n"
-    ".type func_002C8F68, %function\n"
-    "func_002C8F68:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0, #4]\n"
-    "    strb r1, [r0, #8]\n"
-    "    ldr r1, [pc, #4]\n"
-    "    str r1, [r0]\n"
-    "    bx lr\n"
-    ".size func_002C8F68, . - func_002C8F68\n");
-
 /* 0x002CC790 — Moderate caller (2 subcalls) (size 24 B) */
 __asm__(
     ".text\n"
@@ -1180,20 +1166,6 @@ __asm__(
     ".size func_002CC790, . - func_002CC790\n");
 
 /* 0x002D05D4 — Local arithmetic/bitwise computation (size 24 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_002D05D4\n"
-    ".type func_002D05D4, %function\n"
-    "func_002D05D4:\n"
-    "    mov r1, #0\n"
-    "    str r1, [r0, #4]\n"
-    "    strb r1, [r0, #8]\n"
-    "    ldr r1, [pc, #4]\n"
-    "    str r1, [r0]\n"
-    "    bx lr\n"
-    ".size func_002D05D4, . - func_002D05D4\n");
-
 /* 0x002D07FC — Single function call wrapper / thunk (size 36 B) */
 __asm__(
     ".text\n"
@@ -3228,19 +3200,6 @@ __asm__(
     ".size func_003433D0, . - func_003433D0\n");
 
 /* 0x003433F8 — Single field getter/setter or global read (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_003433F8\n"
-    ".type func_003433F8, %function\n"
-    "func_003433F8:\n"
-    "    ldr r1, [pc, #12]\n"
-    "    cmp r0, r1\n"
-    "    movls r0, #1\n"
-    "    movhi r0, #0\n"
-    "    bx lr\n"
-    ".size func_003433F8, . - func_003433F8\n");
-
 /* 0x0034358C — Local arithmetic/bitwise computation (size 24 B) */
 __asm__(
     ".text\n"
@@ -3304,19 +3263,6 @@ __asm__(
     ".size func_00343710, . - func_00343710\n");
 
 /* 0x00343738 — Single field getter/setter or global read (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_00343738\n"
-    ".type func_00343738, %function\n"
-    "func_00343738:\n"
-    "    ldr r1, [pc, #12]\n"
-    "    cmp r0, r1\n"
-    "    movls r0, #1\n"
-    "    movhi r0, #0\n"
-    "    bx lr\n"
-    ".size func_00343738, . - func_00343738\n");
-
 /* 0x00343AB4 — Local arithmetic/bitwise computation (size 24 B) */
 __asm__(
     ".text\n"
@@ -3396,33 +3342,7 @@ __asm__(
     ".size func_0034DDF4, . - func_0034DDF4\n");
 
 /* 0x003548A4 — Single field getter/setter or global read (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_003548A4\n"
-    ".type func_003548A4, %function\n"
-    "func_003548A4:\n"
-    "    ldr r1, [r0, #8]\n"
-    "    mov r2, #0\n"
-    "    str r1, [r0, #4]!\n"
-    "    str r2, [r0, #8]\n"
-    "    bx lr\n"
-    ".size func_003548A4, . - func_003548A4\n");
-
 /* 0x003548B8 — Single field getter/setter or global read (size 20 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_003548B8\n"
-    ".type func_003548B8, %function\n"
-    "func_003548B8:\n"
-    "    ldr r1, [r0, #8]\n"
-    "    mov r2, #0\n"
-    "    str r1, [r0, #4]!\n"
-    "    str r2, [r0, #8]\n"
-    "    bx lr\n"
-    ".size func_003548B8, . - func_003548B8\n");
-
 /* 0x003549A0 — Local arithmetic/bitwise computation (size 36 B) */
 
 

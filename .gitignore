@@ -28,6 +28,9 @@ notes/
 .current_task
 live.json
 live.txt
+
+# Machine-specific provenance for the reconstructed reference image
+config/reference_coverage.json
 # Local proprietary compilers & emulators
 tools/armcc/
 tools/*.zip

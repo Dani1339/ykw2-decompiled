@@ -250,8 +250,6 @@ typedef struct EngineNode00673AEC
 } EngineNode00673AEC;
 
 typedef struct EngineQuad0013AF6C { u8 f00, f01, f02, f03; } EngineQuad0013AF6C;
-
-#endif /* ENGINE_CORE_TYPES_H */
 typedef struct EngineNode00595060 { u8 pad_00[48]; volatile u32 f30; } EngineNode00595060;
 typedef struct EngineNode0059AAE4 { u8 pad_00[44]; volatile u8 f2C; } EngineNode0059AAE4;
 typedef struct EngineVtable00581720 { volatile u32 vtable; } EngineVtable00581720;
@@ -333,3 +331,67 @@ typedef struct EngineKeyedNode12
     u32 pad_00[3];
     u32 key_0C; /* +0x0C */
 } EngineKeyedNode12;
+
+/* ========================================================================
+ * De-streamed small nodes (batch 159)
+ * ======================================================================== */
+
+typedef struct EngineVtableNode2
+{
+    void *vtable;  /* +0x00 */
+    u32 field_04;  /* +0x04 */
+} EngineVtableNode2;
+
+typedef struct EngineHalfwordNode
+{
+    u16 field_00; /* +0x00 */
+    u16 field_02; /* +0x02 */
+    u32 field_04; /* +0x04 */
+} EngineHalfwordNode;
+
+typedef struct EngineBitfield16
+{
+    u8 pad_00[22];
+    u16 flags_16; /* +0x16 */
+} EngineBitfield16;
+
+typedef struct EngineHandleNode
+{
+    void *handle;  /* +0x00 */
+    u8 pad_04[4];
+    u16 field_08;  /* +0x08 */
+    u16 field_0A;  /* +0x0A */
+} EngineHandleNode;
+
+typedef struct EngineTablePair
+{
+    void *field_00; /* +0x00 */
+    void *field_04; /* +0x04 */
+    u8 field_08;    /* +0x08 */
+} EngineTablePair;
+
+typedef struct EngineTaggedByteNode
+{
+    u32 field_00; /* +0x00 */
+    u8 field_04;  /* +0x04 */
+    u8 pad_05;
+    u8 field_06;  /* +0x06 */
+} EngineTaggedByteNode;
+
+typedef struct EngineTaggedWordNode
+{
+    u32 field_00;  /* +0x00 */
+    u8 field_04;   /* +0x04 */
+    u8 pad_05[11];
+    u32 field_10;  /* +0x10 */
+} EngineTaggedWordNode;
+
+typedef struct EngineTaggedHalfwordNode
+{
+    u32 field_00; /* +0x00 */
+    u8 field_04;  /* +0x04 */
+    u8 pad_05;
+    u16 field_06; /* +0x06 */
+} EngineTaggedHalfwordNode;
+
+#endif /* ENGINE_CORE_TYPES_H */

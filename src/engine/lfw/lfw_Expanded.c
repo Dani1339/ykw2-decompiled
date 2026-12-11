@@ -876,18 +876,6 @@ __asm__(
     ".size func_0010C498, . - func_0010C498\n");
 
 /* 0X0010C584 — Single field getter/setter or global read (size 16 B) */
-__asm__(
-    ".text\n"
-    ".arm\n"
-    ".global func_0010C584\n"
-    ".type func_0010C584, %function\n"
-    "func_0010C584:\n"
-    "    ldr r1, [pc, #8]\n"
-    "    mov r0, #1\n"
-    "    strb r0, [r1, #1]\n"
-    "    bx lr\n"
-    ".size func_0010C584, . - func_0010C584\n");
-
 /* 0X0010C5A8 — Local arithmetic/bitwise computation (size 28 B) */
 __asm__(
     ".text\n"

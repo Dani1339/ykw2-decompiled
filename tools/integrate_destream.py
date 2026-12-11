@@ -30,7 +30,53 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = PROJECT_ROOT / 'config/functions.csv'
 FALLBACKS = PROJECT_ROOT / 'config/gcc_fallbacks.csv'
 MAKEFILE = PROJECT_ROOT / 'Makefile'
-ARMCC_LABEL = 'ARMCC 5.04 b82'
+
+# Supported ARMCC builds.  ``prefix`` names the Makefile batch rule and
+# ``reason`` is stored in config/gcc_fallbacks.csv.
+COMPILERS = {
+    'armcc_504_82': {
+        'label': 'ARMCC 5.04 b82',
+        'dir': 'tools/armcc/5.04/b82',
+        'prefix': 'ARMCC504',
+        'reason': 'armcc_504_codegen',
+        'otime': True,
+    },
+    'armcc_40_771': {
+        'label': 'ARMCC 4.0 b771',
+        'dir': 'tools/armcc/4.0/b771',
+        'prefix': 'ARMCC400',
+        'reason': 'armcc_400_codegen',
+        'otime': False,
+    },
+    'armcc_40_821': {
+        'label': 'ARMCC 4.0 b821',
+        'dir': 'tools/armcc/4.0/b821',
+        'prefix': 'ARMCC400',
+        'reason': 'armcc_400_codegen',
+        'otime': False,
+    },
+    'armcc_41_1049': {
+        'label': 'ARMCC 4.1 b1049',
+        'dir': 'tools/armcc/4.1/b1049',
+        'prefix': 'ARMCC41',
+        'reason': 'armcc_41_codegen',
+        'otime': True,
+    },
+    'armcc_41_713': {
+        'label': 'ARMCC 4.1 b713',
+        'dir': 'tools/armcc/4.1/b713',
+        'prefix': 'ARMCC41',
+        'reason': 'armcc_41_codegen',
+        'otime': True,
+    },
+}
+
+
+def compiler_info(entry):
+    name = entry.get('compiler', 'armcc_504_82')
+    if name not in COMPILERS:
+        raise SystemExit(f'unknown compiler {name!r}')
+    return name, COMPILERS[name]
 
 
 def stream_block_regex():
@@ -99,6 +145,7 @@ def write_source(entry, row):
     size = int(entry['size'])
     cpu = entry.get('cpu', 'mpcore')
     opt = entry.get('opt', 'O3')
+    _, info = compiler_info(entry)
     brief = entry.get('brief', 'Validated C source.')
     src = entry['src']
     if not src.endswith('\n'):
@@ -112,7 +159,7 @@ def write_source(entry, row):
  * @brief {brief}
  * @address 0x{a:08X}
  *
- * Validated with {ARMCC_LABEL} -{opt}{cpu_note}.
+ * Validated with {info['label']} -{opt}{cpu_note}.
  */
 #ifdef __ARMCC_VERSION
 {src}#else
@@ -142,7 +189,7 @@ def update_manifest(entries, briefs, sizes):
     )
 
 
-def update_fallbacks(entries, sizes):
+def update_fallbacks(entries, sizes, entry_by_sym):
     lines = FALLBACKS.read_text(encoding='utf-8').splitlines()
     existing = {line.split(',')[0] for line in lines[1:] if line.strip()}
     rows = {r['symbol']: r for r in csv.DictReader(MANIFEST.open(encoding='utf-8'))}
@@ -151,7 +198,8 @@ def update_fallbacks(entries, sizes):
             continue
         row = rows[sym]
         rel = f'src/{row["layer"]}/{row["subsystem"]}/{sym}.c'
-        lines.append(f'{sym},0x{int(row["address"], 16):08X},{sizes[sym]},{rel},armcc_504_codegen')
+        _, info = compiler_info(entry_by_sym[sym])
+        lines.append(f'{sym},0x{int(row["address"], 16):08X},{sizes[sym]},{rel},{info["reason"]}')
     FALLBACKS.write_text('\n'.join(lines) + '\n', encoding='utf-8')
 
 
@@ -166,24 +214,31 @@ def append_makefile(batch, entries, sizes):
         row = rows[sym]
         cpu = entry.get('cpu', 'mpcore')
         opt = entry.get('opt', 'O3')
-        groups.setdefault((cpu, opt), []).append(
+        name, info = compiler_info(entry)
+        otime = entry.get('otime', info['otime'] and opt == 'O3')
+        groups.setdefault((name, cpu, opt, otime), []).append(
             f'build/src/{row["layer"]}/{row["subsystem"]}/{sym}.o'
         )
     chunk = []
-    for (cpu, opt), objs in groups.items():
+    for (name, cpu, opt, otime), objs in groups.items():
+        info = COMPILERS[name]
         suffix = ''
         if cpu != 'mpcore':
             suffix += '_' + cpu.replace('-', '_').upper()
         if opt != 'O3':
             suffix += '_' + opt
+        if opt == 'O3' and not otime and not info['otime']:
+            suffix += '_NOTIME'
+        rule = f'{info["prefix"]}_BATCH{batch}{suffix}'
+        otime_flag = ' -Otime' if otime else ''
         chunk.append(
-            f'\n# {ARMCC_LABEL} -{opt} wrappers (batch {batch}{suffix})\n'
-            f'ARMCC504_BATCH{batch}{suffix}_OBJS := {" ".join(objs)}\n'
-            f'$(ARMCC504_BATCH{batch}{suffix}_OBJS): build/src/%.o: src/%.c\n'
+            f'\n# {info["label"]} -{opt}{otime_flag} de-streamed functions (batch {batch}{suffix})\n'
+            f'{rule}_OBJS := {" ".join(objs)}\n'
+            f'$({rule}_OBJS): build/src/%.o: src/%.c\n'
             '\t@mkdir -p $(dir $@)\n'
-            '\t@if [ -f "tools/armcc/5.04/b82/bin/armcc.exe" ]; then \\\n'
-            f'\t\t$(WIBO) tools/armcc/5.04/b82/bin/armcc.exe --cpu={cpu} -{opt} --gnu '
-            f'{"-Otime " if opt == "O3" else ""}-c -I . -I include $< -o $@; \\\n'
+            f'\t@if [ -f "{info["dir"]}/bin/armcc.exe" ]; then \\\n'
+            f'\t\t$(WIBO) {info["dir"]}/bin/armcc.exe --cpu={cpu} -{opt} --gnu'
+            f'{otime_flag} -c -I . -I include $< -o $@; \\\n'
             '\telse \\\n'
             '\t\techo "⚠️ Warning: ARMCC not found, compiling with GCC fallback..."; \\\n'
             '\t\t$(CC) $(CFLAGS) $< -o $@; \\\n'
@@ -236,7 +291,7 @@ def main():
     removed, touched = remove_stream_blocks(symbols)
     removed_s = remove_asm_stub(symbols)
     update_manifest(list(sizes), briefs, sizes)
-    update_fallbacks(list(sizes), sizes)
+    update_fallbacks(list(sizes), sizes, {e['sym']: e for e in entries})
     append_makefile(args.batch, entries, sizes)
 
     print(f'  wrote {len(entries)} C files')

@@ -58,8 +58,6 @@ typedef struct LxpBlock0024EF34
 typedef struct LxpBytes0023CC70 { volatile u8 f00, f01; } LxpBytes0023CC70;
 typedef struct LxpNode0023B09C { u8 pad_00[8]; u8 f08; } LxpNode0023B09C;
 typedef struct LxpNode00254BD8 { u8 pad_00[34]; u8 f22; } LxpNode00254BD8;
-
-#endif /* ENGINE_LXP_TYPES_H */
 typedef struct LxpTriple00130BB0 { u32 f00, f04, f08; } LxpTriple00130BB0;
 typedef struct LxpWord00130D60 { u32 f00; } LxpWord00130D60;
 
@@ -82,4 +80,11 @@ typedef struct LxpNode00133C38 { volatile u32 f00; volatile u8 f04, f05, f06; } 
 typedef struct LxpNode0024EFA8 { u8 pad_00[44]; u32 f2C; u8 f30; } LxpNode0024EFA8;
 typedef struct LxpBlock0023F90C { volatile u32 f00, f04, f08; } LxpBlock0023F90C;
 
+/* Small vtable pair initializer (family 0x00130D48). */
+typedef struct LxpVtableNode2
+{
+    void *vtable;  /* +0x00 */
+    u32 field_04;  /* +0x04 */
+} LxpVtableNode2;
 
+#endif /* ENGINE_LXP_TYPES_H */

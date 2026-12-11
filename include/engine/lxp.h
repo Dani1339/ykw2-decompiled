@@ -115,6 +115,11 @@ u32 func_002132FC(LxpTaggedNode *self); /* 0x002132FC */
 void func_00213AD0(LxpTaggedNode *self, float value); /* 0x00213AD0 */
 void func_002529C4(LxpCounter002529B4 *self); /* 0x002529C4 */
 u32 func_0012BDEC(LxpNode0012BDEC *self, u32 index); /* 0x0012BDEC */
+
+/* De-streamed small nodes (batch 159). */
+void func_00130D48(LxpVtableNode2 *self);
+void func_00251AB0(LxpVtableNode2 *self);
+
 #ifdef __cplusplus
 }
 #endif

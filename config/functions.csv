@@ -210,7 +210,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0X0010C390,func_0010C390,184,engine,lfw,7_complex_caller,matched,Complex caller (13 calls)
 0X0010C498,func_0010C498,56,engine,lfw,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0010C4D8,func_0010C4D8,172,engine,lfw,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
-0X0010C584,func_0010C584,16,engine,lfw,2_simple_accessor,matched,Single field getter/setter or global read
+0X0010C584,func_0010C584,16,engine,lfw,2_simple_accessor,matched,Sets a global flag byte and returns 1.
 0x0010C598,func_0010C598,16,engine,lfw,2_accessor,matched,Level-5 Framework applet attribute getter (0x00814E00 offset 0x18)
 0X0010C5A8,func_0010C5A8,28,engine,lfw,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0010C5C8,func_0010C5C8,16,engine,lfw,2_accessor,matched,Level-5 Framework applet attribute setter (0x00814E00 offset 0x18)
@@ -480,7 +480,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0011896C,func_0011896C,16,game,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x0011897C,func_0011897C,52,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x001189B8,func_001189B8,48,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x001189F0,func_001189F0,16,game,core,2_simple_accessor,matched,Single field getter/setter or global read
+0x001189F0,func_001189F0,16,game,core,2_simple_accessor,matched,Sets a global flag byte and returns 1.
 0x00118A14,func_00118A14,40,game,core,7_complex_caller,matched,Thumb helper wrapper (ARMCC 5.04)
 0x00118A40,func_00118A40,126,game,core,7_complex_caller,matched,Complex caller (2 calls
 0x00118B80,func_00118B80,76,game,core,7_complex_caller,matched,Complex caller (4 calls)
@@ -898,7 +898,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00130BD0,func_00130BD0,112,engine,lxp,7_complex_caller,matched,Complex caller (4 calls)
 0x00130C4C,func_00130C4C,236,engine,lxp,7_complex_caller,matched,Complex caller (16 calls)
 0x00130D38,func_00130D38,16,engine,lxp,5_simple_wrapper,matched,Small wrapper (ARMCC 5.04 -O3)
-0x00130D48,func_00130D48,20,engine,lxp,2_simple_accessor,matched,Single field getter/setter or global read
+0x00130D48,func_00130D48,20,engine,lxp,2_simple_accessor,matched,Installs the vtable at +0x00 and clears +0x04.
 0x00130D60,func_00130D60,12,engine,lxp,2_simple_accessor,matched,Single field getter/setter or global read
 0x00130D6C,func_00130D6C,832,engine,lxp,7_complex_caller,matched,Complex caller (30 calls)
 0x001310B0,func_001310B0,116,engine,lxp,7_complex_caller,matched,Complex caller (6 calls)
@@ -1128,8 +1128,8 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0013CAD8,func_0013CAD8,12,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0013CAE4,func_0013CAE4,32,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0013CB04,func_0013CB04,16,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
-0x0013CB14,func_0013CB14,16,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
-0x0013CB24,func_0013CB24,16,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
+0x0013CB14,func_0013CB14,16,engine,core,2_simple_accessor,matched,Extracts bit 8 of the halfword at +0x16.
+0x0013CB24,func_0013CB24,16,engine,core,2_simple_accessor,matched,Extracts bit 8 of the halfword at +0x16.
 0x0013CB34,func_0013CB34,816,engine,core,7_complex_caller,matched,Complex caller (10 calls
 0x0013CE64,func_0013CE64,16,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x0013CE74,func_0013CE74,20,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
@@ -1208,13 +1208,13 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00140EAC,func_00140EAC,436,engine,core,7_complex_caller,matched,Complex caller (24 calls)
 0x00141080,func_00141080,24,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00141098,func_00141098,24,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
-0x001410B0,func_001410B0,20,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
+0x001410B0,func_001410B0,20,engine,core,2_simple_accessor,matched,Installs the vtable at +0x00 and clears +0x04.
 0x001410C8,func_001410C8,16,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x001410EC,func_001410EC,128,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x0014116C,func_0014116C,128,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x001411EC,func_001411EC,84,engine,core,4_complex_leaf,matched,Large leaf algorithm
 0x00141240,func_00141240,4,engine,core,1_trivial,matched,Constant return stub or leaf identity
-0x00141244,func_00141244,32,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x00141244,func_00141244,32,engine,core,3_arithmetic_logic,matched,Releases the handle and clears the halfwords at +0x08/+0x0A.
 0x00141264,func_00141264,172,engine,core,7_complex_caller,matched,Complex caller (8 calls)
 0x0014131C,func_0014131C,48,engine,core,6_moderate_caller,matched,Moderate caller (3 subcalls)
 0x0014134C,func_0014134C,84,engine,core,7_complex_caller,matched,Complex caller (3 calls
@@ -1869,7 +1869,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00167ED8,func_00167ED8,44,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00167F04,func_00167F04,52,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00167F38,func_00167F38,24,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x00167F50,func_00167F50,32,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x00167F50,func_00167F50,32,game,core,3_arithmetic_logic,matched,Releases the handle and clears the halfwords at +0x08/+0x0A.
 0x00167FA0,func_00167FA0,316,game,core,7_complex_caller,matched,Complex caller (7 calls)
 0x001680EC,func_001680EC,512,game,core,7_complex_caller,matched,Complex caller (12 calls)
 0x001682FC,func_001682FC,208,game,core,7_complex_caller,matched,Complex caller (4 calls
@@ -5530,7 +5530,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002518F4,func_002518F4,168,engine,lxp,7_complex_caller,matched,Complex caller (8 calls
 0x002519A0,func_002519A0,116,engine,lxp,7_complex_caller,matched,Complex caller (5 calls)
 0x00251A18,func_00251A18,152,engine,lxp,7_complex_caller,matched,Complex caller (12 calls)
-0x00251AB0,func_00251AB0,20,engine,lxp,2_simple_accessor,matched,Single field getter/setter or global read
+0x00251AB0,func_00251AB0,20,engine,lxp,2_simple_accessor,matched,Installs the vtable at +0x00 and clears +0x04.
 0x00251AC8,func_00251AC8,60,engine,lxp,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00251B08,func_00251B08,52,engine,lxp,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00251B44,func_00251B44,96,engine,lxp,4_complex_leaf,matched,Large leaf algorithm
@@ -6793,7 +6793,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002C8D84,func_002C8D84,176,ctr,nn_cecd,7_complex_caller,matched,Complex caller (6 calls)
 0x002C8E38,func_002C8E38,136,ctr,nn_cecd,7_complex_caller,matched,Complex caller (8 calls)
 0x002C8ECC,func_002C8ECC,152,ctr,nn_cecd,7_complex_caller,matched,Complex caller (6 calls)
-0x002C8F68,func_002C8F68,24,ctr,nn_cecd,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x002C8F68,func_002C8F68,24,ctr,nn_cecd,3_arithmetic_logic,matched,Clears +0x04/+0x08 and installs the vtable at +0x00.
 0x002C8FB0,func_002C8FB0,64,ctr,nn_cecd,7_complex_caller,matched,Small wrapper (ARMCC 5.04)
 0x002C8FF0,func_002C8FF0,300,ctr,nn_cecd,7_complex_caller,matched,Complex caller (13 calls
 0x002C9120,func_002C9120,172,ctr,nn_cecd,7_complex_caller,matched,Complex caller (10 calls)
@@ -6903,7 +6903,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x002D03C0,func_002D03C0,268,ctr,nn_cecd,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x002D04D0,func_002D04D0,8,ctr,nn_cecd,1_trivial,matched,Constant return function
 0x002D04D8,func_002D04D8,252,ctr,nn_cecd,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
-0x002D05D4,func_002D05D4,24,ctr,nn_cecd,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x002D05D4,func_002D05D4,24,ctr,nn_cecd,3_arithmetic_logic,matched,Clears +0x04/+0x08 and installs the vtable at +0x00.
 0x002D0660,func_002D0660,316,ctr,nn_cecd,7_complex_caller,matched,Complex caller (24 calls)
 0x002D07AC,func_002D07AC,56,ctr,nn_cecd,7_complex_caller,matched,Exact byte stream (GCC __asm__ fallback)
 0x002D07EC,func_002D07EC,16,ctr,nn_cecd,7_complex_caller,matched,Call + offset wrapper
@@ -8834,7 +8834,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00343374,func_00343374,44,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003433A4,func_003433A4,40,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003433D0,func_003433D0,28,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x003433F8,func_003433F8,20,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
+0x003433F8,func_003433F8,20,ctr,nn_nex,2_simple_accessor,matched,Returns 1 when the value is at most 0x594.
 0x00343410,func_00343410,76,ctr,nn_nex,7_complex_caller,matched,Complex caller (5 calls
 0x00343468,func_00343468,184,ctr,nn_nex,7_complex_caller,matched,Complex caller (21 calls
 0x00343528,func_00343528,100,ctr,nn_nex,6_moderate_caller,matched,Moderate caller (2 subcalls)
@@ -8845,7 +8845,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003436D0,func_003436D0,28,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x003436F4,func_003436F4,24,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00343710,func_00343710,28,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x00343738,func_00343738,20,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
+0x00343738,func_00343738,20,ctr,nn_nex,2_simple_accessor,matched,Returns 1 when the value is at most 0x59E.
 0x00343750,func_00343750,256,ctr,nn_nex,7_complex_caller,matched,Complex caller (16 calls)
 0x00343868,func_00343868,80,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x003438C0,func_003438C0,20,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
@@ -9060,8 +9060,8 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00354738,func_00354738,188,ctr,nn_nex,7_complex_caller,matched,Complex caller (6 calls)
 0x00354804,func_00354804,48,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00354834,func_00354834,108,ctr,nn_nex,4_complex_leaf,matched,Large leaf algorithm
-0x003548A4,func_003548A4,20,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
-0x003548B8,func_003548B8,20,ctr,nn_nex,2_simple_accessor,matched,Single field getter/setter or global read
+0x003548A4,func_003548A4,20,ctr,nn_nex,2_simple_accessor,matched,Copies +0x08 to +0x04 and clears +0x0C.
+0x003548B8,func_003548B8,20,ctr,nn_nex,2_simple_accessor,matched,Copies +0x08 to +0x04 and clears +0x0C.
 0x003548CC,func_003548CC,204,ctr,nn_nex,7_complex_caller,matched,Complex caller (4 calls)
 0x003549A0,func_003549A0,36,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x003549C4,func_003549C4,52,ctr,nn_nex,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
@@ -11080,7 +11080,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x003DE6B8,func_003DE6B8,68,game,core,4_complex_leaf,matched,Large leaf algorithm
 0x003DE6FC,func_003DE6FC,56,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x003DE734,func_003DE734,76,game,core,4_complex_leaf,matched,Large leaf algorithm
-0x003DE780,func_003DE780,20,game,core,2_simple_accessor,matched,Single field getter/setter or global read
+0x003DE780,func_003DE780,20,game,core,2_simple_accessor,matched,Bounds-checked access to a four-element array at +0x0C.
 0x003DE794,func_003DE794,100,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x003DE810,func_003DE810,48,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x003DE840,func_003DE840,52,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
@@ -12785,7 +12785,7 @@ address,symbol,size,layer,subsystem,level,status,description
 0x00486DE0,func_00486DE0,64,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00486E20,func_00486E20,52,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00486E54,func_00486E54,48,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x00486E84,func_00486E84,20,game,core,2_simple_accessor,matched,Single field getter/setter or global read
+0x00486E84,func_00486E84,20,game,core,2_simple_accessor,matched,Bounds-checked access to a four-element array at +0x0C.
 0x00486E98,func_00486E98,24,game,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00486EB0,func_00486EB0,48,game,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00486EE0,func_00486EE0,672,game,core,7_complex_caller,matched,Complex caller (24 calls)
@@ -17906,14 +17906,14 @@ address,symbol,size,layer,subsystem,level,status,description
 0x005F8D58,func_005F8D58,72,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x005F8DAC,func_005F8DAC,76,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x005F8DFC,func_005F8DFC,64,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x005F8E40,func_005F8E40,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x005F8E40,func_005F8E40,24,engine,core,3_arithmetic_logic,matched,Initializes two table pointers and clears the flag byte at +0x08.
 0x005F8E6C,func_005F8E6C,20,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x005F8E84,func_005F8E84,20,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x005F8E9C,func_005F8E9C,112,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x005F8F0C,func_005F8F0C,80,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x005F8F60,func_005F8F60,56,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x005F8FA0,func_005F8FA0,64,engine,core,7_complex_caller,matched,Complex caller (4 calls)
-0x005F8FE4,func_005F8FE4,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x005F8FE4,func_005F8FE4,24,engine,core,3_arithmetic_logic,matched,Initializes two table pointers and clears the flag byte at +0x08.
 0x005F9010,func_005F9010,12,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
 0x005F901C,func_005F901C,192,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x005F90DC,func_005F90DC,480,engine,core,7_complex_caller,matched,Complex caller (36 calls)
@@ -18434,9 +18434,9 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0061935C,func_0061935C,44,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x00619388,func_00619388,36,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x006193AC,func_006193AC,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x006193C4,func_006193C4,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x006193C4,func_006193C4,24,engine,core,3_arithmetic_logic,matched,Initializes two halfwords and stores the argument at +0x04.
 0x006193DC,func_006193DC,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x006193F4,func_006193F4,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x006193F4,func_006193F4,24,engine,core,3_arithmetic_logic,matched,Initializes two halfwords and stores the argument at +0x04.
 0x0061940C,func_0061940C,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x00619424,func_00619424,2580,engine,core,7_complex_caller,matched,Complex caller (6 calls)
 0x00619E3C,func_00619E3C,20,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
@@ -21040,14 +21040,14 @@ address,symbol,size,layer,subsystem,level,status,description
 0x0069E704,func_0069E704,152,engine,core,7_complex_caller,matched,Complex caller (10 calls)
 0x0069E7A8,func_0069E7A8,480,engine,core,7_complex_caller,matched,Complex caller (34 calls)
 0x0069E998,func_0069E998,272,engine,core,7_complex_caller,matched,Complex caller (5 calls
-0x0069EAAC,func_0069EAAC,20,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
+0x0069EAAC,func_0069EAAC,20,engine,core,2_simple_accessor,matched,Clears two global words.
 0x0069EAC4,func_0069EAC4,32,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0069EAE4,func_0069EAE4,36,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0069EB10,func_0069EB10,72,engine,core,7_complex_caller,matched,Complex caller (2 calls
 0x0069EB5C,func_0069EB5C,252,engine,core,7_complex_caller,matched,Complex caller (4 calls
 0x0069EC60,func_0069EC60,496,engine,core,7_complex_caller,matched,Complex caller (6 calls
 0x0069EE50,func_0069EE50,76,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
-0x0069EEA0,func_0069EEA0,20,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
+0x0069EEA0,func_0069EEA0,20,engine,core,2_simple_accessor,matched,Clears two global words.
 0x0069EEB8,func_0069EEB8,36,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x0069EEE4,func_0069EEE4,60,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
 0x0069EF24,func_0069EF24,92,engine,core,5_simple_wrapper,matched,Single function call wrapper / thunk
@@ -21325,16 +21325,16 @@ address,symbol,size,layer,subsystem,level,status,description
 0x006B7B40,func_006B7B40,120,engine,core,4_complex_leaf,matched,Large leaf algorithm
 0x006B7BB8,func_006B7BB8,116,engine,core,4_complex_leaf,matched,Large leaf algorithm with loop
 0x006B7C30,func_006B7C30,140,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
-0x006B7D14,func_006B7D14,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x006B7D2C,func_006B7D2C,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x006B7D44,func_006B7D44,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x006B7D14,func_006B7D14,24,engine,core,3_arithmetic_logic,matched,Tags the node byte, stores a byte argument and copies the source word.
+0x006B7D2C,func_006B7D2C,24,engine,core,3_arithmetic_logic,matched,Tags the node byte, stores a word argument and copies the source word.
+0x006B7D44,func_006B7D44,24,engine,core,3_arithmetic_logic,matched,Tags the node byte, stores a halfword argument and copies the source word.
 0x006B7D5C,func_006B7D5C,36,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x006B7D80,func_006B7D80,304,engine,core,7_complex_caller,matched,Complex caller (4 calls)
 0x006B7EB0,func_006B7EB0,28,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x006B7ECC,func_006B7ECC,20,engine,core,2_simple_accessor,matched,Single field getter/setter or global read
-0x006B7EE0,func_006B7EE0,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x006B7EF8,func_006B7EF8,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
-0x006B7F10,func_006B7F10,24,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
+0x006B7EE0,func_006B7EE0,24,engine,core,3_arithmetic_logic,matched,Tags the node byte, stores a byte argument and copies the source word.
+0x006B7EF8,func_006B7EF8,24,engine,core,3_arithmetic_logic,matched,Tags the node byte, stores a word argument and copies the source word.
+0x006B7F10,func_006B7F10,24,engine,core,3_arithmetic_logic,matched,Tags the node byte, stores a halfword argument and copies the source word.
 0x006B7F28,func_006B7F28,36,engine,core,3_arithmetic_logic,matched,Local arithmetic/bitwise computation
 0x006B7F4C,func_006B7F4C,92,engine,core,6_moderate_caller,matched,Moderate caller (2 subcalls)
 0x006B7FA8,func_006B7FA8,72,engine,core,7_complex_caller,matched,Complex caller (4 calls)

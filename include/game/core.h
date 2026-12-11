@@ -463,6 +463,17 @@ void func_0053F26C(GameVtableNode3 *self, void *arg);
 void func_00541A94(GameVtableNode3 *self, void *arg);
 void func_00542120(GameVtableNode3 *self, void *arg);
 void func_005423F4(GameVtableNode3 *self, void *arg);
+
+/* ========================================================================
+ * De-streamed small nodes and globals (batch 159)
+ * ======================================================================== */
+
+extern u8 data_00814E00[];
+s32 func_001189F0(void);
+u32 func_003DE780(GameIndexedArray4 *self, s32 index);
+u32 func_00486E84(GameIndexedArray4 *self, s32 index);
+void func_00167F50(GameHandleNode *self);
+
 #ifdef __cplusplus
 }
 #endif

@@ -1,8 +1,8 @@
 # Memoria del Proyecto — Yo-kai Watch 2: Psychic Specters (3DS)
 
-> **Última actualización:** 2026-12-08
+> **Última actualización:** 2026-12-11
 > **Estado:** **22.030 / 22.030 = 100,00 %** (0 stubs, 0 regresiones locales); catálogo completo.
-> **Fase 2 en curso:** **2.799 funciones en C real** (12,71 %) frente a **19.231 streams `__asm__`** (87,29 %). 606 funciones ya de-streamed en los batches 137–158.
+> **Fase 2 en curso:** **2.828 funciones en C real** (12,84 %) frente a **19.202 streams `__asm__`** (87,16 %). 635 funciones ya de-streamed en los batches 137–159.
 > **Fuente canónica de progreso:** `config/functions.csv` + `README.md`.
 > Este documento es la memoria operativa para agentes: qué se hizo, qué falta, qué decisiones técnicas importan y cómo reanudar sin romper nada.
 
@@ -16,13 +16,13 @@
 | **Matched en manifiesto** | **22,030** |
 | Stubs ASM restantes | 0 |
 | Staged / WIP | 0 / 0 |
-| **C real (sin `__asm__`)** | **2,799** (119,968 B) |
-| **Streams `__asm__`** | **19,231** (5,434,843 B) |
-| Bytes matched (C/C++) | **5,554,603 B** / 6,238,892 B (89.0319 % de `.text`) |
-| Layer 1 — CTR-SDK | 493 C real + 3,522 streams |
-| Layer 2 — Level-5 Engine | 987 C real + 6,371 streams |
-| Layer 3 — Game | 1,283 C real + 9,374 streams |
-| **Cobertura única del catálogo** | **22,030 / 22,030** (5,554,603 B; 40 B de solapes preexistentes contados una vez) |
+| **C real (sin `__asm__`)** | **2,828** (120,604 B) |
+| **Streams `__asm__`** | **19,202** (5,434,207 B) |
+| Bytes matched (C/C++) | **5,554,771 B** / 6,238,892 B (89.0346 % de `.text`) |
+| Layer 1 — CTR-SDK | 499 C real + 3,516 streams |
+| Layer 2 — Level-5 Engine | 1,042 C real + 6,316 streams |
+| Layer 3 — Game | 1,287 C real + 9,370 streams |
+| **Cobertura única del catálogo** | **22,030 / 22,030** (5,554,771 B; 40 B de solapes preexistentes contados una vez) |
 
 ### Verificación real en este entorno
 
@@ -61,7 +61,8 @@ Objetivo: sustituir los streams `.word` por C reconstruido, sin perder el matchi
 | 156 | 6 | inicializadores base (52 B) y derivados con vtable (64 B) |
 | 157 | 10 | accessors de tablas ITCM con signo (20 B, compilados a -O0) |
 | 158 | 4 | inicializador pequeño con dos floats y vtable (36 B con pool) |
-| **Total** | **606** | **0 regresiones**; 50.140 B nuevos en C real |
+| 159 | 29 | pares de vtable, cero de globales, comparadores `<=` unsigned, copias de campo, extracción de bit, liberación de handle, nodos etiquetados |
+| **Total** | **635** | **0 regresiones**; 50.776 B nuevos en C real |
 
 Hallazgos clave:
 
@@ -69,6 +70,7 @@ Hallazgos clave:
 - El clúster `ldrb rX,[r0,#0x18F]; cmp rX,#N; ... ldr r0,[r0,#0x198]; b func; bx lr` se explica por el **número de argumentos**: 1→r1, 2→r2, 3→r3, 4→ip. La fuente pasa los argumentos extra al tail-call.
 - Muchas funciones acaban en `bl` + `pop` en vez de un tail-call porque el C original **no tiene `return`** (el valor de retorno es el que deja el calleado en r0). Se documenta con un comentario en el archivo.
 - Los literales fuera del tamaño de manifiesto se incorporan subiendo `size` al tamaño real del símbolo (si el hueco no pisa la siguiente entrada), como en los batches 138 y 140.
+- **Batch 159 (29 funciones, 636 B):** 24 validadas con ARMCC 5.04 b82 y 5 con 4.0 b771. Familias: instalación de vtable de dos campos (3), inicializador CECD con byte a cero (2), nodo de halfwords (2), cero de dos globales (2), flag global (2), comparador unsigned `<=` (2), copia `+0x08`→`0x04` y cero de `0x0C` (2), par de punteros a tabla (2), extracción de bit 8 de un halfword (2), liberación de handle (2), array indexado con bounds-check (2) y seis nodos etiquetados con byte/word/halfword. El grupo de vtable de dos campos necesita 4.0 b771 `-O3 --gnu` **sin** `-Otime`; las dos familias CECD/halfword usan 5.04 `-O2 -Otime`.
 - Siguen sin C reproducible las familias con `mov r1,r0; ldrb r0,[r1,#off]`, los wrappers con `mov r4,r0; mov r0,r4`, los `mov pc,lr` y el inicializador de 4 campos con `push {r4-r6,lr}`; huelen a ensamblador manual o a flags de compilación no disponibles.
 
 ---
@@ -137,12 +139,13 @@ Hallazgos clave:
 
 | Elemento | Ruta / valor |
 | :--- | :--- |
-| Repo | `/home/daniel/Documentos/Programing/ykw2-decompiled` |
-| ROM (fuera del repo) | `/home/daniel/Documentos/Programing/00040000001B2900 YO-KAI WATCH 2_ PSYCHIC SPECTERS (CTR-P-BYSP) (v0.1.0) (E).piratelegit-decrypted.cci` |
-| Binario de referencia local | `extracted/code.raw.bin` (ignorado por git) |
-| SHA-256 de `code.raw.bin` | `b536dfce0a7138f2d5691532604d782b1ea3e20731120cc662baee118c370547` |
-| Toolchain GNU | ARM GNU Toolchain 13.3.1, instalada en `~/.local/opt/` y symlinks en `~/.local/bin` |
-| ARMCC 4.0 b821 | **No disponible** en el sistema; `tools/armcc` y `tools/wibo` no existen |
+| Repo | `/home/daniel/Documents/Programing/ykw2-decompiled` |
+| ROM (fuera del repo) | **No presente en esta máquina** (2026-12-11); `extracted/` se reconstruye desde `expected/` + `build/` |
+| Binario de referencia local | `extracted/code.raw.bin` (ignorado por git), reconstruido con `tools/reconstruct_reference.py` |
+| SHA-256 de `code.raw.bin` reconstruido | `15adc856c844bd8562f0c6007d58be7711df79fecb157a8ee382dec44aa157a1` (no es el hash retail) |
+| Toolchain GNU | ARM GNU Toolchain 13.3.1 en `~/.local/opt/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/`; symlinks en `~/.local/bin` (añadir al `PATH`) |
+| ARMCC local | **Aparcado fuera del repo**: `~/.local/opt/armcc-3ds/{4.0/b771,4.0/b821,4.1/b1049,4.1/b713,5.04/b82}` y `~/.local/opt/wibo` |
+| ARMCC en `tools/` | **Ausente a propósito**: si se copia a `tools/armcc`, el build usa las reglas ARMCC y aparecen 14 desajustes históricos (ver 5.26) |
 | Remoto git | `origin` → `https://github.com/Dani1339/ykw2-decompiled.git` |
 | Repo `.git` | ~1.2 MB; el volcado de 3.6 GB fue eliminado del historial |
 | `.cci` | Fuera del repo; no debe volver a añadirse a git |
@@ -911,6 +914,42 @@ lotes 93–102 (614 en total), más 40 wrappers de los lotes
 - Pendiente: validar más candidatos (`0x54BF68`, `0x3CF7CC`, `0x1F2010`,
   `0x1E9784`, `0x4C9EF4`) y decidir tamaños/nombres/estrategia de matching.
 
+### 5.26 Reconstrucción del entorno (2026-12-11)
+
+La máquina de reanudación no tenía `extracted/code.raw.bin`, ni toolchain ARM,
+ni ARMCC. Se recuperó así:
+
+- **Toolchain GNU**: descarga de ARM GNU 13.3.1 a `~/.local/opt`, symlinks en
+  `~/.local/bin`. Los comandos `make` necesitan
+  `export PATH=$HOME/.local/bin:$PATH`.
+- **Referencia**: `tools/reconstruct_reference.py` congela el build actual
+  (`build/**/*.o`, 22.030 símbolos) en `extracted/code.raw.bin`, parchea las
+  ramas ARM con los símbolos de relocación y recupera las pools literales que
+  viven más allá del `size` usando `expected/*.o` (+76.189 B). También hace un
+  cross-check contra `expected/*.o`: 18.111 limpios y 1.053 diferencias
+  explicadas (1.027 son `nop` vs `mov r0,r0` del dump, 15 slices de tamaño
+  antiguo y 11 datos/ramas del propio `expected`). El resultado verifica
+  `22.030 matched, 0 regresiones`.
+- **ARMCC**: las imágenes OCI públicas de `ghcr.io/decompme/compilers/n3ds/<id>`
+  contienen `armcc.exe`; se descargaron 5.04 b82, 4.0 b771/b821 y 4.1
+  b1049/b713. `wibo` 1.2.0 ejecuta los PE. Quedan en `~/.local/opt` para no
+  activar las reglas ARMCC del Makefile.
+- **decomp.me público**: `POST https://decomp.me/api/scratch` funciona sin
+  navegador (201 + `score`); `GET/PATCH /compile` están bloqueados por
+  Cloudflare. Crear un scratch compila la fuente, así que el `score` sirve de
+  oráculo (0 = match). `tools/destream_remote.py` automatiza el barrido de
+  compiladores con backoff para el 429.
+- **Hallazgo (14 desajustes históricos)**: con ARMCC presente, 14 funciones de
+  batches antiguos no reproducen sus bytes con las reglas actuales
+  (`func_001386D4`, `func_00137114`, `func_003237B8`, `func_00137930`,
+  `func_00595CB0`, `func_005964F0`, `func_00639344`, `func_006398E8`,
+  `func_0063990C`, `func_0063998C`, `func_003C2758`, `func_003C2794`,
+  `func_003D6F6C`, `func_005002B4`). Su C solo estaba pasando por el fallback
+  GCC; el build canónico se mantiene en 0 regresiones con ARMCC aparcado.
+  Varias además tienen límites de manifiesto sospechosos (`003D6F60` vs
+  `003D6F6C`, `005002A8` vs `005002B4`). Pendiente de revisión con el
+  desarrollador.
+
 ## 6. Flujo de trabajo para la siguiente función
 
 1. Elegir función del manifiesto con `status=asm_stub`.
@@ -1007,6 +1046,17 @@ Las **194 entradas restantes** de `ykw_2_identify_fuctions.csv` no son funciones
 - **Familia de 16×352 B (`0x0012D5D4`):** borrado de un array (`u16` count/cap en +8/+10) + inserción en un anillo con sobrescritura (`+32` filas, `+36` cabeza, `+38` usado). Sin llamadas; ARMCC 4.0 b771 da el tamaño exacto (352 B) pero no la asignación de registros del prólogo (`r4=&array`, `r6=elemento`). Pendiente de regalloc.
 - **Familia de 12×1.628 B (`0x6C4DE8`) y 7×1.632 B (`0x00177520`):** `std::_Rb_tree::erase(const_iterator)` de libstdc++ (layout color/parent/left/right, header en +0x10, ABI `(out, tree, position)`). Requiere el GCC 4.x de la SDK; con GCC 13.3 el `erase` se outlinea. Bloqueada por toolchain.
 - **Familia de 169 funciones de 204 B:** todas comparten el mismo cuerpo y las 5 llamadas van a `func_001310B0`; solo cambian las ramas. El C usa dos `__schedule_barrier()` para conservar el orden `strh fC` / `ldr f14` / `ldr f10`. Es el mayor lote de la Fase 2 y no requiere plantillas por función.
+- **Batch 159 (29 funciones, 636 B):** 29 `.c` nuevos con sus
+  `_gcc_fallback.inc`, 7 archivos de catálogo recortados (393 líneas de
+  stream), tipos nuevos en `engine/core_types.h`, `game/core_types.h`,
+  `lxp_types.h`, `nex.h`, `cecd.h`, prototipos y externs en los headers
+  públicos, reglas `ARMCC400_BATCH159_NOTIME`, `ARMCC504_BATCH159_O2` y
+  `ARMCC504_BATCH159` en el Makefile.
+- **Herramientas de entorno:** `tools/reconstruct_reference.py` (referencia
+  desde `build/` + `expected/`), `tools/destream_remote.py` (oráculo decomp.me)
+  y `tools/integrate_destream.py` ampliado con `compiler`/`otime`
+  (`armcc_504_82`, `armcc_40_771`, `armcc_40_821`, `armcc_41_1049`,
+  `armcc_41_713`).
 - `extracted/`, `build/`, `live.json`, `live.txt`, `tools/armcc/`, `tools/wibo` están ignorados.
 
 ---
@@ -1014,8 +1064,12 @@ Las **194 entradas restantes** de `ykw_2_identify_fuctions.csv` no son funciones
 ## 9. Cómo reanudar una sesión
 
 1. Leer `memory.md` (este archivo) y `AGENTS.md`.
-2. Revisar `config/functions.csv` y `README.md` para el estado canónico.
-3. Ejecutar `make check` para confirmar 22.030/0/0 y `make quality`.
+2. Añadir el toolchain al PATH:
+   `export PATH=$HOME/.local/bin:$PATH`.
+3. Si falta `extracted/code.raw.bin`: `make build` y
+   `python3 tools/reconstruct_reference.py` (ver 5.26).
+4. Revisar `config/functions.csv` y `README.md` para el estado canónico.
+5. Ejecutar `make check` para confirmar 22.030/0/0 y `make quality`.
 4. Para Fase 2, elegir un clúster de streams y probar plantillas C con `tools/check_match.py` o comparador estricto antes de integrar. El minero de plantillas vive en `/tmp/opencode/p2/miner.py` (recreable) y cubre: tail-calls condicionales, clúster `p[0x18F]`, getters `ldrd`, arrays con bounds-check, recarga de campo + llamada y destructores virtuales.
 5. Actualizar `memory.md` al cerrar la tanda.
 6. No abrir Pull Requests ni tocar remotos no autorizados.

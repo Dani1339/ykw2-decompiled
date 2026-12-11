@@ -175,8 +175,6 @@ extern GameGlobal00814CD8 g_00814CD8;
 typedef struct GameSelfRel04 { u8 pad_00[4]; volatile u32 offset_04; } GameSelfRel04;
 typedef struct GameSelfRel0C { u8 pad_00[12]; volatile u32 offset_0C; } GameSelfRel0C;
 typedef struct GameSelfRel10 { u8 pad_00[16]; volatile u32 offset_10; } GameSelfRel10;
-
-#endif /* GAME_CORE_TYPES_H */
 typedef struct GameInner00391B6C { u8 pad_00[752]; u32 f2F0, f2F4; u8 pad_2F8[8]; u32 f300; } GameInner00391B6C;
 typedef struct GameNode0053E8C0 { u8 pad_00[52]; volatile u32 f34; } GameNode0053E8C0;
 typedef struct GameNode0038A004 { u8 pad_00[12]; u32 f0C; u8 pad_10[4]; u32 f14; } GameNode0038A004;
@@ -380,3 +378,23 @@ typedef struct GameVtableNode3
     float field_08; /* +0x08 */
     float field_0C; /* +0x0C */
 } GameVtableNode3;
+
+/* ========================================================================
+ * De-streamed small nodes (batch 159)
+ * ======================================================================== */
+
+typedef struct GameIndexedArray4
+{
+    u32 pad_00[3];
+    u32 values[4]; /* +0x0C */
+} GameIndexedArray4;
+
+typedef struct GameHandleNode
+{
+    void *handle;  /* +0x00 */
+    u8 pad_04[4];
+    u16 field_08;  /* +0x08 */
+    u16 field_0A;  /* +0x0A */
+} GameHandleNode;
+
+#endif /* GAME_CORE_TYPES_H */

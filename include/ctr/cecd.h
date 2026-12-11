@@ -160,6 +160,23 @@ void func_002EFD24(CecdNode002EFD24 *self, u32 index, u32 value); /* 0x002EFD24 
 void func_002BB970(void); /* 0x002BB970 */
 void func_002F4344(CecdNode002EFD24 *self, u32 value, u32 *src); /* 0x002F4344 */
 u32 func_0028608C(CecdNode0028608C *self); /* 0x0028608C */
+
+/* ========================================================================
+ * De-streamed small nodes (batch 159)
+ * ======================================================================== */
+
+typedef struct CecdVtableNode3
+{
+    void *vtable;  /* +0x00 */
+    u32 field_04;  /* +0x04 */
+    u8 field_08;   /* +0x08 */
+} CecdVtableNode3;
+
+
+/* De-streamed small nodes (batch 159). */
+void func_002C8F68(CecdVtableNode3 *self);
+void func_002D05D4(CecdVtableNode3 *self);
+
 #ifdef __cplusplus
 }
 #endif
